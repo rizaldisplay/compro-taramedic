@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import { useRecordVisit } from "@/lib/api-client";
 import { Logo } from "./brand";
+import { AiChatWidget } from "./ai-chat-widget";
 import { NAV, PRODUCT_CATEGORIES, SOLUTIONS, type NavDropdown } from "@/lib/site-data";
 import { usePublicContent, metaStr } from "@/lib/content";
 import type { Content } from "@/lib/api-client";
@@ -437,6 +438,7 @@ export function PublicLayout({ children, title: t0, description: d0, seo, noinde
       {showLocaleFallbackNotice && <div role="status" className="border-b border-[#F1D78A] bg-[#FFF9E9] px-4 py-2 text-center text-[12px] text-[#705712]">Some English CMS content is currently shown in Indonesian.</div>}
       <main className="flex flex-1 flex-col">{children}</main>
       <Footer />
+      <AiChatWidget />
     </div>
   );
   return skipAutoTranslation ? layout : <LocalizedTree>{layout}</LocalizedTree>;
