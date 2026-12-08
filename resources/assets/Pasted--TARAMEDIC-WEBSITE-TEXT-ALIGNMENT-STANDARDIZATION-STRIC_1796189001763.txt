@@ -1,0 +1,132 @@
+# TARAMEDIC WEBSITE — TEXT ALIGNMENT STANDARDIZATION
+## STRICT UI/UX REFINEMENT — TAB KLINIK UTAMA, KLINIK PRATAMA & SIMRS/HIS
+
+### 1. OBJECTIVE
+
+Lakukan penyempurnaan tipografi pada area deskripsi informasi yang ditandai dengan kotak merah pada screenshot referensi.
+
+Permasalahan saat ini adalah paragraf deskripsi menggunakan alignment rata kiri (left-aligned), sehingga tepi kanan teks terlihat tidak beraturan.
+
+Ubah alignment seluruh paragraf deskripsi menjadi **JUSTIFY (RATA KANAN-KIRI)**.
+
+Perubahan wajib berlaku konsisten pada ketiga tab:
+- Klinik Utama.
+- Klinik Pratama.
+- SIMRS / HIS.
+
+Screenshot yang diberikan menjadi referensi utama untuk menentukan area yang harus diperbaiki.
+
+### 2. TARGET ELEMENT
+
+Terapkan perubahan hanya pada area konten deskripsi di panel informasi sebelah kiri.
+
+Area yang dimaksud meliputi:
+
+- Paragraf deskripsi utama produk.
+- Paragraf penjelasan cakupan dan kemampuan sistem.
+- Paragraf informasi tambahan apabila tersedia.
+
+Gunakan pola alignment yang sama untuk seluruh tab.
+
+### 3. TYPOGRAPHY — JUSTIFY ALIGNMENT
+
+Terapkan CSS berikut pada elemen paragraf deskripsi:
+
+```css
+text-align: justify;
+text-justify: inter-word;
+```
+
+Ketentuan:
+- Tepi kiri paragraf harus sejajar.
+- Tepi kanan paragraf harus sejajar.
+- Distribusi jarak antarkata terlihat natural.
+- Hindari jarak antarkata yang terlalu lebar.
+- Pertahankan line-height yang nyaman dibaca.
+- Baris terakhir setiap paragraf tetap menggunakan alignment natural (left).
+- Setiap paragraf memiliki jarak vertikal yang konsisten.
+- Jangan mengubah ukuran font, font family, font weight, atau warna teks existing.
+
+### 4. CONSISTENCY ACROSS ALL TABS
+
+WAJIB menerapkan pola yang identik pada:
+
+**TAB 1 — KLINIK UTAMA**
+Seluruh paragraf deskripsi mengikuti alignment justify.
+
+**TAB 2 — KLINIK PRATAMA**
+Seluruh paragraf deskripsi mengikuti alignment justify dengan karakteristik typography yang sama.
+
+**TAB 3 — SIMRS / HIS**
+Seluruh paragraf deskripsi mengikuti alignment justify dengan karakteristik typography yang sama.
+
+Jangan sampai masing-masing tab memiliki alignment atau spacing paragraf yang berbeda.
+
+Gunakan satu reusable styling rule atau shared class khusus untuk elemen deskripsi tersebut jika struktur komponen memungkinkan.
+
+### 5. PRESERVE EXISTING DESIGN
+
+Jangan mengubah:
+- Struktur tab navigasi.
+- Desain tab Klinik Utama, Klinik Pratama, dan SIMRS/HIS.
+- Background section.
+- Layout dua kolom.
+- Lebar panel informasi.
+- Icon spesialisasi.
+- Card spesialisasi.
+- Tombol Request Demo.
+- Tombol Jelajahi Fitur.
+- Accordion informasi spesialisasi.
+- Warna dan border.
+- Konten redaksional yang sudah tersedia.
+
+Jangan menulis ulang atau mengganti isi deskripsi.
+
+Fokus hanya pada alignment dan konsistensi tipografi.
+
+### 6. RESPONSIVE BEHAVIOR
+
+Pastikan alignment justify tetap berfungsi pada:
+- Desktop.
+- Tablet.
+- Mobile.
+
+Perhatikan agar pada layar sempit distribusi jarak antarkata tidak terlalu renggang.
+
+Jika diperlukan pada viewport yang sangat sempit, gunakan left alignment sebagai fallback untuk menjaga keterbacaan.
+
+### 7. VISUAL VERIFICATION
+
+Setelah implementasi, lakukan pemeriksaan pada ketiga tab secara bergantian.
+
+Checklist:
+
+[ ] Klinik Utama menggunakan justify alignment.
+
+[ ] Klinik Pratama menggunakan justify alignment.
+
+[ ] SIMRS/HIS menggunakan justify alignment.
+
+[ ] Tepi kiri paragraf sejajar.
+
+[ ] Tepi kanan paragraf sejajar.
+
+[ ] Baris terakhir tetap natural.
+
+[ ] Jarak antarparagraf konsisten.
+
+[ ] Tidak ada perubahan pada ukuran dan warna typography.
+
+[ ] Tidak ada perubahan layout komponen lainnya.
+
+[ ] Tampilan mobile tetap nyaman dibaca.
+
+### FINAL DIRECTIVE
+
+Terapkan JUSTIFY TEXT ALIGNMENT secara konsisten pada seluruh paragraf deskripsi di ketiga tab: KLINIK UTAMA, KLINIK PRATAMA, dan SIMRS/HIS.
+
+Gunakan pola styling yang sama untuk seluruh tab.
+
+Jangan melakukan redesign, jangan mengubah redaksi, dan jangan memodifikasi komponen di luar area deskripsi yang ditentukan.
+
+**SCOPE: DESCRIPTION TEXT ALIGNMENT ONLY.**

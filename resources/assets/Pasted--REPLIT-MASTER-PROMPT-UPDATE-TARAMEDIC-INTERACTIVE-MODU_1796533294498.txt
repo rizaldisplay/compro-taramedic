@@ -1,0 +1,559 @@
+# REPLIT MASTER PROMPT — UPDATE
+# TARAMEDIC INTERACTIVE MODULE PREVIEW
+## CATEGORY: MANAJEMEN PERSETUJUAN
+## MODULES:
+1. Kotak Persetujuan
+2. Alur Persetujuan
+
+## A. OBJECTIVE
+
+Update the existing Interactive Module Preview pada website company profile TARAMEDIC.
+
+Implementasikan dua halaman berdasarkan dua screenshot existing yang dilampirkan:
+
+- Screenshot 1: Kotak Persetujuan.
+- Screenshot 2: Alur Persetujuan.
+
+Kedua halaman merupakan bagian dari kategori Manajemen Persetujuan.
+
+Tujuan:
+Pengunjung website dapat merasakan pengalaman menggunakan antarmuka TARAMEDIC melalui interaksi frontend terbatas, termasuk navigasi, membuka panel, mengisi form, memilih opsi, dan melihat perubahan tampilan secara langsung.
+
+Ini bukan pembuatan aplikasi persetujuan baru.
+
+Sistem operasional TARAMEDIC sudah tersedia. Preview hanya merepresentasikan pengalaman penggunaan sistem existing.
+
+---
+
+## B. ATURAN UTAMA — WAJIB DIPATUHI
+
+1. Gunakan kedua screenshot sebagai referensi visual utama.
+2. Jangan mengubah identitas desain aplikasi existing.
+3. Jangan membuat desain alternatif.
+4. Jangan membuat data transaksi fiktif.
+5. Jangan membuat pengajuan persetujuan palsu.
+6. Jangan membuat riwayat audit palsu.
+7. Jangan menghubungkan preview dengan backend.
+8. Jangan melakukan perubahan database.
+9. Jangan menjalankan proses persetujuan sungguhan.
+10. Jangan mengubah modul lain.
+
+Seluruh interaksi hanya menggunakan frontend state sementara.
+
+Tidak boleh ada penyimpanan permanen atau pengiriman data.
+
+## C. STRUKTUR NAVIGASI WEBSITE
+
+Pada kategori Manajemen Persetujuan, tampilkan dua submenu:
+
+- Kotak Persetujuan
+- Alur Persetujuan
+
+Keduanya harus dapat diklik dan berganti tampilan di dalam frame preview yang sama.
+
+Ketentuan:
+- Klik Kotak Persetujuan menampilkan halaman pertama.
+- Klik Alur Persetujuan menampilkan halaman kedua.
+- Active state harus berubah mengikuti halaman aktif.
+- Jangan membuka tab browser baru.
+- Jangan mengubah URL website utama jika tidak diperlukan.
+- Pertahankan frame preview existing.
+
+---
+
+# D. HALAMAN 1 — KOTAK PERSETUJUAN
+
+Gunakan SCREENSHOT 1 sebagai referensi.
+
+Rekonstruksi seluruh komponen berikut:
+
+### 1. Application Header
+- Logo TARAMEDIC.
+- Breadcrumb Manajemen Persetujuan > Kotak Persetujuan.
+- Tanggal dan jam.
+- WIB.
+- Theme control.
+- Fullscreen.
+- Notification.
+- User profile.
+
+### 2. Sidebar
+Tampilkan struktur menu existing.
+
+Pusat Persetujuan:
+- Kotak Persetujuan (aktif).
+- Alur Persetujuan.
+
+Pertahankan seluruh kategori navigasi lainnya sesuai screenshot.
+
+### 3. Page Heading
+
+Judul:
+Kotak Persetujuan
+
+Deskripsi:
+Tinjau pengajuan, ambil keputusan sesuai hak akses, dan telusuri riwayat persetujuan.
+
+Tombol:
+Atur alur.
+
+### 4. Navigation Tabs
+
+Tampilkan:
+- Kotak masuk.
+- Pengajuan saya.
+- Riwayat.
+
+Pertahankan counter sesuai screenshot referensi.
+
+Interaksi:
+- Tab dapat diklik.
+- Active state berubah.
+- Konten berganti secara lokal.
+- Jangan menciptakan transaksi fiktif.
+
+### 5. Split Workspace
+
+Pertahankan layout dua panel.
+
+Panel kiri:
+- Daftar Tugas.
+- Perlu Perhatian Anda.
+- Search field.
+- Tombol refresh.
+- Empty state Kotak masuk sudah bersih.
+- Footer jumlah dokumen.
+
+Panel kanan:
+- Empty document review.
+- Icon dokumen.
+- Pilih Dokumen Untuk Ditinjau.
+- Deskripsi.
+- Informasi tindakan akhir melalui modul sumber.
+
+### 6. Interaksi
+
+- Tab switching.
+- Search input.
+- Clear search.
+- Refresh visual feedback.
+- Atur alur membuka modal atau berpindah ke halaman Alur Persetujuan.
+- Modal dapat ditutup.
+
+Jangan mengimplementasikan approval, rejection, atau submission.
+
+---
+
+# E. HALAMAN 2 — ALUR PERSETUJUAN
+
+Gunakan SCREENSHOT 2 sebagai referensi utama.
+
+Halaman ini harus direkonstruksi lebih detail karena memiliki komponen konfigurasi dan form yang lebih kompleks.
+
+### 1. Page Header
+
+Breadcrumb:
+Manajemen Persetujuan > Alur Persetujuan
+
+Judul:
+Alur Persetujuan
+
+Deskripsi:
+Tentukan rantai approver untuk dokumen lintas operasional.
+
+Tombol kanan:
+Kotak Persetujuan.
+
+Interaksi:
+Klik tombol untuk kembali ke halaman Kotak Persetujuan.
+
+### 2. Banner Pengelolaan Alur
+
+Rekonstruksi banner berikut:
+
+Label:
+PENGELOLAAN ALUR
+
+Judul:
+Satu Aturan, Satu Rantai yang Jelas.
+
+Deskripsi:
+Atur satu atau beberapa jenis dokumen pada rangkaian tahap bersama. Perubahan tersimpan sebagai draf sampai diterbitkan.
+
+Pertahankan:
+- Icon pengaturan.
+- Background putih.
+- Border.
+- Badge informasi jumlah alur.
+- Typography.
+- Dimensi banner.
+
+Jangan menampilkan jumlah alur tersimpan yang dibuat-buat.
+
+### 3. Area Daftar Konfigurasi
+
+Buat layout dua kolom sesuai screenshot.
+
+KIRI:
+Daftar konfigurasi.
+
+Judul:
+Alur Aktif, Draf & Riwayat.
+
+Tombol:
++ Alur baru.
+
+Area daftar:
+- Pertahankan struktur kartu alur.
+- Tampilkan status dan informasi versi sebagai elemen antarmuka.
+- Jangan membuat record konfigurasi palsu.
+- Jika belum ada data preview, tampilkan empty state yang proporsional.
+
+Sediakan interaksi:
+- Klik Alur baru.
+- Klik kartu jika ada data referensi yang sah.
+- Expand/collapse detail.
+- Buka konfigurasi.
+
+KANAN:
+Panel informasi.
+
+Judul:
+Kontrol yang tidak bisa dilewati.
+
+Deskripsi:
+Aturan hanya menentukan siapa yang dapat memutuskan. Modul pembelian, persediaan, atau farmasi tetap memvalidasi dan mengeksekusi tindakan akhirnya.
+
+Pertahankan poin informasi:
+- Pengaju dikecualikan dari persetujuannya sendiri.
+- Satu target yang cocok cukup untuk menyelesaikan tahap.
+- Perubahan aturan tidak menghapus jejak persetujuan.
+
+Jaga proporsi dan desain panel sesuai screenshot.
+
+### 4. Form Rancang Alur Persetujuan
+
+Bagian ini merupakan komponen utama interaktif.
+
+Judul:
+Rancang Alur Persetujuan.
+
+Deskripsi:
+Simpan sebagai draf; hanya versi yang diterbitkan yang digunakan untuk pengajuan berikutnya.
+
+Seluruh form harus dapat dicoba secara frontend.
+
+#### A. Nama Alur
+
+Label:
+Nama alur.
+
+Placeholder:
+Contoh: Pembelian rutin klinik.
+
+Jenis:
+Text input.
+
+Pengguna dapat mengetik dan menghapus teks.
+
+#### B. Jenis Dokumen
+
+Tampilkan pilihan checkbox sesuai screenshot:
+
+- Purchase Order.
+- Permintaan Pengadaan.
+- Retur Pemasok.
+- Faktur Pemasok.
+- Pembayaran Pemasok.
+
+Ketentuan:
+- Checkbox dapat dipilih.
+- Pilihan dapat dibatalkan.
+- Tampilkan selected state.
+- Pertahankan icon dokumen.
+- Pertahankan deskripsi singkat.
+- Pertahankan struktur dua kolom.
+
+Jika daftar pilihan ditampilkan lebih panjang daripada area, pertahankan mekanisme pagination visual seperti referensi.
+
+Jangan membuat jenis dokumen tambahan tanpa referensi.
+
+#### C. Preview Rantai
+
+Panel kanan:
+
+Judul:
+PRATINJAU RANTAI
+
+Subjudul:
+Nama alur Anda.
+
+Tampilkan ringkasan lokal berdasarkan input form:
+- Nama alur.
+- Jumlah jenis dokumen yang dipilih.
+- Jumlah tahap.
+- Status aktivasi.
+
+Saat belum ada input, gunakan placeholder dan nilai kosong, bukan data fiktif.
+
+Perubahan hanya berlaku sementara selama sesi preview.
+
+#### D. Rantai Tahapan
+
+Judul:
+Urutan keputusan.
+
+Tombol:
++ Tambah tahap.
+
+Setiap tahap memiliki struktur berikut:
+
+1. Nomor urutan.
+2. Nama tahap.
+3. Jenis target approver.
+4. Input pencarian target.
+5. Dropdown pemilihan target.
+6. Tombol Tambah.
+
+Field:
+
+Nama tahap:
+Placeholder: Contoh: Tinjauan kepala unit.
+
+Jenis target:
+Dropdown dengan opsi yang sesuai dengan struktur referensi, termasuk Peran.
+
+Pencarian target:
+Placeholder: Nama, ID SDMK, divisi, jabatan...
+
+Pilih target:
+Dropdown dengan placeholder Pilih target...
+
+Tombol:
++ Tambah.
+
+Interaksi:
+- Pengguna dapat menambahkan tahap kosong.
+- Pengguna dapat menghapus tahap sementara.
+- Pengguna dapat mengubah urutan jika kontrol tersedia.
+- Pengguna dapat mengisi nama tahap.
+- Pengguna dapat memilih jenis target.
+- Pengguna dapat mencoba input pencarian.
+- Pengguna dapat memilih opsi yang disediakan.
+
+Jangan membuat identitas pegawai, nama approver, atau ID SDMK palsu.
+
+Jika daftar target memerlukan data backend, cukup tampilkan dropdown kosong dengan keterangan bahwa pemilihan target operasional tidak tersedia dalam mode demonstrasi.
+
+#### E. Aktivasi
+
+Tampilkan checkbox:
+
+Aktifkan saat draf diterbitkan.
+
+Deskripsi:
+Pengaturan ini berlaku setelah draf diterbitkan.
+
+Checkbox hanya dapat diubah secara lokal.
+
+Jangan benar-benar menerbitkan konfigurasi.
+
+#### F. Action Buttons
+
+Tampilkan dua tombol:
+
+- Bersihkan pesan.
+- Tinjau sebelum simpan.
+
+Bersihkan pesan:
+Menghapus input sementara setelah konfirmasi lokal.
+
+Tinjau sebelum simpan:
+Membuka modal ringkasan dari input yang sedang diisi.
+
+Modal harus:
+- Menampilkan ringkasan konfigurasi sementara.
+- Menampilkan jenis dokumen terpilih.
+- Menampilkan struktur tahap.
+- Menampilkan status aktivasi.
+- Memiliki tombol Tutup.
+
+Jangan menyediakan tindakan penyimpanan atau penerbitan yang benar-benar berfungsi.
+
+Berikan label:
+Mode Demonstrasi — Perubahan tidak disimpan.
+
+---
+
+# F. KETENTUAN INTERAKSI GLOBAL
+
+Gunakan pendekatan:
+
+Frontend-only Interactive Simulation.
+
+Boleh:
+- Click.
+- Hover.
+- Tab switching.
+- Modal.
+- Accordion.
+- Dropdown.
+- Checkbox.
+- Input.
+- Textarea.
+- Pagination visual.
+- Temporary form state.
+- Preview dinamis.
+- Expand/collapse.
+- Visual feedback.
+
+Tidak boleh:
+- API request.
+- Database write.
+- Submit transaksi.
+- Approval.
+- Rejection.
+- Publish workflow.
+- Perubahan hak akses.
+- Penyimpanan permanen.
+- Eksekusi tindakan operasional.
+
+Jangan membuat tombol yang tampak berhasil menyimpan atau menerbitkan konfigurasi.
+
+Semua tindakan harus memberikan feedback yang jujur bahwa ini adalah preview.
+
+---
+
+# G. VISUAL FIDELITY
+
+Kedua screenshot wajib dijadikan acuan desain.
+
+Pertahankan:
+- Sidebar.
+- Header.
+- Breadcrumb.
+- Layout.
+- Panel.
+- Card.
+- Border.
+- Icon.
+- Typography.
+- Warna.
+- Spacing.
+- Ukuran tombol.
+- Struktur form.
+- Posisi komponen.
+
+Gunakan identitas visual TARAMEDIC:
+- Cyan #01A5D0.
+- Navy.
+- Light blue-gray.
+- White.
+- Roboto atau font existing project.
+
+Jangan membuat redesign yang tidak diminta.
+
+Jangan memperbesar kartu atau menambahkan ruang kosong berlebihan.
+
+Jangan mengubah tampilan menjadi dashboard generik.
+
+---
+
+# H. PREVIEW FRAME RESPONSIVENESS
+
+WAJIB mengikuti ukuran frame preview existing pada website company profile.
+
+Ketentuan:
+- Kedua halaman harus menggunakan frame yang sama.
+- Jangan membuat frame baru.
+- Jangan mengubah dimensi komponen induk.
+- Gunakan skala proporsional.
+- Pertahankan rasio sidebar dan workspace.
+- Pastikan seluruh elemen dapat diakses.
+- Gunakan internal scrolling jika diperlukan.
+- Tidak boleh terjadi clipping.
+- Tidak boleh ada komponen saling menimpa.
+
+Untuk halaman Alur Persetujuan yang memiliki form panjang, gunakan scrolling di dalam area aplikasi preview.
+
+Jangan membuat seluruh halaman website ikut bergeser ketika pengunjung menggulir form preview.
+
+---
+
+# I. TECHNICAL IMPLEMENTATION
+
+Buat komponen terpisah:
+
+1. ApprovalInboxPreview
+2. ApprovalWorkflowPreview
+3. ApprovalWorkflowBanner
+4. ApprovalConfigurationList
+5. ApprovalControlPanel
+6. ApprovalWorkflowForm
+7. ApprovalStageEditor
+8. ApprovalWorkflowSummary
+9. ApprovalReviewModal
+
+Gunakan state lokal.
+
+Jaga isolasi CSS agar tidak memengaruhi halaman company profile atau preview modul lainnya.
+
+Sebelum implementasi:
+1. Periksa struktur project.
+2. Temukan komponen Interactive Module Preview existing.
+3. Identifikasi mekanisme perpindahan kategori dan submenu.
+4. Gunakan pola implementasi yang sudah ada.
+5. Jangan membuat ulang komponen induk.
+6. Jangan mengubah modul yang tidak terkait.
+
+---
+
+# J. FINAL QUALITY CONTROL
+
+Lakukan pengujian berikut:
+
+KOTAK PERSETUJUAN:
+- Visual sesuai screenshot pertama.
+- Tab dapat diklik.
+- Search dapat digunakan.
+- Empty state tetap terjaga.
+- Tombol Atur alur berfungsi sebagai navigasi preview.
+
+ALUR PERSETUJUAN:
+- Visual sesuai screenshot kedua.
+- Banner sesuai.
+- Daftar konfigurasi sesuai struktur.
+- Panel kontrol tampil.
+- Nama alur dapat diisi.
+- Checkbox dokumen dapat dipilih.
+- Tahap dapat ditambahkan dan dihapus.
+- Dropdown dapat dibuka.
+- Preview ringkasan berubah mengikuti input.
+- Modal tinjauan dapat dibuka dan ditutup.
+- Tidak ada penyimpanan sungguhan.
+
+WEBSITE:
+- Frame preview tidak berubah.
+- Header website tidak berubah.
+- Navigasi website tidak berubah.
+- Modul lainnya tidak berubah.
+- Tidak ada regresi tampilan.
+
+---
+
+# FINAL DIRECTIVE
+
+Implementasikan DUA HALAMAN existing TARAMEDIC:
+
+1. KOTAK PERSETUJUAN.
+2. ALUR PERSETUJUAN.
+
+Keduanya harus memiliki interaksi frontend yang komunikatif, realistis, dan menyerupai pengalaman penggunaan aplikasi sebenarnya.
+
+Pengunjung harus bisa memahami bagaimana navigasi, konfigurasi alur, pemilihan dokumen, dan penyusunan tahapan persetujuan bekerja.
+
+Namun, tidak boleh ada transaksi fiktif atau tindakan operasional sungguhan.
+
+HASIL AKHIR HARUS TERLIHAT SEPERTI TARAMEDIC EXISTING, BUKAN MOCKUP DASHBOARD BARU.
+
+BATAS PERUBAHAN HANYA PADA INTERACTIVE MODULE PREVIEW KATEGORI MANAJEMEN PERSETUJUAN.

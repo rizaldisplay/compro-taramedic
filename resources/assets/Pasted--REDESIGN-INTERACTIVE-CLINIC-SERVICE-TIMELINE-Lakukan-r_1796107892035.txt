@@ -1,0 +1,134 @@
+# REDESIGN — INTERACTIVE CLINIC SERVICE TIMELINE
+
+Lakukan redesign pada section **Alur Pelayanan Klinik** website TARamedic.
+
+## A. Konsep Utama
+Implementasikan Interactive Step-by-Step Timeline dengan konsep:
+- Interactive infographic.
+- Sequential card reveal.
+- Animated active node.
+- Cyan radar pulse effect.
+- Clean, modern, professional healthcare SaaS design.
+
+Pertahankan identitas visual TARamedic:
+- Primary Cyan: #01A5D0
+- Navy: #123456 (atau token navy yang sudah digunakan).
+- Background: pertahankan background existing.
+- Typography: Roboto.
+- Card: white, subtle border, soft shadow.
+- Hindari gradient berlebihan, ornamen dekoratif, dan efek animasi yang berlebihan.
+
+## B. Sequential Card Interaction
+
+Terdapat lima tahapan pelayanan:
+
+01. Pendaftaran
+02. Pemeriksaan Medis
+03. Pemeriksaan Penunjang
+04. Pelayanan Farmasi
+05. Pembayaran
+
+Ketentuan:
+1. Saat halaman pertama kali dibuka, hanya kartu Pendaftaran yang terlihat.
+2. Tahap berikutnya baru ditampilkan setelah pengunjung mengklik node atau tahapan pada timeline.
+3. Kartu mengikuti tahapan yang sedang aktif.
+4. Ketika tahap berganti, konten kartu diperbarui dengan transisi fade dan slight slide.
+5. Jangan menampilkan seluruh kartu secara bersamaan.
+6. Pengunjung dapat kembali memilih tahap sebelumnya.
+7. Tahap aktif harus terlihat jelas melalui warna, node, dan indikator konektor.
+
+## C. Radar Pulse Animation
+
+Implementasikan efek radar pada bullet/node tahapan aktif.
+
+Spesifikasi:
+- Core node berbentuk lingkaran cyan solid.
+- Outer ring tipis.
+- Dua gelombang radar cyan yang memancar bergantian.
+- Gelombang membesar secara radial dan opacity menurun hingga menghilang.
+- Cycle duration: 2.4 seconds.
+- Phase offset: 1.2 seconds.
+- Animasi hanya berjalan pada node aktif.
+- Ketika tahap berubah, radar berpindah ke node aktif yang baru.
+- Node nonaktif tetap statis.
+- Hormati prefers-reduced-motion.
+
+Jangan menggunakan animasi radar pada seluruh node secara bersamaan.
+
+## D. Timeline Connector
+
+- Gunakan garis horizontal yang menghubungkan lima node.
+- Segmen yang telah dilewati menggunakan warna cyan.
+- Segmen yang belum aktif menggunakan warna abu-abu kebiruan.
+- Perubahan warna mengikuti tahapan aktif.
+- Node dan garis harus sejajar secara presisi.
+- Berikan transisi sekitar 200–300 ms.
+
+## E. Module Related Chips
+
+Tampilkan modul terkait di bawah informasi tahapan menggunakan ikon Lucide.
+
+Mapping:
+01. Pendaftaran:
+   - Administrasi — clipboard-list
+   - Antrean Publik — ticket
+
+02. Pemeriksaan Medis:
+   - Pelayanan Klinis — stethoscope
+   - Rekam Medis — folder
+
+03. Pemeriksaan Penunjang:
+   - Laboratorium — flask-conical
+   - Radiologi — scan
+
+04. Pelayanan Farmasi:
+   - Farmasi — pill
+
+05. Pembayaran:
+   - Kasir — wallet
+
+Ketentuan:
+- Ikon cyan.
+- Background chip menggunakan cyan sangat muda.
+- Ukuran chip konsisten.
+- Gunakan label modul yang mudah dibaca.
+- Jangan menggunakan emoji sebagai ikon.
+
+## F. Card Design
+
+Setiap kartu menampilkan:
+- Nomor tahapan.
+- Nama tahapan.
+- Deskripsi singkat.
+- Label MODUL TERKAIT.
+- Daftar modul dengan ikon.
+- Badge SESUAI KEBUTUHAN apabila memang relevan.
+
+Desain kartu minimalis, tidak terlalu banyak border, tidak terlalu besar, dan memiliki hierarki informasi yang jelas.
+
+## G. Technical Requirements
+
+- Gunakan state management yang sesuai dengan framework existing.
+- Hindari duplikasi komponen untuk setiap tahapan.
+- Gunakan satu reusable component untuk informasi kartu.
+- Gunakan data-driven configuration untuk kelima tahapan.
+- Pastikan timeline responsif pada desktop, tablet, dan mobile.
+- Pada mobile, ubah timeline horizontal menjadi vertikal.
+- Pastikan seluruh node dapat diakses menggunakan keyboard.
+- Tambahkan aria-current="step" pada tahapan aktif.
+- Pastikan tidak ada layout shift ketika kartu berubah.
+
+## H. Acceptance Criteria
+
+1. Initial load hanya menampilkan kartu tahap 01.
+2. Klik node 02 menampilkan kartu Pemeriksaan Medis.
+3. Klik node 03 menampilkan kartu Pemeriksaan Penunjang.
+4. Klik node 04 menampilkan kartu Pelayanan Farmasi.
+5. Klik node 05 menampilkan kartu Pembayaran.
+6. Klik node sebelumnya dapat dilakukan kembali.
+7. Radar hanya berjalan pada node aktif.
+8. Modul terkait memiliki ikon yang konsisten.
+9. Tidak ada lima kartu yang tampil sekaligus.
+10. Tidak merusak navigasi dan section website lainnya.
+
+PENTING: Lakukan inspeksi komponen existing sebelum implementasi. Pertahankan struktur halaman, background, header, dan identitas visual website TARamedic. Jangan melakukan redesign terhadap seluruh website.

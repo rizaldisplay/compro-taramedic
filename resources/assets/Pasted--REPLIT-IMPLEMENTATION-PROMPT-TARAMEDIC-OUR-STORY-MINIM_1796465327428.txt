@@ -1,0 +1,537 @@
+# REPLIT IMPLEMENTATION PROMPT
+# TARAMEDIC — OUR STORY
+## MINIMAL EDITORIAL TIMELINE & CLEAN STORY CARD REDESIGN
+
+### 1. ROLE
+
+Act as a Senior UI/UX Designer, Senior Frontend Engineer, and Design System Specialist.
+
+Your task is to refine the existing TARAMEDIC corporate website's Our Story milestone section using the approved Minimal Editorial Timeline design concept.
+
+The latest supplied minimal mockup is the PRIMARY and MANDATORY visual reference.
+
+Design direction:
+- Swiss Modernist.
+- Clean Minimal.
+- Editorial Corporate.
+- Refined Healthcare Technology.
+- Minimal decoration.
+- Strong typography hierarchy.
+- Efficient use of horizontal space.
+
+The final result must look like a professionally designed corporate website, not an application dashboard or infographic.
+
+---
+
+### 2. STRICT SCOPE — ONLY MILESTONE SECTION
+
+ONLY modify:
+1. Horizontal milestone timeline.
+2. Circular icon nodes.
+3. Connector line.
+4. Active, hover, and default milestone states.
+5. Expanded storytelling card.
+6. Previous / Next navigation.
+7. Closing summary banner.
+8. Responsive behavior of these components.
+
+DO NOT MODIFY:
+- Website header and navbar.
+- Secondary navigation tabs.
+- Hero section.
+- Brand Identity section.
+- Fondasi section.
+- Arah Pengembangan section.
+- Profil Perusahaan section.
+- Footer.
+- Other website pages.
+- Global typography.
+- Global CSS.
+- Other unrelated components.
+
+Do not rebuild the entire About Us page.
+
+IMPORTANT: This task is a focused refinement of the existing implementation, not a full website redesign.
+
+---
+
+### 3. DESIGN REFERENCE AND VISUAL DIRECTION
+
+Follow the latest approved mockup.
+
+The target appearance must have:
+
+- Light blue-white section background.
+- Navy typography.
+- Cyan accent color.
+- Thin horizontal connector.
+- Six circular icon nodes.
+- Minimal active indicator.
+- Large but compact editorial storytelling card.
+- Thin cyan border.
+- Almost no decorative shadows.
+- No unnecessary image placeholders.
+- No oversized decorative elements.
+- No excessive background gradients.
+
+The design must prioritize readability, spacing consistency, and visual balance.
+
+---
+
+### 4. BRAND DESIGN TOKENS
+
+Use the existing TARAMEDIC brand identity.
+
+| Token | Value |
+|---|---|
+| Primary Cyan | #01A5D0 |
+| Navy | #123653 |
+| Connector | #A9DCEB |
+| Card Background | #FFFFFF |
+| Section Background | Preserve existing |
+| Border | rgba(1,165,208,0.25) |
+| Soft Accent | rgba(1,165,208,0.08) |
+| Typography | Existing Roboto |
+
+Do not introduce new dominant colors.
+
+Avoid strong shadows, neon glow, glassmorphism, and excessive gradients.
+
+---
+
+### 5. HORIZONTAL MILESTONE TIMELINE
+
+Preserve exactly SIX existing milestones.
+
+The timeline must remain horizontal on desktop.
+
+Each milestone consists of:
+
+1. Circular icon node.
+2. Year or period.
+3. Milestone title.
+4. Active state indicator.
+
+#### Circular icon nodes
+
+Specifications:
+- Diameter: 48–52px.
+- White background.
+- 1px cyan border.
+- Lucide outline icons.
+- Icon size: 21–23px.
+- Perfectly centered.
+- Consistent dimensions.
+
+Icon mapping:
+
+| Milestone | Lucide Icon |
+|---|---|
+| 01 | lightbulb |
+| 02 | monitor-smartphone |
+| 03 | pause-circle |
+| 04 | refresh-cw |
+| 05 | handshake |
+| 06 | rocket |
+
+Do not use emoji or mixed icon styles.
+
+#### Connector line
+
+- One continuous horizontal line.
+- Thickness: 2px.
+- Color: #A9DCEB.
+- Must pass through the center of every circular node.
+- Active progress may use #01A5D0.
+- No interruptions between nodes.
+
+#### Timeline labels
+
+Display:
+- Milestone number.
+- Year / period.
+- Existing milestone title.
+
+Typography:
+- Milestone number: 12px, semibold.
+- Year: 14px, bold.
+- Title: 14px, medium.
+- Navy for inactive text.
+- Cyan for active milestone.
+
+Keep all six milestone labels aligned consistently.
+
+Avoid excessively large typography.
+
+---
+
+### 6. ACTIVE AND HOVER STATES
+
+DEFAULT:
+- White circular node.
+- Cyan outline icon.
+- Light connector.
+- Navy labels.
+
+HOVER:
+- Slight scale effect, maximum 1.04.
+- Subtle cyan background tint.
+- Transition duration: 200ms.
+- No exaggerated animation.
+
+ACTIVE:
+- Solid cyan circular background.
+- White icon.
+- Slightly stronger visual emphasis.
+- Active year and title use cyan or navy according to contrast.
+- A small cyan underline beneath the active milestone title.
+
+IMPORTANT:
+Do not use large concentric rings, heavy radial glow, or oversized outer circles.
+
+The active state should be clear but understated.
+
+---
+
+### 7. EXPANDED STORY CARD — MINIMAL EDITORIAL DESIGN
+
+THIS IS THE MAIN DESIGN REFINEMENT.
+
+Replace the previous decorative two-column card with a clean, minimal editorial content card.
+
+Use a simple TWO-COLUMN LAYOUT.
+
+#### CARD CONTAINER
+
+- Width: 100%.
+- Background: white.
+- Border: 1px solid rgba(1,165,208,0.25).
+- Border radius: 16px.
+- Shadow: none or extremely subtle.
+- Padding: 28–32px.
+- No illustration.
+- No image placeholder.
+- No decorative background illustration.
+- No excessive gradient.
+- No unnecessary vertical separators.
+
+The card should look lightweight and elegant.
+
+#### LEFT COLUMN — STORY CONTENT
+
+Width: approximately 75%.
+
+Display the following elements:
+
+A. Metadata row
+
+Place the following inline:
+- MILESTONE 01 badge.
+- Calendar icon.
+- Year / period.
+
+Use compact pill styling.
+
+B. Main heading
+
+Example:
+"Sebuah Gagasan Dimulai"
+
+Typography:
+- Desktop: 28–32px.
+- Font weight: 700.
+- Color: #123653.
+- Margin below metadata: 14–18px.
+
+C. Introductory summary
+
+Example:
+"Berawal dari persoalan nyata di lapangan, sebuah gagasan teknologi mulai dikembangkan."
+
+Styling:
+- 16–17px.
+- Medium or semibold.
+- Navy.
+- Optional short cyan vertical accent on the left.
+
+D. Historical narrative
+
+Display the complete existing narrative.
+
+Styling:
+- 15–16px.
+- Regular weight.
+- Line height: 1.6.
+- Color: #536B82.
+- Comfortable paragraph spacing.
+
+IMPORTANT:
+Do not remove, shorten, rewrite, or truncate approved historical content.
+
+Allow the card height to grow naturally when a milestone has longer content.
+
+#### RIGHT COLUMN — COMPACT NAVIGATION
+
+Width: approximately 25%.
+
+Display:
+
+Large position indicator:
+01 / 06
+
+Styling:
+- 40–48px.
+- Bold.
+- Cyan #01A5D0.
+- Centered or left aligned within the navigation area.
+
+Below it:
+- Previous button.
+- Next button.
+
+Use compact circular arrow buttons.
+
+Previous:
+- Light neutral background.
+- Navy arrow.
+- Subtle border.
+
+Next:
+- Cyan background.
+- White arrow.
+
+Use Lucide chevron-left and chevron-right.
+
+Do not use oversized pill buttons with long labels.
+
+Add only a thin vertical separator between story content and navigation if required.
+
+The navigation must not dominate the storytelling card.
+
+---
+
+### 8. REMOVE UNNECESSARY DECORATIONS
+
+Remove the following from the previous implementation:
+
+- Large radial background decoration.
+- Oversized cyan gradient circles.
+- Image placeholder containers.
+- Empty illustration areas.
+- Heavy card shadows.
+- Excessive vertical separators.
+- Large decorative icons.
+- Unnecessary decorative labels.
+- Oversized navigation buttons.
+
+The storytelling card must use available space efficiently.
+
+The objective is to make the content itself the visual focus.
+
+---
+
+### 9. CLOSING SUMMARY BANNER
+
+Preserve the existing summary banner beneath the storytelling card.
+
+Existing text:
+
+"Sebuah gagasan telah berkembang menjadi karya. Dan perjalanan untuk terus bertumbuh masih berlanjut."
+
+Design:
+- Full width.
+- Compact height.
+- Light cyan background.
+- Thin cyan border.
+- 12–14px border radius.
+- Small flag icon on the left.
+- Navy semibold text.
+- Padding approximately 16–20px.
+
+Spacing:
+- Story card to summary banner: 20–24px.
+- Avoid excessive bottom whitespace.
+
+Do not rewrite the approved sentence.
+
+---
+
+### 10. SPACING AND PROPORTION
+
+Pay special attention to vertical rhythm.
+
+Recommended desktop spacing:
+
+| Component | Spacing |
+|---|---:|
+| Timeline node to year | 12px |
+| Year to title | 6px |
+| Timeline to story card | 32–40px |
+| Card internal padding | 28–32px |
+| Metadata to heading | 16px |
+| Heading to summary | 10px |
+| Summary to narrative | 12px |
+| Story card to summary banner | 20–24px |
+
+Do not add unnecessary empty sections or vertical spacing.
+
+The overall milestone section should feel compact without becoming cramped.
+
+---
+
+### 11. INTERACTION AND DATA CONSISTENCY
+
+Use one shared selected milestone state.
+
+When the visitor selects a milestone:
+
+- Update the active circular icon.
+- Update the active underline.
+- Update milestone metadata.
+- Update year.
+- Update title.
+- Update summary.
+- Update full narrative.
+- Update position indicator.
+- Update Previous / Next button availability.
+
+The story card must remain visible.
+
+Initial state:
+- Milestone 01 selected.
+- Indicator: 01 / 06.
+
+Previous and Next must work without page reload.
+
+Boundary conditions:
+- Previous disabled at milestone 01.
+- Next disabled at milestone 06.
+
+Do not change routes.
+
+---
+
+### 12. RESPONSIVE DESIGN
+
+DESKTOP:
+- Six milestones in one horizontal row.
+- Editorial story card in two columns.
+- 75% story content and 25% navigation.
+
+TABLET:
+- Preserve horizontal timeline where possible.
+- Allow horizontal scrolling when required.
+- Reduce card padding.
+- Keep navigation accessible.
+
+MOBILE:
+- Timeline remains horizontally scrollable.
+- Use CSS scroll-snap.
+- Automatically bring the selected milestone into view.
+- Story card becomes vertically stacked.
+- Metadata at the top.
+- Heading and narrative below.
+- Navigation at the bottom.
+- No horizontal overflow on the page.
+
+Do not compress six milestone items into unreadable columns.
+
+---
+
+### 13. CONTENT PRESERVATION
+
+Preserve all six existing milestone records.
+
+Do not modify:
+- Dates.
+- Periods.
+- Titles.
+- Sequence.
+- Summaries.
+- Approved historical narratives.
+
+Milestone 06:
+- Date remains 1 Januari 2027.
+- Preserve its future-oriented status.
+- Do not present planned developments as completed achievements.
+
+Do not invent company achievements or historical events.
+
+---
+
+### 14. IMPLEMENTATION WORKFLOW
+
+Before coding:
+
+1. Inspect the existing Our Story milestone component.
+2. Inspect current timeline styling.
+3. Inspect expanded story card implementation.
+4. Identify existing milestone data source.
+5. Identify selected milestone state.
+6. Identify CSS responsible for excess whitespace.
+7. Identify decorative elements that must be removed.
+
+Then implement the minimal editorial refinement.
+
+Reuse existing project architecture and components.
+
+Avoid unnecessary dependencies and large-scale refactoring.
+
+---
+
+### 15. FINAL QUALITY CONTROL
+
+Verify:
+
+[ ] Exactly six milestones remain.
+
+[ ] All six icons use consistent Lucide outline styling.
+
+[ ] Connector line passes through the center of each node.
+
+[ ] Active milestone is visually clear.
+
+[ ] Timeline labels are aligned.
+
+[ ] Story card uses a clean two-column layout.
+
+[ ] Story content receives approximately 75% of available width.
+
+[ ] Navigation uses approximately 25% of available width.
+
+[ ] No illustration placeholder remains.
+
+[ ] No oversized decorative radial background remains.
+
+[ ] No excessive empty space inside the card.
+
+[ ] Full historical narrative remains intact.
+
+[ ] Previous / Next navigation works.
+
+[ ] Position indicator updates correctly.
+
+[ ] Summary banner remains intact.
+
+[ ] Responsive layout works on desktop, tablet, and mobile.
+
+[ ] No horizontal overflow.
+
+[ ] No console errors.
+
+[ ] No unrelated website components are modified.
+
+---
+
+### 16. FINAL DIRECTIVE
+
+The latest Minimal Editorial Timeline mockup is the mandatory design reference.
+
+The final design must prioritize:
+
+1. Minimalism.
+2. Clear information hierarchy.
+3. Efficient use of space.
+4. Consistent timeline alignment.
+5. Readable historical storytelling.
+6. Subtle TARAM

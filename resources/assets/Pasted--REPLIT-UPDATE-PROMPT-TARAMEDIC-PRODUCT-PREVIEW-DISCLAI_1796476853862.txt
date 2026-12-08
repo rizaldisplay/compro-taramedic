@@ -1,0 +1,87 @@
+# REPLIT UPDATE PROMPT — TARAMEDIC PRODUCT PREVIEW DISCLAIMER
+
+## OBJECTIVE
+Tambahkan informasi disclaimer pada halaman Produk TARAMEDIC untuk menjelaskan bahwa screenshot yang ditampilkan merupakan dokumentasi antarmuka dari modul TARAMEDIC yang telah dikembangkan dan disajikan dalam bentuk preview interaktif bagi pengunjung website.
+
+## SCOPE — STRICT
+Hanya melakukan perubahan pada area Product Module Preview di halaman Produk.
+
+JANGAN mengubah:
+- Navbar dan header website.
+- Hero section dan heading utama.
+- Enam kategori modul.
+- Struktur navigasi modul di panel sebelah kiri.
+- Screenshot existing.
+- Interaksi pergantian kategori dan modul.
+- Fitur preview interaktif yang sudah berjalan.
+- Footer dan section lainnya.
+- Routing maupun business logic.
+
+## 1. DISCLAIMER COMPONENT
+
+Tambahkan informational banner tepat setelah enam kategori modul dan sebelum container utama preview.
+
+Konten:
+
+Heading:
+"Preview Interaktif TARAMEDIC"
+
+Description:
+"Tampilan modul bersumber dari sistem TARAMEDIC yang telah dikembangkan. Jelajahi preview interaktif untuk mengenal fitur, antarmuka, dan pengalaman penggunaan sistem."
+
+Tambahkan:
+- Lucide Info icon.
+- Badge kecil "PRODUCT PREVIEW".
+
+## 2. VISUAL DESIGN
+
+Gunakan visual yang ringan, profesional, dan minimalis.
+
+- Background: #EAF8FC
+- Border: 1px solid #B9E7F4
+- Border radius: 10px
+- Padding desktop: 14px 18px
+- Icon color: #01A5D0
+- Heading: Roboto, 13–14px, semibold
+- Description: Roboto, 12–13px, regular
+- Description color: #31556A
+
+Hindari:
+- Banner yang terlalu tinggi.
+- Gradient berlebihan.
+- Shadow tebal.
+- Ilustrasi dekoratif.
+- Animasi mencolok.
+- Warna yang tidak konsisten dengan identitas TARAMEDIC.
+
+## 3. RESPONSIVE
+
+Desktop:
+- Banner full width mengikuti container kategori dan preview.
+- Heading dan badge berada dalam satu baris jika ruang memungkinkan.
+- Deskripsi berada di bawah heading.
+
+Mobile:
+- Banner mengikuti lebar container.
+- Konten tersusun secara vertikal.
+- Badge tetap terlihat.
+- Tidak terjadi horizontal overflow.
+
+## 4. QUALITY CONTROL
+
+Pastikan:
+1. Disclaimer muncul tepat sebelum panel preview.
+2. Screenshot existing tidak berubah.
+3. Semua interaksi preview tetap berfungsi.
+4. Navigasi kategori dan submenu tetap berjalan.
+5. Tidak ada perubahan pada data atau business logic.
+6. Tidak ada duplikasi komponen disclaimer.
+7. Tampilan konsisten dengan brand TARAMEDIC cyan #01A5D0 dan navy.
+8. Tidak memengaruhi section website lainnya.
+
+Implementasikan secara terisolasi menggunakan komponen yang reusable jika sesuai dengan arsitektur existing.
+
+Lakukan visual regression check pada desktop 1440px dan mobile 390px.
+
+PRIORITAS UTAMA:
+Disclaimer harus informatif, ringkas, dan menjadi bagian alami dari hierarki UI halaman Produk, bukan terlihat seperti peringatan atau notifikasi error.

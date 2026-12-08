@@ -1,0 +1,206 @@
+MASTER UPDATE PROMPT — TARAMEDIC PRODUCT PREVIEW
+
+Interactive Preview, Super Admin Access Disclosure & HAKI Protection
+
+OBJECTIVE
+
+Lakukan pembaruan pada halaman Produk website TARAMEDIC dengan menambahkan tiga komponen informasi:
+
+1. Preview Interaktif TARAMEDIC.
+2. Informasi Hak Akses Super Admin.
+3. Pemberitahuan Perlindungan Kekayaan Intelektual (HAKI).
+
+Implementasi harus mengikuti konsep UI/UX yang telah disepakati tanpa merombak halaman Produk existing.
+
+A. SCOPE OF CHANGE
+
+Hanya modifikasi area Product Preview pada halaman Produk.
+
+DILARANG mengubah:
+
+- Navbar dan header.
+- Hero section.
+- Heading dan deskripsi utama.
+- Enam kategori modul.
+- Navigasi kategori dan submenu.
+- Screenshot modul existing.
+- Mekanisme pergantian screenshot.
+- Interaksi preview existing.
+- Deskripsi setiap modul.
+- Footer.
+- Routing.
+- Database.
+- Business logic.
+- RBAC aplikasi operasional.
+
+Jangan membuat ulang screenshot atau mengganti aset screenshot existing.
+
+B. COMPONENT 1 — INTERACTIVE PREVIEW
+
+Heading:
+Preview Interaktif TARAMEDIC
+
+Description:
+"Tampilan modul bersumber dari antarmuka sistem TARAMEDIC yang telah dikembangkan dan disajikan dalam bentuk preview interaktif untuk memberikan pengalaman eksplorasi fitur, desain antarmuka, serta alur penggunaan sistem."
+
+Badge:
+PRODUCT PREVIEW
+
+Design:
+
+- Background #EAF8FC.
+- Border #B9E7F4.
+- Icon Info.
+- Icon color #01A5D0.
+- Typography Roboto.
+- Border radius 10px.
+- Padding proporsional.
+
+C. COMPONENT 2 — ACCESS INFORMATION
+
+Heading:
+Informasi Hak Akses
+
+Description:
+"Preview modul ini menggunakan konfigurasi hak akses Super Admin sehingga seluruh menu, modul, dan fitur TARAMEDIC dapat ditampilkan secara lengkap untuk keperluan demonstrasi dan eksplorasi sistem."
+
+Additional information:
+"Pada implementasi operasional, tampilan menu, modul, dan fitur akan disesuaikan dengan hak akses masing-masing pengguna berdasarkan role dan permission yang telah ditetapkan."
+
+Badge:
+SUPER ADMIN
+
+Add supporting note:
+"Seluruh modul ditampilkan untuk keperluan demonstrasi."
+
+Design:
+
+- Gunakan visual cyan muda dan navy.
+- Icon User Cog atau Shield Check.
+- Badge Super Admin menggunakan cyan.
+- Buat informasi tambahan lebih kecil daripada heading.
+- Jangan tampilkan sebagai alert error.
+
+IMPORTANT:
+Label Super Admin hanya menjelaskan konfigurasi demonstrasi Product Preview.
+
+Jangan memberikan akses Super Admin aplikasi operasional kepada pengunjung website.
+
+Jangan mengubah permission backend, autentikasi, session, maupun konfigurasi RBAC existing.
+
+D. COMPONENT 3 — HAKI NOTICE
+
+Heading:
+Pemberitahuan Perlindungan Kekayaan Intelektual
+
+Description:
+"Seluruh desain antarmuka (UI/UX), elemen visual, aset grafis, materi digital, serta komponen perangkat lunak TARAMEDIC yang merupakan karya orisinal pemegang hak dilindungi berdasarkan ketentuan peraturan perundang-undangan di bidang kekayaan intelektual."
+
+Warning:
+"DILARANG KERAS menyalin, menggandakan, mengambil, mendistribusikan, memodifikasi, atau meniru sebagian maupun seluruh karya dan materi tersebut tanpa persetujuan tertulis dari pemegang hak."
+
+Additional text:
+"Setiap penggunaan tanpa izin dapat ditindaklanjuti sesuai ketentuan hukum yang berlaku."
+
+Design:
+
+- Gunakan Shield Check icon.
+- Heading navy.
+- Aksen cyan.
+- Penekanan DILARANG KERAS menggunakan typography bold.
+- Background putih atau cyan sangat muda.
+- Border cyan tipis.
+- Tidak menggunakan warna merah dominan.
+- Tidak menggunakan modal atau popup.
+
+Pastikan identitas pemegang hak yang ditampilkan telah dikonfirmasi secara legal.
+
+E. SCREENSHOT PROTECTION LABEL
+
+Tambahkan badge kecil pada header frame screenshot:
+
+TARAMEDIC PRODUCT PREVIEW
+
+Tambahkan label kecil:
+Dilindungi Hak Cipta
+
+Badge harus:
+
+- Minimalis.
+- Tidak menutupi screenshot.
+- Tidak menghalangi interaksi preview.
+- Konsisten dengan warna brand.
+
+F. COMPONENT ORDER
+
+Gunakan urutan:
+
+1. Hero Produk existing.
+2. Kategori Modul existing.
+3. Preview Interaktif TARAMEDIC.
+4. Informasi Hak Akses Super Admin.
+5. Modul dalam Pelayanan Pasien / kategori terkait.
+6. Navigasi submenu.
+7. Screenshot modul.
+8. Deskripsi modul.
+9. Pemberitahuan Perlindungan HAKI sebagai penutup area Product Preview.
+
+Jangan menduplikasi komponen.
+
+G. RESPONSIVE REQUIREMENTS
+
+DESKTOP:
+
+- Banner mengikuti lebar container utama.
+- Layout horizontal jika ruang mencukupi.
+- Jarak antarkomponen konsisten.
+- Screenshot tetap menjadi fokus utama.
+
+MOBILE:
+
+- Semua banner menggunakan layout vertikal.
+- Heading, deskripsi, dan badge tidak bertumpuk.
+- Hindari horizontal overflow.
+- Padding proporsional.
+- Screenshot tetap terbaca dan proporsional.
+- Tidak menimbulkan scrolling horizontal tambahan.
+
+H. TECHNICAL CONSTRAINTS
+
+- Gunakan komponen reusable sesuai arsitektur existing.
+- Pertahankan semua state dan event handler preview.
+- Jangan mengubah data modul.
+- Jangan mengubah konfigurasi role.
+- Jangan mengubah permission.
+- Jangan mengubah API.
+- Jangan mengubah database schema.
+- Jangan mengubah autentikasi.
+- Jangan mengubah routing.
+- Jangan mengubah aset screenshot.
+
+I. QUALITY CONTROL
+
+Lakukan pengujian:
+
+1. Desktop viewport 1440px.
+2. Mobile viewport 390px.
+3. Tablet viewport.
+4. Semua kategori modul dapat dipilih.
+5. Semua submenu dapat dibuka.
+6. Screenshot berganti sesuai modul terpilih.
+7. Informasi Super Admin tampil dengan benar.
+8. Disclaimer HAKI tampil dengan benar.
+9. Tidak ada komponen duplikat.
+10. Tidak ada perubahan pada fitur existing.
+
+FINAL ACCEPTANCE CRITERIA
+
+Hasil akhir harus mempertahankan seluruh fungsi halaman Produk existing.
+
+Perubahan hanya menambahkan informasi Preview Interaktif, Informasi Hak Akses Super Admin, dan Perlindungan HAKI.
+
+Jangan melakukan redesign keseluruhan halaman.
+
+Jangan melakukan refactoring di luar kebutuhan.
+
+Prioritaskan kesesuaian terhadap struktur existing, konsistensi brand TARAMEDIC, keterbacaan informasi, dan pengalaman pengguna mobile maupun desktop.

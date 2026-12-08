@@ -1,0 +1,85 @@
+# UI/UX STANDARDIZATION — ACCORDION INFORMASI PENGEMBANGAN
+
+Lakukan optimasi seluruh komponen informasi pengembangan pada halaman Ekosistem Produk TARAMEDIC.
+
+## 1. TUJUAN
+Mengurangi kepadatan visual dan penggunaan ruang vertikal dengan mengubah seluruh panel informasi pengembangan menjadi Accordion / Collapsible Content menggunakan kontrol Chevron.
+
+## 2. CAKUPAN IMPLEMENTASI
+Terapkan secara konsisten pada seluruh tab jenis fasilitas yang tersedia, termasuk:
+- Klinik Utama
+- Klinik Pratama
+- Rumah Sakit
+- Tab fasilitas lainnya apabila tersedia.
+
+Jangan hanya menerapkan perubahan pada tab yang sedang aktif.
+
+## 3. STRUKTUR ACCORDION
+
+Ubah panel informasi pengembangan existing menjadi satu baris accordion dengan struktur:
+
+- Ikon informasi di sisi kiri.
+- Judul "Informasi Pengembangan".
+- Ikon chevron di sisi kanan.
+- Background biru muda existing dapat dipertahankan dalam versi ringkas.
+- Border, radius, dan warna mengikuti desain TARAMEDIC.
+
+## 4. PERILAKU ACCORDION
+
+Kondisi default:
+- Semua informasi dalam keadaan collapsed.
+- Judul dan ikon informasi tetap terlihat.
+- Konten deskripsi disembunyikan.
+
+Ketika diklik:
+- Tampilkan seluruh konten informasi pengembangan.
+- Chevron berubah menjadi chevron-up.
+- Gunakan animasi expand/collapse yang halus.
+
+Ketika diklik kembali:
+- Konten disembunyikan.
+- Chevron kembali menjadi chevron-down.
+
+## 5. KONSISTENSI KONTEN
+
+- Pertahankan seluruh judul informasi existing.
+- Pertahankan seluruh isi deskripsi tanpa perubahan redaksi.
+- Jangan menghapus disclaimer atau informasi penting.
+- Jangan menggabungkan informasi dari tab yang berbeda.
+- Setiap tab harus menampilkan informasi sesuai konteks fasilitas masing-masing.
+
+## 6. RESPONSIVE DESIGN
+
+Desktop:
+- Accordion mengikuti lebar area informasi existing.
+- Judul dan chevron sejajar secara horizontal.
+
+Mobile:
+- Accordion menggunakan lebar penuh.
+- Area klik nyaman untuk layar sentuh.
+- Judul tidak bertabrakan dengan ikon chevron.
+- Konten terbuka tetap mudah dibaca.
+
+## 7. BATASAN IMPLEMENTASI
+
+- Terapkan pada seluruh tab dan seluruh panel Informasi Pengembangan.
+- Jangan mengubah struktur card produk.
+- Jangan mengubah daftar spesialisasi.
+- Jangan mengubah status produk.
+- Jangan mengubah business logic.
+- Jangan mengubah konten dan redaksi existing.
+- Jangan mengubah section lain di luar komponen informasi pengembangan.
+
+## 8. VERIFIKASI
+
+Periksa seluruh tab:
+- Tampilan collapsed.
+- Tampilan expanded.
+- Fungsi buka dan tutup.
+- Konsistensi desain antar-tab.
+- Responsivitas desktop dan mobile.
+- Kelengkapan konten informasi.
+
+## TARGET AKHIR
+
+Seluruh panel Informasi Pengembangan memiliki desain accordion chevron yang seragam, ringkas, dan konsisten di seluruh tab TARAMEDIC. Informasi tetap tersedia secara lengkap tanpa selalu memenuhi ruang vertikal halaman

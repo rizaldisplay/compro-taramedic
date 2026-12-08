@@ -1,0 +1,20 @@
+.commitment-panel-enter {
+  animation: commitment-panel-enter 220ms ease-out both;
+}
+
+@keyframes commitment-panel-enter {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .commitment-panel-enter {
+    animation: none;
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "product": "Mesin Kios Q – Anjungan Antrean Mandiri",
+  "phase": "02 — AI-Assisted Conceptual 8-Keyframe Generation",
+  "approval": {
+    "batchA": "User approved Frames 001–004 for visual continuity before Batch B began.",
+    "phase03": "User approved 28 AI-conceptual intermediate frames using an alternating 4/3 distribution across the eight 45-degree anchor gaps, with possible visual deviations accepted and all intermediates marked CONDITIONAL.",
+    "scope": "Conceptual image assets only. No website, API, CMS, database, 3D model, or viewer changes."
+  },
+  "sourceClassification": {
+    "sourceLabel": "DESIGN MOCKUP",
+    "isPhysicalProductPhotography": false,
+    "physicalUnitProvided": false,
+    "cadOr3dProvided": false,
+    "note": "Generated angles are conceptual interpretations, not verified product or engineering documentation."
+  },
+  "generation": {
+    "capabilityAvailable": true,
+    "method": "Reference-guided AI image editing, plus exact-source standardization for the supplied front and rear views.",
+    "aiGeneratedFrameCount": 6,
+    "sourceAlignedFrameCount": 2,
+    "aiRawOutputResolution": "1024x1024",
+    "standardization": "AI outputs were centered-cropped through white background margins to 4:5 and resized to 1600x2000. No product silhouette was intentionally cropped or stretched.",
+    "imageGenerationLibrary": "Replit image-editing capability",
+    "sourceViews": [
+      "artifacts/taramedic/public/images/products/mesin-kios-q/master/kios-q-front-master.png",
+      "artifacts/taramedic/public/images/products/mesin-kios-q/master/kios-q-rear-master.png",
+      "artifacts/taramedic/public/images/products/mesin-kios-q/master/kios-q-side-master.png"
+    ]
+  },
+  "frames": [
+    {
+      "index": 1,
+      "filename": "frame-001-0deg.png",
+      "angleDegrees": 0,
+      "view": "Front View",
+      "resolution": "1600x2000",
+      "method": "Source-aligned standardization; no AI generation.",
+      "sourceReferences": [
+        "artifacts/taramedic/public/images/products/mesin-kios-q/source/kios-q-front-source.png"
+      ],
+      "qcStatus": "PASS",
+      "qc": {
+        "shapeConsistency": "Exact supplied front crop; full visible silhouette and base retained.",
+        "componentConsistency": "Screen, front labels, barcode opening, sticker outlet, fingerprint opening, and base are source-aligned.",
+        "brandingConsistency": "Source artwork retained without AI redraw.",
+        "cameraConsistency": "Original source perspective retained.",
+        "sequenceConsistency": "Valid 0-degree start reference."
+      },
+      "conceptualDetails": [],
+      "unverifiedDetails": [
+        "The underlying source is a design mockup, not a verified production unit."
+      ]
+    },
+    {
+      "index": 2,
+      "filename": "frame-002-45deg.png",
+      "angleDegrees": 45,
+      "view": "Front Right Three-Quarter View",
+      "resolution": "1600x2000",
+      "method": "AI image edit anchored to the supplied front master.",
+      "sourceReferences": [
+        "artifacts/taramedic/public/images/products/mesin-kios-q/master/kios-q-front-master.png"
+      ],
+      "qcStatus": "CONDITIONAL",
+      "qc": {
+        "shapeConsistency": "Tall body, front panel, side depth, and base are consistent with the supplied front and side references.",
+        "componentConsistency": "Front components remain in their source-relative arrangement; the visible right-side continuation is conceptual and plain.",
+        "brandingConsistency": "TARAMEDIC and printed labels are visually close to the source but are AI-rendered and not pixel-exact.",
+        "cameraConsistency": "Plausible front-right angle; exact camera angle is conceptual.",
+        "sequenceConsistency": "Transitions from the front view toward the right-side profile."
+      },
+      "conceptualDetails": [
+        "Unseen right-side casing surface."
+      ],
+      "unverifiedDetails": [
+        "Exact right-side geometry and fine printed artwork."
+      ]
+    },
+    {
+      "index": 3,
+      "filename": "frame-003-90deg.png",
+      "angleDegrees": 90,
+      "view": "Right Side Profile — Conceptual Orientation",
+      "resolution": "1600x2000",
+      "method": "AI image edit using Frame 002 for sequence continuity and the side master for shape and proportions only.",
+      "sourceReferences": [
+        "artifacts/taramedic/public/images/products/mesin-kios-q/keyframes/frame-002-45deg.png",
+        "artifacts/taramedic/public/images/products/mesin-kios-q/master/kios-q-side-master.png"
+      ],
+      "qcStatus": "CONDITIONAL",
+      "qc": {
+        "shapeConsistency": "Tall profile, cabinet depth, and white base align with the adjacent frame and side reference.",
+        "componentConsistency": "No additional ports, vents, controls, or other side components were introduced.",
+        "brandingConsistency": "Front branding is mostly edge-on and not used to infer side markings.",
+        "cameraConsistency": "Near-profile camera turn is visually natural; the source side view does not establish right/left orientation.",
+        "sequenceConsistency": "Follows the side surface visible in Frame 002 without automatic mirroring."
+      },
+      "conceptualDetails": [
+        "The 90-degree camera orientation and plain side surface."
+      ],
+      "unverifiedDetails": [
+        "Whether the supplied side master represents the product's right or left side.",
+        "Actual side-panel construction."
+      ]
+    },
+    {
+      "index": 4,
+      "filename": "frame-004-135deg.png",
+      "angleDegrees": 135,
+      "view": "Rear Right Three-Quarter View",
+      "resolution": "1600x2000",
+      "method": "AI image edit guided by a board of the front, rear-closed, and side masters.",
+      "sourceReferences": [
+        "artifacts/taramedic/public/images/products/mesin-kios-q/master/kios-q-front-master.png",
+        "artifacts/taramedic/public/images/products/mesin-kios-q/master/kios-q-rear-master.png",
+        "artifacts/taramedic/public/images/products/mesin-kios-q/master/kios-q-side-master.png"
+      ],
+      "qcStatus": "CONDITIONAL",
+      "qc": {
+        "shapeConsistency": "Rear casing, proportions, and base are visually consistent with the supplied views.",
+        "componentConsistency": "Closed rear panel, perforations, latch, lower cyan panel, and base are retained; no internal parts are shown.",
+        "brandingConsistency": "No new branding is introduced on the unknown surface.",
+        "cameraConsistency": "Plausible rear-right perspective; exact angle remains conceptual.",
+        "sequenceConsistency": "Turns from the side profile toward the rear view."
+      },
+      "conceptualDetails": [
+        "Right-side/rear transition."
+      ],
+      "unverifiedDetails": [
+        "Exact side depth and oblique rear geometry."
+      ]
+    },
+    {
+      "index": 5,
+      "filename": "frame-005-180deg.png",
+      "angleDegrees": 180,
+      "view": "Rear View — Closed Panel",
+      "resolution": "1600x2000",
+      "method": "Source-aligned standardization; no AI generation.",
+      "sourceReferences": [
+        "artifacts/taramedic/public/images/products/mesin-kios-q/source/kios-q-rear-source.png"
+      ],
+      "qcStatus": "PASS",
+      "qc": {
+        "shapeConsistency": "Exact supplied rear-closed crop; full silhouette and base retained.",
+        "componentConsistency": "Rear panels, visible perforations, latch, and base are source-aligned.",
+        "brandingConsistency": "No AI redraw of branding.",
+        "cameraConsistency": "Original source perspective retained.",
+        "sequenceConsistency": "Valid rear midpoint reference."
+      },
+      "conceptualDetails": [],
+      "unverifiedDetails": [
+        "The underlying source is a design mockup, not a verified production unit.",
+        "Technical function of the visible perforations and openings."
+      ]
+    },
+    {
+      "index": 6,
+      "filename": "frame-006-225deg.png",
+      "angleDegrees": 225,
+      "view": "Rear Left Three-Quarter View",
+      "resolution": "1600x2000",
+      "method": "AI image edit guided by a board of the front, rear-closed, and side masters.",
+      "sourceReferences": [
+        "artifacts/taramedic/public/images/products/mesin-kios-q/master/kios-q-front-master.png",
+        "artifacts/taramedic/public/images/products/mesin-kios-q/master/kios-q-rear-master.png",
+        "artifacts/taramedic/public/images/products/mesin-kios-q/master/kios-q-side-master.png"
+      ],
+      "qcStatus": "CONDITIONAL",
+      "qc": {
+        "shapeConsistency": "Rear geometry, height, and base are consistent with the rear source.",
+        "componentConsistency": "Closed rear panel is preserved; the unseen side remains plain without invented hardware.",
+        "brandingConsistency": "No unsupported logo or text is placed on the reconstructed side.",
+        "cameraConsistency": "Plausible rear-left perspective; the opposite side is not in the source.",
+        "sequenceConsistency": "Transitions from rear view toward the opposite side profile."
+      },
+      "conceptualDetails": [
+        "Opposite-side/rear transition."
+      ],
+      "unverifiedDetails": [
+        "All left-side casing geometry."
+      ]
+    },
+    {
+      "index": 7,
+      "filename": "frame-007-270deg.png",
+      "angleDegrees": 270,
+      "view": "Left Side Profile — Conceptual Orientation",
+      "resolution": "1600x2000",
+      "method": "AI image edit guided by Frames 003 and 006 and the side master for shape only; not automatically mirrored.",
+      "sourceReferences": [
+        "artifacts/taramedic/public/images/products/mesin-kios-q/keyframes/frame-003-90deg.png",
+        "artifacts/taramedic/public/images/products/mesin-kios-q/keyframes/frame-006-225deg.png",
+        "artifacts/taramedic/public/images/products/mesin-kios-q/master/kios-q-side-master.png"
+      ],
+      "qcStatus": "CONDITIONAL",
+      "qc": {
+        "shapeConsistency": "Opposite profile uses the same overall cabinet depth and base proportions.",
+        "componentConsistency": "Unknown side is kept plain, with no mirrored logos or invented components.",
+        "brandingConsistency": "No text or logo is placed on the unverified side.",
+        "cameraConsistency": "Near-profile view is plausible but the real left-side construction is unknown.",
+        "sequenceConsistency": "Opposite profile is visually distinguished from Frame 003; orientation is conceptual."
+      },
+      "conceptualDetails": [
+        "Plain opposite-side silhouette and front/rear edge orientation."
+      ],
+      "unverifiedDetails": [
+        "Actual left-side panel, depth contour, and any side branding."
+      ]
+    },
+    {
+      "index": 8,
+      "filename": "frame-008-315deg.png",
+      "angleDegrees": 315,
+      "view": "Front Left Three-Quarter View",
+      "resolution": "1600x2000",
+      "method": "AI image edit guided by Frame 007 and the supplied front master; no automatic mirroring.",
+      "sourceReferences": [
+        "artifacts/taramedic/public/images/products/mesin-kios-q/keyframes/frame-007-270deg.png",
+        "artifacts/taramedic/public/images/products/mesin-kios-q/master/kios-q-front-master.png"
+      ],
+      "qcStatus": "CONDITIONAL",
+      "qc": {
+        "shapeConsistency": "Front-left silhouette returns toward the source front proportions and base.",
+        "componentConsistency": "Front screen and controls remain in the source-relative order; side stays plain.",
+        "brandingConsistency": "TARAMEDIC and fine printed text are AI-rendered approximations, not authoritative artwork.",
+        "cameraConsistency": "Plausible front-left perspective; exact angle is conceptual.",
+        "sequenceConsistency": "Returns toward Frame 001 without reversing the front text layout."
+      },
+      "conceptualDetails": [
+        "Unseen left-side casing surface."
+      ],
+      "unverifiedDetails": [
+        "Exact left-side depth and fine text/logo rendering."
+      ]
+    }
+  ],
+  "contactSheet": "keyframe-contact-sheet.png",
+  "qualityReport": "keyframe-quality-report.html",
+  "generationPrompts": "generation-prompts.md",
+  "overallQc": {
+    "passCount": 2,
+    "conditionalCount": 6,
+    "failCount": 0,
+    "summary": "Two exact source views pass as conceptual keyframes. Six AI-generated angles are conditional because unseen side surfaces, oblique geometry, and fine branding cannot be verified from the supplied mockup.",
+    "sequenceConsistency": "The 0–315 degree order reads as a gradual rotation in the contact sheet. Side orientations are conceptual and must not be treated as verified product geometry."
+  },
+  "phase03Readiness": {
+    "status": "CONDITIONAL — 28 CONCEPTUAL INTERMEDIATES GENERATED",
+    "recommendation": "The 28 requested angles and 36-position contact sheet are available as AI concepts. The user accepted possible deviations. Do not treat them as geometrically verified, pixel-accurate, or production-ready for a smooth 360-degree viewer. For production accuracy, use approved all-angle renders or verified geometry.",
+    "notStarted": [
+      "No geometrically verified 36-frame sequence",
+      "No 3D model",
+      "No interactive viewer"
+    ]
+  }
+}

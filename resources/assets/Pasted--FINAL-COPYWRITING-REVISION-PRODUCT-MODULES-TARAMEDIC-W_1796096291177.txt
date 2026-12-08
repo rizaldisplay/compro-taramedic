@@ -1,0 +1,178 @@
+# FINAL COPYWRITING REVISION
+# PRODUCT MODULES — TARAMEDIC WEBSITE
+
+## 1. TUJUAN
+
+Lakukan penyempurnaan redaksi pada section Product Modules website TARAMEDIC.
+
+Gunakan pendekatan:
+**Customer-Oriented + Product-Led Communication.**
+
+Copywriting harus mencerminkan positioning TARAMEDIC sebagai sistem informasi manajemen klinik yang ditujukan kepada pemilik klinik, dokter, pimpinan fasilitas kesehatan, dan pengelola operasional klinik.
+
+Bahasa harus profesional, kredibel, komunikatif, dan berorientasi pada nilai produk.
+
+Jangan menggunakan gaya bahasa yang terlalu teknis seperti dokumentasi aplikasi maupun gaya promosi berlebihan.
+
+## 2. REDAKSI FINAL — WAJIB DIGUNAKAN
+
+### EYEBROW
+
+FITUR & MODUL TARAMEDIC
+
+### HEADLINE
+
+Kelola Pelayanan dan Operasional Klinik dalam Satu Sistem
+
+### SUBHEADLINE
+
+TARAMEDIC menghadirkan modul yang mendukung pengelolaan administrasi, pelayanan medis, rekam medis elektronik, farmasi, hingga operasional klinik secara lebih terstruktur dan terintegrasi.
+
+Gunakan redaksi tersebut secara persis.
+
+Jangan membuat alternatif headline atau mengganti redaksi berdasarkan interpretasi sendiri.
+
+## 3. PENAMAAN ENAM KATEGORI UTAMA
+
+Gunakan nama kategori marketing berikut:
+
+1. Pelayanan Pasien
+2. Persetujuan & Alur Kerja
+3. Pengadaan & Persediaan
+4. Laporan & Informasi Klinik
+5. Data & Organisasi Klinik
+6. Pengaturan & Hak Akses
+
+Ketentuan:
+
+- Nama kategori hanya berubah pada tampilan website marketing.
+- Nama menu internal aplikasi TARAMEDIC tidak boleh diubah.
+- Jangan mengubah nama database, API, routing, permission, atau struktur modul.
+- Relasi antara kategori marketing dan modul sistem existing harus tetap dipertahankan.
+
+## 4. PRINSIP COPYWRITING
+
+Terapkan standar komunikasi pemasaran B2B Healthcare Technology.
+
+A. Profesional
+Gunakan bahasa bisnis yang pantas untuk pengambil keputusan fasilitas kesehatan.
+
+B. Customer-Oriented
+Komunikasikan kebutuhan pengelolaan klinik, bukan sekadar daftar fitur aplikasi.
+
+C. Product-Led
+Tampilkan kemampuan dan cakupan produk secara konkret.
+
+D. Clear & Concise
+Hindari kalimat bertele-tele, repetitif, dan istilah yang sulit dipahami masyarakat.
+
+E. Credible
+Jangan membuat klaim kemampuan sistem yang belum didukung implementasi aplikasi.
+
+Hindari:
+- Superlatif seperti terbaik, tercanggih, dan nomor satu.
+- Klaim efisiensi atau peningkatan kinerja tanpa bukti.
+- Istilah end-to-end.
+- Pengulangan kata "modul" yang tidak diperlukan.
+- Bahasa terlalu teknis dan textbook.
+- Redaksi yang tidak sesuai dengan fungsi aplikasi existing.
+
+## 5. KETENTUAN UI/UX
+
+Pertahankan desain Product Modules existing.
+
+Jangan mengubah:
+- Struktur enam kategori.
+- Layout kartu kategori.
+- Ikon.
+- Warna dan identitas visual.
+- Navigasi modul sistem.
+- Area preview screenshot.
+- Placeholder screenshot.
+- Deskripsi modul yang sudah tersedia.
+- Interaksi kategori dan modul.
+- Lightbox.
+- Responsive layout.
+
+Perubahan hanya pada:
+1. Eyebrow.
+2. Headline.
+3. Subheadline.
+4. Label enam kategori.
+
+Pastikan perubahan redaksi tidak menyebabkan:
+- Teks terpotong.
+- Overlapping.
+- Perubahan proporsi kartu yang tidak diperlukan.
+- Pergeseran layout.
+- Horizontal overflow pada mobile.
+
+Jika nama kategori lebih panjang, sesuaikan ukuran teks atau wrapping secara proporsional tanpa mengubah konsep desain.
+
+## 6. SEO DAN KONSISTENSI BAHASA
+
+Gunakan istilah yang relevan secara natural:
+- Sistem Informasi Manajemen Klinik.
+- Pengelolaan Klinik.
+- Pelayanan Pasien.
+- Rekam Medis Elektronik.
+- Operasional Klinik.
+- Manajemen Klinik.
+
+Jangan melakukan keyword stuffing.
+
+Pertahankan bahasa Indonesia sebagai bahasa utama website.
+
+## 7. SCOPE DAN BATASAN
+
+Jangan mengubah:
+- Hero Section.
+- Overview TARAMEDIC.
+- Ekosistem Solusi.
+- Klinik Utama dan Klinik Pratama.
+- Section lainnya.
+- Navbar.
+- Footer.
+- Tombol Request Demo.
+- Routing dan backend.
+
+Jangan membuat section baru.
+
+Jangan menghapus fungsi existing.
+
+## 8. ACCEPTANCE CRITERIA
+
+[ ] Eyebrow menggunakan FITUR & MODUL TARAMEDIC.
+
+[ ] Headline menggunakan redaksi final yang ditentukan.
+
+[ ] Subheadline menggunakan redaksi final yang ditentukan.
+
+[ ] Enam kategori menggunakan nama marketing yang ditentukan.
+
+[ ] Struktur modul dan relasi data existing tetap berfungsi.
+
+[ ] Tidak ada perubahan pada section di luar scope.
+
+[ ] Tampilan desktop dan mobile tetap proporsional.
+
+[ ] Tidak ada teks terpotong atau bertumpuk.
+
+[ ] Request Demo tetap berfungsi.
+
+## 9. FINAL EXECUTION INSTRUCTION
+
+Implementasikan langsung pada section Product Modules existing.
+
+Jangan hanya memberikan rekomendasi.
+
+Jangan melakukan redesign.
+
+Jangan mengubah redaksi final yang sudah ditentukan.
+
+Setelah implementasi, lakukan pemeriksaan visual pada desktop dan mobile serta pastikan seluruh fungsi interaktif tetap berjalan.
+
+Laporkan file yang diubah dan hasil pengujian.
+
+TARGET AKHIR:
+Section Product Modules TARAMEDIC memiliki copywriting profesional, berorientasi pada kebutuhan pelanggan, mencerminkan kemampuan produk, dan konsisten dengan positioning TARAMEDIC sebagai penyedia teknologi informasi manajemen klinik.

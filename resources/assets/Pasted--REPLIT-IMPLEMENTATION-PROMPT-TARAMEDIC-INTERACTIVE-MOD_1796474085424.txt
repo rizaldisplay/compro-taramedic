@@ -1,0 +1,306 @@
+# REPLIT IMPLEMENTATION PROMPT
+# TARAMEDIC INTERACTIVE MODULE PREVIEW
+## CATEGORY: PELAYANAN PASIEN
+## PAGE: ADMINISTRASI — PENDAFTARAN RAWAT JALAN
+
+### A. PROJECT OBJECTIVE
+
+Build an interactive frontend reconstruction of the existing TARAMEDIC Pendaftaran Rawat Jalan interface inside the existing Interactive Module Preview section of the company profile website.
+
+The actual TARAMEDIC application already exists.
+
+This implementation is exclusively for product demonstration purposes.
+
+The goal is to let website visitors experience the actual interface, explore its components, switch tabs, open menus, interact with visible controls, and understand the application's visual workflow.
+
+This is NOT a redesign.
+This is NOT a new operational application.
+This is NOT a functional patient registration system.
+
+### B. MANDATORY SOURCE SCREENSHOTS
+
+Two screenshots are attached and MUST be used as primary visual references.
+
+REFERENCE 01:
+Pendaftaran Rawat Jalan — Tab Data Pasien.
+
+REFERENCE 02:
+Pendaftaran Rawat Jalan — Tab Monitoring Pendaftaran & Kunjungan.
+
+Both screenshots represent two tabs within ONE application page.
+
+IMPORTANT:
+Do not create two separate preview pages.
+
+Build one integrated Pendaftaran Rawat Jalan interface with two functional visual tabs.
+
+The implementation must faithfully reproduce both reference states.
+
+### C. VISUAL RECONSTRUCTION
+
+Reconstruct the following application structure.
+
+1. APPLICATION TOPBAR
+
+Preserve:
+- TARAMEDIC logo.
+- Sidebar collapse control.
+- Breadcrumb: Administrasi > Pendaftaran Rajal.
+- Date and time.
+- WIB indicator.
+- Appearance control.
+- Fullscreen control.
+- Notification icon.
+- User profile.
+
+2. LEFT SIDEBAR
+
+Reproduce the actual sidebar structure from both screenshots.
+
+Set:
+- Administrasi as expanded.
+- Pendaftaran Rajal as the active submenu.
+- Preserve other visible navigation categories.
+- Preserve iconography, spacing, menu hierarchy, and typography.
+
+3. PAGE HEADER
+
+Title:
+Pendaftaran Rajal
+
+Description:
+Kelola pendaftaran pasien untuk kunjungan rawat jalan.
+
+4. LEFT QUEUE PANEL — LOKET
+
+This panel must remain visible in both tab states.
+
+Reproduce:
+- Nomor antrean — Loket 01.
+- Current queue status.
+- Pemanggil Antrean.
+- Loket Aktif dropdown.
+- Tidak Ada Antrean Menunggu status button.
+- Hadir button.
+- Lewati button.
+- Informational notice.
+- Menunggu and Lewati tabs.
+- Empty-state content.
+
+Preserve the original card dimensions, colors, positions, and visual hierarchy.
+
+5. RIGHT MAIN PANEL — DATA PASIEN
+
+Reference: Screenshot 01.
+
+Reconstruct:
+- Data Pasien header.
+- Daftar Baru button.
+- Data Pasien tab.
+- Monitoring Pendaftaran & Kunjungan tab.
+- Total Pasien statistics.
+- Pasien Aktif statistics.
+- Pasien Baru statistics.
+- Pasien Tidak Aktif statistics.
+- Search field.
+- Status filter.
+- Gender filter.
+- Age filter.
+- Sorting dropdown.
+- Patient table.
+- Table headers.
+- Patient rows as shown in the reference.
+- Aksi dropdown.
+- Horizontal scrolling.
+- Pagination.
+- Display information.
+
+Preserve the screenshot's original composition and density.
+
+Use only the visible reference content. Do not invent additional patient records.
+
+6. RIGHT MAIN PANEL — MONITORING PENDAFTARAN & KUNJUNGAN
+
+Reference: Screenshot 02.
+
+Reconstruct:
+- Monitoring Pendaftaran & Kunjungan header.
+- Matching active tab state.
+- Semua Rekam Kunjungan statistics.
+- Belum Dibuat Kunjungan statistics.
+- Menunggu statistics.
+- Sedang Dilayani statistics.
+- Selesai statistics.
+- Patient/visit search field.
+- Date range filters.
+- Status dropdown.
+- Empty-state illustration.
+- Empty-state title and supporting text.
+
+Preserve the original purple accent treatment, card structure, spacing, and typography.
+
+### D. TAB INTERACTION
+
+This is a mandatory interaction.
+
+Implement two tabs within the same right-side panel:
+
+TAB 1: DATA PASIEN
+- Activating this tab displays the exact visual composition from Reference 01.
+- Highlight the Data Pasien tab.
+- Preserve the shared left queue panel.
+
+TAB 2: MONITORING PENDAFTARAN & KUNJUNGAN
+- Activating this tab displays the exact visual composition from Reference 02.
+- Highlight the Monitoring tab.
+- Preserve the shared left queue panel.
+
+Tab switching must be immediate and visually consistent.
+
+Do not reload the website.
+
+Do not navigate away from the preview.
+
+### E. INTERACTION-ONLY BEHAVIOR
+
+Provide limited visual interactions:
+
+- Open and close dropdowns.
+- Switch tabs.
+- Expand and collapse sidebar.
+- Toggle queue tabs.
+- Open action menus.
+- Type into search fields.
+- Open date pickers.
+- Change visible filter selections.
+- Switch pagination controls.
+- Display hover states.
+- Display tooltips.
+- Open and close visual modal dialogs where appropriate.
+
+IMPORTANT:
+These interactions are for demonstration only.
+
+No actual registration.
+No patient creation.
+No attendance processing.
+No queue calling.
+No patient status updates.
+No database queries.
+No data submission.
+No API calls.
+No backend processing.
+No persistent data changes.
+
+Buttons such as Daftar Baru, Hadir, and Lewati must NOT execute actual business operations.
+
+Their behavior must remain within the visual demonstration boundary.
+
+### F. VISUAL FIDELITY
+
+The attached screenshots are authoritative.
+
+Maintain:
+- Exact layout hierarchy.
+- Sidebar width and positioning.
+- Left queue panel proportions.
+- Right content panel proportions.
+- Card dimensions.
+- Typography scale.
+- Icon styles.
+- Colors.
+- Border radii.
+- Shadows.
+- Table structure.
+- Spacing.
+- Alignment.
+
+Do not modernize, simplify, reinterpret, or redesign the existing TARAMEDIC interface.
+
+Do not introduce additional cards or visual elements.
+
+### G. PREVIEW FRAME SCALING
+
+The implementation must fit inside the existing Interactive Module Preview frame on the company profile website.
+
+STRICT REQUIREMENTS:
+
+- Reuse the existing preview container.
+- Do not create another outer frame.
+- Do not change the existing website section dimensions.
+- Reconstruct the UI as actual HTML/CSS components.
+- Use proportional application viewport scaling.
+- Preserve the original aspect ratio.
+- Prevent horizontal distortion.
+- Ensure the two tab states fit within the same preview viewport.
+- Maintain correct clickable coordinates after scaling.
+- Use internal scrolling only where necessary.
+- Do not crop essential interface components.
+
+The preview must look like the actual application displayed inside a smaller demonstration viewport.
+
+### H. TECHNICAL ISOLATION
+
+- Frontend-only implementation.
+- No backend.
+- No database.
+- No API.
+- No authentication.
+- No production system modification.
+- Use isolated preview components.
+- Use scoped styles.
+- Avoid CSS conflicts with the company profile website.
+
+Do not modify unrelated website sections.
+
+Do not modify the actual TARAMEDIC application.
+
+### I. QUALITY CONTROL
+
+Before completing, verify:
+
+VISUAL:
+1. Compare Data Pasien against Reference 01.
+2. Compare Monitoring against Reference 02.
+3. Verify both tabs use the same left queue panel.
+4. Verify proportions and spacing.
+5. Verify sidebar and topbar.
+6. Verify table and monitoring layouts.
+
+INTERACTION:
+1. Switch between both tabs.
+2. Open and close dropdowns.
+3. Test search field input.
+4. Test date pickers.
+5. Test sidebar navigation.
+6. Test pagination.
+7. Confirm no actual business operations are executed.
+
+FRAME:
+1. Verify preview fits existing website frame.
+2. Verify proportional scaling.
+3. Verify both tab states fit.
+4. Verify all interactive elements remain clickable.
+5. Verify no overflow or distortion.
+
+REGRESSION:
+Confirm that unrelated company profile website sections remain unchanged.
+
+### J. FINAL ACCEPTANCE CRITERIA
+
+The implementation is accepted only when:
+
+- Both screenshots are faithfully reconstructed.
+- Both tabs work inside one integrated interface.
+- Shared queue panel remains consistent.
+- Visual interactions work.
+- The preview fits the existing website frame.
+- No operational functionality is connected.
+- No unrelated website component is modified.
+
+FINAL PRINCIPLE:
+
+RECONSTRUCT THE ACTUAL TARAMEDIC INTERFACE.
+PRESERVE THE ORIGINAL USER EXPERIENCE.
+MAKE THE INTERFACE EXPLORABLE.
+DO NOT REBUILD THE BUSINESS LOGIC.

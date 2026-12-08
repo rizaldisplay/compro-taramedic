@@ -1,0 +1,464 @@
+IMPLEMENTATION PROMPT — TARAMEDIC MULTILINGUAL WEBSITE (ID / EN)
+
+1. OBJECTIVE
+
+Implementasikan fitur multibahasa (Internationalization / i18n) pada website company profile TARAMEDIC.
+
+Sediakan dua bahasa:
+
+1. Bahasa Indonesia (ID) — bahasa utama dan default.
+2. English (EN) — bahasa alternatif untuk pengunjung internasional.
+
+Tujuan implementasi:
+
+- Menyediakan pengalaman website multibahasa yang profesional.
+- Memastikan seluruh konten memiliki terjemahan yang akurat.
+- Menggunakan terminologi Healthcare Technology dan Medical Informatics yang tepat.
+- Menjaga konsistensi desain dan pengalaman pengguna pada kedua bahasa.
+- Mendukung SEO untuk masing-masing bahasa.
+- Memungkinkan pengelolaan konten multibahasa melalui CMS jika arsitektur CMS existing mendukungnya.
+
+PENTING:
+Jangan sekadar memasang tombol pergantian bahasa. Implementasikan sistem i18n secara menyeluruh, termasuk routing, konten, navigasi, metadata SEO, dan CMS.
+
+2. PRE-IMPLEMENTATION AUDIT
+
+Sebelum melakukan perubahan kode:
+
+1. Audit struktur project dan framework existing.
+2. Identifikasi seluruh halaman publik.
+3. Identifikasi sistem routing.
+4. Audit komponen navbar, footer, CTA, FAQ, dan komponen global.
+5. Audit struktur CMS dan model penyimpanan konten.
+6. Identifikasi seluruh konten statis dan dinamis.
+7. Identifikasi metadata SEO setiap halaman.
+8. Identifikasi library i18n yang sudah digunakan.
+
+Gunakan teknologi i18n yang kompatibel dengan framework existing.
+
+Jangan mengganti framework, routing utama, database, atau arsitektur aplikasi tanpa kebutuhan teknis yang jelas.
+
+3. LANGUAGE SWITCHER
+
+Tambahkan language switcher pada navbar desktop.
+
+Posisi:
+
+- Di area kanan navbar.
+- Sebelum tombol Masuk CMS atau Request Demo.
+- Tidak mengubah struktur navigasi existing.
+
+Desain:
+
+Default:
+🇮🇩 ID
+
+Ketika diklik, tampilkan dropdown:
+
+- 🇮🇩 Indonesia
+- 🇬🇧 English
+
+Ketentuan UI:
+
+- Minimalis dan compact.
+- Gunakan typography Roboto.
+- Background putih.
+- Border tipis.
+- Radius mengikuti komponen navbar existing.
+- Chevron dropdown kecil.
+- Bahasa aktif memiliki indikator check.
+- Hover dan focus state konsisten dengan desain website.
+
+Jangan membuat language switcher terlalu besar.
+
+Mobile:
+
+- Tempatkan language switcher di dalam menu navigasi mobile.
+- Mudah ditemukan.
+- Tidak menyebabkan horizontal overflow.
+- Pertahankan kenyamanan penggunaan menu existing.
+
+4. LANGUAGE ROUTING
+
+Gunakan locale-based routing:
+
+Bahasa Indonesia:
+
+- /id/
+- /id/produk
+- /id/harga
+- /id/tentang-kami
+- /id/kontak
+
+English:
+
+- /en/
+- /en/products
+- /en/pricing
+- /en/about-us
+- /en/contact
+
+Ketentuan:
+
+- URL setiap bahasa harus dapat diakses langsung.
+- Refresh browser tidak boleh menghilangkan bahasa aktif.
+- Pergantian bahasa harus mempertahankan halaman yang sedang dibuka apabila pasangan halaman terjemahannya tersedia.
+- Jangan selalu mengarahkan pengguna ke homepage ketika mengganti bahasa.
+- Jika halaman belum memiliki pasangan terjemahan, gunakan fallback yang telah ditentukan.
+- Jangan menghasilkan broken URL.
+- Redirect URL lama harus mempertahankan kompatibilitas SEO.
+
+Bahasa default adalah Bahasa Indonesia.
+
+Jika pengunjung mengakses root URL tanpa locale, arahkan ke versi Bahasa Indonesia dengan mekanisme redirect yang sesuai framework.
+
+Simpan preferensi bahasa pengguna menggunakan mekanisme persistensi yang sesuai.
+
+Jangan memaksa bahasa berdasarkan IP atau lokasi geografis.
+
+5. TRANSLATION STANDARD — WAJIB
+
+Gunakan standar:
+
+Professional Healthcare Technology English
+
+Bahasa Inggris harus:
+
+- Natural dan fluent.
+- Profesional untuk komunikasi korporat.
+- Akurat secara terminologi kesehatan.
+- Akurat secara terminologi teknologi informasi kesehatan.
+- Sesuai konteks website SaaS healthcare.
+- Tidak menggunakan terjemahan literal.
+- Tidak menggunakan hasil machine translation mentah tanpa review.
+
+Target pembaca:
+
+- Clinic owners and management.
+- Healthcare professionals.
+- Healthcare administrators.
+- Healthcare technology partners.
+- Business partners and international stakeholders.
+
+Jangan menggunakan gaya bahasa terlalu informal, promosi berlebihan, atau klaim yang tidak dapat dibuktikan.
+
+6. TARAMEDIC TERMINOLOGY GLOSSARY
+
+Gunakan glossary berikut sebagai acuan konsistensi terjemahan:
+
+Bahasa Indonesia| English
+Sistem Informasi Manajemen Klinik| Clinic Management Information System
+Rekam Medis Elektronik| Electronic Medical Records (EMR)
+Pendaftaran Pasien| Patient Registration
+Pemeriksaan Dokter| Physician Examination
+Pemeriksaan Perawat| Nursing Assessment
+Pelayanan Rawat Jalan| Outpatient Services
+Farmasi| Pharmacy Management
+Manajemen Antrean| Queue Management
+Pengelolaan Inventori| Inventory Management
+Manajemen Persediaan| Inventory Management
+Tindakan Klinis| Clinical Procedures
+Penjadwalan Kunjungan| Appointment Scheduling
+Data Pasien| Patient Data
+Tenaga Kesehatan| Healthcare Professionals
+Fasilitas Kesehatan| Healthcare Facility
+Integrasi Layanan Kesehatan| Healthcare Interoperability
+Permintaan Demo| Request a Demo
+Hubungi Kami| Contact Us
+Tentang Kami| About Us
+Harga| Pricing
+Produk| Products
+Beranda| Home
+
+Ketentuan:
+
+- Gunakan glossary sebagai referensi utama.
+- Istilah boleh disesuaikan dengan konteks kalimat selama maknanya tetap akurat.
+- Jangan menggunakan istilah berbeda untuk konsep yang sama tanpa alasan terminologis.
+- Nama produk TARAMEDIC tidak diterjemahkan.
+- Nama resmi institusi dan layanan nasional tidak diterjemahkan sembarangan.
+
+Nama resmi yang wajib dipertahankan:
+
+- TARAMEDIC
+- SATUSEHAT
+- BPJS Kesehatan
+- VClaim
+- P-Care
+- Kementerian Kesehatan RI
+
+7. CONTENT LOCALIZATION
+
+Semua konten publik harus memiliki versi ID dan EN.
+
+Cakupan:
+
+A. Global Components
+
+- Navbar.
+- Navigation menu.
+- Footer.
+- CTA.
+- Button labels.
+- Form labels.
+- Validation messages.
+- Success and error messages.
+- Breadcrumb.
+- Cookie notice jika tersedia.
+
+B. Website Pages
+
+- Beranda.
+- Produk.
+- Harga.
+- Tentang Kami.
+- Kontak.
+
+C. Homepage Sections
+
+- Hero section.
+- Company introduction.
+- Product overview.
+- Healthcare Digital Ecosystem.
+- Product benefits.
+- Features.
+- Workflow.
+- Pricing promotion.
+- FAQ.
+- Request Demo CTA.
+
+D. Product Pages
+
+- Product descriptions.
+- Feature descriptions.
+- Module descriptions.
+- Benefits.
+- Screenshots captions.
+- Supporting information.
+
+E. CMS Content
+
+- Page title.
+- Section title.
+- Description.
+- Rich text.
+- Button labels.
+- FAQ.
+- SEO title.
+- SEO description.
+- Image alt text.
+
+Jangan ada bagian halaman yang berubah bahasa sementara bagian lainnya tetap menggunakan bahasa sebelumnya, kecuali nama resmi atau istilah teknis yang memang dipertahankan.
+
+8. COPYWRITING LOCALIZATION
+
+Jangan menerjemahkan kalimat secara kata per kata.
+
+Contoh standar:
+
+Bahasa Indonesia:
+"TARAMEDIC merupakan sistem informasi manajemen klinik yang dirancang untuk mendukung pengelolaan operasional, pelayanan medis, dan administrasi fasilitas kesehatan secara terintegrasi."
+
+English:
+"TARAMEDIC is a Clinic Management Information System designed to streamline clinical operations, healthcare services, and administrative workflows through an integrated digital platform."
+
+Ketentuan:
+
+- Pertahankan maksud dan informasi asli.
+- Gunakan struktur kalimat natural dalam bahasa Inggris.
+- Hindari kalimat panjang yang tidak efektif.
+- Jangan menambahkan klaim pemasaran baru.
+- Jangan menghilangkan informasi penting.
+- Jangan mengubah cakupan kemampuan produk.
+- Jangan mengubah status integrasi yang sebenarnya.
+
+9. CMS MULTILINGUAL MANAGEMENT
+
+Audit CMS existing terlebih dahulu.
+
+Jika CMS mendukung perubahan struktur, implementasikan pengelolaan konten berdasarkan locale.
+
+Contoh struktur konseptual:
+
+Page Content:
+
+- page_id
+- locale
+- title
+- description
+- content
+- seo_title
+- seo_description
+- published_status
+
+Locale:
+
+- id
+- en
+
+Ketentuan:
+
+- Satu halaman memiliki versi Bahasa Indonesia dan English.
+- Administrator dapat mengelola kedua versi secara terpisah.
+- Perubahan konten Bahasa Indonesia tidak boleh menimpa konten English.
+- Status publikasi setiap bahasa dapat dikelola secara independen.
+- Berikan indikator jika terjemahan belum tersedia.
+- Tampilkan status Draft / Published.
+- Pertahankan konten existing agar tidak hilang.
+- Lakukan migrasi database secara aman dan backward compatible.
+
+Jangan membuat duplikasi halaman CMS yang tidak diperlukan.
+
+Jika CMS existing belum mendukung multilingual content, buat solusi kompatibel dengan arsitektur saat ini. Jangan mengasumsikan fitur CMS sudah tersedia.
+
+10. TRANSLATION FALLBACK
+
+Terapkan mekanisme fallback:
+
+- Jika konten English belum tersedia, gunakan versi Bahasa Indonesia sebagai fallback sesuai kebijakan.
+- Tandai konten yang belum diterjemahkan di CMS.
+- Jangan menampilkan teks kosong.
+- Jangan mencampur bahasa secara acak dalam satu komponen.
+- Jangan menampilkan placeholder translation key kepada pengunjung.
+- Jangan menerbitkan terjemahan yang belum melalui pemeriksaan.
+
+11. SEO MULTILINGUAL
+
+Implementasikan SEO untuk kedua bahasa:
+
+- Unique title per locale.
+- Unique meta description per locale.
+- Canonical URL.
+- hreflang="id".
+- hreflang="en".
+- hreflang="x-default" bila sesuai.
+- Language-specific sitemap entries.
+- Open Graph metadata per locale.
+- Alt text gambar per locale jika relevan.
+
+Pastikan setiap halaman bahasa memiliki URL canonical sendiri.
+
+Jangan sampai halaman ID dan EN dianggap sebagai duplikasi tanpa hubungan alternatif bahasa.
+
+12. DESIGN CONSISTENCY
+
+Pertahankan desain website existing:
+
+- Primary cyan #01A5D0.
+- Navy #19354A.
+- Soft blue #F0F9FC.
+- White background.
+- Roboto typography.
+- Existing spacing.
+- Existing border radius.
+- Existing responsive layout.
+
+Pergantian bahasa tidak boleh mengubah:
+
+- Layout keseluruhan.
+- Ukuran dan posisi ilustrasi.
+- Komposisi section.
+- Ukuran kartu.
+- Struktur navigasi.
+- Desain CTA.
+
+Antisipasi panjang teks bahasa Inggris yang mungkin lebih panjang daripada Bahasa Indonesia.
+
+Periksa agar tidak terjadi:
+
+- Text overflow.
+- Button terpotong.
+- Heading bertabrakan.
+- Card tidak sejajar.
+- Navbar meluber.
+- Layout berubah tidak proporsional.
+
+13. QUALITY ASSURANCE
+
+Lakukan pemeriksaan menyeluruh:
+
+A. Language Switcher
+
+- ID ke EN.
+- EN ke ID.
+- Status bahasa aktif.
+- Persistensi preferensi.
+
+B. Routing
+
+- Semua halaman ID dapat diakses.
+- Semua halaman EN dapat diakses.
+- Direct URL.
+- Refresh.
+- Browser back and forward.
+- Language switching pada halaman yang sama.
+
+C. Content
+
+- Tidak ada translation key yang tampil.
+- Tidak ada teks penting yang tertinggal dalam bahasa berbeda.
+- Terminologi medis konsisten.
+- Copywriting English natural.
+- Tidak ada informasi yang berubah makna.
+
+D. CMS
+
+- Konten ID dan EN tersimpan dengan benar.
+- Tidak terjadi overwrite antarbahasa.
+- Draft dan Published berjalan sesuai locale.
+
+E. SEO
+
+- Canonical benar.
+- Hreflang benar.
+- Metadata sesuai bahasa.
+- Sitemap memuat URL yang benar.
+
+F. Responsive
+
+- Desktop 1440px.
+- Tablet.
+- Mobile.
+
+14. IMPLEMENTATION RESTRICTIONS
+
+- Jangan mengubah identitas visual TARAMEDIC.
+- Jangan redesign website secara keseluruhan.
+- Jangan mengganti framework.
+- Jangan menghapus konten existing.
+- Jangan mengubah fitur aplikasi CMS yang tidak berkaitan.
+- Jangan menerjemahkan nama produk dan merek.
+- Jangan mengklaim integrasi provider telah aktif jika belum.
+- Jangan menggunakan terjemahan otomatis mentah.
+- Jangan melakukan perubahan database destruktif.
+- Jangan membuat halaman duplikat tanpa kebutuhan teknis.
+
+15. DEFINITION OF DONE
+
+Implementasi dinyatakan selesai apabila:
+
+1. Website memiliki dua bahasa: Indonesia dan English.
+2. Language switcher berfungsi di desktop dan mobile.
+3. Pergantian bahasa mempertahankan konteks halaman.
+4. Semua halaman publik memiliki terjemahan yang sesuai.
+5. Terminologi healthcare technology konsisten.
+6. Bahasa Inggris natural dan profesional.
+7. CMS dapat mengelola konten per bahasa sesuai kemampuan implementasi.
+8. SEO multibahasa berjalan benar.
+9. Tidak ada konten hilang.
+10. Tidak ada kerusakan layout.
+11. Tidak ada perubahan pada fitur di luar ruang lingkup.
+
+FINAL REQUIREMENT:
+
+Sebelum menyelesaikan pekerjaan, buat laporan implementasi yang memuat:
+
+- Daftar halaman yang sudah mendukung ID dan EN.
+- Daftar komponen yang sudah diterjemahkan.
+- Daftar konten yang belum memiliki terjemahan.
+- Terminologi yang digunakan.
+- Perubahan struktur CMS dan database jika ada.
+- Hasil pengujian routing dan SEO.
+- Temuan yang masih membutuhkan review editorial.
+
+Jangan menyatakan seluruh website sudah multibahasa apabila masih ada halaman atau konten yang belum diterjemahkan.

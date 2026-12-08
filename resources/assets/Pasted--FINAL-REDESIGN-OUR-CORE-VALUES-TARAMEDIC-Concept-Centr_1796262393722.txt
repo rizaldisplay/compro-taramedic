@@ -1,0 +1,180 @@
+# FINAL REDESIGN — OUR CORE VALUES | TARAMEDIC
+## Concept: Central Values Infographic
+
+Lakukan redesign UI/UX khusus pada section **Our Core Values (Nilai)** di halaman Tentang Kami berdasarkan mockup desain yang dilampirkan.
+
+Tujuan redesign adalah mengubah tampilan daftar nilai perusahaan menjadi infografik interaktif dengan komposisi pusat (central hub) dan lima kartu nilai yang saling terhubung.
+
+### 1. HERO SECTION
+Pertahankan:
+- Eyebrow: OUR CORE VALUES
+- Heading: Nilai yang Menjadi Dasar Setiap Pengembangan.
+- Posisi dan struktur heading existing.
+- Tambahkan aksen garis pendek cyan di bawah heading.
+
+### 2. CENTRAL VALUES HUB
+
+Buat lingkaran utama sebagai focal point di tengah layout.
+
+Isi:
+- Ikon medali (Award) berukuran proporsional.
+- Label "Nilai".
+- Branding "TARAMEDIC".
+
+Desain:
+- Lingkaran putih.
+- Border cyan muda.
+- Shadow subtle.
+- Outer circular ring tipis.
+- Efek radial pulse yang sangat halus.
+- Pastikan elemen pusat tidak terlalu besar sehingga mendominasi kartu nilai.
+
+### 3. FIVE CONNECTED VALUE CARDS
+
+Tempatkan lima kartu mengelilingi central hub dengan komposisi seperti mockup:
+
+- Kartu 01: kiri atas.
+- Kartu 02: kanan atas.
+- Kartu 03: kiri bawah.
+- Kartu 04: kanan bawah.
+- Kartu 05: bawah tengah.
+
+Setiap kartu memiliki:
+- Ikon Lucide dalam container cyan muda.
+- Nomor urut 01–05.
+- Judul nilai.
+- Deskripsi nilai.
+
+Gunakan mapping ikon:
+
+01. Berorientasi pada Pengguna — users.
+02. Inovatif dan Adaptif — lightbulb.
+03. Terpercaya dan Bertanggung Jawab — shield-check.
+04. Terintegrasi dan Kolaboratif — network.
+05. Berkelanjutan dan Berdampak — activity.
+
+### 4. CONNECTOR & RADAR ANIMATION
+
+Implementasikan garis konektor yang menghubungkan central hub dengan kelima kartu.
+
+Spesifikasi:
+- Garis cyan tipis.
+- Node berbentuk lingkaran kecil pada titik koneksi.
+- Posisi konektor harus presisi dan tidak menembus konten kartu.
+- Tambahkan dua lapisan radar pulse pada node konektor.
+- Efek membesar dan memudar secara bergantian.
+- Gunakan animasi lambat dan subtle.
+- Hindari animasi yang terlalu ramai.
+- Terapkan prefers-reduced-motion.
+
+Konektor harus tetap responsif mengikuti perubahan ukuran layar.
+
+### 5. CARD DESIGN
+
+Gunakan desain:
+- Background putih.
+- Border light cyan-gray.
+- Accent border kiri cyan.
+- Border radius 16–20px.
+- Shadow lembut.
+- Ikon cyan #01A5D0.
+- Typography Roboto existing.
+- Judul menggunakan Roboto Bold.
+- Deskripsi menggunakan Roboto Regular.
+- Nomor menggunakan badge cyan muda.
+
+Pastikan kelima kartu konsisten dalam ukuran, padding, alignment, dan hierarki informasi.
+
+Tambahkan hover effect subtle:
+- Border menjadi lebih tegas.
+- Shadow sedikit meningkat.
+- Ikon dapat mengalami transisi ringan.
+
+Jangan membuat kartu bergerak berlebihan.
+
+### 6. DESIGN GUIDELINES
+
+Wajib mengikuti identitas visual TARamedic:
+- Primary Cyan: #01A5D0.
+- Navy: gunakan token warna existing.
+- Background: light blue existing.
+- Font: Roboto existing.
+- Icon: Lucide outline.
+- Rounded corner konsisten.
+- Gunakan whitespace secara proporsional.
+
+Pertahankan nuansa healthcare technology yang modern, bersih, profesional, dan terpercaya.
+
+### 7. RESPONSIVE BEHAVIOR
+
+Desktop:
+- Central hub berada di tengah.
+- Lima kartu mengelilingi central hub.
+- Connector tetap terlihat dan presisi.
+
+Tablet:
+- Sesuaikan jarak kartu dan ukuran central hub.
+- Hindari tabrakan antarelemen.
+
+Mobile:
+- Ubah menjadi layout vertikal.
+- Central hub berada di bagian atas.
+- Lima kartu ditampilkan berurutan di bawahnya.
+- Gunakan connector vertikal sebagai pengganti connector radial.
+- Jangan memaksakan layout desktop pada layar kecil.
+- Pastikan tidak ada horizontal overflow.
+
+### 8. KONTEN WAJIB DIPERTAHANKAN
+
+Jangan mengubah satu kata pun dari redaksi berikut.
+
+01. Berorientasi pada Pengguna
+
+Memahami kebutuhan pengguna dan karakteristik klinik sebagai dasar pengembangan solusi teknologi.
+
+02. Inovatif dan Adaptif
+
+Terus mengikuti perkembangan teknologi serta menyesuaikan kapabilitas sistem dengan kebutuhan pelayanan kesehatan.
+
+03. Terpercaya dan Bertanggung Jawab
+
+Mengutamakan keandalan sistem serta pengelolaan informasi yang memperhatikan aspek keamanan, privasi, dan tanggung jawab.
+
+04. Terintegrasi dan Kolaboratif
+
+Mendorong keterhubungan proses, pertukaran informasi, dan kolaborasi dalam ekosistem kesehatan digital.
+
+05. Berkelanjutan dan Berdampak
+
+Mengembangkan solusi teknologi secara berkesinambungan untuk mendukung pertumbuhan dan peningkatan kualitas pengelolaan klinik.
+
+### 9. SCOPE IMPLEMENTATION
+
+- Hanya modifikasi section Our Core Values.
+- Jangan mengubah navbar utama.
+- Jangan mengubah submenu Tentang Kami.
+- Pastikan submenu Nilai menjadi active state.
+- Jangan mengubah section lain.
+- Jangan mengubah redaksi konten.
+- Jangan mengubah routing, API, database, atau business logic.
+- Reuse komponen dan design token existing jika memungkinkan.
+
+### 10. ACCEPTANCE CRITERIA
+
+1. Central hub tampil di tengah dengan ikon Award dan branding TARamedic.
+2. Kelima kartu tersusun sesuai komposisi infographic.
+3. Setiap kartu terhubung melalui connector.
+4. Radar pulse berjalan pada node konektor secara subtle.
+5. Seluruh ikon sesuai dengan nilai masing-masing.
+6. Seluruh redaksi tetap utuh.
+7. Tidak ada elemen bertabrakan atau alignment yang meleset.
+8. Layout responsif pada desktop, tablet, dan mobile.
+9. Tidak merusak section lainnya.
+
+**INSTRUKSI FINAL:**
+
+Gunakan mockup terlampir sebagai acuan visual utama. Implementasikan langsung pada komponen existing, bukan membuat halaman baru.
+
+Prioritaskan akurasi komposisi central hub, posisi lima kartu, garis konektor, proporsi visual, dan konsistensi desain TARamedic.
+
+Setelah implementasi, lakukan pengecekan visual pada desktop 1440px dan mobile. Jangan berhenti pada sekadar perubahan warna atau styling; lakukan perubahan layout sesuai konsep infographic yang diminta.

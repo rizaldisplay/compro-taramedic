@@ -1,0 +1,328 @@
+FINAL PROMPT — IMPLEMENTASI SECTION HEALTHCARE DIGITAL ECOSYSTEM TARAMEDIC
+
+1. OBJECTIVE
+
+Implementasikan section baru bertema Healthcare Digital Ecosystem pada halaman Beranda website company profile TARAMEDIC.
+
+Gunakan mockup desain yang diberikan sebagai referensi visual utama.
+
+Tujuan section ini adalah memperlihatkan bahwa pengembangan TARAMEDIC memperhatikan ekosistem kesehatan digital Indonesia, termasuk SATUSEHAT, BPJS Kesehatan (VClaim), dan Kementerian Kesehatan RI.
+
+PENTING:
+Saat ini TARAMEDIC belum terintegrasi dengan SATUSEHAT, BPJS VClaim, maupun sistem Kementerian Kesehatan. TARAMEDIC sedang mempersiapkan pengembangan ke arah interoperabilitas tersebut, termasuk proses persyaratan administratif, perizinan, dan kesiapan teknis.
+
+Jangan menampilkan seolah-olah integrasi telah selesai, aktif, tersertifikasi, atau disetujui.
+
+---
+
+2. DESIGN REFERENCE
+
+Ikuti karakter desain mockup berikut:
+
+- Corporate healthcare technology.
+- Modern, clean, professional, dan informatif.
+- Dominasi warna putih dan soft cyan.
+- Menggunakan identitas visual TARAMEDIC.
+- Layout horizontal dan proporsional.
+- Tidak terlalu padat.
+- Tidak menggunakan desain dashboard.
+- Tidak mengubah identitas visual website secara keseluruhan.
+
+Brand guidelines
+
+- Primary Cyan: #01A5D0
+- Dark Navy: #15324B
+- Soft Cyan: #EAF8FC
+- Light Background: #F3FAFC
+- White: #FFFFFF
+- Border: #DCEBF1
+- Typography: Roboto (ikuti font existing jika sudah dikunci).
+
+Gunakan radius card sekitar 16–20px, border tipis, dan shadow sangat lembut.
+
+---
+
+3. SECTION STRUCTURE
+
+Buat satu section full-width dengan struktur berikut:
+
+A. Hero Introduction
+
+Layout desktop menggunakan dua kolom.
+
+Kolom kiri:
+Eyebrow:
+HEALTHCARE DIGITAL ECOSYSTEM
+
+Headline:
+Dikembangkan dengan Memperhatikan Ekosistem Kesehatan Digital Indonesia.
+
+Supporting text:
+
+TARAMEDIC dikembangkan dengan memperhatikan perkembangan standar, regulasi, dan ekosistem teknologi kesehatan nasional untuk mendukung pengelolaan klinik yang semakin terhubung.
+
+Kolom kanan:
+Gunakan ilustrasi teknologi kesehatan digital yang menggambarkan:
+
+- Laptop atau perangkat digital kesehatan.
+- Simbol medical cross.
+- Cloud connectivity.
+- Security shield.
+- Healthcare data connectivity.
+
+Ilustrasi harus terlihat profesional, ringan, dan menyatu dengan background.
+
+Jangan menggunakan logo SATUSEHAT, BPJS, atau Kemenkes sebagai pengganti ilustrasi hero.
+
+B. Ecosystem Reference Cards
+
+Buat tiga kartu horizontal dalam satu baris pada desktop.
+
+Setiap kartu memiliki:
+
+- Area placeholder logo.
+- Nama institusi/platform.
+- Deskripsi singkat.
+- Border tipis.
+- Background putih.
+- Icon atau elemen visual yang konsisten.
+
+CARD 01
+
+Nama:
+SATUSEHAT Platform
+
+Deskripsi:
+Referensi interoperabilitas data kesehatan nasional.
+
+CARD 02
+
+Nama:
+BPJS Kesehatan
+
+Sub-label:
+VClaim · Layanan JKN
+
+Deskripsi:
+Referensi ekosistem pelayanan dan administrasi JKN.
+
+CARD 03
+
+Nama:
+Kementerian Kesehatan RI
+
+Deskripsi:
+Referensi kebijakan dan regulasi kesehatan nasional.
+
+C. LOGO PLACEHOLDER — WAJIB
+
+Jangan membuat ulang logo resmi menggunakan AI, CSS, atau ikon generik.
+
+Sediakan area placeholder untuk masing-masing logo.
+
+Ketentuan:
+
+1. Placeholder harus memiliki ukuran dan posisi yang konsisten.
+2. Gunakan background putih atau transparan.
+3. Berikan border dashed atau area visual netral.
+4. Tampilkan label kecil: LOGO PLACEHOLDER.
+5. Jangan menggunakan logo tiruan.
+6. Jangan mengambil logo dari internet secara otomatis.
+7. Jangan menggunakan logo TARAMEDIC untuk menggantikan logo institusi.
+
+Gunakan struktur aset yang mudah diganti nantinya.
+
+Rekomendasi lokasi file:
+
+/public/assets/partners/satusehat-logo.svg
+/public/assets/partners/bpjs-kesehatan-logo.svg
+/public/assets/partners/kemenkes-logo.svg
+
+Gunakan fallback placeholder apabila file belum tersedia.
+
+Buat komponen reusable, misalnya:
+
+PartnerLogoPlaceholder
+
+Properti minimal:
+
+- partnerName
+- imageSrc
+- alt
+- width
+- height
+
+Jika imageSrc belum tersedia atau file gagal dimuat, tampilkan placeholder secara otomatis.
+
+Pastikan penggantian logo nantinya hanya memerlukan penggantian file atau konfigurasi imageSrc tanpa mengubah struktur card.
+
+D. DEVELOPMENT ROADMAP PANEL
+
+Buat panel horizontal dengan desain soft cyan, border cyan tipis, dan radius 16px.
+
+Panel terdiri dari tiga area.
+
+AREA 1 — IDENTITAS ROADMAP
+
+Icon: Layers
+
+Judul:
+Arah Pengembangan Integrasi
+
+Status:
+Tahap Persiapan
+
+Gunakan badge berwarna amber lembut, bukan badge hijau atau status sukses.
+
+AREA 2 — DESKRIPSI
+
+Gunakan copywriting berikut:
+
+Saat ini, TARAMEDIC sedang mempersiapkan pengembangan interoperabilitas dengan SATUSEHAT Platform dan layanan BPJS Kesehatan (VClaim) melalui tahapan pemenuhan persyaratan administratif, perizinan, serta kesiapan teknis sesuai ketentuan yang berlaku.
+
+AREA 3 — TAHAPAN VISUAL
+
+Buat tiga tahapan horizontal dengan icon dan garis penghubung.
+
+1. Persiapan Dokumen
+2. Kesiapan Teknis
+3. Pengembangan Integrasi
+
+Tampilan berupa roadmap visual sederhana.
+
+Jangan memberikan persentase progres.
+Jangan memberikan tanggal estimasi.
+Jangan menyatakan tahapan sudah selesai.
+Jangan menampilkan checklist sukses.
+
+Tahapan merupakan gambaran arah pengembangan, bukan klaim progres aktual.
+
+E. TRANSPARENCY NOTICE
+
+Di bawah roadmap, buat informational notice dengan background amber sangat lembut.
+
+Icon: Information
+
+Judul:
+Catatan Pengembangan
+
+Isi:
+
+Integrasi dengan SATUSEHAT Platform, BPJS Kesehatan (VClaim), dan sistem Kementerian Kesehatan belum tersedia pada versi TARAMEDIC saat ini. Informasi ini merupakan bagian dari arah pengembangan dan bukan pernyataan bahwa proses integrasi telah selesai atau memperoleh persetujuan resmi.
+
+Gunakan tipografi yang mudah dibaca dan jangan terlalu dominan.
+
+---
+
+4. INTERACTION & MICRO-INTERACTION
+
+Buat interaksi ringan dan profesional:
+
+1. Partner cards memiliki hover effect berupa perubahan shadow dan border cyan yang halus.
+2. Icon memiliki transisi ringan ketika card di-hover.
+3. Roadmap memiliki garis penghubung visual yang konsisten.
+4. Animasi masuk menggunakan fade-up ringan ketika section masuk viewport.
+5. Gunakan transition sekitar 200–300ms.
+6. Hormati prefers-reduced-motion.
+7. Jangan membuat card seolah-olah merupakan tombol integrasi aktif.
+8. Jangan membuat animasi berlebihan atau mengganggu pembacaan.
+
+Tidak perlu menambahkan tombol Hubungkan, Connect, atau Integrasi Sekarang.
+
+---
+
+5. RESPONSIVE DESIGN
+
+DESKTOP:
+
+- Hero menggunakan dua kolom.
+- Tiga partner cards dalam satu baris.
+- Roadmap horizontal.
+- Transparency notice full-width.
+- Konten memiliki max-width mengikuti container website existing.
+- Background section full-width.
+
+TABLET:
+
+- Hero menyesuaikan proporsi.
+- Tiga kartu dapat menggunakan grid responsif.
+- Roadmap boleh menjadi dua baris apabila diperlukan.
+
+MOBILE:
+
+- Hero menjadi satu kolom.
+- Ilustrasi berada setelah headline dan deskripsi.
+- Partner cards tersusun vertikal.
+- Roadmap menjadi vertikal dengan garis penghubung.
+- Informational notice menggunakan layout satu kolom.
+- Tidak boleh ada horizontal overflow.
+- Tidak boleh ada teks atau icon terpotong.
+
+---
+
+6. IMPLEMENTATION RULES
+
+WAJIB:
+
+1. Periksa terlebih dahulu struktur halaman Beranda yang sudah ada.
+2. Identifikasi posisi section yang paling relevan untuk menempatkan Healthcare Digital Ecosystem.
+3. Tempatkan section setelah pengenalan solusi/ekosistem produk atau pada posisi yang paling logis sebelum CTA utama.
+4. Gunakan komponen existing jika memungkinkan.
+5. Pertahankan header, navbar, footer, dan seluruh section lainnya.
+6. Jangan mengubah copywriting section lain.
+7. Jangan mengubah routing.
+8. Jangan mengubah CMS atau database.
+9. Jangan membuat halaman baru.
+10. Jangan menghapus section existing.
+11. Jangan mengubah tampilan halaman Tentang Kami, Produk, Modul, atau Harga.
+12. Jangan mengubah desain global website.
+
+Buat komponen terpisah dan reusable agar mudah dikelola.
+
+Contoh struktur konseptual:
+
+HealthcareDigitalEcosystem
+├── EcosystemHero
+├── PartnerCards
+│   ├── PartnerLogoPlaceholder
+│   ├── PartnerLogoPlaceholder
+│   └── PartnerLogoPlaceholder
+├── IntegrationRoadmap
+└── DevelopmentNotice
+
+Sesuaikan struktur folder dengan arsitektur project existing. Jangan membuat duplikasi komponen jika sudah tersedia.
+
+---
+
+7. QUALITY CONTROL
+
+Sebelum menyelesaikan implementasi:
+
+- Pastikan ketiga placeholder logo tampil dengan benar.
+- Pastikan fallback placeholder berfungsi jika gambar tidak tersedia.
+- Pastikan headline dan seluruh copywriting tidak terpotong.
+- Pastikan tiga kartu sejajar dan proporsional pada desktop.
+- Pastikan roadmap tidak menyebabkan horizontal overflow.
+- Pastikan background menyatu dengan section sekitarnya.
+- Pastikan responsive pada mobile dan tablet.
+- Pastikan tidak ada perubahan tidak sengaja pada section lain.
+- Jalankan build dan periksa console error.
+
+---
+
+8. FINAL EXPECTATION
+
+Hasil akhir harus menyerupai mockup referensi dengan karakter:
+
+Professional Healthcare Technology Corporate Website.
+
+Fokus utama:
+
+- Memperlihatkan perhatian TARAMEDIC terhadap ekosistem kesehatan digital Indonesia.
+- Menampilkan SATUSEHAT, BPJS Kesehatan, dan Kemenkes sebagai referensi ekosistem, bukan mitra integrasi aktif.
+- Menjelaskan arah pengembangan secara profesional dan transparan.
+- Menyediakan placeholder logo yang nantinya mudah diganti dengan logo resmi.
+
+BATASAN PALING PENTING:
+
+Implementasikan hanya section Healthcare Digital Ecosystem pada halaman Beranda. Jangan melakukan redesign halaman secara keseluruhan dan jangan mengklaim integrasi yang belum terealisasi.

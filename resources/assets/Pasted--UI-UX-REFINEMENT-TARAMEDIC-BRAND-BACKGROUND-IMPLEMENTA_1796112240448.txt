@@ -1,0 +1,183 @@
+# UI/UX REFINEMENT — TARAMEDIC BRAND BACKGROUND IMPLEMENTATION
+## Section: Ekosistem Solusi TARAMEDIC
+
+### 1. OBJECTIVE
+
+Lakukan penyempurnaan visual pada section "Ekosistem Solusi TARAMEDIC" di homepage website publik.
+
+Gunakan background yang mengacu pada desain layar antrean TARAMEDIC yang diberikan sebagai referensi visual.
+
+Tujuan:
+- Membedakan section Ekosistem Solusi dari section sebelumnya.
+- Memperkuat konsistensi identitas visual TARAMEDIC.
+- Mempertahankan tampilan clean, modern, profesional, dan minimalis.
+- Menghindari background yang terlalu gelap atau terlalu dekoratif.
+
+### 2. BACKGROUND DESIGN — BRAND GRADIENT
+
+Gunakan karakter gradasi yang sama dengan background layar antrean TARAMEDIC.
+
+Karakteristik wajib:
+
+- Area kiri menggunakan turquoise/cyan.
+- Area tengah mengalami transisi gradasi secara halus.
+- Area kanan menggunakan medium blue.
+- Hindari navy gelap dan warna biru yang terlalu pekat.
+- Pertahankan kontras yang cukup untuk teks putih.
+
+Gunakan referensi warna awal berikut sebagai panduan implementasi:
+
+- Turquoise: #08B5BE
+- Cyan: #079FC2
+- Medium Blue: #1679B1
+- Accent Cyan: #01A5D0
+
+Buat linear gradient horizontal dari kiri ke kanan dengan transisi warna yang halus.
+
+Jangan menggunakan satu warna solid untuk seluruh background.
+
+### 3. BRAND BACKGROUND PATTERN
+
+Reproduksi karakter visual background layar antrean:
+
+A. Top-right curved pattern:
+- Tambahkan beberapa lengkungan konsentris besar di kanan atas.
+- Gunakan warna putih atau cyan dengan opacity rendah.
+- Garis lengkung tipis dan transparan.
+- Tidak boleh mendominasi konten.
+
+B. Bottom-left curved pattern:
+- Tambahkan satu atau dua garis lengkung besar dari sisi kiri bawah.
+- Gunakan opacity rendah.
+- Pastikan tidak mengganggu keterbacaan.
+
+C. Pattern treatment:
+- Gunakan pseudo-element atau SVG jika diperlukan.
+- Jangan menggunakan gambar dekoratif raster berukuran besar.
+- Jangan menggunakan glassmorphism berlebihan.
+- Jangan menambahkan pattern tambahan yang tidak terdapat pada identitas visual referensi.
+
+### 4. SECTION LAYOUT
+
+Pertahankan struktur konten existing:
+
+Eyebrow:
+EKOSISTEM SOLUSI TARAMEDIC
+
+Heading:
+Solusi Terintegrasi untuk Berbagai Fasilitas Kesehatan
+
+Description:
+TARAMEDIC menghadirkan sistem informasi manajemen yang membantu fasilitas kesehatan mengelola pelayanan dan operasional secara lebih terorganisir, sesuai kebutuhan masing-masing fasilitas.
+
+Pertahankan selector fasilitas:
+
+1. Klinik Utama
+   Pelayanan lengkap
+
+2. Klinik Pratama
+   Operasional esensial
+
+3. SIMRS / HIS
+   Untuk skala pengembangan
+
+Jangan mengubah isi, urutan, fungsi, maupun routing selector.
+
+### 5. TYPOGRAPHY
+
+Karena background menggunakan gradasi berwarna:
+
+- Eyebrow: putih dengan opacity tinggi.
+- Heading: putih solid.
+- Description: putih dengan opacity sekitar 90%.
+- Gunakan Roboto sesuai branding TARAMEDIC.
+- Heading menggunakan font-weight 700.
+- Body text menggunakan font-weight 400.
+- Pertahankan ukuran teks yang proporsional.
+
+Pastikan kontras teks memenuhi standar keterbacaan WCAG AA sebisa mungkin.
+
+### 6. FACILITY SELECTOR
+
+Pertahankan selector dalam container putih dengan ketentuan:
+
+- Background putih.
+- Border tipis #DCEAF0.
+- Border radius 16px.
+- Tanpa shadow tebal.
+- Ikon menggunakan outline style.
+- Typography navy.
+- Active state menggunakan cyan #01A5D0.
+- Active state tetap menampilkan teks putih.
+- Hover state sederhana dan konsisten.
+- Jangan menggunakan gradient tambahan pada selector.
+
+Pastikan ketiga pilihan tetap berfungsi sesuai implementasi sebelumnya.
+
+### 7. SECTION SEPARATION
+
+Section sebelumnya tetap menggunakan background light blue/white.
+
+Section Ekosistem Solusi menggunakan brand gradient TARAMEDIC.
+
+Jangan mengubah background section lainnya.
+
+Pastikan transisi kedua section terlihat tegas, rapi, dan tidak menimbulkan gap.
+
+### 8. RESPONSIVE DESIGN
+
+Desktop:
+- Pertahankan komposisi heading dan selector seperti layout existing.
+- Gunakan background gradient full-width.
+
+Tablet:
+- Sesuaikan ukuran heading dan container selector.
+- Pertahankan proporsi visual.
+
+Mobile:
+- Heading dan description menggunakan alignment yang sesuai.
+- Selector dapat berubah menjadi susunan vertikal.
+- Pastikan tidak ada horizontal overflow.
+- Background pattern tetap proporsional dan tidak mengganggu teks.
+
+### 9. TECHNICAL CONSTRAINTS
+
+- Audit komponen section existing sebelum modifikasi.
+- Reuse design token dan styling yang tersedia.
+- Jangan membuat section baru.
+- Jangan mengubah backend, API, database, atau routing.
+- Jangan mengubah konten fasilitas.
+- Jangan merusak interaksi selector.
+- Hindari duplikasi CSS.
+- Pastikan tidak ada regresi pada section sebelumnya.
+
+### 10. ACCEPTANCE CRITERIA
+
+Hasil akhir harus memenuhi:
+
+1. Background menggunakan gradasi turquoise-to-blue khas TARAMEDIC.
+2. Karakter lengkungan kanan atas dan kiri bawah mengikuti referensi layar antrean.
+3. Background tidak terlalu gelap.
+4. Teks putih memiliki kontras yang baik.
+5. Facility selector tetap putih dan clean.
+6. Tidak ada dekorasi berlebihan.
+7. Section terlihat berbeda dari section sebelumnya.
+8. Tampilan desktop, tablet, dan mobile responsif.
+9. Seluruh fungsi existing tetap berjalan.
+
+### 11. FINAL VERIFICATION
+
+Setelah implementasi:
+
+- Ambil screenshot before-after.
+- Periksa hasil pada desktop dan mobile.
+- Bandingkan gradasi dengan screenshot layar antrean TARAMEDIC.
+- Pastikan warna dan pattern tidak menyimpang dari identitas visual brand.
+- Laporkan file yang dimodifikasi.
+
+PENTING:
+Jangan mengubah section ini menjadi dark mode atau menggunakan navy gelap.
+
+Target desain adalah background brand TARAMEDIC yang cerah, menggunakan transisi turquoise–cyan–blue, dengan pattern lengkungan transparan yang elegan.
+
+Pertahankan pendekatan clean healthcare SaaS, bukan desain dekoratif atau landing page template yang ramai.

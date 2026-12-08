@@ -1,0 +1,298 @@
+# FINAL REVISION — BRAND IDENTITY TARAMEDIC
+## ACCORDION FILOSOFI EKOSISTEM DAN FILOSOFI SLOGAN
+
+Bertindak sebagai Senior UI/UX Designer dan Senior Frontend Engineer.
+
+Lakukan penyempurnaan section Brand Identity TARAMEDIC berdasarkan screenshot desain existing yang dilampirkan.
+
+Tujuan utama adalah mengurangi kepadatan visual, menyeimbangkan tinggi card kiri dan kanan, serta mempertahankan seluruh informasi melalui dua komponen accordion terpisah.
+
+## 1. STRUKTUR LAYOUT FINAL
+
+Pertahankan layout dua kolom.
+
+**KOLOM KIRI — IDENTITAS FILOSOFI NAMA LOGO**
+- Logo TARAMEDIC.
+- Filosofi nama TARA.
+- Filosofi nama MEDIC.
+
+Pertahankan seluruh konten, ikon, dan desain existing pada kolom kiri.
+
+**KOLOM KANAN — FILOSOFI EKOSISTEM**
+- Label FILOSOFI EKOSISTEM.
+- Headline Menghubungkan Peran dalam Ekosistem Pelayanan Kesehatan.
+- Deskripsi filosofi ekosistem.
+- Accordion Peran dalam Ekosistem Pelayanan Kesehatan.
+- Bagian Makna Slogan.
+- Accordion Filosofi Slogan.
+- Card Komitmen Layanan Purnajual.
+
+Jangan menghapus atau mengubah informasi existing di luar ruang lingkup perubahan.
+
+---
+
+## 2. ACCORDION PERTAMA — FILOSOFI EKOSISTEM
+
+### Posisi
+
+Tempatkan accordion tepat setelah deskripsi Filosofi Ekosistem, menggantikan empat card pemangku kepentingan existing.
+
+### Header Accordion
+
+**Judul:**
+Peran dalam Ekosistem Pelayanan Kesehatan
+
+**Subjudul:**
+Empat elemen pendukung ekosistem TARAMEDIC.
+
+Gunakan ikon Chevron Down saat tertutup dan Chevron Up saat terbuka.
+
+### Konten Accordion
+
+Ketika dibuka, tampilkan empat elemen berikut menggunakan grid 2 × 2.
+
+**TENAGA KESEHATAN**
+
+Mendukung alur kerja klinis melalui sistem yang memudahkan pencatatan, koordinasi, dan pengelolaan pelayanan.
+
+**PASIEN**
+
+Menghadirkan pengalaman pelayanan yang lebih mudah, nyaman, dan terhubung.
+
+**OPERASIONAL KLINIK**
+
+Mengoptimalkan proses administrasi dan operasional melalui sistem yang terintegrasi dan terstruktur.
+
+**TEKNOLOGI**
+
+Menghadirkan platform digital yang aman, andal, dan adaptif terhadap kebutuhan fasilitas kesehatan.
+
+Pertahankan ikon existing pada setiap elemen.
+
+---
+
+## 3. BAGIAN MAKNA SLOGAN
+
+Bagian ini harus tetap terlihat meskipun accordion tertutup.
+
+Pertahankan redaksi berikut:
+
+**EYEBROW:**
+MAKNA SLOGAN
+
+**HEADLINE:**
+Excellent Medical IT Partner
+
+**TERJEMAHAN:**
+Mitra Unggul Teknologi Informasi di Bidang Fasilitas Pelayanan Kesehatan
+
+**DESKRIPSI:**
+Komitmen menghadirkan teknologi yang relevan, layanan berkualitas, serta kemitraan berkelanjutan dalam mendukung transformasi digital pelayanan kesehatan.
+
+Jangan memasukkan headline, terjemahan, atau deskripsi slogan ke dalam accordion.
+
+---
+
+## 4. ACCORDION KEDUA — FILOSOFI SLOGAN
+
+### Posisi
+
+Tempatkan accordion tepat setelah deskripsi Makna Slogan, menggantikan empat elemen filosofi slogan existing.
+
+### Header Accordion
+
+**Judul:**
+Filosofi Excellent Medical IT Partner
+
+**Subjudul:**
+Lihat makna setiap elemen identitas TARAMEDIC.
+
+Gunakan ikon Chevron Down saat tertutup dan Chevron Up saat terbuka.
+
+### Konten Accordion
+
+Ketika dibuka, tampilkan empat elemen berikut menggunakan grid 2 × 2.
+
+**EXCELLENT**
+
+Kualitas solusi, inovasi, dan layanan unggul.
+
+**MEDICAL**
+
+Fokus pada kebutuhan teknologi dunia medis.
+
+**IT (INFORMATION TECHNOLOGY)**
+
+Pemanfaatan teknologi informasi sebagai solusi.
+
+**PARTNER**
+
+Kemitraan teknologi jangka panjang.
+
+Pertahankan ikon existing pada setiap elemen.
+
+---
+
+## 5. KOMITMEN LAYANAN PURNAJUAL
+
+Card ini wajib tetap berada di luar accordion kedua dan selalu terlihat.
+
+**JUDUL:**
+Komitmen Layanan Purnajual
+
+**DESKRIPSI:**
+Dukungan teknis berkelanjutan dengan standar waktu respons dan penyelesaian kendala sesuai Service Level Agreement (SLA).
+
+Ketentuan:
+- Pertahankan ikon headset existing.
+- Pertahankan background cyan muda.
+- Gunakan aksen cyan #01A5D0.
+- Pertahankan border dan rounded corners.
+- Gunakan lebar penuh mengikuti kontainer kolom kanan.
+- Jangan mengubah redaksi.
+
+---
+
+## 6. PERILAKU ACCORDION
+
+Terapkan ketentuan berikut pada kedua accordion:
+
+- Kondisi default: collapsed.
+- Header accordion selalu terlihat.
+- Konten hanya muncul ketika accordion dibuka.
+- Kedua accordion memiliki interaksi independen.
+- Membuka accordion pertama tidak otomatis membuka accordion kedua.
+- Gunakan animasi expand/collapse yang halus.
+- Chevron berubah mengikuti kondisi buka/tutup.
+- Seluruh area header dapat diklik.
+- Gunakan elemen interaktif yang mendukung aksesibilitas, termasuk keyboard navigation dan atribut expanded state.
+
+Jangan membuat kedua accordion saling bergantung.
+
+---
+
+## 7. STANDAR VISUAL
+
+Ikuti design system TARAMEDIC yang sudah digunakan.
+
+**Warna:**
+- Primary Cyan: #01A5D0.
+- Navy untuk heading.
+- Background putih dan cyan sangat muda.
+- Border tipis dengan warna cyan lembut.
+
+**Tipografi:**
+- Font Roboto.
+- Heading menggunakan Medium atau Bold.
+- Deskripsi menggunakan Regular.
+- Hierarki ukuran font konsisten.
+
+**Komponen Accordion:**
+- Header ringkas dan proporsional.
+- Ikon outline.
+- Chevron di sisi kanan.
+- Border radius mengikuti card existing.
+- Padding konsisten.
+- Hindari shadow berlebihan.
+- Hindari elemen dekoratif yang tidak diperlukan.
+
+Pastikan kedua accordion memiliki desain yang konsisten karena berada dalam satu section.
+
+---
+
+## 8. TARGET VISUAL DESKTOP
+
+Dalam kondisi kedua accordion tertutup:
+
+- Card kiri tetap menampilkan seluruh filosofi nama TARA dan MEDIC.
+- Card kanan menampilkan Filosofi Ekosistem, header accordion pertama, Makna Slogan, header accordion kedua, dan Komitmen Layanan Purnajual.
+- Empat card pemangku kepentingan tidak tampil sebelum accordion pertama dibuka.
+- Empat elemen filosofi slogan tidak tampil sebelum accordion kedua dibuka.
+- Card kanan dibuat lebih ringkas.
+- Tinggi kedua card diusahakan lebih seimbang.
+- Batas bawah kedua card dibuat mendekati satu sama lain secara natural.
+
+Jangan menambahkan ruang kosong buatan untuk memaksakan kesamaan tinggi card.
+
+Ketika accordion dibuka:
+- Konten tampil utuh.
+- Layout tetap rapi.
+- Tidak terjadi tumpang tindih.
+- Card kanan dapat bertambah tinggi mengikuti konten.
+
+---
+
+## 9. RESPONSIVE DESIGN
+
+**DESKTOP**
+- Pertahankan layout dua kolom.
+- Kedua accordion mengikuti lebar kontainer kolom kanan.
+- Konten accordion menggunakan grid 2 × 2.
+
+**TABLET**
+- Sesuaikan lebar kolom dan spacing.
+- Pertahankan keterbacaan seluruh konten.
+
+**MOBILE**
+- Ubah layout menjadi satu kolom.
+- Kedua accordion mengikuti lebar layar.
+- Konten accordion dapat menggunakan satu atau dua kolom sesuai ruang tersedia.
+- Card Komitmen Layanan Purnajual tetap berada di bawah accordion Filosofi Slogan.
+- Hindari horizontal scrolling.
+
+---
+
+## 10. BATASAN IMPLEMENTASI
+
+DILARANG:
+- Mengubah logo TARAMEDIC.
+- Mengubah filosofi nama TARA dan MEDIC.
+- Mengubah headline Filosofi Ekosistem.
+- Mengubah deskripsi Filosofi Ekosistem.
+- Mengubah headline Makna Slogan.
+- Mengubah terjemahan slogan.
+- Mengubah deskripsi slogan.
+- Mengubah redaksi empat pemangku kepentingan.
+- Mengubah redaksi empat filosofi slogan.
+- Memasukkan Komitmen Layanan Purnajual ke dalam accordion.
+- Mengubah section Our Story.
+- Mengubah section Fondasi.
+- Mengubah section Arah Pengembangan.
+- Mengubah section Profil Perusahaan.
+- Mengubah navbar, footer, routing, atau business logic.
+- Melakukan redesign global.
+
+Gunakan komponen accordion existing apabila tersedia. Jika belum tersedia, implementasikan komponen reusable sesuai struktur project.
+
+---
+
+## 11. FINAL QUALITY CONTROL
+
+Setelah implementasi, pastikan:
+
+1. Accordion Filosofi Ekosistem berfungsi dengan baik.
+2. Accordion Filosofi Slogan berfungsi secara independen.
+3. Kedua accordion tertutup secara default.
+4. Seluruh konten dapat diakses ketika accordion dibuka.
+5. Card Komitmen Layanan Purnajual selalu terlihat.
+6. Tidak ada redaksi yang berubah tanpa instruksi.
+7. Tampilan desktop, tablet, dan mobile proporsional.
+8. Tidak ada perubahan pada section di luar ruang lingkup.
+9. Tidak ada error pada interaksi accordion.
+10. Tidak ada konten yang hilang atau terduplikasi.
+
+## FINAL DIRECTIVE
+
+Implementasikan dua accordion terpisah:
+
+**ACCORDION 1:** Peran dalam Ekosistem Pelayanan Kesehatan — berisi Tenaga Kesehatan, Pasien, Operasional Klinik, dan Teknologi.
+
+**ACCORDION 2:** Filosofi Excellent Medical IT Partner — berisi Excellent, Medical, IT, dan Partner.
+
+Card Komitmen Layanan Purnajual tetap berada di luar accordion dan selalu terlihat.
+
+Prioritaskan tampilan default yang ringkas, seimbang, profesional, dan konsisten dengan identitas visual TARAMEDIC.
+
+Gunakan screenshot existing sebagai acuan utama. Jangan membuat desain baru di luar arahan ini.
+
+Implementasikan langsung tanpa meminta konfirmasi tambahan.

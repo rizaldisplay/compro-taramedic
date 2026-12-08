@@ -1,0 +1,177 @@
+# TASK: REDESIGN SECTION NILAI KAMI – EDITORIAL SPLIT SHOWCASE
+
+Lakukan redesign pada section **Nilai Kami** di halaman Tentang Kami TARAMEDIC berdasarkan screenshot mockup referensi yang dilampirkan.
+
+Jadikan mockup tersebut sebagai acuan visual utama, terutama komposisi dua kolom, hierarki informasi, ukuran elemen, dan proporsi layout.
+
+## 1. KONSEP UTAMA
+
+Ganti desain existing Vertical Timeline menjadi:
+
+**EDITORIAL SPLIT – CORE VALUES SHOWCASE**
+
+Layout desktop menggunakan dua kolom:
+- Kolom kiri: 35% untuk identitas, heading, deskripsi, dan ilustrasi.
+- Kolom kanan: 65% untuk lima daftar nilai perusahaan.
+
+Seluruh elemen harus berada dalam satu section yang kompak, modern, profesional, dan proporsional.
+
+## 2. KOLOM KIRI – BRAND VALUES INTRODUCTION
+
+Susunan elemen:
+
+1. Ikon Award/Medal dalam container cyan muda.
+2. Eyebrow: OUR CORE VALUES.
+3. Heading:
+   "Nilai yang Menjadi Fondasi TARAMEDIC"
+
+   Berikan penekanan warna cyan pada kata TARAMEDIC.
+4. Garis aksen horizontal cyan.
+5. Deskripsi:
+   "Prinsip yang mendasari pengembangan solusi teknologi kesehatan."
+
+6. Ilustrasi medis 3D di bagian bawah.
+
+Ilustrasi:
+- Visual perisai medis dengan simbol cross.
+- Dikelilingi ikon yang merepresentasikan pengguna, inovasi, keamanan, integrasi, dan keberlanjutan.
+- Gunakan nuansa cyan, light blue, dan putih.
+- Posisi ilustrasi center pada area kolom kiri.
+- Jangan sampai ilustrasi mendominasi heading.
+- Gunakan aset ilustrasi existing apabila tersedia dan relevan. Jangan mengganti aset global.
+
+## 3. KOLOM KANAN – FIVE CORE VALUES
+
+Tampilkan lima nilai dalam lima horizontal information cards yang tersusun vertikal.
+
+Setiap baris menggunakan struktur:
+
+[ NOMOR ] | [ IKON ] | [ JUDUL + DESKRIPSI ]
+
+Konten WAJIB dipertahankan:
+
+**01 – Berorientasi pada Pengguna**
+
+Memahami kebutuhan pengguna dan karakteristik klinik sebagai dasar pengembangan solusi teknologi.
+
+Ikon: Users.
+
+**02 – Inovatif dan Adaptif**
+
+Terus mengikuti perkembangan teknologi serta menyesuaikan kapabilitas sistem dengan kebutuhan pelayanan kesehatan.
+
+Ikon: Lightbulb.
+
+**03 – Terpercaya dan Bertanggung Jawab**
+
+Mengutamakan keandalan sistem serta pengelolaan informasi yang memperhatikan aspek keamanan, privasi, dan tanggung jawab.
+
+Ikon: Shield Check.
+
+**04 – Terintegrasi dan Kolaboratif**
+
+Mendorong keterhubungan proses, pertukaran informasi, dan kolaborasi dalam ekosistem kesehatan digital.
+
+Ikon: Network.
+
+**05 – Berkelanjutan dan Berdampak**
+
+Mengembangkan solusi teknologi secara berkesinambungan untuk mendukung pertumbuhan dan peningkatan kualitas pengelolaan klinik.
+
+Ikon: Activity.
+
+Jangan mengubah, meringkas, atau menghilangkan satu pun redaksi tersebut.
+
+## 4. DESAIN INFORMATION CARD
+
+Setiap kartu:
+- Background putih atau putih transparan dengan kontras yang cukup.
+- Border tipis cyan muda.
+- Border radius sekitar 24px.
+- Shadow lembut.
+- Nomor urut besar berwarna #01A5D0.
+- Separator vertikal tipis setelah nomor.
+- Ikon outline cyan dalam rounded-square background.
+- Judul navy bold.
+- Deskripsi warna abu-abu kebiruan.
+- Alignment seluruh kartu konsisten.
+
+Kelima kartu harus mempunyai tinggi yang proporsional mengikuti deskripsi terpanjang.
+
+Jarak antar-kartu dibuat rapat dan konsisten. Hindari padding berlebihan.
+
+## 5. TARAMEDIC DESIGN SYSTEM
+
+Gunakan:
+- Primary Cyan: #01A5D0
+- Navy: #19354A
+- Body Text: #607080
+- Soft Blue: #E8F8FC
+- Background: gunakan warna soft blue existing yang sesuai dengan identitas halaman.
+- Font: pertahankan font existing.
+- Gunakan ikon Lucide outline dengan stroke konsisten.
+
+Visual harus clean, refined, corporate, dan tidak berlebihan.
+
+Hindari:
+- Gradient mencolok.
+- Glassmorphism berlebihan.
+- Shadow tebal.
+- Animasi berlebihan.
+- Elemen dekoratif yang tidak memiliki fungsi visual.
+
+## 6. DIMENSI DAN RESPONSIVE
+
+DESKTOP:
+- Container maksimal sekitar 1440px.
+- Layout dua kolom 35:65.
+- Kolom kiri memiliki alignment yang rapi.
+- Ilustrasi berada di tengah kolom kiri.
+- Lima kartu tersusun vertikal di kolom kanan.
+- Target seluruh section terlihat dalam satu viewport 1440 × 900 px, dengan memperhitungkan header dan secondary navigation yang existing.
+- Jangan menggunakan min-height berlebihan.
+- Jangan membuat section terlalu panjang.
+
+TABLET:
+- Pertahankan dua kolom jika ruang mencukupi.
+- Jika tidak mencukupi, gunakan komposisi adaptif tanpa membuat kartu terlalu sempit.
+
+MOBILE:
+- Susun menjadi satu kolom.
+- Heading dan deskripsi di bagian atas.
+- Ilustrasi dibuat lebih kecil dan centered.
+- Lima kartu berada di bawah ilustrasi.
+- Nomor, ikon, judul, dan deskripsi tetap terlihat.
+- Jangan memaksakan dua kolom pada layar kecil.
+- Pastikan tidak ada horizontal overflow.
+
+## 7. BATASAN PERUBAHAN
+
+PENTING:
+- Hanya ubah section Nilai Kami.
+- Jangan mengubah section Cerita, Identitas Brand, Visi & Misi, Perjalanan, Komitmen, maupun Perusahaan.
+- Jangan mengubah header, navbar, secondary navigation, dan footer.
+- Jangan mengubah copywriting existing.
+- Jangan mengubah urutan lima nilai.
+- Jangan menghapus informasi atau deskripsi.
+- Jangan menggunakan vertical timeline.
+- Jangan menggunakan grid 3 + 2.
+- Jangan menggunakan accordion atau carousel.
+- Pertahankan fungsi navigasi anchor dan active section navigation.
+
+## 8. FINAL QUALITY CHECK
+
+Sebelum menyelesaikan implementasi:
+1. Bandingkan hasil dengan screenshot mockup.
+2. Pastikan proporsi kolom kiri dan kanan sesuai.
+3. Pastikan kelima kartu tampil lengkap.
+4. Pastikan ilustrasi tidak bertabrakan dengan teks.
+5. Pastikan tinggi section efisien.
+6. Periksa desktop, tablet, dan mobile.
+7. Pastikan section lain tidak mengalami perubahan.
+
+**FINAL TARGET:**
+
+Menghasilkan section Nilai Kami dengan desain Editorial Split yang elegan, modern, dan profesional. Komposisi dua kolom harus kuat, ilustrasi medis menjadi pendukung visual, dan lima nilai perusahaan tersaji lengkap dalam horizontal information cards.
+
+Implementasikan pada komponen dan stylesheet section existing, bukan membuat halaman baru atau duplikasi section.

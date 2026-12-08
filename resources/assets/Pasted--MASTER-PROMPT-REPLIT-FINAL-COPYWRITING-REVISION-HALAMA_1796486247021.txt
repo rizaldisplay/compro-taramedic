@@ -1,0 +1,171 @@
+# MASTER PROMPT REPLIT
+## FINAL COPYWRITING REVISION — HALAMAN HARGA TARAMEDIC
+
+### ROLE
+Bertindak sebagai Senior Frontend Engineer dan Content Implementation Specialist.
+
+Lakukan implementasi revisi copywriting berdasarkan daftar perubahan berikut. Prioritas utama adalah menjaga integritas seluruh halaman dan mencegah perubahan pada area yang telah dikunci.
+
+### A. DAFTAR PERUBAHAN SEBELUM DAN SESUDAH
+
+**1. HERO HEADLINE**
+
+SEBELUM:
+Investasi Teknologi untuk Operasional Klinik yang Lebih Terintegrasi
+
+SESUDAH:
+Pilihan Paket TARAMEDIC
+
+**2. HERO DESCRIPTION**
+
+SEBELUM:
+Pilih paket TARAMEDIC sesuai kebutuhan operasional fasilitas kesehatan. Dapatkan solusi pengelolaan administrasi, pelayanan klinis, farmasi, hingga manajemen operasional dalam satu sistem.
+
+SESUDAH:
+Setiap paket memiliki cakupan modul dan fitur berbeda. Pemilihan paket mempertimbangkan kebutuhan operasional fasilitas pelayanan kesehatan.
+
+**3. HERO BADGE PERTAMA**
+
+SEBELUM:
+Berbasis Modul Terintegrasi
+
+SESUDAH:
+Cakupan Modul Bertingkat
+
+**4. HERO BADGE KEDUA**
+
+SEBELUM:
+Model Berlangganan Fleksibel
+
+SESUDAH:
+Skema Berlangganan
+
+**5. MODUL TAMBAHAN — DESKRIPSI**
+
+SEBELUM:
+Perluasan kapabilitas sesuai kebutuhan layanan.
+
+SESUDAH:
+Informasi modul tambahan, biaya, dan status ketersediaan dapat diperoleh melalui tim TARAMEDIC.
+
+**6. FAQ HEADLINE**
+
+SEBELUM:
+FAQ Seputar Paket TARAMEDIC
+
+SESUDAH:
+Informasi Paket TARAMEDIC
+
+**7. FAQ DESCRIPTION**
+
+SEBELUM:
+Beberapa pertanyaan yang sering diajukan terkait paket dan berlangganan.
+
+SESUDAH:
+Informasi biaya berlangganan, implementasi, migrasi data, dan dukungan teknis.
+
+**8. CTA HEADLINE**
+
+SEBELUM:
+Butuh Rekomendasi Paket yang Tepat?
+
+SESUDAH:
+Konsultasi Paket TARAMEDIC
+
+**9. CTA DESCRIPTION**
+
+SEBELUM:
+Diskusikan kebutuhan operasional, cakupan modul, dan rencana implementasi bersama tim TARAMEDIC.
+
+SESUDAH:
+Diskusikan cakupan modul, kebutuhan operasional, dan rencana implementasi bersama tim TARAMEDIC.
+
+**10. CTA BUTTON**
+
+SEBELUM:
+Konsultasi Sekarang
+
+SESUDAH:
+Hubungi Tim TARAMEDIC
+
+**11. FOOTER DESCRIPTION**
+
+SEBELUM:
+TARAMEDIC merupakan solusi teknologi informasi untuk mendukung digitalisasi pengelolaan fasilitas pelayanan kesehatan.
+
+SESUDAH:
+TARAMEDIC merupakan solusi teknologi informasi kesehatan dari PT Padat Karya Teknologi, berfokus pada digitalisasi administrasi dan pelayanan fasilitas kesehatan.
+
+### B. AREA TERKUNCI — DILARANG DIUBAH
+
+Terdapat dua screenshot referensi yang wajib dipertahankan secara identik.
+
+**AREA TERKUNCI 1: KARTU PAKET**
+
+Dilarang mengubah:
+- Nama Clinic, Clinic Pro, Enterprise.
+- Seluruh deskripsi kartu.
+- Seluruh daftar fitur.
+- Teks Lihat Semua Fitur.
+- Keterangan lingkup paket.
+- Label Rekomendasi.
+- Tombol konsultasi setiap paket.
+- Ikon, warna, desain, dimensi, dan posisi elemen.
+
+**AREA TERKUNCI 2: DAFTAR MODUL**
+
+Dilarang mengubah:
+- Administrasi Pasien.
+- Antrean.
+- Pelayanan Klinis.
+- Farmasi & Resep Elektronik.
+- Kasir & Pembayaran.
+- Persediaan (Stok & Inventori).
+- Pengadaan & Pembelian.
+- Persetujuan (Approval).
+- Laporan.
+- Seluruh deskripsi, ikon, urutan, warna, dan tampilan.
+
+Kedua area harus tetap identik dengan screenshot referensi yang diberikan.
+
+### C. PEMBATASAN TEKNIS
+
+1. Jangan mengubah UI/UX.
+2. Jangan mengubah layout atau struktur halaman.
+3. Jangan mengubah CSS, ukuran font, warna, spacing, margin, padding, maupun dimensi komponen.
+4. Jangan mengubah ikon, ilustrasi, gambar, dan animasi.
+5. Jangan mengubah responsivitas desktop, tablet, maupun mobile.
+6. Jangan mengubah routing, backend, database, autentikasi, dan fungsi aplikasi.
+7. Jangan mengubah perilaku tombol selain perubahan teks yang secara eksplisit diminta.
+8. Jangan mengubah CMS record lain.
+9. Jangan melakukan refactoring.
+10. Jangan menambahkan klaim produk atau komersial baru.
+
+Jika konten bersumber dari CMS, perbarui hanya record dan field yang menjadi target revisi.
+
+### D. QUALITY CONTROL
+
+Sebelum menyelesaikan pekerjaan:
+
+- Bandingkan seluruh area terkunci dengan screenshot asli.
+- Pastikan tidak ada perubahan teks pada kedua area.
+- Pastikan seluruh perubahan hanya terjadi pada sebelas elemen yang ditentukan.
+- Periksa halaman desktop dan mobile.
+- Pastikan seluruh tombol dan interaksi tetap berfungsi.
+- Periksa tidak ada konten duplikat atau redaksi lama yang masih tampil.
+
+### E. LAPORAN HASIL
+
+Laporkan:
+1. Daftar file atau record CMS yang diubah.
+2. Daftar teks sebelum dan sesudah.
+3. Konfirmasi kedua screenshot referensi tidak berubah.
+4. Hasil pemeriksaan tampilan desktop dan mobile.
+5. Hasil pengujian fungsi tombol.
+6. Temuan yang belum dapat diselesaikan.
+
+**FINAL DIRECTIVE:**
+
+ONLY APPLY THE SPECIFIED COPYWRITING CHANGES.
+
+JANGAN MENGUBAH DUA AREA SCREENSHOT REFERENSI DALAM KONDISI APA PUN.

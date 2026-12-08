@@ -1,0 +1,49 @@
+# UI/UX REVISION — FAQ COLLAPSIBLE LIST
+
+Lakukan optimasi tampilan daftar FAQ pada section Informasi Pengadaan, khususnya area pertanyaan di sisi kanan ilustrasi.
+
+## 1. BATAS TAMPILAN AWAL
+Tampilkan hanya 7 pertanyaan pertama berdasarkan urutan data FAQ existing.
+
+Batas pertanyaan ketujuh:
+"Apakah Lisensi Permanen berarti kepemilikan aplikasi berpindah?"
+
+Pertanyaan ketujuh tetap menggunakan accordion individual untuk menampilkan jawabannya.
+
+## 2. COLLAPSE DAFTAR FAQ
+Pertanyaan nomor 8 dan seterusnya disembunyikan secara default.
+
+Tambahkan kontrol accordion di bawah pertanyaan ketujuh dengan ketentuan:
+
+- Label: "Lihat Semua Pertanyaan".
+- Tampilkan jumlah pertanyaan tambahan secara dinamis.
+- Gunakan ikon chevron-down ketika collapsed.
+- Gunakan ikon chevron-up ketika expanded.
+- Seluruh pertanyaan tambahan muncul ketika kontrol dibuka.
+- Label berubah menjadi "Tutup Daftar Pertanyaan" ketika expanded.
+
+## 3. ACCORDION INDIVIDUAL
+Pertahankan fungsi accordion pada setiap pertanyaan:
+- Klik pertanyaan untuk membuka jawaban.
+- Klik kembali untuk menutup jawaban.
+- Pertahankan ikon chevron pada masing-masing pertanyaan.
+- Jangan mengubah isi pertanyaan maupun jawaban.
+
+## 4. VISUAL DESIGN
+- Pertahankan desain card FAQ existing.
+- Pertahankan background putih, border, radius, dan typography.
+- Gunakan cyan TARAMEDIC #01A5D0 untuk ikon chevron.
+- Buat kontrol "Lihat Semua Pertanyaan" konsisten dengan desain FAQ existing.
+- Gunakan animasi expand/collapse yang halus.
+
+## 5. RESPONSIVE
+Pastikan fungsi berjalan baik pada desktop dan mobile. Tidak boleh terjadi overflow atau perubahan layout ilustrasi di sisi kiri.
+
+## 6. BATASAN
+Hanya modifikasi daftar FAQ pada section Informasi Pengadaan.
+Jangan mengubah ilustrasi, heading, deskripsi, konten FAQ, maupun section lainnya.
+
+## TARGET
+Tampilan awal hanya menampilkan 7 pertanyaan. Pertanyaan berikutnya dapat diakses melalui accordion "Lihat Semua Pertanyaan". Setiap pertanyaan tetap memiliki accordion tersendiri untuk membuka jawabannya.
+
+Gunakan data FAQ existing secara dinamis, bukan membuat daftar pertanyaan duplikat.

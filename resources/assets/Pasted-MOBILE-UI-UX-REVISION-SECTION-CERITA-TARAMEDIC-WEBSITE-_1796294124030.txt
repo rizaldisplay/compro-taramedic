@@ -1,0 +1,68 @@
+MOBILE UI/UX REVISION — SECTION CERITA
+
+TARAMEDIC WEBSITE
+
+Lakukan perbaikan khusus pada section Cerita halaman Tentang Kami versi mobile berdasarkan screenshot referensi.
+
+1. FULL-WIDTH SECTION
+
+- Background section membentang penuh dari ujung kiri hingga kanan viewport.
+- Hilangkan margin horizontal pada wrapper utama.
+- Pertahankan padding internal konten agar teks tetap memiliki jarak aman dari tepi layar.
+- Jangan sampai muncul gutter putih di kedua sisi.
+
+2. TYPOGRAPHY DAN PARAGRAF
+
+- Ubah seluruh paragraf menjadi "text-align: left".
+- HILANGKAN "text-align: justify" yang menyebabkan jarak antarkata terlalu renggang.
+- Gunakan font existing.
+- Pertahankan ukuran font yang sudah digunakan.
+- Atur line-height secara proporsional dan konsisten.
+- Pertahankan jarak antarparagraf dengan spacing yang wajar.
+- Jangan mengubah satu kata pun dari redaksi existing.
+
+3. STICKY TAB NAVIGATION
+
+- Pertahankan navigasi Cerita, Identitas Brand, Visi & Misi, Nilai, Perjalanan, dan Komitmen.
+- Pastikan sticky navigation tidak menutupi teks atau konten saat scrolling.
+- Perhitungkan tinggi header mobile dalam offset sticky.
+- Pastikan anchor scrolling menuju posisi section yang tepat menggunakan scroll-margin-top.
+- Pertahankan active state dan horizontal scrolling tab.
+
+4. POSISI GAMBAR ILUSTRASI
+
+- Pertahankan gambar existing di bawah seluruh paragraf cerita.
+- Jangan memindahkan gambar ke tengah paragraf.
+- Pertahankan asset, kualitas, dan rasio gambar.
+- Atur ukuran gambar secara proporsional terhadap viewport.
+- Jangan sampai gambar terpotong atau mengalami distorsi.
+- Gunakan full-width visual sesuai komposisi desain existing dengan padding atau bleed mengikuti referensi.
+
+5. TRANSISI ANTAR-SECTION
+
+- Hilangkan whitespace berlebihan pada bagian bawah section Cerita.
+- Background section harus menyatu langsung dengan section berikutnya sesuai desain existing.
+- Jangan menambahkan margin atau divider baru.
+
+6. BATASAN
+
+- Mobile version only.
+- Jangan mengubah desktop.
+- Jangan mengubah copywriting.
+- Jangan mengganti ilustrasi.
+- Jangan mengubah header dan struktur navigasi.
+- Jangan melakukan redesign section lainnya.
+
+FINAL QUALITY CONTROL
+
+Uji pada viewport smartphone:
+
+- Tidak ada jarak antarkata yang melebar.
+- Teks rata kiri dan mudah dibaca.
+- Sticky tab tidak menutupi konten.
+- Background full-width.
+- Gambar berada setelah seluruh teks.
+- Tidak ada celah putih yang tidak diperlukan.
+- Tidak ada horizontal overflow.
+
+Implementasikan hanya perubahan di atas tanpa mengubah desain existing lainnya.

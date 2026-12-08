@@ -1,0 +1,64 @@
+# PROMPT REPLIT — REVISI COPYWRITING SECTION IMPLEMENTASI TARAMEDIC
+
+Lakukan revisi copywriting pada section implementasi TARAMEDIC. Perubahan hanya mencakup label, headline, dan deskripsi sebagaimana rincian berikut.
+
+## A. PERBANDINGAN REDAKSI SEBELUM DAN SESUDAH
+
+**1. Label Section**
+
+Sebelum:
+`TAHAPAN IMPLEMENTASI`
+
+Sesudah:
+`IMPLEMENTASI SISTEM`
+
+**2. Headline**
+
+Sebelum:
+`9 Tahapan Implementasi TARAMEDIC`
+
+Sesudah:
+`Rangkaian Persiapan dan Penerapan Sistem`
+
+**3. Deskripsi**
+
+Sebelum:
+`Proses penerapan sistem mencakup analisis kebutuhan, konfigurasi, pengujian, hingga pendampingan operasional.`
+
+Sesudah:
+`Implementasi meliputi identifikasi kebutuhan fasilitas, persiapan infrastruktur, konfigurasi sistem, pengujian fungsi, pelatihan pengguna, hingga pendampingan operasional.`
+
+## B. INSTRUKSI PELAKSANAAN
+
+1. Identifikasi sumber konten pada section implementasi, baik dari CMS maupun kode aplikasi.
+2. Ganti ketiga elemen teks menggunakan redaksi SESUDAH di atas.
+3. Pastikan redaksi lama tidak lagi tampil pada halaman aktif.
+4. Jangan mengubah isi, jumlah, urutan, judul, maupun deskripsi tahapan timeline yang sudah tersedia.
+5. Pertahankan seluruh informasi dan fungsi interaktif timeline.
+
+## C. BATASAN PERUBAHAN
+
+**ONLY COPYWRITING REVISION.**
+
+Dilarang mengubah:
+- UI/UX, layout, dan struktur section.
+- Desain timeline dan komponen visual.
+- Ikon, ilustrasi, warna, tipografi, dan ukuran teks.
+- Spacing, margin, padding, dan dimensi elemen.
+- Animasi, transisi, dan interaksi.
+- Responsivitas desktop, tablet, dan mobile.
+- Backend, database, routing, dan fungsi aplikasi.
+- Konten section lain di luar target revisi.
+
+Jangan melakukan refactoring atau optimasi tambahan.
+
+## D. QUALITY CONTROL
+
+Setelah perubahan:
+1. Tampilkan perbandingan teks sebelum dan sesudah.
+2. Konfirmasikan ketiga elemen telah diperbarui pada sumber konten aktif.
+3. Pastikan seluruh tahapan timeline tetap utuh.
+4. Pastikan tidak ada perubahan visual maupun fungsional.
+5. Laporkan file atau data CMS yang diperbarui.
+
+**TARGET AKHIR:** Hanya tiga elemen copywriting pada section implementasi yang berubah. Seluruh elemen lainnya wajib dipertahankan.

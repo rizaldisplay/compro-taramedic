@@ -1,0 +1,128 @@
+# FINAL UI/UX REVISION — BIDANG SPESIALISASI MEDIS
+## TARAMEDIC — Expandable Specialty Grid
+
+Lakukan optimasi UI/UX pada section **Bidang Spesialisasi Medis** di halaman Ekosistem Produk TARAMEDIC.
+
+### 1. TUJUAN
+Mengoptimalkan penggunaan ruang vertikal dengan mempertahankan 6 kartu spesialisasi pada tampilan awal. Seluruh spesialisasi lainnya ditempatkan dalam komponen Accordion / Collapsible Content.
+
+### 2. TAMPILAN DEFAULT (COLLAPSED)
+
+Ketentuan:
+- Tampilkan tepat 6 kartu spesialisasi pertama.
+- Susun menggunakan grid 3 kolom pada desktop.
+- Susun menggunakan grid 2 kolom pada mobile.
+- Pertahankan urutan spesialisasi berdasarkan master data existing.
+- Pertahankan desain kartu existing secara identik.
+
+Elemen visual kartu yang wajib dipertahankan:
+- Ikon spesialisasi.
+- Label nama spesialisasi.
+- Warna cyan TARAMEDIC #01A5D0.
+- Border dan border radius.
+- Typography Roboto.
+- Selected state dengan background cyan dan indikator centang.
+
+### 3. ACCORDION SPESIALISASI
+
+Tambahkan satu komponen accordion tepat di bawah enam kartu pertama.
+
+**Label:** Lihat Semua Spesialisasi
+
+**Informasi tambahan:** +N lainnya
+
+Jumlah spesialisasi tambahan dihitung otomatis berdasarkan jumlah data aktual dikurangi enam kartu yang ditampilkan.
+
+Ketentuan tampilan:
+- Gunakan satu baris accordion horizontal.
+- Label berada di sisi kiri.
+- Informasi jumlah spesialisasi berada di sisi kanan sebelum ikon chevron.
+- Gunakan ikon chevron-down ketika tertutup.
+- Gunakan ikon chevron-up ketika terbuka.
+- Gunakan divider atau border tipis sebagai pemisah.
+- Area klik mencakup seluruh baris accordion.
+- Gunakan animasi expand/collapse yang halus.
+
+### 4. KONDISI EXPANDED
+
+Ketika accordion dibuka:
+- Enam kartu awal tetap ditampilkan.
+- Seluruh kartu spesialisasi tambahan muncul di bawah enam kartu tersebut.
+- Pertahankan urutan master data.
+- Pertahankan grid 3 kolom pada desktop.
+- Pertahankan grid 2 kolom pada mobile.
+- Hilangkan informasi "+N lainnya" atau sesuaikan menjadi indikator kondisi terbuka.
+- Label berubah menjadi "Tutup Daftar Spesialisasi".
+- Chevron berubah menjadi chevron-up.
+
+Ketika accordion ditutup:
+- Kartu tambahan disembunyikan kembali.
+- Enam kartu pertama tetap terlihat.
+- Label kembali menjadi "Lihat Semua Spesialisasi".
+- Chevron kembali menjadi chevron-down.
+
+### 5. SELECTED STATE DAN BUSINESS LOGIC
+
+Pastikan seluruh fungsi pemilihan spesialisasi existing tetap berjalan.
+
+Ketentuan:
+- Kartu terpilih tetap menggunakan background cyan.
+- Indikator centang tetap terlihat.
+- Membuka atau menutup accordion tidak boleh mereset pilihan.
+- Pilihan spesialisasi tambahan tetap tersimpan ketika accordion ditutup.
+- Jika terdapat spesialisasi terpilih di luar enam urutan pertama, berikan indikator bahwa masih terdapat pilihan aktif pada daftar yang sedang disembunyikan.
+- Jangan mengubah validasi, penyimpanan, maupun mekanisme pemilihan spesialisasi.
+
+### 6. RESPONSIVE BEHAVIOR
+
+**Desktop**
+- Grid 3 kolom.
+- Enam kartu awal tersusun dalam dua baris.
+- Accordion berada tepat di bawah grid.
+
+**Mobile**
+- Grid 2 kolom.
+- Enam kartu awal tersusun dalam tiga baris.
+- Accordion berada tepat di bawah grid.
+- Label dan jumlah tambahan tidak boleh bertabrakan dengan ikon chevron.
+- Pastikan area klik nyaman digunakan melalui layar sentuh.
+
+### 7. VISUAL CONSISTENCY
+
+Ikuti pedoman desain TARAMEDIC:
+- Primary Cyan: #01A5D0.
+- Navy untuk teks utama.
+- Font Roboto.
+- Border dan spacing mengikuti komponen existing.
+- Tampilan bersih, minimalis, dan profesional.
+- Hindari dekorasi atau elemen visual tambahan yang tidak diperlukan.
+
+### 8. BATASAN IMPLEMENTASI
+
+- Hanya modifikasi panel kanan "Bidang Spesialisasi Medis".
+- Jangan mengubah panel kiri informasi produk.
+- Jangan mengubah heading dan deskripsi.
+- Jangan mengubah tab jenis fasilitas.
+- Jangan mengubah master data spesialisasi.
+- Jangan menghapus kartu atau informasi existing.
+- Jangan mengubah business logic.
+- Jangan mengubah section lain pada halaman.
+- Gunakan komponen accordion yang dapat digunakan ulang apabila arsitektur aplikasi mendukungnya.
+
+### 9. VERIFIKASI AKHIR
+
+Lakukan pengujian pada:
+1. Tampilan desktop dalam kondisi collapsed.
+2. Tampilan desktop dalam kondisi expanded.
+3. Tampilan mobile dalam kondisi collapsed.
+4. Tampilan mobile dalam kondisi expanded.
+5. Pemilihan kartu spesialisasi pada enam kartu awal.
+6. Pemilihan kartu tambahan di dalam accordion.
+7. Persistensi pilihan ketika accordion dibuka dan ditutup.
+8. Perhitungan jumlah spesialisasi tambahan.
+
+### TARGET AKHIR
+
+Tampilan awal hanya menampilkan 6 kartu spesialisasi. Seluruh pilihan lainnya dapat diakses melalui accordion dengan kontrol chevron.
+
+Hasil harus lebih ringkas, efisien dalam penggunaan ruang vertikal, konsisten dengan desain existing, serta mempertahankan seluruh fungsi pemilihan spesialisasi TARAMEDIC.

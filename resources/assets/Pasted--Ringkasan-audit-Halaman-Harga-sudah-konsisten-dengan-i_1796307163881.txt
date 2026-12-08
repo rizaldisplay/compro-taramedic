@@ -1,0 +1,42 @@
+## Ringkasan audit
+
+Halaman Harga sudah konsisten dengan identitas visual TARAMEDIC, dan struktur dasarnya jelas: hero, tiga paket, tabel perbandingan, FAQ, lalu CTA konsultasi. Namun, interaksinya masih terbatas. Pengunjung bisa membuka FAQ, menggeser tabel di mobile, dan menekan tombol konsultasi; kartu paket sendiri belum menghubungkan pilihan pengguna dengan perbandingan atau formulir konsultasi.
+
+Audit ini berdasarkan screenshot desktop dan mobile serta implementasi halaman. Saya tidak mengubah kode, dan belum menguji perilaku dengan pengguna atau data analitik.
+
+## Temuan utama
+
+1. **Belum ada harga atau penjelasan model harga yang langsung terlihat.** Halaman berjudul Harga, tetapi tidak menampilkan nominal. Catatan bahwa cakupan dibahas lewat konsultasi memang ada, tetapi informasi itu tersebar di kartu dan FAQ.
+2. **Pilihan paket tidak terbawa ke konsultasi.** Tombol di ketiga kartu menuju rute kontak yang sama, tanpa konteks paket yang dipilih. Pengunjung mungkin perlu mengulang pilihan saat menghubungi tim.
+3. **Perbandingan di mobile mengandalkan geser horizontal.** Tabel memiliki aksesibilitas dasar, tetapi kolom lain tidak terlihat langsung; petunjuk bahwa tabel bisa digeser juga kurang menonjol.
+4. **Kartu Clinic Pro memuat lebih banyak fitur daripada kartu lain.** Daftar panjang menambah tinggi halaman mobile. Di desktop, Enterprise memiliki ruang kosong lebih banyak karena jumlah fiturnya lebih sedikit.
+5. **Label “Rekomendasi” belum menjelaskan alasannya.** Pengunjung melihat paket yang ditonjolkan, tetapi belum mendapat kriteria singkat tentang siapa yang paling cocok memilihnya.
+6. **Gerakan visual masih minim.** Ada transisi pada tombol dan rotasi ikon FAQ, tetapi kartu paket tidak memiliki umpan balik saat diarahkan atau dipilih; jawaban FAQ muncul tanpa animasi buka-tutup.
+
+## Rekomendasi prioritas
+
+### Prioritas 1 — Perjelas jalur memilih paket
+
+- Tambahkan tautan di hero seperti **Lihat Paket** dan **Bandingkan Fitur** yang membawa pengunjung ke bagian terkait.
+- Jadikan pilihan paket sebagai state yang terlihat: paket yang dipilih diberi sorotan, lalu kolom paket yang sama ditonjolkan di tabel perbandingan.
+- Pertahankan tombol konsultasi yang ada, tetapi teruskan nama paket terpilih ke halaman kontak agar tim dan pengunjung tidak perlu mengulang informasi.
+- Jelaskan model harga di dekat judul paket. Jika harga memang ditentukan lewat konsultasi, nyatakan dengan jelas dan rangkum faktor yang sudah disebut di halaman, seperti cakupan modul dan kebutuhan implementasi. Jangan menambahkan angka sebelum datanya tersedia.
+
+### Prioritas 2 — Buat perbandingan lebih mudah di mobile
+
+- Pertahankan tabel pada desktop.
+- Di mobile, pertimbangkan pilihan **Clinic / Clinic Pro / Enterprise** yang menampilkan satu paket pada satu waktu, atau pertahankan tabel dengan kolom pertama tetap terlihat dan petunjuk geser yang jelas.
+- Untuk daftar fitur panjang, tampilkan beberapa fitur utama lebih dulu dengan pilihan **Lihat semua fitur**. Pastikan seluruh fitur tetap mudah ditemukan.
+
+### Prioritas 3 — Tambahkan interaksi dan animasi yang halus
+
+- Saat diarahkan dengan mouse, kartu paket bisa naik sedikit dengan bayangan yang lebih tegas; saat dipilih, tampilkan sorotan cyan yang sama dengan gaya existing.
+- Saat menggulir, tampilkan kartu dan section secara bertahap dengan fade-up ringan, bukan gerakan besar.
+- Animasikan FAQ dengan perubahan tinggi dan opacity yang singkat; rotasi ikon yang sudah ada bisa dipertahankan.
+- Jaga transisi sekitar 180–300 ms, beri jeda pendek antar-kartu, dan hormati pengaturan **reduced motion** perangkat. Hindari efek berulang seperti pulse atau parallax agar tampilan tetap profesional.
+
+## Feedback akhir
+
+Halaman sudah rapi dan paketnya mudah dipindai di desktop, tetapi saat ini lebih terasa sebagai **daftar paket informatif** daripada alur pemilihan paket interaktif. Perbaikan paling berdampak adalah menghubungkan **pilih paket → bandingkan → konsultasi**, sambil menjelaskan model harga dengan transparan. Untuk iterasi pertama, saya sarankan memprioritaskan jalur tersebut sebelum menambah animasi.
+
+Apakah Anda ingin saya susun rekomendasi ini menjadi urutan implementasi bertahap tanpa mulai mengubah kode?

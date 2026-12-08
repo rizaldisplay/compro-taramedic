@@ -1,0 +1,263 @@
+# TASK: REDESIGN OUR COMMITMENT – INTERACTIVE COMMITMENT EXPERIENCE
+
+Lakukan redesign UI/UX pada section OUR COMMITMENT di halaman Tentang Kami TARAMEDIC.
+
+Gunakan screenshot mockup referensi yang dilampirkan sebagai acuan utama implementasi.
+
+Tujuan: mengubah section yang sebelumnya berupa paragraf dan empat kartu statis menjadi tampilan interaktif, modern, informatif, dan profesional.
+
+PENTING: Fokus hanya pada section OUR COMMITMENT. Jangan mengubah section lainnya.
+
+## 1. HERO SECTION – COMMITMENT INTRODUCTION
+
+Pertahankan seluruh copywriting existing.
+
+Heading:
+"Terus Berkembang Mengikuti Kebutuhan dan Regulasi Kesehatan."
+
+Eyebrow:
+OUR COMMITMENT
+
+Pertahankan dua paragraf existing yang menjelaskan komitmen pengembangan teknologi, perkembangan regulasi kesehatan, evaluasi sistem, tata kelola informasi kesehatan, dan interoperabilitas.
+
+Redesign layout menjadi dua kolom:
+
+KIRI:
+- Ikon representatif komitmen.
+- Eyebrow OUR COMMITMENT.
+- Heading utama.
+- Garis aksen cyan.
+- Dua paragraf deskripsi.
+
+KANAN:
+- Ilustrasi teknologi kesehatan.
+- Gunakan ilustrasi existing jika tersedia dan relevan.
+- Jika tidak tersedia, gunakan aset ilustrasi yang sesuai dengan identitas TARAMEDIC.
+- Ilustrasi menampilkan laptop sistem kesehatan, simbol perlindungan data, regulasi, dan teknologi medis.
+- Gunakan nuansa cyan dan light blue.
+- Jangan menggunakan ilustrasi yang terlalu dominan.
+
+## 2. INTERACTIVE COMMITMENT CARDS
+
+Heading:
+"Empat Komitmen Pengembangan"
+
+Tampilkan empat kartu dalam satu baris horizontal pada desktop, mengikuti mockup referensi.
+
+Setiap kartu wajib berisi:
+
+### CARD 01
+Nomor: 01
+Judul: Pemantauan Perkembangan Regulasi
+
+Deskripsi:
+Memperhatikan perubahan kebijakan dan ketentuan di sektor kesehatan sebagai salah satu acuan dalam pengembangan sistem.
+
+Ikon: Scale.
+
+### CARD 02
+Nomor: 02
+Judul: Penyesuaian dan Penyempurnaan Sistem
+
+Deskripsi:
+Melakukan evaluasi dan pengembangan kapabilitas sistem berdasarkan kebutuhan serta ketentuan regulasi yang relevan.
+
+Ikon: Sliders Horizontal.
+
+### CARD 03
+Nomor: 03
+Judul: Penguatan Tata Kelola Informasi Kesehatan
+
+Deskripsi:
+Memperhatikan aspek kerahasiaan, keamanan, pengendalian akses, dan pengelolaan rekam medis elektronik.
+
+Ikon: Shield Check.
+
+### CARD 04
+Nomor: 04
+Judul: Pengembangan Interoperabilitas
+
+Deskripsi:
+Mendukung arah pengembangan sistem yang selaras dengan kebutuhan pertukaran informasi dalam ekosistem kesehatan digital.
+
+Ikon: Network.
+
+## 3. MEKANISME INTERAKSI
+
+Implementasikan interaksi menggunakan React state pada komponen existing.
+
+Kondisi awal:
+- Kartu pertama otomatis aktif.
+- Panel detail pertama langsung tampil.
+
+Ketika pengguna mengklik kartu:
+1. Kartu terpilih berubah menjadi active state.
+2. Border kartu menjadi cyan #01A5D0.
+3. Background kartu menjadi soft blue.
+4. Tampilkan indikator check pada kartu aktif.
+5. Panel detail di bawah kartu diperbarui sesuai pilihan.
+6. Kartu sebelumnya kembali ke kondisi normal.
+7. Tidak melakukan reload halaman.
+
+### HOVER STATE
+Ketika mouse diarahkan ke kartu:
+- Card sedikit terangkat.
+- Border berubah menjadi cyan lembut.
+- Ikon mendapatkan transisi visual ringan.
+- Gunakan transition sekitar 200–300ms.
+
+Jangan menggunakan animasi berlebihan.
+
+## 4. INTERACTIVE DETAIL PANEL
+
+Tempatkan panel detail tepat di bawah empat kartu.
+
+Panel menggunakan layout horizontal dengan tiga area:
+
+AREA KIRI:
+- Ikon besar sesuai komitmen terpilih.
+- Label KOMITMEN 01–04.
+- Judul komitmen.
+
+AREA TENGAH:
+- Penjelasan detail sesuai komitmen terpilih.
+- Gunakan redaksi penjelasan yang relevan dengan deskripsi existing.
+- Jangan mengubah substansi konten.
+
+AREA KANAN:
+- Tombol Sebelumnya.
+- Indikator posisi 1/4, 2/4, 3/4, 4/4.
+- Tombol Berikutnya.
+
+Fungsi navigasi:
+- Tombol Sebelumnya menampilkan komitmen sebelumnya.
+- Tombol Berikutnya menampilkan komitmen berikutnya.
+- Nonaktifkan tombol Sebelumnya ketika berada di komitmen pertama.
+- Nonaktifkan tombol Berikutnya ketika berada di komitmen terakhir.
+- Navigasi kartu dan tombol harus menggunakan state yang sama.
+
+Saat berpindah komitmen, gunakan transisi opacity dan transform yang halus.
+
+Panel tidak boleh memiliki scroll internal.
+
+## 5. CLOSING STATEMENT
+
+Pertahankan seluruh redaksi existing:
+
+"Kami memahami bahwa teknologi kesehatan harus terus berkembang seiring perubahan regulasi dan kebutuhan pelayanan. Karena itu, pembaruan dan penyempurnaan sistem menjadi bagian dari komitmen pengembangan TARAMEDIC."
+
+Tempatkan di bagian bawah dalam panel horizontal soft cyan.
+
+Tambahkan:
+- Ikon Rocket atau Refresh CW.
+- Garis separator tipis.
+- Background cyan muda.
+- Border radius sekitar 18px.
+- Typography navy.
+
+Panel ini menjadi penutup visual section.
+
+## 6. TARAMEDIC DESIGN GUIDELINES
+
+Gunakan identitas visual existing:
+
+Primary Cyan: #01A5D0
+Navy: #19354A
+Body Text: #607080
+Soft Blue: #E8F8FC
+Background: #F0F9FC
+Card Background: #FFFFFF
+Border: #DCE9EE
+
+Typography:
+- Pertahankan font existing.
+- Heading bold.
+- Body text mudah dibaca.
+- Gunakan hierarki ukuran yang konsisten.
+
+Card:
+- Border radius 16–20px.
+- Shadow sangat lembut.
+- Padding proporsional.
+- Ikon outline Lucide.
+- Nomor menggunakan aksen cyan.
+
+Hindari:
+- Gradient berlebihan.
+- Glassmorphism.
+- Shadow tebal.
+- Warna yang keluar dari brand guideline.
+- Dekorasi yang tidak memiliki fungsi.
+
+## 7. RESPONSIVE DESIGN
+
+DESKTOP:
+- Hero dua kolom.
+- Empat kartu dalam satu baris.
+- Detail panel horizontal.
+- Closing statement satu baris jika ruang memungkinkan.
+- Optimalkan untuk viewport 1440 × 900 px.
+- Hindari section terlalu panjang.
+
+TABLET:
+- Hero menyesuaikan menjadi dua kolom jika cukup.
+- Kartu menggunakan grid 2 × 2.
+- Detail panel menyesuaikan lebar layar.
+
+MOBILE:
+- Hero menjadi satu kolom.
+- Heading dan deskripsi di atas.
+- Ilustrasi di bawah deskripsi.
+- Kartu disusun satu kolom pada layar sempit.
+- Detail panel menjadi vertikal.
+- Navigasi Sebelumnya/Berikutnya tetap mudah digunakan.
+- Tidak boleh terjadi horizontal overflow.
+
+## 8. ACCESSIBILITY DAN PERFORMANCE
+
+- Gunakan button semantik untuk setiap kartu interaktif.
+- Mendukung navigasi keyboard.
+- Tambahkan aria-pressed untuk status kartu terpilih.
+- Gunakan focus-visible yang jelas.
+- Hormati prefers-reduced-motion.
+- Hindari library animasi tambahan jika CSS transition sudah mencukupi.
+- Pastikan tidak terjadi layout shift saat panel detail berubah.
+
+## 9. BATASAN IMPLEMENTASI
+
+WAJIB DIPATUHI:
+
+1. Jangan mengubah satu pun redaksi copywriting existing.
+2. Jangan menghilangkan salah satu dari empat komitmen.
+3. Jangan mengganti substansi informasi.
+4. Jangan mengubah section Cerita, Identitas Brand, Visi & Misi, Nilai, maupun Perusahaan.
+5. Jangan mengubah header, navbar, secondary navigation, dan footer.
+6. Jangan membuat halaman baru.
+7. Jangan membuat komponen duplikat.
+8. Jangan mengubah route atau URL.
+9. Pertahankan struktur CMS existing.
+10. Jangan mengubah data konten yang tidak terkait dengan section ini.
+
+Implementasikan pada komponen dan stylesheet section OUR COMMITMENT existing.
+
+## 10. FINAL QUALITY ASSURANCE
+
+Setelah implementasi:
+
+- Bandingkan hasil dengan mockup referensi.
+- Pastikan hero memiliki komposisi seimbang.
+- Pastikan empat kartu tampil lengkap.
+- Uji klik seluruh kartu.
+- Uji tombol Sebelumnya dan Berikutnya.
+- Pastikan panel detail selalu sesuai dengan kartu aktif.
+- Uji responsive desktop, tablet, dan mobile.
+- Pastikan seluruh copywriting tetap utuh.
+- Pastikan section lain tidak mengalami perubahan.
+
+FINAL TARGET:
+
+Menghasilkan OUR COMMITMENT sebagai interactive corporate showcase yang premium, clean, dan modern.
+
+Pengunjung dapat memilih empat komitmen, melihat detail secara dinamis, dan memahami komitmen pengembangan TARAMEDIC tanpa harus berpindah halaman atau menggunakan accordion.
+
+Ikuti komposisi visual mockup referensi, bukan membuat interpretasi desain yang berbeda.

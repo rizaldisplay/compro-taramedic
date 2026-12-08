@@ -1,0 +1,80 @@
+CRITICAL FIX — RESTORE HERO IMAGE ALIGNMENT MOBILE
+
+TARGET: Ilustrasi Hero pada halaman Tentang Kami, khusus mobile.
+
+Implementasi sebelumnya menyebabkan ilustrasi bergeser jauh ke kiri dan sebagian objek keluar dari viewport.
+
+Hentikan penambahan CSS override. Audit dan perbaiki aturan CSS gambar yang sudah diterapkan sebelumnya.
+
+1. RESET POSITIONING DAN TRANSFORM
+
+Hapus atau koreksi aturan sebelumnya yang menyebabkan pergeseran:
+
+- Transform translateX yang tidak tepat.
+- Negative margin horizontal.
+- Left/right positioning yang menggeser gambar.
+- Scale berlebihan.
+- Width yang melebihi viewport tanpa perhitungan yang benar.
+
+Jangan menumpuk CSS baru di atas aturan lama yang bermasalah.
+
+2. PULIHKAN CENTER ALIGNMENT
+
+Gunakan pendekatan berikut sebagai baseline:
+
+- Wrapper gambar memiliki lebar tepat 100vw.
+- Posisi wrapper berada tepat di tengah viewport.
+- Tidak menggunakan offset horizontal.
+- Gambar menggunakan width: 100%.
+- Height: auto.
+- Display: block.
+- Object-fit: contain.
+- Object-position: center center.
+- Margin horizontal gambar: auto.
+
+Pastikan gambar tidak melebihi batas viewport.
+
+3. PERTAHANKAN SELURUH ILUSTRASI
+
+- Jangan memotong laptop di sisi kiri.
+- Jangan memotong elemen klinik di sisi kanan.
+- Seluruh komposisi ilustrasi harus tetap terlihat.
+- Jangan menggunakan object-fit: cover apabila menyebabkan objek utama terpotong.
+- Jangan memperbesar gambar menggunakan scale 1.2–1.35.
+- Prioritaskan komposisi utuh dan simetris.
+
+4. FULL-WIDTH TANPA DISTORSI
+
+Buat gambar memenuhi lebar viewport secara proporsional menggunakan rasio asli asset.
+
+Jika asset memiliki whitespace internal, evaluasi batas kanvas asset terlebih dahulu. Jangan mengatasi whitespace dengan menggeser gambar keluar layar.
+
+Background wrapper harus tetap menggunakan warna background Hero existing agar tidak muncul garis potongan.
+
+5. BATASAN
+
+- Mobile only.
+- Jangan mengubah desktop.
+- Jangan mengganti asset.
+- Jangan mengubah teks, tombol, header, dan navigasi.
+- Jangan mengubah section Identitas Brand.
+- Jangan membuat CSS override tambahan yang bertentangan dengan styling sebelumnya.
+
+6. VALIDASI WAJIB
+
+Ambil screenshot ulang dan periksa:
+
+- Titik tengah ilustrasi sejajar dengan titik tengah viewport.
+- Laptop terlihat utuh.
+- Tidak ada bagian gambar yang terpotong secara tidak sengaja.
+- Gambar memenuhi lebar layar secara proporsional.
+- Tidak ada horizontal overflow.
+- Background gambar menyatu dengan Hero.
+
+FINAL DIRECTIVE:
+
+PRIORITASKAN RESET DAN PERBAIKAN POSITIONING YANG SALAH.
+
+JANGAN MEMPERBESAR GAMBAR LAGI SECARA PAKSA.
+
+KEMBALIKAN KOMPOSISI GAMBAR KE POSISI CENTER, UTUH, PROPORSIONAL, DAN FULL-WIDTH.

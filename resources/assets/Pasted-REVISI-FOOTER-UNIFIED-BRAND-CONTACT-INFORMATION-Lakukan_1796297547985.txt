@@ -1,0 +1,44 @@
+REVISI FOOTER – UNIFIED BRAND & CONTACT INFORMATION
+
+Lakukan perubahan struktur footer TARAMEDIC pada SELURUH breakpoint, desktop dan mobile.
+
+1. AREA IDENTITAS DAN KONTAK
+
+- Pertahankan logo TARAMEDIC beserta tagline "Excellent Medical IT Partner".
+- Hapus seluruh paragraf deskripsi lama yang berada tepat di bawah logo.
+- Pindahkan informasi perusahaan dan kontak yang saat ini berada di bagian "Hubungi Kami" ke area tepat di bawah logo.
+- Susun dengan urutan:
+  1. PT Padat Karya Teknologi (bold).
+  2. Deskripsi: "Penyedia dan pengelola solusi teknologi informasi kesehatan TARAMEDIC."
+  3. Email: info@taramedic.id.
+  4. Website: www.taramedic.id.
+  5. Alamat: Jl. Serbaguna, Adidharma, Gunung Jati, Kab. Cirebon.
+- Gunakan ikon email, globe, dan map-pin yang konsisten.
+- Pastikan informasi kontak langsung terlihat tanpa accordion.
+
+2. HAPUS HUBUNGI KAMI
+
+- Hapus heading/accordion "Hubungi Kami" beserta chevron dan wrapper komponennya.
+- Jangan menghapus informasi kontaknya karena sudah dipindahkan ke area identitas perusahaan.
+- Bersihkan spacing kosong yang sebelumnya digunakan komponen tersebut.
+
+3. NAVIGASI FOOTER
+
+- Pertahankan accordion Menu, Solusi, dan Layanan.
+- Pertahankan seluruh tautan dan fungsionalitas navigasi existing.
+- Jangan mengubah redaksi atau URL navigasi.
+
+4. KONSISTENSI DESKTOP DAN MOBILE
+
+- Desktop: tempatkan identitas perusahaan dan kontak dalam satu kolom brand yang terintegrasi, dengan navigasi pada kolom terpisah.
+- Mobile: tampilkan logo, identitas perusahaan, deskripsi, dan kontak secara berurutan sebelum navigasi.
+- Gunakan background cyan existing secara konsisten dan menyatu tanpa panel atau card tambahan.
+- Rapikan spacing agar footer lebih ringkas dan tidak menghasilkan scrolling berlebihan.
+
+BATASAN:
+
+- Jangan mengubah warna, branding, logo, typography, maupun copywriting existing selain pemindahan dan penghapusan yang secara eksplisit diminta.
+- Jangan menghapus informasi kontak.
+- Jangan membuat section atau halaman baru.
+- Terapkan pada komponen footer global agar desktop dan mobile menggunakan sumber implementasi yang konsisten.
+- Periksa hasil akhir pada viewport desktop 1440px dan mobile 390px.

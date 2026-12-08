@@ -1,0 +1,381 @@
+# REPLIT IMPLEMENTATION PROMPT
+# TARAMEDIC INTERACTIVE MODULE PREVIEW
+## CATEGORY: RADIOLOGI
+## MODULE: MANAJEMEN PEMERIKSAAN RADIOLOGI
+## PAGE: PERMINTAAN PEMERIKSAAN
+
+---
+
+### PART A — PROJECT OBJECTIVE
+
+Reconstruct the existing TARAMEDIC Radiology workspace as an interactive frontend demonstration inside the existing Interactive Module Preview section of the company profile website.
+
+The actual TARAMEDIC Radiology application already exists.
+
+The objective is to reproduce the existing interface faithfully and provide limited frontend-only interactions.
+
+This is NOT a redesign.
+This is NOT a new Radiology Information System.
+This is NOT a functional radiology processing application.
+
+The attached screenshot is the authoritative visual reference.
+
+### PART B — APPLICATION HEADER
+
+Reconstruct the existing application header:
+- TARAMEDIC logo.
+- Breadcrumb: Radiologi.
+- Date and time.
+- WIB indicator.
+- Theme control.
+- Fullscreen.
+- Notifications.
+- User profile.
+
+Preserve the original sidebar and topbar layout.
+
+Set Radiologi as the active sidebar menu.
+
+Do not redesign unrelated navigation menus.
+
+### PART C — PAGE HEADER
+
+Reconstruct:
+
+Title:
+Radiologi
+
+Description:
+Kelola permintaan, pemeriksaan, citra, dan laporan Radiologi berdasarkan status.
+
+Preserve:
+- Heading typography.
+- Description typography.
+- Original position.
+- Spacing.
+- Background.
+- Alignment.
+
+### PART D — MAIN NAVIGATION
+
+Reconstruct all seven navigation tabs:
+
+1. Permintaan
+2. Penjadwalan
+3. Antrean Pemeriksaan
+4. Input Hasil
+5. Verifikasi Hasil
+6. Laporan
+7. Arsip Order
+
+Set Permintaan as the initial active tab.
+
+Preserve:
+- Original icons.
+- Tab order.
+- Active underline.
+- Border.
+- Typography.
+- Spacing.
+- Horizontal arrangement.
+
+All tabs must be clickable.
+
+For tabs without supplied screenshots, provide a simple, consistent demonstration state. Do not invent complex workflows or claim functionality that has not been shown in the reference.
+
+### PART E — OPERATIONAL SUMMARY CARDS
+
+Reconstruct the four summary cards.
+
+CARD 1:
+Total Order
+
+CARD 2:
+Menunggu Pemeriksaan
+
+CARD 3:
+Dalam Pemeriksaan
+
+CARD 4:
+Selesai
+
+Preserve:
+- Original icon.
+- Card dimensions.
+- Background colors.
+- Border.
+- Numeric hierarchy.
+- Supporting descriptions.
+
+Use illustrative demonstration values.
+
+The four cards must maintain their original horizontal arrangement on desktop.
+
+Allow subtle hover interaction without introducing unnecessary animation.
+
+### PART F — DAFTAR PEMERIKSAAN RADIOLOGI
+
+Reconstruct the main white panel.
+
+#### 1. PANEL HEADER
+
+Title:
+Daftar Pemeriksaan Radiologi
+
+Include the search field on the right.
+
+Search placeholder:
+Cari Nama Pasien, No. RM, No. Kunjungan, No. Order, atau...
+
+Preserve the original panel proportions and header alignment.
+
+#### 2. SEARCH FUNCTION
+
+Allow visitors to:
+- Focus the search field.
+- Type search keywords.
+- Clear the search field.
+
+This is frontend-only.
+
+Do not connect to actual patient or radiology order records.
+
+#### 3. FILTER TOOLBAR
+
+Reconstruct all five controls:
+
+A. Status
+Initial selection: Menunggu verifikasi.
+
+B. Modalitas
+Initial selection: Semua Modalitas.
+
+C. Prioritas
+Initial selection: Semua prioritas.
+
+D. Periode Pemeriksaan
+Initial selection: Semua Tanggal.
+
+E. Urutkan
+Initial selection: Prioritas & Jadwal.
+
+Also reconstruct:
+- Reset button.
+
+Preserve the original dropdown dimensions, labels, icons, border, and spacing.
+
+Interaction:
+- Dropdown selection.
+- Date picker interaction.
+- Reset all filter selections.
+- Visible selected values.
+
+No actual filtering against backend data.
+
+#### 4. EMPTY STATE
+
+Reconstruct the empty state shown in the screenshot.
+
+Include:
+- Original document/radiology icon illustration.
+- Heading: Belum ada permintaan radiologi.
+- Supporting text: Data pada area ini akan muncul sesuai status pemeriksaan Radiologi.
+
+Preserve the original:
+- Center alignment.
+- Icon size.
+- Typography.
+- Spacing.
+- Empty-state container height.
+
+Use this as the initial display.
+
+Do not invent patient order records simply to fill the empty space.
+
+#### 5. PAGINATION
+
+Reconstruct the bottom pagination area.
+
+Include:
+- 0 data.
+- Per Halaman selector.
+- Default 10.
+- First page.
+- Previous.
+- Current page.
+- Next.
+- Last page.
+
+Allow visual interaction with the page-size selector.
+
+Keep pagination in demonstration mode.
+
+### PART G — TAB INTERACTION
+
+All seven navigation tabs must respond to clicks.
+
+For the supplied screenshot, reproduce Permintaan faithfully.
+
+For the other tabs:
+- Penjadwalan.
+- Antrean Pemeriksaan.
+- Input Hasil.
+- Verifikasi Hasil.
+- Laporan.
+- Arsip Order.
+
+Provide simple demonstration states using the existing TARAMEDIC design language.
+
+Do not invent detailed examination screens, clinical findings, radiology images, or reporting workflows without additional screenshot references.
+
+The selected tab must have the same active visual treatment as the original.
+
+### PART H — FRONTEND INTERACTION RESTRICTIONS
+
+ALLOWED:
+- Tab navigation.
+- Search input.
+- Dropdown selection.
+- Date picker.
+- Reset filters.
+- Summary card hover.
+- Pagination controls.
+- Empty-state exploration.
+- Expandable demonstration elements where appropriate.
+- Button visual feedback.
+
+FORBIDDEN:
+- Actual patient registration.
+- Actual radiology orders.
+- Real examination scheduling.
+- Actual modality assignment.
+- Real radiology examination.
+- Actual image acquisition.
+- PACS integration.
+- DICOM processing.
+- Actual result entry.
+- Actual clinical validation.
+- Actual report generation.
+- Real archive operations.
+- Backend processing.
+- Database writes.
+- API requests.
+
+All interactions must use local frontend state only.
+
+### PART I — PRIVACY AND DEMONSTRATION MODE
+
+Use generic demonstration content.
+
+Do not reproduce:
+- Actual patient identities.
+- Medical record numbers.
+- Actual examination records.
+- Clinician identities.
+- Patient-specific radiology results.
+
+Include a subtle indication:
+
+"Mode Demonstrasi — Tidak ada data yang disimpan."
+
+No actual patient or clinical data may be transmitted or persisted.
+
+### PART J — PREVIEW FRAME DIMENSIONS
+
+CRITICAL REQUIREMENT:
+
+Reuse the existing Interactive Module Preview frame from the company profile website.
+
+Do not create a new outer container.
+
+The reconstructed interface must:
+- Adapt to the existing preview frame dimensions.
+- Preserve the original desktop layout proportions.
+- Maintain sidebar width proportionally.
+- Maintain card dimensions and spacing.
+- Preserve horizontal tab navigation.
+- Scale proportionally.
+- Support internal scrolling if required.
+- Prevent clipping.
+- Maintain accurate clickable positions after scaling.
+
+Use actual HTML/CSS components.
+
+Do not use a flattened screenshot or static image as the interface.
+
+### PART K — IMPLEMENTATION ISOLATION
+
+Only implement the Radiology Interactive Preview.
+
+DO NOT MODIFY:
+- Existing Pelayanan Pasien previews.
+- Existing Farmasi preview.
+- Existing Laboratorium preview.
+- Existing Pemeriksaan Perawat preview.
+- Existing Pemeriksaan Dokter preview.
+- Website header.
+- Website navigation.
+- Hero section.
+- Pricing section.
+- Footer.
+- Other module categories.
+- Actual TARAMEDIC production application.
+
+Use isolated components and scoped CSS.
+
+### PART L — QUALITY CONTROL
+
+VISUAL QC:
+
+Compare the result against the attached screenshot.
+
+Verify:
+- Application header.
+- Sidebar.
+- Radiologi active state.
+- Page heading.
+- Seven navigation tabs.
+- Four summary cards.
+- Daftar Pemeriksaan Radiologi panel.
+- Search field.
+- Five filters.
+- Reset button.
+- Empty state.
+- Pagination.
+
+INTERACTION QC:
+
+Test:
+- All seven tabs.
+- Search field.
+- Every filter.
+- Date picker.
+- Reset.
+- Pagination.
+- Visual hover and focus states.
+
+PRIVACY QC:
+
+Verify no real patient or clinical information is exposed.
+
+REGRESSION QC:
+
+Confirm all existing module previews remain unchanged.
+
+Confirm the existing website layout and preview dimensions remain unchanged.
+
+Confirm the production TARAMEDIC application remains untouched.
+
+### FINAL ACCEPTANCE
+
+Deliver one faithful interactive reconstruction of the existing TARAMEDIC Radiology — Permintaan Pemeriksaan workspace.
+
+The visitor must be able to explore the interface and interact with the available controls without executing actual radiology operations.
+
+FINAL PRINCIPLE:
+
+REPLICATE THE EXISTING RADIOLOGY WORKSPACE.
+PRESERVE THE ORIGINAL INTERFACE.
+PROVIDE LIMITED FRONTEND INTERACTIONS.
+PROTECT PATIENT PRIVACY.
+DO NOT EXECUTE RADIOLOGY OPERATIONS.

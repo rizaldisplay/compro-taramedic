@@ -1,0 +1,662 @@
+# MASTER PROMPT REPLIT
+# FINAL REVISION — HALAMAN SKEMA PENGADAAN TARAMEDIC
+
+## ROLE
+
+Bertindak sebagai Senior Product Designer, UI/UX Designer, Frontend Engineer, dan Commercial Product Strategist.
+
+Lakukan audit dan revisi pada halaman Harga TARAMEDIC yang sudah ada, kemudian ubah halaman tersebut menjadi halaman **Skema Pengadaan TARAMEDIC**.
+
+Implementasi harus mengikuti seluruh keputusan bisnis, struktur produk, ketentuan komersial, dan batasan teknis pada instruksi ini.
+
+Prioritas utama:
+1. Kejelasan informasi komersial.
+2. Pemisahan paket produk dan model pengadaan.
+3. Transparansi cakupan lisensi dan layanan.
+4. Konsistensi identitas visual TARAMEDIC.
+5. Tidak ada regresi pada website yang sudah berjalan.
+
+---
+
+# 1. KEPUTUSAN UTAMA — WAJIB DIPATUHI
+
+Halaman yang direvisi adalah halaman Harga yang sudah ada.
+
+Lakukan perubahan berikut:
+
+**Nama menu lama:**
+Harga
+
+**Nama menu baru:**
+Skema Pengadaan
+
+PENTING:
+- Skema Pengadaan merupakan pengganti menu Harga.
+- Jangan menampilkan kedua menu secara bersamaan.
+- Jangan membuat menu tambahan.
+- Jangan membuat halaman atau route baru.
+- Gunakan route halaman Harga yang sudah ada.
+- Seluruh tautan internal yang sebelumnya menuju halaman Harga harus tetap berfungsi.
+- Sesuaikan breadcrumb, metadata, judul halaman, dan footer jika merujuk pada nama halaman tersebut.
+
+Navigasi utama setelah revisi:
+
+1. Beranda
+2. Produk
+3. Skema Pengadaan
+4. Tentang Kami
+5. Kontak
+
+Jangan mengubah menu lain.
+
+---
+
+# 2. KONSEP BISNIS DAN STRUKTUR KOMERSIAL
+
+TARAMEDIC memiliki dua dimensi penawaran yang berbeda.
+
+## A. PILIHAN PAKET PRODUK
+
+Tiga pilihan paket yang sudah tersedia:
+
+1. Clinic
+2. Clinic Pro
+3. Enterprise
+
+Paket menentukan cakupan modul, fitur, dan ruang lingkup sistem sesuai spesifikasi produk.
+
+## B. MODEL PENGADAAN
+
+Terdapat tiga model komersial:
+
+1. Managed Technology Partnership (MTP).
+2. White Label.
+3. Lisensi Permanen (Jual Putus).
+
+Model pengadaan menentukan mekanisme penggunaan lisensi, pembayaran, serta cakupan layanan berdasarkan kontrak.
+
+## C. PERANGKAT PENDUKUNG
+
+TARAMEDIC Kios Q merupakan perangkat keras pendukung dengan penawaran tersendiri di luar penawaran lisensi SIMKT.
+
+Jangan mencampurkan ketiga kategori tersebut.
+
+PENTING:
+Jangan mengasumsikan seluruh paket Clinic, Clinic Pro, dan Enterprise otomatis tersedia pada setiap model pengadaan. Periksa konfigurasi produk dan ketentuan komersial aktual sebelum menampilkan hubungan antarproduk.
+
+---
+
+# 3. IDENTITAS VISUAL
+
+Pertahankan identitas visual website TARAMEDIC.
+
+Pedoman:
+- Primary Cyan: #01A5D0.
+- Warna pendamping: Navy.
+- Font: Roboto.
+- Tampilan profesional, modern, minimalis, dan berkarakter teknologi kesehatan.
+- Gunakan whitespace secara proporsional.
+- Hierarki tipografi harus jelas.
+- Ikon konsisten dan relevan.
+- Hindari dekorasi berlebihan.
+- Hindari gradient mencolok.
+- Hindari kartu berukuran terlalu besar.
+- Hindari ruang kosong yang tidak memiliki fungsi.
+- Pertahankan konsistensi header, footer, tombol, dan komponen website.
+
+Jangan melakukan redesign seluruh website.
+
+---
+
+# 4. SECTION HERO
+
+Label:
+MODEL KOMERSIAL TARAMEDIC
+
+Headline:
+Pilihan Skema Pengadaan SIMKT TARAMEDIC
+
+Deskripsi:
+Pilihan model pengadaan sistem sesuai cakupan penggunaan, hak lisensi, serta pola kerja sama fasilitas pelayanan kesehatan.
+
+CTA utama:
+Lihat Paket Sistem
+
+CTA sekunder:
+Pelajari Model Pengadaan
+
+Ketentuan desain:
+- Headline menjadi fokus utama.
+- Pertahankan ilustrasi hero yang sudah tersedia jika masih relevan.
+- Pastikan ilustrasi tidak mengalahkan hierarki teks.
+- Gunakan komposisi visual yang seimbang.
+- Jangan menampilkan nominal harga.
+- Pastikan tombol mengarah ke section yang benar.
+
+---
+
+# 5. SECTION PILIHAN PAKET SISTEM
+
+Label:
+PILIHAN PAKET SIMKT
+
+Headline:
+Paket Sistem TARAMEDIC
+
+Deskripsi:
+Pilihan cakupan modul dan fitur berdasarkan skala fasilitas serta ruang lingkup implementasi.
+
+Pertahankan tiga paket yang sudah ada:
+
+## CLINIC
+
+Gunakan konten, fitur, dan deskripsi dari data paket Clinic yang sudah tersedia.
+
+## CLINIC PRO
+
+Gunakan konten, fitur, dan deskripsi dari data paket Clinic Pro yang sudah tersedia.
+
+## ENTERPRISE
+
+Gunakan konten, fitur, dan deskripsi dari data paket Enterprise yang sudah tersedia.
+
+Ketentuan:
+- Pertahankan seluruh data fitur yang sudah tersedia.
+- Pertahankan tabel perbandingan fitur.
+- Jangan mengarang kemampuan produk.
+- Jangan mengubah status fitur yang belum aktif menjadi fitur tersedia.
+- Jangan menambahkan klaim integrasi yang belum diverifikasi.
+- Jangan menampilkan harga nominal.
+- Jangan menghapus paket yang sudah ada.
+- Jangan mengubah data CMS tanpa alasan teknis yang jelas.
+
+CTA setiap paket:
+Konsultasikan Paket
+
+Tambahkan penjelasan singkat:
+
+Pemilihan paket menentukan cakupan sistem. Model pengadaan dan ketentuan komersial dibahas secara terpisah sesuai ruang lingkup implementasi.
+
+---
+
+# 6. SECTION MODEL PENGADAAN
+
+Bagian ini menjadi inti halaman.
+
+Label:
+MODEL PENGADAAN
+
+Headline:
+Tiga Model Pengadaan TARAMEDIC
+
+Deskripsi:
+Tersedia beberapa model pengadaan berdasarkan pola penggunaan lisensi, cakupan layanan teknologi, serta kesepakatan komersial.
+
+Tampilkan tiga model secara terpisah dan mudah dibandingkan.
+
+## MODEL 01 — MANAGED TECHNOLOGY PARTNERSHIP
+
+Nama:
+Managed Technology Partnership (MTP)
+
+Subjudul:
+Kerja Sama Penyediaan dan Pengelolaan Teknologi
+
+Deskripsi:
+Model kerja sama penyediaan platform TARAMEDIC beserta layanan implementasi, pengelolaan infrastruktur, pemeliharaan, dan dukungan teknologi berdasarkan kontrak.
+
+Komponen komersial:
+- Biaya implementasi awal.
+- Management Fee bulanan.
+- Usage Fee berdasarkan jumlah kunjungan.
+- Minimum Monthly Commitment (MMC).
+
+Penjelasan:
+PT Padat Karya Teknologi menyediakan dan mengelola platform teknologi TARAMEDIC. Fasilitas kesehatan menggunakan sistem sesuai ruang lingkup kontrak dan tetap bertanggung jawab atas penyelenggaraan pelayanan medis.
+
+Keterangan penting:
+Model ini bukan skema pembagian omzet pelayanan medis.
+
+CTA:
+Konsultasikan Model MTP
+
+Ketentuan:
+- Jangan menyebut MTP sebagai revenue sharing.
+- Jangan menyatakan PT menerima persentase omzet konsultasi, tindakan medis, atau farmasi.
+- Jangan menyamakan MMC dengan biaya tambahan di atas Management Fee.
+- Jangan menampilkan nominal tarif internal.
+- Jangan mengubah formula penagihan yang sudah ditetapkan dalam kebijakan komersial.
+
+## MODEL 02 — WHITE LABEL
+
+Nama:
+White Label
+
+Subjudul:
+Lisensi Penggunaan dengan Opsi Branding
+
+Deskripsi:
+Model lisensi penggunaan TARAMEDIC selama 12 bulan dengan opsi penggunaan identitas atau branding fasilitas kesehatan sesuai kesepakatan komersial.
+
+Komponen utama:
+- Masa lisensi 12 bulan.
+- Perpanjangan berdasarkan kesepakatan.
+- Opsi branding sesuai ketentuan kontrak.
+- Hak cipta aplikasi tetap pada PT Padat Karya Teknologi.
+- Source code tidak termasuk.
+- Hosting, backup, maintenance, update, dan dukungan teknis mengikuti ketentuan lisensi atau layanan yang disepakati.
+
+CTA:
+Konsultasikan White Label
+
+Ketentuan:
+- Jangan menggambarkan White Label sebagai pengalihan hak cipta.
+- Jangan menjanjikan kepemilikan source code.
+- Jangan menyatakan seluruh layanan tambahan otomatis termasuk.
+- Pertahankan ketentuan masa lisensi 12 bulan sesuai dokumen komersial.
+
+## MODEL 03 — LISENSI PERMANEN
+
+Nama:
+Lisensi Permanen
+
+Subjudul:
+Pembelian Hak Penggunaan Lisensi
+
+Deskripsi:
+Model pembelian hak penggunaan lisensi TARAMEDIC secara permanen sesuai versi, modul, dan ruang lingkup yang disepakati dalam kontrak.
+
+Komponen utama:
+- Hak penggunaan sesuai versi dan ruang lingkup kontrak.
+- Hak cipta aplikasi tetap pada PT Padat Karya Teknologi.
+- Source code tidak termasuk secara otomatis.
+- Update sistem mengikuti kesepakatan layanan.
+- Hosting, backup, maintenance, dan dukungan teknis dapat diatur secara terpisah.
+
+CTA:
+Konsultasikan Lisensi Permanen
+
+Ketentuan:
+- Istilah permanen merujuk pada hak penggunaan lisensi sesuai kontrak.
+- Jangan menyebutnya sebagai pengalihan kepemilikan aplikasi.
+- Jangan menyebut source code termasuk dalam pembelian.
+- Jangan mengasumsikan hosting dan maintenance termasuk dalam lisensi.
+
+---
+
+# 7. SECTION PERBANDINGAN MODEL PENGADAAN
+
+Label:
+PERBANDINGAN MODEL
+
+Headline:
+Perbedaan Model Pengadaan
+
+Deskripsi:
+Kenali perbedaan mekanisme lisensi, layanan, dan pembayaran sebelum menentukan model pengadaan.
+
+Buat tabel perbandingan dengan struktur berikut:
+
+| Komponen | MTP | White Label | Lisensi Permanen |
+|---|---|---|---|
+| Pola komersial | Layanan teknologi | Lisensi 12 bulan | Lisensi permanen |
+| Masa penggunaan | Sesuai kontrak | 12 bulan, dapat diperpanjang | Sesuai versi dan ruang lingkup kontrak |
+| Implementasi | Berdasarkan kontrak | Sesuai penawaran | Sesuai penawaran |
+| Biaya bulanan | MMC dan Usage Fee | Mengikuti ketentuan lisensi/layanan | Layanan tambahan jika disepakati |
+| Branding | Sesuai kesepakatan | Opsi branding | Sesuai kesepakatan |
+| Hak cipta aplikasi | Tetap pada PT Padat Karya Teknologi | Tetap pada PT Padat Karya Teknologi | Tetap pada PT Padat Karya Teknologi |
+| Source code | Tidak termasuk secara otomatis | Tidak termasuk | Tidak termasuk |
+| Hosting dan backup | Berdasarkan kontrak | Berdasarkan kontrak layanan | Dapat diatur terpisah |
+| Maintenance dan update | Berdasarkan kontrak layanan | Berdasarkan lisensi/layanan | Berdasarkan kesepakatan |
+| Dukungan teknis | Sesuai SLA | Sesuai SLA | Sesuai SLA atau kontrak terpisah |
+
+Catatan:
+Ketentuan akhir mengikuti kontrak, ruang lingkup, dan penawaran yang disepakati.
+
+Desain tabel:
+- Desktop: tabel komparasi horizontal yang proporsional.
+- Tablet: tabel responsif dengan keterbacaan tetap terjaga.
+- Mobile: gunakan komparasi bertumpuk atau tab jika lebih nyaman.
+- Hindari horizontal overflow.
+- Jangan menghilangkan informasi penting saat tampilan mobile.
+- Gunakan penanda visual seperlunya.
+
+Jangan menampilkan tabel harga nominal.
+
+---
+
+# 8. SECTION LAYANAN IMPLEMENTASI DAN TAMBAHAN
+
+Label:
+LAYANAN TAMBAHAN
+
+Headline:
+Implementasi dan Layanan Teknologi
+
+Deskripsi:
+Layanan tambahan ditentukan berdasarkan ruang lingkup pekerjaan, kapasitas infrastruktur, serta kebutuhan implementasi.
+
+Tampilkan:
+1. Instalasi dan konfigurasi awal.
+2. Migrasi data.
+3. Pelatihan pengguna.
+4. Pengembangan atau penyesuaian modul.
+5. Integrasi pihak ketiga.
+6. Penambahan cabang.
+7. Cloud hosting dan backup.
+8. Maintenance dan system update.
+9. Premium technical support.
+
+Keterangan:
+Biaya layanan tambahan ditetapkan berdasarkan ruang lingkup pekerjaan dan kebutuhan implementasi.
+
+Ketentuan:
+- Jangan menganggap seluruh layanan otomatis termasuk dalam semua model.
+- Jangan membuat harga baru.
+- Jangan menampilkan estimasi biaya yang belum disahkan.
+- Jangan menjanjikan layanan yang belum tersedia.
+
+---
+
+# 9. SECTION PERANGKAT PENDUKUNG
+
+Label:
+PERANGKAT PENDUKUNG
+
+Headline:
+Perangkat Pendukung TARAMEDIC
+
+Nama produk:
+TARAMEDIC Kios Q
+
+Deskripsi:
+Perangkat kios mandiri untuk pendaftaran pasien, pengambilan nomor antrean, dan pencetakan tiket antrean.
+
+Keterangan:
+Perangkat keras ditawarkan secara terpisah dari lisensi SIMKT berdasarkan spesifikasi dan kebutuhan implementasi.
+
+CTA:
+Lihat TARAMEDIC Kios Q
+
+Ketentuan:
+- Gunakan gambar produk asli yang sudah tersedia.
+- Jangan mengganti aset produk asli dengan gambar generik jika aset tersedia.
+- Jangan memasukkan harga Kios Q ke dalam paket SIMKT.
+- Jangan mengklaim perangkat termasuk dalam semua model pengadaan.
+- Jangan mengarang spesifikasi perangkat.
+- Pastikan CTA menuju halaman detail produk Kios Q yang sudah ada.
+
+---
+
+# 10. SECTION FAQ
+
+Label:
+INFORMASI PENGADAAN
+
+Headline:
+Pertanyaan Seputar Skema Pengadaan
+
+Gunakan pertanyaan berikut:
+
+1. Apa perbedaan paket Clinic, Clinic Pro, dan Enterprise?
+2. Apa perbedaan MTP, White Label, dan Lisensi Permanen?
+3. Apakah MTP menggunakan pembagian omzet klinik?
+4. Apakah White Label dapat menggunakan branding fasilitas kesehatan?
+5. Apakah Lisensi Permanen berarti kepemilikan aplikasi berpindah?
+6. Apakah source code termasuk dalam lisensi?
+7. Apakah hosting dan maintenance sudah termasuk?
+8. Apakah TARAMEDIC Kios Q termasuk dalam paket SIMKT?
+9. Bagaimana cara memperoleh penawaran harga?
+10. Bagaimana mekanisme implementasi sistem?
+
+Jawaban harus mengikuti dokumen komersial dan status implementasi aktual.
+
+Khusus pertanyaan integrasi:
+Jelaskan status BPJS dan SATUSEHAT berdasarkan integrasi yang benar-benar tersedia dan telah diuji.
+
+Jangan menjanjikan integrasi yang belum terverifikasi.
+
+---
+
+# 11. SECTION CTA PENUTUP
+
+Label:
+KONSULTASI PENGADAAN
+
+Headline:
+Temukan Skema Pengadaan TARAMEDIC
+
+Deskripsi:
+Diskusikan cakupan sistem, model pengadaan, serta estimasi biaya berdasarkan karakteristik fasilitas kesehatan.
+
+CTA utama:
+Konsultasikan Skema Pengadaan
+
+CTA sekunder:
+Hubungi Tim TARAMEDIC
+
+Gunakan kanal kontak resmi yang sudah tersedia pada website.
+
+Jangan membuat alamat email, nomor telepon, atau tautan baru.
+
+---
+
+# 12. KETENTUAN HARGA — WAJIB DIPATUHI
+
+Jangan menampilkan nominal harga kepada publik pada revisi ini.
+
+Dokumen komersial yang tersedia masih berupa draft/rekomendasi dan membutuhkan pengesahan internal.
+
+DILARANG menampilkan:
+- Rp7.000.000 minimum tagihan bulanan MTP.
+- Rp5.000.000 Management Fee.
+- Rp2.500 per kunjungan.
+- Harga White Label Rp29.500.000 atau Rp49.500.000.
+- Harga Lisensi Permanen Rp59.500.000 atau Rp99.500.000.
+- Batas minimum negosiasi internal.
+- Angka komersial internal lainnya.
+
+Jangan memasukkan angka tersebut ke:
+- Tampilan halaman.
+- Konten CMS publik.
+- Metadata publik.
+- Schema markup.
+- Teks tersembunyi yang dapat diakses pengunjung.
+- Komponen harga yang tidak terlihat secara visual.
+
+Gunakan mekanisme konsultasi untuk memperoleh penawaran resmi.
+
+Jangan menghapus data internal yang sudah ada jika masih dibutuhkan oleh sistem. Pastikan data harga internal tidak terekspos ke frontend publik.
+
+---
+
+# 13. STRUKTUR VISUAL DAN UX
+
+Susun halaman dengan urutan berikut:
+
+1. Hero Skema Pengadaan.
+2. Pilihan Paket SIMKT.
+3. Perbandingan Fitur Paket.
+4. Tiga Model Pengadaan.
+5. Perbandingan Model Pengadaan.
+6. Implementasi dan Layanan Tambahan.
+7. Perangkat Pendukung TARAMEDIC Kios Q.
+8. FAQ Pengadaan.
+9. CTA Penutup.
+
+Ketentuan desain:
+- Pertahankan hierarki visual yang konsisten.
+- Jangan membuat setiap section menggunakan desain kartu identik.
+- Gunakan layout berbeda sesuai karakter konten.
+- Gunakan tabel untuk informasi komparasi.
+- Gunakan kartu atau panel ringkas untuk model pengadaan.
+- Hindari deskripsi terlalu panjang.
+- Gunakan heading yang singkat dan informatif.
+- Pastikan halaman tidak terlalu panjang akibat spacing berlebihan.
+- Optimalkan tampilan mobile dengan prioritas keterbacaan.
+- Pertahankan identitas visual TARAMEDIC.
+
+---
+
+# 14. CMS DAN IMPLEMENTASI TEKNIS
+
+Sebelum melakukan perubahan:
+
+1. Audit route halaman Harga yang sudah ada.
+2. Identifikasi komponen hero.
+3. Identifikasi komponen paket produk.
+4. Identifikasi sumber data paket dan fitur.
+5. Identifikasi tabel perbandingan.
+6. Identifikasi CMS.
+7. Identifikasi komponen FAQ.
+8. Identifikasi aset gambar Kios Q.
+9. Identifikasi seluruh tautan internal menuju halaman Harga.
+
+Ketentuan teknis:
+- Pertahankan route halaman lama.
+- Jangan membuat halaman baru.
+- Pertahankan mekanisme CMS.
+- Jangan membuat data statis duplikat jika sumber data sudah tersedia.
+- Jangan menghapus data paket.
+- Jangan merusak routing.
+- Jangan mengubah autentikasi.
+- Jangan mengubah backend atau database jika tidak diperlukan.
+- Jangan mengubah konfigurasi global website.
+- Jika perlu menambah field CMS, pastikan kompatibel dengan data lama.
+- Pastikan seluruh konten yang diperbarui dapat dikelola sesuai arsitektur CMS yang sudah digunakan.
+
+Jika terdapat perbedaan antara struktur aktual dan rancangan ini, lakukan penyesuaian secara aman tanpa merusak kompatibilitas.
+
+---
+
+# 15. STRICT SCOPE — BATASAN PEKERJAAN
+
+Pekerjaan hanya mencakup:
+- Halaman Harga lama yang berubah menjadi Skema Pengadaan.
+- Label navigasi Harga menjadi Skema Pengadaan.
+- Komponen yang secara langsung digunakan halaman tersebut.
+- Tautan footer yang mengarah ke halaman tersebut.
+
+DILARANG:
+- Mengubah halaman Beranda.
+- Mengubah halaman Produk lain.
+- Mengubah halaman Tentang Kami.
+- Mengubah halaman Kontak.
+- Mengubah desain global header dan footer.
+- Mengubah warna global website.
+- Mengubah menu lain.
+- Menghapus fitur yang sudah berjalan.
+- Mengubah ketentuan komersial tanpa persetujuan.
+- Menambahkan klaim fitur yang belum terverifikasi.
+- Mengubah integrasi sistem.
+- Mengubah database produksi.
+- Mengubah konfigurasi deployment.
+- Melakukan refactoring yang tidak diperlukan.
+
+Jangan melakukan redesign seluruh website.
+
+---
+
+# 16. QUALITY CONTROL WAJIB
+
+## A. Navigasi dan Routing
+
+- [ ] Menu Harga sudah berubah menjadi Skema Pengadaan.
+- [ ] Menu Skema Pengadaan mengarah ke route halaman lama.
+- [ ] Tidak ada menu Harga yang tertinggal.
+- [ ] Tidak ada menu ganda.
+- [ ] Tautan footer sudah konsisten.
+- [ ] Tautan internal tetap berfungsi.
+
+## B. Konten
+
+- [ ] Hero menjelaskan Skema Pengadaan SIMKT.
+- [ ] Paket Clinic tetap ada.
+- [ ] Paket Clinic Pro tetap ada.
+- [ ] Paket Enterprise tetap ada.
+- [ ] Data perbandingan fitur tetap akurat.
+- [ ] MTP dijelaskan secara benar.
+- [ ] White Label dijelaskan secara benar.
+- [ ] Lisensi Permanen dijelaskan secara benar.
+- [ ] Hak cipta tidak dinyatakan berpindah.
+- [ ] Source code tidak dijanjikan termasuk.
+- [ ] Kios Q dijelaskan sebagai penawaran terpisah.
+- [ ] Tidak ada nominal harga draft yang tampil.
+- [ ] Tidak ada batas negosiasi internal yang tampil.
+- [ ] Tidak ada klaim integrasi yang belum terverifikasi.
+
+## C. UI/UX
+
+- [ ] Hierarki informasi jelas.
+- [ ] Paket produk dan model pengadaan dibedakan secara visual.
+- [ ] Tiga model komersial mudah dibandingkan.
+- [ ] Tabel responsif.
+- [ ] Tidak ada kartu terlalu besar.
+- [ ] Tidak ada ruang kosong berlebihan.
+- [ ] CTA mudah ditemukan.
+- [ ] Ikon konsisten.
+- [ ] Tipografi terbaca.
+- [ ] Tidak ada horizontal overflow pada mobile.
+
+## D. Pengujian Teknis
+
+Uji pada:
+- Desktop 1440 px.
+- Tablet 768 px.
+- Mobile 390 px.
+
+Pastikan:
+- [ ] Tidak ada error console.
+- [ ] Tidak ada broken image.
+- [ ] Tidak ada broken link.
+- [ ] Tidak ada error routing.
+- [ ] CMS tetap berfungsi.
+- [ ] CTA menuju tujuan yang benar.
+- [ ] Tidak ada regresi pada halaman terkait.
+- [ ] Build berhasil.
+
+---
+
+# 17. LAPORAN AKHIR
+
+Setelah pekerjaan selesai, berikan laporan:
+
+1. Route yang digunakan sebelum dan sesudah revisi.
+2. Konfirmasi perubahan menu Harga menjadi Skema Pengadaan.
+3. File dan komponen yang diperbarui.
+4. Struktur halaman sebelum dan sesudah revisi.
+5. Daftar copywriting yang diperbarui.
+6. Komponen UI yang ditambahkan atau disesuaikan.
+7. Perubahan CMS.
+8. Hasil pengujian desktop, tablet, dan mobile.
+9. Hasil pengujian CTA.
+10. Temuan yang belum dapat diselesaikan.
+11. Konfirmasi bahwa halaman lain tidak diubah.
+
+Jika terdapat ketentuan komersial yang belum disahkan, tandai sebagai Perlu Konfirmasi Internal.
+
+---
+
+# FINAL ACCEPTANCE CRITERIA
+
+Pekerjaan dinyatakan selesai apabila:
+
+1. Menu navigasi Harga sudah berubah menjadi Skema Pengadaan.
+2. Halaman tetap menggunakan route lama.
+3. Pengunjung memahami pilihan paket Clinic, Clinic Pro, dan Enterprise.
+4. Pengunjung memahami perbedaan MTP, White Label, dan Lisensi Permanen.
+5. Pengunjung memahami Kios Q merupakan perangkat pendukung dengan penawaran terpisah.
+6. Tidak ada harga internal yang terekspos.
+7. Seluruh CTA berfungsi.
+8. Tampilan responsif.
+9. Tidak ada regresi pada website.
+
+**FINAL INSTRUCTION:**
+
+Implementasikan seluruh revisi pada halaman Harga yang sudah ada, dengan nama menu baru Skema Pengadaan.
+
+Jangan membuat halaman baru. Jangan mempertahankan label Harga sebagai menu terpisah. Jangan mencampur pilihan paket produk dengan model komersial.
+
+Prioritaskan akurasi informasi bisnis, kejelasan struktur halaman, konsistensi desain, dan stabilitas sistem.
+
+Patuhi seluruh batasan pekerjaan di atas.

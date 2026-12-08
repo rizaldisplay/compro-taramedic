@@ -1,0 +1,486 @@
+# MASTER PROMPT REPLIT
+# TARAMEDIC INTERACTIVE MODULE PREVIEW
+## CATEGORY: MANAJEMEN PERSETUJUAN
+## MODULE: KOTAK PERSETUJUAN
+## REFERENCE: LATEST EXISTING SCREENSHOT
+
+---
+
+# 1. OBJECTIVE
+
+Implement an interactive reconstruction of the existing TARAMEDIC application page:
+
+**Manajemen Persetujuan → Kotak Persetujuan**
+
+The latest attached screenshot is the PRIMARY and AUTHORITATIVE visual reference.
+
+The actual TARAMEDIC application already exists. This task is exclusively for the company profile website's Interactive Module Preview.
+
+The objective is to let website visitors experience the interface through limited frontend interactions.
+
+IMPORTANT:
+- Do not redesign the existing application.
+- Do not create a new approval management system.
+- Do not create dummy approval transactions.
+- Do not connect to the actual application backend.
+- Do not modify the existing operational approval system.
+
+# 2. REFERENCE SCREENSHOT
+
+Analyze the attached screenshot carefully before implementation.
+
+Reproduce the following elements:
+
+1. Application header.
+2. Sidebar navigation.
+3. Page heading and description.
+4. Atur alur button.
+5. Three primary navigation tabs.
+6. Left-side task list panel.
+7. Search field.
+8. Empty inbox state.
+9. Right-side document review panel.
+10. Empty document selection state.
+11. Approval audit information.
+12. Security information below the workspace.
+
+The screenshot's original empty state must be preserved.
+
+Do not populate the inbox with fabricated approval documents.
+
+# 3. APPLICATION HEADER
+
+Reconstruct the existing TARAMEDIC application header.
+
+Elements:
+- TARAMEDIC logo.
+- Breadcrumb: Manajemen Persetujuan > Kotak Persetujuan.
+- Date and time.
+- WIB indicator.
+- Theme control.
+- Fullscreen control.
+- Notification icon.
+- User profile.
+
+Preserve the original:
+- Header height.
+- Alignment.
+- Icon dimensions.
+- Typography.
+- Border.
+- Background.
+- Spacing.
+
+Use generic demonstration account information rather than reproducing actual account identifiers.
+
+# 4. SIDEBAR NAVIGATION
+
+Reconstruct the existing sidebar.
+
+Under MANajemen PERSETUJUAN, display:
+
+Pusat Persetujuan
+- Kotak Persetujuan
+- Alur Persetujuan
+
+Set:
+- Pusat Persetujuan = Expanded.
+- Kotak Persetujuan = Active.
+- Alur Persetujuan = Inactive.
+
+Preserve the original sidebar structure, icon style, typography, and spacing.
+
+Do not modify other navigation categories.
+
+# 5. PAGE HEADER
+
+Title:
+
+Kotak Persetujuan
+
+Description:
+
+Tinjau pengajuan, ambil keputusan sesuai hak akses, dan telusuri riwayat persetujuan.
+
+Reconstruct the Atur alur button on the upper-right side.
+
+Preserve the original dimensions, colors, icon, and position.
+
+# 6. PRIMARY NAVIGATION TABS
+
+Reconstruct three navigation tabs:
+
+1. Kotak masuk
+2. Pengajuan saya
+3. Riwayat
+
+Display the original counters:
+- Kotak masuk: 0
+- Pengajuan saya: 0
+- Riwayat: 1
+
+Set Kotak masuk as the initial active tab.
+
+Preserve:
+- Original icons.
+- Tab dimensions.
+- Active underline.
+- Counter badges.
+- Typography.
+- Horizontal alignment.
+- Border treatment.
+
+INTERACTION:
+- Allow visitors to click each tab.
+- Update active tab styling.
+- Display an appropriate empty state when no reference content is available.
+- Do not generate fictional approval transactions.
+
+# 7. MAIN WORKSPACE — SPLIT PANEL
+
+CRITICAL REQUIREMENT:
+
+Maintain the original two-panel workspace.
+
+LEFT PANEL:
+Daftar Tugas.
+
+RIGHT PANEL:
+Document Review.
+
+Do not transform this layout into:
+- Dashboard cards.
+- Full-width tables.
+- Vertical stacked cards.
+- Alternative dashboard layouts.
+
+Preserve the original split ratio, separator, panel dimensions, and alignment.
+
+# 8. LEFT PANEL — DAFTAR TUGAS
+
+Reconstruct the left panel exactly as shown.
+
+HEADER:
+
+Small label:
+DAFTAR TUGAS
+
+Main heading:
+Perlu Perhatian Anda
+
+Description:
+Tinjau dokumen pada tahap yang menjadi tanggung jawab Anda.
+
+Include the refresh icon button.
+
+SEARCH FIELD:
+
+Placeholder:
+Cari Dokumen, Nomor, atau Pengaju...
+
+INTERACTION:
+- Allow text input.
+- Allow clearing the search field.
+- Display focus and hover states.
+- Do not connect search to real records.
+
+EMPTY STATE:
+
+Icon: Inbox.
+
+Heading:
+Kotak masuk sudah bersih.
+
+Description:
+Pengajuan baru yang ditugaskan kepada Anda akan muncul di sini.
+
+Preserve:
+- Icon background.
+- Icon size.
+- Heading.
+- Description.
+- Center alignment.
+- Vertical spacing.
+
+FOOTER:
+
+Display:
+0 dari 0 dokumen
+
+Data langsung · TARAMEDIC
+
+Do not invent additional records.
+
+# 9. RIGHT PANEL — DOCUMENT REVIEW
+
+Reconstruct the original empty state.
+
+ICON:
+Document review icon inside a light blue circular background.
+
+HEADING:
+Pilih Dokumen Untuk Ditinjau
+
+DESCRIPTION:
+Ringkasan, pemilik, rantai persetujuan, dan catatan keputusan akan tampil di sini.
+
+SUPPORTING INFORMATION:
+
+Tindakan akhir tetap melalui modul sumber.
+
+Preserve:
+- Original icon.
+- Center alignment.
+- Typography.
+- Button-like supporting information container.
+- Original panel height.
+- Background and border.
+
+The initial state must remain empty.
+
+Do not automatically select or generate an approval document.
+
+# 10. ATUR ALUR — INTERACTIVE PREVIEW
+
+The Atur alur button must be clickable.
+
+When clicked:
+- Open a centered modal or panel.
+- Display a preview-only workflow configuration interface.
+- Show the structure of an approval workflow using empty configuration fields.
+- Allow visitors to explore available form controls.
+- Allow temporary selection and text input.
+
+IMPORTANT:
+- Do not populate fabricated workflow data.
+- Do not save configuration.
+- Do not change actual approval rules.
+- Do not connect to the backend.
+- Do not claim that workflow configuration has been saved.
+
+The modal should have a clear label:
+
+Mode Demonstrasi
+
+Any Save or Apply button must be disabled or replaced with a non-executing preview interaction.
+
+# 11. TAB INTERACTION DETAILS
+
+KOTAK MASUK:
+Preserve the exact empty inbox state from the screenshot.
+
+PENGAJUAN SAYA:
+Allow tab switching and show an appropriate empty state when no actual preview content is supplied.
+
+RIWAYAT:
+Allow tab switching and show an empty or informational state without generating fictional audit transactions.
+
+Do not invent approval histories, user identities, document numbers, or timestamps.
+
+# 12. REFRESH INTERACTION
+
+The refresh icon in the left panel must be clickable.
+
+Permitted response:
+- Brief visual feedback.
+- Optional subtle icon animation.
+- Maintain the existing empty state.
+
+Do not perform a real data refresh or backend request.
+
+# 13. FRONTEND-ONLY INTERACTION POLICY
+
+PERMITTED:
+- Navigation tab switching.
+- Search input.
+- Clear search.
+- Refresh visual feedback.
+- Open and close modal.
+- Temporary form input.
+- Dropdown selection.
+- Checkbox selection.
+- Expand/collapse.
+- Hover and focus effects.
+
+NOT PERMITTED:
+- Actual document submission.
+- Actual approval.
+- Actual rejection.
+- Actual workflow configuration.
+- Real approval routing.
+- Real audit creation.
+- Actual user permission changes.
+- Database writes.
+- Backend requests.
+- API integration.
+- Persistent data storage.
+
+All interaction states must use local frontend state only.
+
+No actual operational transactions may occur.
+
+# 14. PRIVACY AND DEMONSTRATION DISCLAIMER
+
+Include a subtle demonstration indicator:
+
+"Mode Demonstrasi — Tidak ada data yang disimpan."
+
+Do not expose:
+- Real user identities.
+- Actual approval documents.
+- Actual audit information.
+- Patient information.
+- Operational approval records.
+
+Do not place fabricated records in hidden HTML, JavaScript, or metadata.
+
+The interface must communicate that it is an interactive product preview, not an operational approval environment.
+
+# 15. VISUAL DESIGN REQUIREMENTS
+
+Preserve the existing TARAMEDIC visual identity.
+
+Use the screenshot as the visual source of truth.
+
+Maintain:
+- Cyan blue accents.
+- Navy typography.
+- Light blue-gray workspace background.
+- White panels.
+- Thin borders.
+- Rounded corners.
+- Original icon style.
+- Original typography hierarchy.
+- Original spacing.
+- Original button dimensions.
+
+Do not introduce:
+- Unnecessary gradients.
+- Large decorative illustrations.
+- Excessive shadows.
+- New card layouts.
+- Unrelated animations.
+- Unrequested visual redesigns.
+
+The result must look like the actual TARAMEDIC application.
+
+# 16. PREVIEW FRAME AND RESPONSIVENESS
+
+CRITICAL:
+
+The reconstructed application must fit the existing Interactive Module Preview frame on the company profile website.
+
+Do not create a new outer preview container.
+
+Requirements:
+- Use the existing preview frame dimensions.
+- Preserve the application layout proportions.
+- Scale proportionally.
+- Maintain the original sidebar width ratio.
+- Maintain the two-panel layout.
+- Preserve click accuracy after scaling.
+- Support internal scrolling when necessary.
+- Prevent content clipping.
+- Prevent overlapping elements.
+- Keep modal positioning centered within the preview frame.
+
+Do not stretch the screenshot.
+
+Do not use a flattened screenshot as the implementation.
+
+Use actual HTML, CSS, and frontend components.
+
+# 17. TECHNICAL ISOLATION
+
+Only implement:
+
+Manajemen Persetujuan → Kotak Persetujuan.
+
+Do not modify:
+- Existing company profile header.
+- Website navigation.
+- Hero section.
+- Pricing section.
+- Footer.
+- Other module previews.
+- Existing Farmasi preview.
+- Existing Laboratorium preview.
+- Existing Radiologi preview.
+- Existing Pelayanan Pasien previews.
+- Actual TARAMEDIC application.
+- Production database.
+- Existing approval backend.
+
+Use isolated components and scoped CSS.
+
+Reuse existing project components and design tokens wherever appropriate.
+
+# 18. QUALITY CONTROL
+
+VISUAL QC:
+- Header.
+- Breadcrumb.
+- Sidebar.
+- Active menu.
+- Page title.
+- Atur alur button.
+- Three navigation tabs.
+- Left task panel.
+- Search field.
+- Empty inbox state.
+- Right document review panel.
+- Audit information.
+- Security information.
+
+INTERACTION QC:
+- Tab switching.
+- Search input.
+- Refresh.
+- Atur alur modal.
+- Temporary form interactions.
+- Dropdowns.
+- Checkboxes.
+- Modal close.
+- Disabled/non-executing save actions.
+
+PRIVACY QC:
+- No actual patient information.
+- No real approval records.
+- No fictional transactions.
+- No actual audit entries.
+- No persistent data.
+
+REGRESSION QC:
+- All other previews remain unchanged.
+- Website layout remains unchanged.
+- Existing preview frame remains unchanged.
+- Production TARAMEDIC remains untouched.
+
+# 19. FINAL ACCEPTANCE CRITERIA
+
+The task is complete when:
+
+1. Kotak Persetujuan visually matches the latest screenshot.
+2. The original two-panel layout is preserved.
+3. All three navigation tabs are interactive.
+4. The search field accepts temporary input.
+5. The refresh button provides visual feedback.
+6. Atur alur opens a preview-only interface.
+7. Forms can be explored without submitting data.
+8. No dummy approval transactions are generated.
+9. No real backend or database operations occur.
+10. Other website modules remain unaffected.
+
+FINAL DIRECTIVE:
+
+REPLICATE THE EXISTING TARAMEDIC KOTAK PERSETUJUAN INTERFACE.
+
+PRESERVE THE ORIGINAL EMPTY STATE.
+
+PROVIDE INTERACTIVE FRONTEND EXPLORATION ONLY.
+
+DO NOT GENERATE DUMMY TRANSACTIONS.
+
+DO NOT EXECUTE REAL APPROVAL ACTIONS.
+
+DO NOT MODIFY THE EXISTING OPERATIONAL APPLICATION.

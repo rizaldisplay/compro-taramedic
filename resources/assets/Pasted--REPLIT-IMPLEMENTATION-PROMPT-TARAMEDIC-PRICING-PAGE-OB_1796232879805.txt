@@ -1,0 +1,120 @@
+# REPLIT IMPLEMENTATION PROMPT — TARAMEDIC PRICING PAGE
+
+## OBJECTIVE
+Build a dedicated Pricing page for the TARAMEDIC website using a combination of SaaS Pricing Cards and Interactive Feature Comparison Matrix.
+
+Reference the supplied AIDO Klinika screenshots for information hierarchy and layout inspiration only. Do not copy AIDO branding, colors, typography, or visual identity.
+
+## 1. NAVIGATION
+- Add a dedicated "Harga" item to the existing main navigation.
+- Route to `/harga`.
+- Preserve the existing header, navigation behavior, footer, and global website layout.
+- Do not redesign unrelated website sections.
+
+## 2. PRICING HERO
+Create a clean and centered introductory section:
+- Heading: "Solusi Digital untuk Setiap Kebutuhan Klinik"
+- Short professional supporting description.
+- Use existing TARAMEDIC typography and design tokens.
+- Avoid oversized decorative graphics.
+
+## 3. PRICING CARDS
+Create three equal-height responsive pricing cards.
+
+CARD 1 — TARAMEDIC CLINIC
+Price: Rp499.000 / fasilitas / bulan.
+Description: Operational solution for outpatient clinics.
+Show 4–6 key features.
+CTA: Jadwalkan Demo.
+
+CARD 2 — TARAMEDIC CLINIC PRO
+Price: Rp1.249.000 / fasilitas / bulan.
+Badge: Paling Direkomendasikan.
+Description: Integrated clinic operations, pharmacy, and inventory.
+Show 4–6 key features.
+CTA: Jadwalkan Demo.
+Make this the visually highlighted card using Taramedic Cyan #01A5D0.
+
+CARD 3 — TARAMEDIC ENTERPRISE
+Price: Hubungi Kami.
+Description: Customized operational and implementation requirements.
+CTA: Konsultasikan Kebutuhan.
+
+Do not introduce registration or free-trial flows.
+
+## 4. FEATURE COMPARISON MATRIX
+Create one centralized comparison table below the pricing cards.
+
+Columns:
+- Modul dan Fitur
+- Clinic
+- Clinic Pro
+- Enterprise
+
+Organize modules into collapsible categories:
+- Administrasi
+- Antrean
+- Pelayanan Klinis
+- Farmasi & Persediaan
+- Keuangan & Pengadaan
+- Pengelolaan Sistem
+
+Use:
+- Cyan check icons for included features.
+- Neutral grey dash for excluded features.
+- "Sesuai Penawaran" for Enterprise.
+
+Use the existing TARAMEDIC menu and module terminology. Do not invent modules or claim unverified integrations.
+
+## 5. INTERACTION
+- Implement expandable/collapsible module categories.
+- Add subtle hover feedback using Taramedic Cyan.
+- Keep comparison column headers visible when scrolling horizontally.
+- Make all CTAs functional using existing website contact/demo routes.
+- Do not create fake forms or nonfunctional buttons.
+
+## 6. VISUAL GUIDELINES
+Strictly follow existing TARAMEDIC Design Guidelines:
+- Primary: #01A5D0.
+- Navy: #102D46.
+- Background: white and light cyan.
+- Existing Roboto font.
+- Consistent typography, spacing, radius, and button styles.
+- Professional healthcare SaaS aesthetic.
+- Avoid excessive shadows, gradients, animations, and decorative effects.
+
+## 7. RESPONSIVE DESIGN
+Desktop:
+- Three horizontal pricing cards.
+- Full comparison matrix.
+
+Tablet:
+- Maintain card proportions with appropriate spacing.
+
+Mobile:
+- Stack pricing cards vertically.
+- Use horizontal scrolling for the comparison matrix.
+- Keep package labels visible.
+- Ensure no horizontal overflow on the overall page.
+
+## 8. IMPORTANT IMPLEMENTATION RESTRICTIONS
+- Do not modify existing Home, Features, Modules, Benefits, About Us, or Contact sections.
+- Do not modify existing header and footer design.
+- Do not change existing copywriting outside the new Pricing page.
+- Do not introduce package-based RBAC restrictions.
+- Do not assume subscription billing or feature-locking infrastructure exists.
+- Do not claim that external integrations are operational without verification.
+- Do not add account limits or unit quotas that have not been approved.
+
+## 9. FINAL VALIDATION
+Verify:
+- Pricing page route works.
+- Navigation link works.
+- Pricing cards display correctly.
+- Comparison matrix matches approved package definitions.
+- Accordion works.
+- CTA buttons lead to valid existing destinations.
+- Responsive behavior works at desktop, tablet, and mobile breakpoints.
+- Existing website pages remain unaffected.
+
+Deliver the completed implementation and a concise summary of changed files and validation results.

@@ -1,0 +1,177 @@
+# REPLIT PROMPT — IMPLEMENTASI MENU PRODUK TARAMEDIC
+
+## OBJECTIVE
+Tambahkan halaman khusus **Produk** pada website TARAMEDIC untuk menampilkan ekosistem produk yang mencakup Software dan Hardware.
+
+Gunakan aset gambar terlampir:
+`03 Taramedic - Design Mesin Kios Q - Anjungan Antrean Mandiri copy.jpg`
+
+Jadikan gambar tersebut sebagai referensi visual utama untuk produk TARAMEDIC Kios Q.
+
+## 1. NAVIGATION
+Tambahkan menu **Produk** pada navigasi utama.
+
+Susunan menu:
+- Beranda
+- Fitur
+- Modul
+- Produk
+- Manfaat
+- Harga
+- Tentang Kami
+- Kontak
+
+Ketentuan:
+- Produk merupakan halaman tersendiri dengan route `/produk`.
+- Pertahankan desain header, logo, navigasi, dan footer existing.
+- Jangan mengubah struktur halaman lain.
+
+## 2. PRODUCT PAGE — HERO SECTION
+
+Buat hero section dengan tampilan modern, profesional, dan minimalis.
+
+Headline:
+"Ekosistem Teknologi untuk Operasional Klinik"
+
+Deskripsi:
+"Solusi teknologi terintegrasi melalui perangkat lunak dan perangkat pendukung untuk membantu meningkatkan efisiensi pengelolaan fasilitas kesehatan."
+
+Gunakan ilustrasi atau komposisi produk yang relevan.
+
+## 3. PRODUCT CATEGORY
+
+Buat dua kategori utama menggunakan layout card yang konsisten.
+
+### CATEGORY A — SOFTWARE
+Nama produk:
+TARAMEDIC Clinic
+
+Kategori:
+Clinic Management Information System
+
+Deskripsi:
+"Sistem Informasi Manajemen Klinik terintegrasi untuk mendukung pengelolaan administrasi, pelayanan klinis, farmasi, persediaan, dan operasional klinik."
+
+CTA:
+"Pelajari Produk"
+
+### CATEGORY B — HARDWARE
+Nama produk:
+TARAMEDIC Kios Q
+
+Kategori:
+Anjungan Antrean Mandiri
+
+Deskripsi:
+"Perangkat kios mandiri yang dirancang untuk mendukung proses pendaftaran, pengambilan nomor antrean, dan pencetakan tiket antrean secara terintegrasi dengan sistem TARAMEDIC."
+
+CTA:
+"Pelajari Produk"
+
+Gunakan aset gambar Mesin Kios Q yang dilampirkan. Jangan mengganti desain fisik perangkat, warna cyan-putih, bentuk casing, atau komponen hardware.
+
+## 4. DETAIL PRODUCT — TARAMEDIC KIOS Q
+
+Buat halaman atau detail section khusus untuk TARAMEDIC Kios Q.
+
+Susunan:
+
+A. Product Overview
+- Nama produk: TARAMEDIC Kios Q
+- Nama kategori: Anjungan Antrean Mandiri
+- Deskripsi fungsi perangkat.
+
+B. Product Gallery
+Tampilkan aset desain produk dengan kualitas visual tinggi.
+Pertahankan seluruh perspektif:
+- Tampak depan.
+- Tampak belakang (pintu tertutup).
+- Tampak belakang (pintu terbuka).
+- Tampak samping.
+
+Jangan memotong bagian perangkat atau mengubah proporsi gambar.
+
+C. Key Features
+
+Tampilkan fitur berdasarkan komponen yang terlihat pada aset:
+- Layar sentuh.
+- Pemindai barcode.
+- Printer tiket antrean.
+- Sensor sidik jari.
+
+Jangan menambahkan spesifikasi atau kemampuan hardware yang belum diverifikasi.
+
+D. System Integration
+
+Jelaskan keterkaitan perangkat dengan ekosistem TARAMEDIC, khususnya:
+- Pendaftaran pasien.
+- Pengambilan nomor antrean.
+- Pencetakan tiket antrean.
+- Integrasi dengan Mesin Antrean dan Layar Antrean TARAMEDIC.
+
+Jangan mengklaim integrasi yang belum tersedia atau belum diuji.
+
+E. Technical Specifications
+
+Sediakan area informasi spesifikasi teknis yang dapat dilengkapi kemudian.
+Jangan mengarang ukuran layar, prosesor, RAM, kapasitas printer, konektivitas, atau spesifikasi lainnya.
+
+F. CTA
+Gunakan tombol:
+"Request Demo"
+"Konsultasikan Produk"
+
+## 5. VISUAL DESIGN GUIDELINES
+
+WAJIB mengikuti TARAMEDIC Design Guidelines existing.
+
+- Primary color: #01A5D0.
+- Navy sebagai warna sekunder.
+- Background putih dan light cyan.
+- Font menggunakan Roboto existing.
+- Heading tegas dan profesional.
+- Layout desktop mengikuti standar website existing.
+- Border radius konsisten.
+- Spacing proporsional dan tidak terlalu renggang.
+- Ikon menggunakan satu gaya visual yang konsisten.
+- Hindari dekorasi berlebihan, gradient mencolok, dan shadow berlebihan.
+
+## 6. RESPONSIVE DESIGN
+
+Desktop:
+- Kategori Software dan Hardware menggunakan layout dua kolom.
+- Detail produk menggunakan komposisi gambar dan informasi yang seimbang.
+
+Tablet:
+- Sesuaikan ukuran kartu dan gambar tanpa menghilangkan proporsi.
+
+Mobile:
+- Kartu produk tersusun vertikal.
+- Galeri produk responsif.
+- Gambar tidak terpotong.
+- CTA mudah diakses.
+
+## 7. IMPLEMENTATION RESTRICTIONS
+
+- Jangan mengubah copywriting halaman existing di luar halaman Produk.
+- Jangan mengubah header dan footer.
+- Jangan mengubah identitas visual TARAMEDIC.
+- Jangan membuat spesifikasi hardware fiktif.
+- Jangan menambahkan fitur yang belum terverifikasi.
+- Gunakan kembali komponen UI existing apabila tersedia.
+- Pastikan semua navigasi dan CTA berfungsi.
+- Jangan membuat halaman produk hanya berupa gambar tanpa informasi produk.
+
+## 8. FINAL VALIDATION
+
+Periksa:
+1. Menu Produk tampil di navigasi utama.
+2. Route `/produk` berfungsi.
+3. TARAMEDIC Clinic dan Kios Q tampil sebagai dua kategori produk.
+4. Aset Mesin Kios Q tampil sesuai gambar referensi.
+5. Galeri memperlihatkan empat perspektif perangkat.
+6. Detail produk informatif dan proporsional.
+7. Tampilan desktop, tablet, dan mobile konsisten.
+8. Header, footer, dan halaman existing tidak berubah.
+
+Setelah implementasi, berikan ringkasan file yang diubah, komponen baru, route, dan hasil pengujian.

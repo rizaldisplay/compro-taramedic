@@ -1,0 +1,60 @@
+REVISI IKON — SECTION "SIMBOL IDENTITAS TARAMEDIC"
+
+OBJECTIVE
+
+Lakukan penggantian ikon pada tiga kartu di section "Simbol Identitas TARAMEDIC" berdasarkan screenshot halaman existing.
+
+Fokus hanya pada ikon. Jangan mengubah layout, konten teks, ukuran kartu, urutan kartu, warna section, maupun struktur halaman.
+
+1. MEDICAL CROSS
+
+- Ganti ikon heartbeat/hati saat ini.
+- Gunakan ikon Medical Cross atau Plus Medis (+).
+- Bentuk geometris sederhana, simetris, dan mudah dikenali.
+- Jangan menggunakan ikon hati, jantung, pulse, atau ECG.
+- Ikon harus langsung merepresentasikan simbol medis.
+
+2. HURUF T & M
+
+- Ganti ikon monitor saat ini.
+- Gunakan ikon typography, letterform, atau custom monogram T + M.
+- Prioritaskan monogram T dan M yang terintegrasi secara visual.
+- Gunakan desain minimalis, geometris, dan profesional.
+- Jangan menggunakan ikon komputer, monitor, keyboard, atau perangkat elektronik.
+
+3. WARNA BIRU
+
+- Ganti ikon shield saat ini.
+- Gunakan ikon artist palette / color palette / paint palette.
+- Ikon harus menggambarkan palet warna atau tempat cat dengan beberapa titik warna.
+- Bentuk outline yang bersih dan sederhana.
+- Jangan menggunakan ikon shield, security, atau protection.
+
+DESIGN CONSISTENCY
+
+- Pertahankan gaya ikon outline.
+- Warna utama ikon: cyan TARAMEDIC #01A5D0.
+- Background icon container tetap menggunakan cyan sangat muda.
+- Ukuran, alignment, padding, dan radius mengikuti ikon pada kartu lainnya.
+- Gunakan satu library ikon yang konsisten.
+- Stroke weight seluruh ikon harus seragam.
+- Pastikan ikon tetap jelas pada layar mobile maupun desktop.
+
+IMPLEMENTATION RULES
+
+1. Audit komponen ikon existing sebelum mengubah kode.
+2. Ganti hanya tiga ikon yang disebutkan.
+3. Pertahankan ikon Medical Cross, Huruf T & M, dan Warna Biru sesuai makna masing-masing.
+4. Jangan mengubah ikon EKG / Detak Jantung.
+5. Jangan mengubah ikon lain pada section maupun halaman lainnya.
+6. Jangan menambahkan animasi, efek glow, atau dekorasi tambahan.
+7. Jika library ikon tidak menyediakan monogram T+M yang sesuai, buat custom SVG sederhana yang konsisten dengan gaya ikon existing.
+
+ACCEPTANCE CRITERIA
+
+- Medical Cross menampilkan simbol tambah medis, bukan hati.
+- Huruf T & M menampilkan representasi tipografi atau monogram huruf.
+- Warna Biru menampilkan palet cat atau palet warna.
+- Ketiga ikon memiliki gaya visual yang seragam.
+- Tidak ada perubahan layout atau konten kartu.
+- Tidak ada regresi tampilan mobile dan desktop.

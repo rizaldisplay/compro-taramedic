@@ -1,0 +1,83 @@
+# TASK: REVISI COPYWRITING SECTION EKOSISTEM PRODUK TARAMEDIC
+
+## 1. TUJUAN
+
+Lakukan penyempurnaan redaksi pada section Ekosistem Produk TARAMEDIC agar:
+- Pesan lebih jelas dan tidak ambigu.
+- Mencerminkan cakupan produk TARAMEDIC.
+- Tidak membatasi positioning hanya pada klinik.
+- Menggunakan bahasa profesional, ringkas, dan mudah dipahami.
+- Menghindari pengulangan makna.
+
+## 2. REDAKSI FINAL — WAJIB DIGUNAKAN
+
+**LABEL SECTION**
+
+EKOSISTEM PRODUK TARAMEDIC
+
+**JUDUL SECTION**
+
+Solusi Teknologi Fasilitas Kesehatan
+
+**DESKRIPSI SECTION**
+
+Perpaduan sistem informasi dan perangkat pendukung untuk menunjang pengelolaan administrasi, pelayanan medis, serta operasional fasilitas kesehatan.
+
+Gunakan redaksi tersebut secara persis. Jangan membuat alternatif atau menambahkan kalimat baru.
+
+## 3. BATASAN SCOPE
+
+HANYA revisi tiga elemen:
+1. Label section.
+2. Judul section.
+3. Deskripsi section.
+
+DILARANG mengubah:
+- Layout section.
+- Posisi elemen.
+- Ukuran dan jenis font.
+- Warna teks.
+- Background.
+- Spacing.
+- Animasi.
+- Kartu atau kategori produk.
+- Nama dan deskripsi produk.
+- Gambar atau ilustrasi produk.
+- Tombol CTA.
+- Section lainnya.
+- CMS di luar tiga field terkait.
+
+## 4. ATURAN IMPLEMENTASI
+
+- Gunakan sumber konten existing.
+- Jika konten dikelola melalui CMS, perbarui hanya field pada record aktif.
+- Jangan membuat section baru.
+- Jangan menduplikasi konten.
+- Jangan mengubah komponen visual.
+- Pertahankan struktur dan hierarki section existing.
+- Pastikan redaksi tampil konsisten pada desktop, tablet, dan mobile.
+
+## 5. QUALITY CONTROL
+
+Setelah implementasi:
+1. Pastikan label sesuai naskah final.
+2. Pastikan judul sesuai naskah final.
+3. Pastikan deskripsi sesuai naskah final.
+4. Pastikan tidak ada kata atau klaim tambahan.
+5. Periksa keterbacaan dan pemenggalan baris.
+6. Pastikan tidak ada perubahan pada kategori maupun konten produk.
+7. Pastikan section lain tetap identik dengan kondisi sebelumnya.
+
+## 6. LAPORAN PENYELESAIAN
+
+Laporkan:
+- Redaksi sebelum dan sesudah.
+- Field CMS atau komponen yang diperbarui.
+- Hasil pemeriksaan desktop dan mobile.
+- Konfirmasi tidak ada perubahan di luar scope.
+
+**INSTRUKSI FINAL:**
+
+ONLY COPYWRITING REVISION.
+
+Jangan melakukan redesign. Jangan mengubah konten produk. Jangan melakukan improvisasi redaksi. Implementasikan hanya tiga perubahan teks yang telah ditentukan.

@@ -1,0 +1,68 @@
+Lakukan FINAL REVISION pada seluruh spacing footer website TARAMEDIC berdasarkan screenshot existing.
+
+**TUJUAN UTAMA:**
+Membuat seluruh teks footer lebih rapat, compact, konsisten, dan profesional. Saat ini jarak vertikal antarbaris terlalu lebar sehingga footer terlihat renggang.
+
+### 1. STANDAR SPACING
+Gunakan prinsip SINGLE SPACING seperti Microsoft Word:
+- Line-height teks: 1.0–1.15.
+- Jarak antar-link menu: 10–12px.
+- Jarak heading kolom ke link pertama: 20px.
+- Margin default paragraf: 0.
+- Hilangkan padding dan margin vertikal yang tidak diperlukan.
+
+### 2. KOLOM MENU, SOLUSI, DAN LAYANAN
+- Samakan jarak vertikal seluruh item.
+- Gunakan flex-direction: column.
+- Gunakan gap: 10–12px.
+- Jangan gunakan justify-content: space-between.
+- Pastikan tinggi setiap baris mengikuti kebutuhan teks, bukan ruang kosong container.
+
+### 3. KOLOM DESKRIPSI TARAMEDIC
+- Pertahankan logo dan ukuran existing.
+- Rapikan jarak logo dengan deskripsi.
+- Gunakan line-height 1.15 untuk deskripsi.
+- Rapikan jarak tagline dengan deskripsi.
+- Hindari jarak vertikal berlebihan.
+
+### 4. KOLOM HUBUNGI KAMI
+- Rapikan jarak nama perusahaan, deskripsi, email, website, dan alamat.
+- Gunakan line-height 1.15 untuk paragraf.
+- Jarak antar-item kontak dibuat konsisten dan compact.
+- Pertahankan posisi ikon di sebelah kiri teks.
+- Pastikan teks alamat tetap terbaca dengan baik.
+
+### 5. IMPLEMENTASI TEKNIS
+Periksa seluruh CSS footer existing, termasuk:
+- gap
+- row-gap
+- margin
+- padding
+- line-height
+- min-height
+- justify-content
+- paragraph default spacing
+
+Identifikasi dan perbaiki sumber spacing yang menyebabkan jarak terlalu lebar. Jangan sekadar menambahkan CSS override.
+
+### 6. BATASAN
+- Jangan mengubah copywriting.
+- Jangan mengubah font existing.
+- Jangan mengubah warna background dan warna teks.
+- Jangan mengubah logo maupun proporsinya.
+- Jangan mengubah struktur empat kolom.
+- Jangan mengubah ikon dan identitas visual.
+- Jangan mengubah konten footer.
+
+### 7. VALIDASI AKHIR
+Pastikan:
+- Semua kolom memiliki ritme vertikal yang konsisten.
+- Tidak ada jarak kosong berlebihan.
+- Footer terlihat lebih padat dan proporsional.
+- Tidak ada teks yang bertumpuk.
+- Tampilan desktop dan mobile tetap responsif.
+
+**INSTRUKSI PENTING:**
+Jadikan SINGLE SPACING Microsoft Word sebagai acuan visual keseluruhan teks footer. Jangan mempertahankan jarak lama. Terapkan perubahan langsung pada komponen dan CSS sumber footer existing, kemudian periksa hasil render aktual.
+
+Jangan melakukan perubahan di luar area footer.

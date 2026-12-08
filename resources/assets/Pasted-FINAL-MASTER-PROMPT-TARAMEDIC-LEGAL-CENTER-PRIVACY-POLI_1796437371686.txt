@@ -1,0 +1,734 @@
+FINAL MASTER PROMPT — TARAMEDIC LEGAL CENTER
+
+PRIVACY POLICY · TERMS & CONDITIONS · DISCLAIMER
+
+PROJECT: TARAMEDIC Company Profile Website
+COMPANY: PT Padat Karya Teknologi
+IMPLEMENTATION: Existing Website Enhancement
+REFERENCE: Approved TARAMEDIC Legal Center UI/UX Mockup
+SCOPE: Three Existing Legal Pages Only
+
+---
+
+1. PROJECT OBJECTIVE
+
+Lakukan redesign dan penyempurnaan UI/UX serta implementasi konten pada tiga halaman legal website TARAMEDIC:
+
+1. Kebijakan Privasi
+2. Syarat & Ketentuan
+3. Disclaimer
+
+Gunakan mockup visual yang telah diberikan sebagai acuan utama desain.
+
+Tujuan implementasi:
+
+- Mengubah halaman legal yang saat ini terlihat seperti halaman draft sederhana menjadi halaman legal perusahaan yang profesional.
+- Menghadirkan sistem desain konsisten pada ketiga halaman.
+- Menampilkan konten legal secara terstruktur, nyaman dibaca, dan mudah dinavigasi.
+- Menyesuaikan layout desktop dan mobile.
+- Mempertahankan identitas visual TARAMEDIC.
+- Mengintegrasikan konten dengan CMS existing apabila modul CMS sudah tersedia.
+- Menghilangkan ruang kosong berlebihan pada halaman.
+- Menghilangkan banner draft dari halaman publik setelah dokumen memperoleh persetujuan internal.
+
+PENTING: Jangan membuat halaman baru dengan URL berbeda apabila halaman legal existing sudah tersedia. Pertahankan route, slug, dan struktur navigasi existing.
+
+2. PRE-IMPLEMENTATION AUDIT
+
+Sebelum melakukan perubahan kode, audit terlebih dahulu:
+
+1. Identifikasi route ketiga halaman legal.
+2. Identifikasi komponen halaman legal existing.
+3. Periksa struktur header, footer, dan layout global.
+4. Periksa sistem CMS dan sumber konten legal.
+5. Periksa sistem multilingual Indonesia dan English.
+6. Periksa routing dan navigasi footer.
+7. Periksa responsive breakpoint yang digunakan.
+8. Identifikasi komponen yang dapat digunakan kembali.
+
+Periksa apakah konten saat ini tersimpan melalui CMS, database, file konfigurasi, atau komponen statis.
+
+Jangan membuat sistem CMS baru apabila pengelolaan konten existing sudah tersedia.
+
+Jangan membuat duplikasi konten antara CMS dan komponen frontend.
+
+Sebelum implementasi, buat daftar komponen dan file yang akan diubah.
+
+3. DESIGN SYSTEM
+
+Gunakan identitas visual TARAMEDIC yang sudah digunakan pada website.
+
+Brand Colors
+
+- Primary Cyan: #01A5D0
+- Dark Navy: gunakan warna navy existing TARAMEDIC.
+- Light Cyan: gunakan warna cyan sangat muda untuk background section.
+- Background: #FFFFFF dan light blue-gray.
+- Primary Text: dark navy.
+- Secondary Text: abu-abu kebiruan.
+- Border: cyan-gray tipis.
+- Warning: warna amber lembut hanya untuk status yang memang membutuhkan perhatian.
+
+Typography
+
+- Font: Roboto.
+- Heading: bold atau semibold.
+- Body: regular.
+- Gunakan hierarki tipografi konsisten.
+- Hindari teks terlalu kecil, terutama pada mobile.
+
+Visual Language
+
+Gunakan pendekatan:
+
+Modern Healthcare Corporate Legal Documentation
+
+Karakter desain:
+
+- Clean.
+- Professional.
+- Minimalist.
+- Trustworthy.
+- Structured.
+- Readable.
+- Corporate healthcare technology.
+
+Hindari:
+
+- Efek neon berlebihan.
+- Gradient yang terlalu kuat.
+- Shadow terlalu tebal.
+- Card berlebihan.
+- Ilustrasi dekoratif yang mengganggu konten.
+- Typography terlalu kecil.
+- Layout seperti halaman blog biasa.
+
+4. GLOBAL LEGAL PAGE STRUCTURE
+
+Ketiga halaman harus menggunakan satu shared layout component.
+
+Buat atau manfaatkan komponen reusable, misalnya:
+
+- LegalPageLayout
+- LegalHero
+- LegalTableOfContents
+- LegalContent
+- LegalSection
+- LegalFooterNavigation
+
+Nama komponen menyesuaikan konvensi proyek existing.
+
+Struktur umum:
+
+1. Existing Website Header
+2. Legal Hero Section
+3. Main Legal Content
+4. Table of Contents
+5. Numbered Legal Sections
+6. Related Legal Navigation
+7. Existing Website Footer
+
+Jangan membuat header atau footer baru yang terpisah dari website utama.
+
+5. LEGAL HERO SECTION
+
+Redesign bagian hero ketiga halaman.
+
+Desktop Layout
+
+Gunakan background light cyan-blue dengan gradasi lembut.
+
+Komposisi:
+
+- Kiri: label LEGAL, judul halaman, tanggal pembaruan, deskripsi.
+- Kanan: ilustrasi tematik sesuai halaman.
+- Hero tidak boleh terlalu tinggi.
+- Ilustrasi memiliki ukuran proporsional dan tidak menutupi teks.
+
+Judul:
+
+Kebijakan Privasi
+Syarat & Ketentuan
+Disclaimer
+
+Label:
+
+LEGAL
+
+Deskripsi masing-masing halaman:
+
+Kebijakan Privasi
+
+"Ketentuan mengenai pengumpulan, penggunaan, penyimpanan, dan pelindungan data pribadi pengunjung website TARAMEDIC."
+
+Syarat & Ketentuan
+
+"Ketentuan penggunaan website, informasi produk, layanan, dan fasilitas komunikasi TARAMEDIC."
+
+Disclaimer
+
+"Penjelasan mengenai ruang lingkup informasi, materi visual, produk, dan batas tanggung jawab pada website TARAMEDIC."
+
+Tanggal:
+
+Terakhir diperbarui: [Tanggal yang dikonfigurasi melalui CMS]
+
+Jangan menggunakan tanggal hardcoded apabila CMS telah menyediakan field tanggal publikasi.
+
+Mobile Layout
+
+- Judul tampil di bagian atas.
+- Deskripsi berada tepat di bawah judul.
+- Ilustrasi dapat ditempatkan di sisi kanan atau di bawah konten.
+- Hindari ilustrasi yang membuat hero terlalu tinggi.
+- Pastikan seluruh teks tetap mudah dibaca.
+- Tidak ada horizontal overflow.
+
+6. ILLUSTRATION DIRECTION
+
+Gunakan ilustrasi yang konsisten dengan brand TARAMEDIC.
+
+Jika asset ilustrasi existing sudah tersedia dan relevan, prioritaskan penggunaan asset tersebut.
+
+Jika belum tersedia, buat ilustrasi baru menggunakan asset visual yang sesuai.
+
+A. Privacy Policy
+
+Tema: Data Privacy & Protection.
+
+Visual:
+
+- Shield.
+- Padlock.
+- Database.
+- Secure document.
+- Data protection symbols.
+
+Dominant colors:
+Cyan, white, navy.
+
+B. Terms & Conditions
+
+Tema: Legal Documentation & Agreement.
+
+Visual:
+
+- Document.
+- Checklist.
+- Pen.
+- Legal verification.
+- Agreement symbols.
+
+Dominant colors:
+Cyan, white, navy.
+
+C. Disclaimer
+
+Tema: Information & Transparency.
+
+Visual:
+
+- Information symbol.
+- Document.
+- Information cards.
+- Illustration/photo reference symbol.
+
+Dominant colors:
+Cyan, white, navy.
+
+Ketiga ilustrasi harus memiliki gaya visual yang sama.
+
+Jangan menggunakan emoji sebagai ilustrasi utama.
+
+7. MAIN CONTENT LAYOUT
+
+Ini merupakan bagian terpenting.
+
+Gunakan layout dua kolom untuk desktop.
+
+Desktop
+
+Main container:
+
+- Max width sekitar 1200 px.
+- Center aligned.
+- Padding horizontal konsisten.
+
+Left column:
+
+- Lebar sekitar 260–280 px.
+- Berisi daftar isi.
+- Sticky saat scrolling.
+- Memiliki background putih.
+- Border tipis.
+- Rounded corners secukupnya.
+
+Right column:
+
+- Menggunakan sisa lebar container.
+- Berisi seluruh konten dokumen.
+- Background putih.
+- Tidak perlu membungkus setiap paragraf dengan card.
+
+Gap antar kolom:
+24–32 px.
+
+Table of Contents
+
+Judul:
+
+DAFTAR ISI
+
+Daftar isi mengambil judul langsung dari section dokumen.
+
+Contoh:
+
+01 — Tentang Pengelola Website
+02 — Ruang Lingkup Kebijakan
+03 — Informasi yang Dikumpulkan
+04 — Tujuan Penggunaan Data
+05 — Dasar Pemrosesan Data
+06 — Penyimpanan dan Masa Retensi
+07 — Pembagian dan Pengungkapan Data
+08 — Keamanan Data Pribadi
+09 — Hak Pemilik Data
+10 — Cookie dan Pencatatan Aktivitas
+11 — Pelindungan Informasi Kesehatan
+12 — Perubahan Kebijakan
+13 — Kontak dan Permintaan Terkait Data Pribadi
+
+Ketentuan:
+
+- Klik daftar isi akan scroll ke section terkait.
+- Gunakan smooth scrolling.
+- Active section ditandai cyan.
+- Daftar isi mengikuti section aktif ketika pengunjung melakukan scroll.
+- Pastikan sticky navigation tidak tertutup header.
+- Gunakan scroll-margin-top pada setiap section.
+
+Jangan membuat daftar isi statis yang tidak terhubung dengan section aktual.
+
+Mobile
+
+Pada mobile, jangan mempertahankan sidebar dua kolom.
+
+Ubah daftar isi menjadi accordion atau dropdown:
+
+"Daftar Isi" + Chevron.
+
+Ketika dibuka, tampilkan seluruh judul subbagian.
+
+Ketika salah satu judul dipilih:
+
+- Tutup dropdown.
+- Scroll ke bagian yang dipilih.
+- Pastikan judul section tidak tertutup header.
+
+Konten dokumen ditampilkan satu kolom dengan lebar penuh.
+
+8. TYPOGRAPHY AND CONTENT FORMATTING
+
+Terapkan aturan berikut:
+
+Document Title
+
+- 28–36 px desktop.
+- 23–28 px mobile.
+- Font weight 700.
+
+Section Heading
+
+- 20–24 px desktop.
+- 18–21 px mobile.
+- Font weight 700.
+- Warna navy.
+
+Contoh:
+
+1. Tentang Pengelola Website
+
+Body Text
+
+- 15–16 px desktop.
+- 14–16 px mobile.
+- Line height 1.7–1.85.
+- Warna secondary text.
+- Text alignment left.
+
+List
+
+- Bullet list menggunakan marker cyan.
+- Numbered list menggunakan angka yang konsisten.
+- Jarak antar-item 8–12 px.
+
+Divider
+
+Gunakan border tipis untuk memisahkan kelompok section.
+
+Jangan:
+
+- Menggunakan paragraf terlalu rapat.
+- Menjadikan seluruh konten satu blok teks.
+- Menggunakan justify yang menyebabkan jarak antarkata tidak konsisten.
+- Menggunakan card untuk setiap paragraf.
+- Mengubah substansi dokumen hanya demi menyesuaikan tampilan.
+
+9. PAGE 01 — KEBIJAKAN PRIVASI
+
+Gunakan naskah final berikut secara utuh.
+
+Jangan mengurangi, merangkum, atau mengubah substansi legal.
+
+TITLE:
+Kebijakan Privasi
+
+DESCRIPTION:
+Ketentuan mengenai pengumpulan, penggunaan, penyimpanan, dan pelindungan data pribadi pengunjung website TARAMEDIC.
+
+CONTENT:
+
+[MASUKKAN NASKAH FINAL KEBIJAKAN PRIVASI DARI DOKUMEN YANG TELAH DISETUJUI, MULAI DARI PENDAHULUAN HINGGA KONTAK DAN PERMINTAAN TERKAIT DATA PRIBADI.]
+
+Pastikan seluruh 13 section tersedia:
+
+1. Tentang Pengelola Website
+2. Ruang Lingkup Kebijakan
+3. Informasi yang Dikumpulkan
+4. Tujuan Penggunaan Data
+5. Dasar Pemrosesan Data Pribadi
+6. Penyimpanan dan Masa Retensi Data
+7. Pembagian dan Pengungkapan Data
+8. Keamanan Data Pribadi
+9. Hak Pemilik Data Pribadi
+10. Cookie dan Pencatatan Aktivitas Website
+11. Pelindungan Informasi Kesehatan
+12. Perubahan Kebijakan Privasi
+13. Kontak dan Permintaan Terkait Data Pribadi
+
+10. PAGE 02 — SYARAT & KETENTUAN
+
+Gunakan naskah final berikut secara utuh.
+
+TITLE:
+Syarat & Ketentuan
+
+DESCRIPTION:
+Ketentuan penggunaan website, informasi produk, layanan, dan fasilitas komunikasi TARAMEDIC.
+
+CONTENT:
+
+[MASUKKAN NASKAH FINAL SYARAT & KETENTUAN DARI DOKUMEN YANG TELAH DISETUJUI, MULAI DARI PENDAHULUAN HINGGA KONTAK.]
+
+Pastikan seluruh 15 section tersedia:
+
+1. Definisi
+2. Ruang Lingkup Penggunaan
+3. Ketentuan Akses Website
+4. Informasi Produk dan Layanan
+5. Konsultasi dan Permintaan Demonstrasi
+6. Harga, Paket, dan Penawaran Komersial
+7. Hak Kekayaan Intelektual
+8. Larangan Penggunaan
+9. Tautan ke Layanan Pihak Ketiga
+10. Ketersediaan dan Perubahan Website
+11. Hubungan dengan Perjanjian Penggunaan TARAMEDIC
+12. Batas Tanggung Jawab
+13. Hukum yang Berlaku
+14. Perubahan Syarat & Ketentuan
+15. Kontak
+
+11. PAGE 03 — DISCLAIMER
+
+Gunakan naskah final berikut secara utuh.
+
+TITLE:
+Disclaimer
+
+DESCRIPTION:
+Penjelasan mengenai ruang lingkup informasi, materi visual, produk, dan batas tanggung jawab pada website TARAMEDIC.
+
+CONTENT:
+
+[MASUKKAN NASKAH FINAL DISCLAIMER DARI DOKUMEN YANG TELAH DISETUJUI, MULAI DARI PENDAHULUAN HINGGA KONTAK.]
+
+Pastikan seluruh 10 section tersedia:
+
+1. Informasi Umum
+2. Informasi Produk dan Fitur TARAMEDIC
+3. Ilustrasi, Mockup, dan Visualisasi
+4. Integrasi dan Layanan Pihak Ketiga
+5. Batas Penggunaan dalam Pelayanan Kesehatan
+6. Informasi dan Materi dari Pihak Ketiga
+7. Ketersediaan Website
+8. Batas Tanggung Jawab
+9. Pembaruan Disclaimer
+10. Kontak dan Konfirmasi Informasi
+
+PENTING:
+
+Jangan mengganti isi dokumen dengan placeholder di atas.
+
+Ambil naskah final lengkap yang sudah diberikan dalam percakapan atau tersedia pada CMS/source proyek. Jika konten tersebut tidak tersedia dalam kode atau CMS, hentikan pengisian konten dan laporkan bagian yang membutuhkan input, jangan membuat redaksi legal baru sendiri.
+
+12. RELATED LEGAL NAVIGATION
+
+Di bagian bawah setiap halaman, tambahkan navigasi sederhana untuk menghubungkan ketiga halaman legal.
+
+Contoh:
+
+Dokumen Terkait
+
+- Kebijakan Privasi
+- Syarat & Ketentuan
+- Disclaimer
+
+Halaman yang sedang dibuka harus memiliki active state.
+
+Bisa menggunakan tiga compact link cards atau inline navigation.
+
+Jangan membuat CTA besar yang mengalihkan perhatian dari isi dokumen.
+
+13. FOOTER INTEGRATION
+
+Gunakan footer existing TARAMEDIC.
+
+Pastikan tiga tautan berikut berfungsi:
+
+- Kebijakan Privasi
+- Syarat & Ketentuan
+- Disclaimer
+
+Pastikan:
+
+- URL sesuai route existing.
+- Tidak ada duplikasi menu.
+- Active route tidak mengganggu layout.
+- Footer responsif pada mobile.
+- Jangan mengubah bagian footer lain di luar kebutuhan integrasi.
+
+14. MULTILINGUAL SUPPORT
+
+Website menggunakan bahasa Indonesia dan Inggris.
+
+Pastikan ketiga halaman mendukung bahasa Indonesia dan Inggris melalui mekanisme multilingual existing.
+
+Ketentuan:
+
+1. Jangan membuat sistem bahasa baru.
+2. Gunakan struktur translation existing.
+3. Setiap judul, deskripsi, daftar isi, konten, dan metadata harus diterjemahkan.
+4. Jangan mencampur bahasa Indonesia dan Inggris dalam satu halaman.
+5. Perpindahan bahasa harus tetap berada pada halaman legal yang sama.
+6. Jangan mengubah URL routing secara tidak perlu.
+7. Pastikan istilah legal dalam bahasa Inggris konsisten dan natural.
+
+Gunakan terjemahan legal profesional, bukan terjemahan literal yang menghasilkan kalimat janggal.
+
+15. CMS AND CONTENT MANAGEMENT
+
+Jika ketiga halaman sudah terintegrasi CMS:
+
+- Pertahankan sumber konten existing.
+- Gunakan field tanggal pembaruan yang sudah tersedia.
+- Pastikan konten dapat diperbarui dari CMS.
+- Pastikan urutan section tidak rusak.
+- Pastikan format paragraf dan list tetap terjaga.
+- Pastikan bahasa Indonesia dan Inggris tersimpan pada struktur yang benar.
+
+Jika diperlukan, struktur konten dapat menggunakan:
+
+- pageTitle
+- pageDescription
+- lastUpdated
+- sections
+  - sectionNumber
+  - sectionTitle
+  - sectionContent
+- locale
+- publicationStatus
+
+Jangan melakukan migrasi database jika tidak diperlukan.
+
+Jangan membuat duplicate record untuk halaman yang sudah ada.
+
+16. DRAFT STATUS AND PUBLICATION CONTROL
+
+Ketiga screenshot saat ini menampilkan banner:
+
+"Draf — belum menjadi kebijakan resmi."
+
+Perlakukan status dokumen secara benar.
+
+Ketentuan:
+
+- Jika dokumen belum disetujui, pertahankan status draft pada CMS atau lingkungan staging.
+- Jangan menampilkan banner draft secara permanen pada halaman publik setelah dokumen disetujui.
+- Jangan otomatis mengubah status menjadi resmi.
+- Jangan mengarang tanggal pengesahan.
+- Tampilkan tanggal pembaruan berdasarkan metadata CMS.
+- Jika belum ada persetujuan, tampilkan status internal hanya di preview CMS, bukan sebagai klaim bahwa dokumen telah resmi.
+
+Jangan menghapus mekanisme publikasi yang sudah tersedia.
+
+17. RESPONSIVE DESIGN
+
+Desktop
+
+Target viewport:
+1440 px dan 1280 px.
+
+- Hero horizontal.
+- Sidebar daftar isi sticky.
+- Konten dokumen dua kolom.
+- Jarak antarsection konsisten.
+- Footer mengikuti layout existing.
+
+Tablet
+
+Target viewport:
+768 px.
+
+- Kurangi lebar sidebar.
+- Pastikan konten tidak terlalu sempit.
+- Jika perlu, daftar isi berubah menjadi collapsible navigation.
+
+Mobile
+
+Target viewport:
+390 px, 430 px, dan 360 px.
+
+- Layout satu kolom.
+- Daftar isi accordion.
+- Hero lebih ringkas.
+- Ilustrasi tidak mendominasi.
+- Ukuran teks minimal nyaman dibaca.
+- Padding horizontal konsisten.
+- Tidak ada horizontal scrolling.
+- Tidak ada elemen fixed yang menutupi konten.
+- Jarak footer tidak berlebihan.
+
+Jangan hanya mengecilkan desktop layout. Susun ulang komponen sesuai kebutuhan mobile.
+
+18. ACCESSIBILITY
+
+Pastikan:
+
+- Heading memiliki hierarki semantik.
+- Daftar isi dapat digunakan dengan keyboard.
+- Accordion menggunakan aria-expanded dan aria-controls.
+- Link memiliki label yang jelas.
+- Kontras teks memadai.
+- Focus state terlihat.
+- Ilustrasi dekoratif memiliki alt kosong atau sesuai konteks.
+- Ilustrasi informatif memiliki alt text.
+- Pengunjung dapat membaca seluruh dokumen tanpa interaksi JavaScript khusus.
+
+19. PERFORMANCE AND CODE QUALITY
+
+- Gunakan reusable component.
+- Hindari duplicate CSS.
+- Hindari hardcoded content jika CMS tersedia.
+- Jangan menambahkan library besar hanya untuk scroll navigation.
+- Optimalkan ukuran ilustrasi.
+- Gunakan lazy loading untuk asset non-kritis.
+- Hindari layout shift saat ilustrasi dimuat.
+- Pastikan tidak ada error console.
+- Jangan merusak global stylesheet.
+- Jangan mengubah halaman selain ketiga halaman legal.
+
+20. QA AND ACCEPTANCE CRITERIA
+
+Sebelum menyatakan selesai, lakukan pengujian:
+
+Functional
+
+- [ ] Ketiga route dapat diakses.
+- [ ] Daftar isi mengarah ke section yang tepat.
+- [ ] Active section berubah sesuai posisi scroll.
+- [ ] Navigasi antardokumen berfungsi.
+- [ ] Footer links berfungsi.
+- [ ] Perpindahan bahasa berfungsi.
+- [ ] Tanggal pembaruan mengambil metadata yang benar.
+- [ ] CMS tetap dapat memperbarui konten.
+
+Content
+
+- [ ] Seluruh konten Kebijakan Privasi tersedia.
+- [ ] Seluruh 15 bagian Syarat & Ketentuan tersedia.
+- [ ] Seluruh 10 bagian Disclaimer tersedia.
+- [ ] Tidak ada paragraf yang hilang.
+- [ ] Tidak ada placeholder yang tertinggal.
+- [ ] Tidak ada perubahan substansi tanpa persetujuan.
+- [ ] Tidak ada klaim legal atau teknis yang dibuat-buat.
+
+Responsive
+
+- [ ] Desktop 1440 px.
+- [ ] Desktop 1280 px.
+- [ ] Tablet 768 px.
+- [ ] Mobile 430 px.
+- [ ] Mobile 390 px.
+- [ ] Mobile 360 px.
+- [ ] Tidak ada horizontal overflow.
+- [ ] Footer tidak terpotong.
+
+Visual
+
+- [ ] Ketiga halaman memiliki visual konsisten.
+- [ ] Hero tidak terlalu tinggi.
+- [ ] Ilustrasi sesuai tema.
+- [ ] Typography nyaman dibaca.
+- [ ] Sidebar tidak menutupi konten.
+- [ ] Tidak ada ruang kosong berlebihan.
+- [ ] Tidak ada banner draft pada dokumen yang sudah disetujui.
+
+Regression
+
+- [ ] Header global tidak berubah.
+- [ ] Footer global tidak rusak.
+- [ ] Halaman lain tetap berfungsi.
+- [ ] Routing existing tetap berjalan.
+- [ ] Multilingual existing tidak terganggu.
+
+21. FINAL IMPLEMENTATION REPORT
+
+Setelah implementasi, berikan laporan:
+
+1. File dan komponen yang diperbarui.
+2. Route yang diperbarui.
+3. Perubahan UI/UX.
+4. Status integrasi CMS.
+5. Status konten Indonesia dan Inggris.
+6. Hasil pengujian desktop dan mobile.
+7. Hasil pengujian navigasi daftar isi.
+8. Status banner draft.
+9. Error atau kendala yang ditemukan.
+10. Hal yang masih memerlukan persetujuan legal atau verifikasi operasional.
+
+Jangan menyatakan seluruh pekerjaan berhasil apabila masih ada acceptance criteria yang belum terpenuhi.
+
+---
+
+FINAL EXECUTION INSTRUCTION
+
+Laksanakan pekerjaan secara bertahap:
+
+PHASE 1: Audit komponen, route, CMS, dan multilingual existing.
+
+PHASE 2: Implementasikan shared Legal Page Layout dan design system.
+
+PHASE 3: Implementasikan ketiga halaman dengan konten final lengkap.
+
+PHASE 4: Implementasikan daftar isi interaktif dan navigasi antardokumen.
+
+PHASE 5: Sempurnakan responsive desktop, tablet, dan mobile.
+
+PHASE 6: Jalankan QA, perbaiki regression, dan berikan laporan.
+
+Jangan melakukan redesign halaman lain.
+
+Jangan mengganti brand identity TARAMEDIC.
+
+Jangan menghapus atau mengubah konten legal yang telah disetujui.
+
+Prioritaskan hasil yang profesional, akurat, responsif, konsisten, dan siap ditinjau sebelum publikasi resmi.

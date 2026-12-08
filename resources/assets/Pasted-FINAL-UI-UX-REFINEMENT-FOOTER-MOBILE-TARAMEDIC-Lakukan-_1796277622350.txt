@@ -1,0 +1,153 @@
+FINAL UI/UX REFINEMENT — FOOTER MOBILE TARAMEDIC
+
+Lakukan revisi UI/UX khusus pada FOOTER WEBSITE TARAMEDIC untuk tampilan MOBILE berdasarkan screenshot existing.
+
+Tujuan: Membuat footer lebih ringkas, rapi, proporsional, dan profesional tanpa mengubah identitas visual maupun konten existing.
+
+1. SCOPE REVISI
+
+Fokus pada:
+
+- Accordion Menu.
+- Accordion Solusi.
+- Accordion Layanan.
+- Jarak antarjudul navigasi.
+- Alignment ikon ChevronDown.
+- Divider antaraccordion.
+
+Jangan melakukan redesign keseluruhan footer.
+
+2. COMPACT SINGLE SPACING
+
+Ini merupakan prioritas utama.
+
+Saya menginginkan jarak antarjudul menggunakan SINGLE SPACING, bukan jarak renggang.
+
+Ketentuan:
+
+- Gunakan padding vertikal sekitar 10–12px per baris.
+- Margin antaraccordion: 0px.
+- Gap antarjudul: 0px.
+- Hapus seluruh margin dan padding vertikal berlebihan.
+- Tinggi baris dibuat konsisten dan proporsional.
+- Menu, Solusi, dan Layanan tampil sebagai satu kelompok navigasi yang kompak.
+- Jangan memberikan jarak kosong besar di antara ketiga accordion.
+
+Pastikan hasil akhirnya menyerupai daftar navigasi profesional dengan single spacing.
+
+3. ICON ALIGNMENT
+
+Gunakan Lucide ChevronDown untuk seluruh accordion.
+
+Ketentuan:
+
+- Ukuran ikon: 18px.
+- Stroke width: 2.
+- Posisi ikon konsisten di ujung kanan.
+- Gunakan flex layout:
+  display: flex;
+  align-items: center;
+  justify-content: space-between.
+- Sediakan area ikon tetap 24px.
+- Semua ikon harus berada pada satu garis vertikal yang sama.
+- Jangan menggunakan position absolute dengan koordinat berbeda-beda.
+- Saat accordion dibuka, ikon berotasi 180 derajat.
+- Transisi halus sekitar 150–200ms.
+
+4. DIVIDER DAN VISUAL STYLE
+
+- Gunakan divider horizontal tipis antaraccordion.
+- Warna divider putih dengan opacity 15–20%.
+- Jangan menggunakan card terpisah.
+- Jangan menambahkan background berbeda pada setiap accordion.
+- Pertahankan background cyan existing.
+- Pertahankan teks putih.
+- Hindari dekorasi dan efek berlebihan.
+
+5. ACCORDION BEHAVIOR
+
+- Menu, Solusi, dan Layanan tetap dapat dibuka dan ditutup.
+- Seluruh baris accordion menjadi area klik.
+- Seluruh link di dalam accordion tetap berfungsi.
+- Pertahankan data dan struktur navigasi existing.
+- Jangan membuat duplikasi menu.
+- Pastikan perubahan ikon mengikuti kondisi buka/tutup accordion.
+
+6. HUBUNGI KAMI
+
+Pertahankan bagian Hubungi Kami tanpa perubahan.
+
+Jangan mengubah:
+
+- PT Padat Karya Teknologi.
+- Deskripsi perusahaan.
+- Email info@taramedic.id.
+- Website www.taramedic.id.
+- Alamat Jl. Serbaguna, Adidharma, Gunung Jati, Kab. Cirebon.
+- Ikon kontak.
+- Copyright.
+- Kebijakan Privasi.
+- Syarat & Ketentuan.
+- Disclaimer.
+
+7. BRANDING DAN TYPOGRAPHY
+
+Wajib mempertahankan TARAMEDIC Design Guidelines:
+
+- Primary Cyan: #01A5D0.
+- Navy sebagai warna pendukung.
+- Font Roboto existing.
+- Warna teks putih pada footer.
+- Ukuran font existing.
+- Konsistensi ikon Lucide.
+- Tidak mengubah copywriting.
+
+8. RESPONSIVE RESTRICTION
+
+Seluruh revisi ini hanya berlaku pada breakpoint MOBILE.
+
+Desktop:
+
+- Pertahankan layout empat kolom existing.
+- Pertahankan posisi dan desain footer desktop.
+- Jangan mengubah posisi ikon navigasi desktop.
+- Jangan mengubah ukuran font dan spacing desktop.
+
+Tablet:
+
+- Pertahankan perilaku responsive existing kecuali penyesuaian yang memang diperlukan untuk mencegah layout rusak.
+
+9. FINAL VALIDATION
+
+Lakukan pengujian pada viewport:
+
+- 375px.
+- 390px.
+- 430px.
+
+Pastikan:
+
+1. Jarak Menu, Solusi, dan Layanan sudah single spacing.
+2. Tidak ada gap vertikal berlebihan.
+3. Semua ChevronDown sejajar sempurna.
+4. Divider tipis dan konsisten.
+5. Accordion dapat dibuka dan ditutup.
+6. Seluruh link navigasi berfungsi.
+7. Hubungi Kami tidak berubah.
+8. Footer tidak mengalami horizontal overflow.
+9. Tinggi footer menjadi lebih ringkas dan proporsional.
+10. Tampilan desktop tetap tidak berubah.
+
+10. IMPLEMENTATION RULES
+
+- Periksa komponen footer existing sebelum mengubah kode.
+- Reuse komponen dan mekanisme accordion yang sudah tersedia.
+- Jangan membuat komponen footer duplikat.
+- Jangan melakukan perubahan global pada spacing website.
+- Batasi CSS pada komponen footer dan breakpoint mobile.
+- Jangan mengubah elemen di luar scope revisi.
+
+Implementasikan langsung dan berikan ringkasan file yang diubah serta hasil validasi responsive.
+
+TARGET AKHIR:
+Footer mobile TARAMEDIC memiliki navigasi Menu, Solusi, dan Layanan yang rapat dengan single spacing, ikon ChevronDown yang sejajar, divider halus, serta tampilan profesional dan konsisten.

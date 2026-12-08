@@ -1,0 +1,477 @@
+# STRICT UI/UX IMPLEMENTATION — TARAMEDIC IMPLEMENTATION ROADMAP
+## MOCKUP-DRIVEN DEVELOPMENT | PIXEL-ACCURATE DESIGN COMPLIANCE
+
+### 1. MANDATORY DESIGN REFERENCE
+
+Lakukan redesign pada section **Tahapan Implementasi** di halaman website publik TARAMEDIC.
+
+WAJIB menjadikan mockup UI/UX revisi yang diberikan sebagai **PRIMARY VISUAL REFERENCE**.
+
+Instruksi ini bukan permintaan untuk membuat desain alternatif, improvisasi desain, atau interpretasi bebas.
+
+Hasil implementasi harus mengikuti mockup secara visual dan struktural.
+
+**PRIORITAS UTAMA:**
+1. Ikuti komposisi layout mockup.
+2. Ikuti posisi dan hierarki setiap elemen.
+3. Ikuti ukuran, proporsi, spacing, alignment, dan warna.
+4. Ikuti bentuk timeline dan connector.
+5. Ikuti desain kartu sembilan tahapan.
+6. Ikuti desain expanded detail panel.
+7. Ikuti perilaku hover, active, dan collapse.
+8. Pastikan implementasi responsive tanpa menghilangkan karakter desain desktop.
+
+DILARANG mengganti konsep timeline menjadi grid biasa, carousel, slider, atau desain alternatif lainnya.
+
+### 2. STRICT SCOPE LIMITATION
+
+Perubahan HANYA diperbolehkan pada section:
+
+**TAHAPAN IMPLEMENTASI**
+
+Jangan mengubah:
+- Navbar dan header.
+- Logo TARAMEDIC.
+- Navigasi website.
+- Hero section.
+- Section FAQ.
+- Section Tentang Kami.
+- Section Produk.
+- Section Solusi.
+- Footer.
+- Routing.
+- Business logic.
+- Data sistem lainnya.
+
+Pertahankan seluruh section di luar area pekerjaan dalam kondisi identik dengan implementasi sebelumnya.
+
+Jangan melakukan refactoring global atau perubahan design system yang berdampak pada section lain.
+
+### 3. VISUAL STRUCTURE — FOLLOW THE MOCKUP
+
+Implementasikan susunan elemen berikut secara berurutan.
+
+#### A. Section Heading
+
+Eyebrow:
+"TAHAPAN IMPLEMENTASI"
+
+Main heading:
+"9 Tahapan Implementasi TARAMEDIC"
+
+Description:
+"Proses implementasi terstruktur, mulai dari konsultasi awal hingga pendampingan operasional setelah sistem digunakan."
+
+Ketentuan:
+- Alignment center.
+- Heading menggunakan warna navy.
+- Eyebrow menggunakan cyan TARAMEDIC.
+- Heading memiliki visual prominence yang jelas.
+- Deskripsi menggunakan warna navy/secondary text.
+- Jaga jarak vertikal sesuai mockup.
+
+#### B. Implementation Phase Grouping
+
+Tampilkan lima kelompok fase sebelum timeline:
+
+1. Persiapan — Tahap 01–03.
+2. Implementasi — Tahap 04–05.
+3. Validasi & Kesiapan — Tahap 06–07.
+4. Operasional — Tahap 08.
+5. Pasca Implementasi — Tahap 09.
+
+Gunakan:
+- Background light cyan.
+- Icon outline berwarna cyan.
+- Label fase berwarna navy.
+- Keterangan rentang tahapan dengan ukuran lebih kecil.
+- Rounded rectangle.
+- Alignment dan tinggi seragam.
+
+Kelima kelompok harus tersusun horizontal pada desktop sebagaimana mockup.
+
+#### C. Horizontal Timeline
+
+Ini adalah elemen visual UTAMA.
+
+Implementasikan sembilan node yang saling terhubung menggunakan satu garis horizontal.
+
+Urutan:
+
+01 — Konsultasi Awal
+02 — Analisis Kebutuhan
+03 — Perancangan Solusi
+04 — Instalasi & Konfigurasi
+05 — Migrasi Data
+06 — Pengujian & UAT
+07 — Pelatihan Pengguna
+08 — Go-Live
+09 — Pendampingan Pasca Go-Live
+
+Ketentuan:
+- Semua node memiliki ukuran identik.
+- Node berbentuk lingkaran.
+- Nomor berada tepat di tengah node.
+- Connector berada di belakang node.
+- Jarak antar-node konsisten.
+- Garis connector menggunakan cyan.
+- Node aktif memiliki cyan solid.
+- Node aktif menggunakan subtle pulse/radar ring.
+- Node tidak aktif menggunakan background putih atau light cyan dengan border tipis.
+- Jangan menggunakan animasi berlebihan.
+
+Posisi node harus terintegrasi dengan kartu di bawahnya, mengikuti mockup.
+
+#### D. Nine Stage Cards
+
+Buat sembilan kartu dengan struktur dan ukuran visual seragam.
+
+Setiap kartu memuat:
+1. Icon.
+2. Nama tahapan.
+3. Chevron indicator.
+4. Interactive state.
+
+Gunakan icon outline yang relevan dan konsisten:
+- Konsultasi: messages-circle.
+- Analisis: clipboard-list.
+- Perancangan: settings.
+- Instalasi: server.
+- Migrasi: database.
+- Pengujian: clipboard-check.
+- Pelatihan: presentation.
+- Go-Live: rocket.
+- Pendampingan: headset.
+
+Pastikan icon berasal dari icon library yang sudah digunakan proyek. Jangan menambahkan dependency baru hanya untuk icon.
+
+Card default:
+- Background putih.
+- Border light blue.
+- Rounded corner.
+- Shadow sangat subtle.
+- Icon navy/cyan.
+- Judul navy.
+- Chevron cyan.
+
+Hover:
+- Background cyan #01A5D0 atau light cyan sesuai transisi visual mockup.
+- Icon menjadi putih.
+- Judul menjadi putih.
+- Chevron menjadi putih.
+- Border menyesuaikan warna cyan.
+- Transition 200–300ms.
+
+Active:
+- Gunakan cyan sebagai accent utama.
+- Border aktif lebih tegas.
+- Node aktif menggunakan efek radar/pulse.
+- Chevron mengarah ke atas ketika terbuka.
+- Chevron mengarah ke bawah ketika tertutup.
+
+Jangan membuat hover dan active state saling bertentangan.
+
+#### E. Expandable Interaction
+
+Sembilan kartu harus dapat diklik.
+
+Implementasikan accordion behavior:
+- Default seluruh kartu collapsed.
+- Klik kartu membuka detail tahapan.
+- Klik kartu aktif kembali menutup detail.
+- Ketika kartu lain diklik, pindahkan active state ke kartu tersebut.
+- Hanya satu kartu terbuka dalam satu waktu.
+
+Gunakan state management yang benar.
+
+Jangan membuat detail tahapan selalu tampil sekaligus.
+
+#### F. Expanded Detail Panel
+
+Panel detail harus berada tepat di bawah sembilan kartu, mengikuti mockup.
+
+Panel menggunakan:
+- Border cyan/light blue.
+- Background putih atau sangat light cyan.
+- Rounded corner.
+- Layout horizontal pada desktop.
+- Icon besar di sisi kiri.
+- Informasi tahap di bagian tengah.
+- Aktivitas utama di sisi kanan.
+- Vertical divider sebagai pemisah konten.
+
+Struktur konten:
+
+Bagian kiri:
+- Icon tahapan.
+- Nomor tahap.
+
+Bagian tengah:
+- Badge nomor tahap.
+- Nama tahapan.
+- Deskripsi singkat.
+
+Bagian kanan:
+- Heading "Aktivitas Utama".
+- Daftar aktivitas menggunakan check icon cyan.
+
+Konten harus berubah secara dinamis sesuai kartu yang diklik.
+
+Jangan menampilkan informasi tahap pertama secara permanen. Tahap pertama hanya menjadi active state awal apabila memang diperlukan untuk menyamai mockup.
+
+### 4. COPYWRITING — EXACT CONTENT
+
+Gunakan konten berikut:
+
+**01 — Konsultasi Awal**
+
+Deskripsi:
+Diskusi awal untuk memahami kebutuhan, kondisi operasional, dan tujuan digitalisasi fasilitas kesehatan.
+
+Aktivitas:
+- Diskusi kebutuhan dan proses operasional.
+- Identifikasi kendala yang dihadapi.
+- Pembahasan ruang lingkup implementasi.
+
+**02 — Analisis Kebutuhan**
+
+Deskripsi:
+Identifikasi alur kerja, kebutuhan pengguna, serta ruang lingkup sistem yang akan diterapkan.
+
+Aktivitas:
+- Identifikasi alur operasional.
+- Pemetaan kebutuhan pengguna.
+- Penentuan ruang lingkup sistem.
+
+**03 — Perancangan Solusi**
+
+Deskripsi:
+Penyusunan konfigurasi dan pendekatan implementasi berdasarkan hasil analisis kebutuhan.
+
+Aktivitas:
+- Penyusunan pendekatan implementasi.
+- Penyesuaian konfigurasi sistem.
+- Persiapan rencana penerapan.
+
+**04 — Instalasi & Konfigurasi**
+
+Deskripsi:
+Persiapan sistem, pengaturan modul, parameter operasional, dan hak akses pengguna.
+
+Aktivitas:
+- Instalasi dan persiapan sistem.
+- Konfigurasi modul.
+- Pengaturan hak akses pengguna.
+
+**05 — Migrasi Data**
+
+Deskripsi:
+Persiapan, pemetaan, dan pemindahan data yang telah disepakati ke dalam sistem.
+
+Aktivitas:
+- Persiapan data.
+- Pemetaan struktur data.
+- Validasi hasil migrasi.
+
+**06 — Pengujian & UAT**
+
+Deskripsi:
+Verifikasi fungsi sistem dan evaluasi kesesuaian dengan kebutuhan operasional melalui User Acceptance Test.
+
+Aktivitas:
+- Pengujian fungsi sistem.
+- Evaluasi kesesuaian kebutuhan.
+- Dokumentasi hasil UAT sesuai proses yang berlaku.
+
+**07 — Pelatihan Pengguna**
+
+Deskripsi:
+Pembekalan penggunaan sistem berdasarkan peran dan tanggung jawab masing-masing pengguna.
+
+Aktivitas:
+- Pengenalan fungsi sistem.
+- Pelatihan berdasarkan peran.
+- Simulasi penggunaan sistem.
+
+**08 — Go-Live**
+
+Deskripsi:
+Aktivasi sistem untuk mendukung operasional fasilitas kesehatan sesuai jadwal implementasi.
+
+Aktivitas:
+- Persiapan operasional.
+- Aktivasi penggunaan sistem.
+- Pemantauan awal operasional.
+
+**09 — Pendampingan Pasca Go-Live**
+
+Deskripsi:
+Dukungan teknis dan pemeliharaan sistem untuk membantu menjaga keberlangsungan operasional.
+
+Aktivitas:
+- Pendampingan penggunaan sistem.
+- Penanganan kendala teknis.
+- Pemeliharaan sistem sesuai ketentuan layanan.
+
+Catatan: Konten aktivitas merupakan usulan redaksional dan harus disesuaikan dengan proses implementasi aktual. Jangan membuat klaim SLA, garansi, atau deliverable yang belum ditetapkan.
+
+### 5. CTA
+
+Tampilkan CTA di bawah expanded detail panel.
+
+Text:
+"Lihat detail tahapan implementasi"
+
+Tambahkan arrow-right icon.
+
+Ketentuan:
+- Outline cyan.
+- Rounded pill.
+- Background putih.
+- Hover cyan dengan tulisan putih.
+- Pastikan CTA memiliki aksi yang benar.
+- Jangan mengarahkan ke URL yang tidak tersedia.
+- Jika belum terdapat halaman detail khusus, gunakan fungsi scroll/focus ke timeline atau tindakan yang memang tersedia.
+
+### 6. DESIGN SYSTEM — STRICT
+
+Pertahankan identitas visual website TARAMEDIC.
+
+Warna:
+- Primary Cyan: #01A5D0.
+- Navy: gunakan warna navy eksisting.
+- Background: #FFFFFF.
+- Border: #DCEAF2.
+- Light Cyan: #F0F9FC.
+- Secondary Text: gunakan warna teks sekunder eksisting.
+
+Typography:
+- Gunakan font existing website.
+- Jangan mengganti font global.
+- Heading bold.
+- Label medium/semibold.
+- Body text regular.
+- Pastikan keterbacaan tetap optimal.
+
+Komponen:
+- Border radius konsisten.
+- Shadow subtle.
+- Spacing teratur.
+- Tidak menggunakan gradient dekoratif.
+- Tidak menggunakan glassmorphism.
+- Tidak menggunakan efek 3D.
+- Tidak menggunakan animasi yang mengganggu.
+
+### 7. RESPONSIVE DESIGN
+
+Desktop:
+- Lima fase horizontal.
+- Sembilan node timeline horizontal.
+- Sembilan kartu mengikuti layout mockup.
+- Expanded panel horizontal.
+
+Tablet:
+- Pertahankan urutan timeline.
+- Adaptasikan lebar kartu.
+- Gunakan horizontal scroll hanya jika diperlukan.
+- Pastikan navigasi tahap mudah digunakan.
+
+Mobile:
+- Ubah timeline menjadi vertical timeline.
+- Connector vertikal di sebelah node.
+- Kartu berada di sebelah kanan node.
+- Expanded panel menjadi satu kolom.
+- Icon dan teks tidak saling bertumpuk.
+- CTA menggunakan lebar yang proporsional.
+- Tidak boleh ada horizontal overflow.
+
+### 8. STRICT IMPLEMENTATION RULES
+
+Sebelum melakukan perubahan:
+
+1. Identifikasi file komponen section Tahapan Implementasi.
+2. Periksa struktur JSX/TSX dan CSS existing.
+3. Identifikasi sumber data sembilan tahapan.
+4. Identifikasi design token dan icon library.
+5. Pastikan perubahan tidak berdampak pada section lain.
+
+Saat implementasi:
+
+- Modifikasi komponen existing.
+- Jangan membuat halaman baru.
+- Jangan menduplikasi section.
+- Jangan mengubah komponen FAQ.
+- Jangan mengubah global CSS.
+- Jangan mengubah header.
+- Jangan mengubah routing.
+- Jangan mengubah API.
+- Jangan mengubah database.
+- Jangan menghapus fitur existing.
+- Jangan menambahkan dependency tanpa alasan teknis yang kuat.
+
+### 9. VISUAL QUALITY ASSURANCE
+
+Setelah implementasi, lakukan screenshot comparison antara hasil Replit dengan mockup referensi.
+
+Periksa:
+
+- Posisi heading.
+- Lebar section.
+- Spacing antar elemen.
+- Proporsi lima fase.
+- Alignment connector.
+- Posisi sembilan node.
+- Ukuran sembilan kartu.
+- Konsistensi icon.
+- Active state.
+- Expanded detail panel.
+- CTA.
+- Responsive desktop, tablet, dan mobile.
+
+Jangan hanya memastikan kode berhasil dijalankan.
+
+Lakukan pemeriksaan visual secara langsung pada browser.
+
+Jika terdapat perbedaan dari mockup, lakukan iterasi CSS sampai hasil mendekati referensi.
+
+### 10. FINAL ACCEPTANCE CRITERIA
+
+Implementasi hanya dapat dinyatakan selesai apabila:
+
+[ ] Desain mengikuti mockup yang diberikan.
+[ ] Sembilan tahapan lengkap dan urut.
+[ ] Lima kelompok fase tampil dengan benar.
+[ ] Timeline memiliki connector yang tersambung.
+[ ] Semua kartu dapat diklik.
+[ ] Accordion berfungsi dengan benar.
+[ ] Expanded panel berubah mengikuti tahap aktif.
+[ ] Hover menggunakan cyan TARAMEDIC.
+[ ] Icon dan teks mengikuti state kartu.
+[ ] CTA memiliki fungsi.
+[ ] Mobile menggunakan vertical timeline.
+[ ] Tidak ada horizontal overflow.
+[ ] Tidak ada console error.
+[ ] Section FAQ dan bagian lain tidak berubah.
+[ ] Screenshot hasil implementasi telah diperiksa.
+
+### FINAL DIRECTIVE
+
+**MOCKUP IS THE SOURCE OF TRUTH.**
+
+Jangan membuat interpretasi desain sendiri.
+
+Jangan menyederhanakan komponen yang ada pada mockup.
+
+Jangan mengganti horizontal timeline menjadi card grid.
+
+Jangan menghilangkan fase implementasi.
+
+Jangan menghilangkan connector line.
+
+Jangan menghilangkan expanded detail panel.
+
+Jangan mengubah identitas visual TARAMEDIC.
+
+Kerjakan langsung pada komponen existing, ikuti mockup secara ketat, lakukan visual verification, dan laporkan hasil akhir beserta daftar file yang diubah.
+
+Prioritaskan visual fidelity, konsistensi UI/UX, dan ketepatan implementasi dibandingkan improvisasi desain.

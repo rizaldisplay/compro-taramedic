@@ -1,0 +1,178 @@
+# FINAL REVISION — NATIONAL HEALTHCARE INTEGRATION ECOSYSTEM
+## TARAMEDIC COMPANY PROFILE
+
+### OBJECTIVE
+
+Sempurnakan section Ekosistem Integrasi Kesehatan Nasional pada website Company Profile TARAMEDIC.
+
+Fokus perubahan:
+1. Menyempurnakan konten tiga provider integrasi.
+2. Mengimplementasikan accordion interaktif pada ketiga kartu.
+3. Menyamakan tinggi dan struktur visual kartu.
+4. Menghindari ruang kosong berlebihan.
+5. Memastikan seluruh copywriting tidak menimbulkan klaim integrasi yang belum terealisasi.
+
+Jangan mengubah section website lainnya.
+
+### A. STRUKTUR PROVIDER
+
+Gunakan tepat tiga kartu utama:
+
+1. Kementerian Kesehatan RI
+2. BPJS Kesehatan
+3. SATUSEHAT Platform
+
+Jangan membuat kartu terpisah untuk setiap layanan BPJS.
+
+Pertahankan logo provider yang sudah tersedia. Jika logo belum tersedia, gunakan placeholder logo yang sudah disiapkan.
+
+### B. KONTEN KARTU DAN ACCORDION
+
+#### 1. KEMENTERIAN KESEHATAN RI
+
+Deskripsi:
+Referensi kebijakan, regulasi, dan ekosistem kesehatan nasional.
+
+Judul accordion:
+Cakupan Ekosistem Terkait
+
+Isi:
+- SIRANAP — Sistem informasi ketersediaan tempat tidur rumah sakit.
+- SISRUTE — Sistem informasi rujukan terintegrasi untuk mendukung koordinasi rujukan pasien.
+
+Tambahkan catatan:
+SIRANAP dan SISRUTE merupakan bagian dari ekosistem Kementerian Kesehatan dan bukan pernyataan bahwa API keduanya telah terintegrasi dengan TARAMEDIC.
+
+#### 2. BPJS KESEHATAN
+
+Deskripsi:
+Ekosistem pelayanan dan administrasi Jaminan Kesehatan Nasional (JKN).
+
+Judul accordion:
+Cakupan Layanan JKN
+
+Isi dalam grid dua kolom:
+- VClaim — Administrasi dan pelayanan klaim JKN.
+- P-Care — Pelayanan kesehatan tingkat pertama.
+- Antrean Mobile JKN — Layanan antrean online peserta JKN.
+- Aplicares — Informasi ketersediaan tempat tidur fasilitas kesehatan.
+
+Jangan menampilkan empat layanan tersebut sebagai empat kartu provider independen.
+
+#### 3. SATUSEHAT PLATFORM
+
+Deskripsi:
+Standar interoperabilitas dan pertukaran data kesehatan nasional.
+
+Judul accordion:
+Cakupan Interoperabilitas
+
+Isi:
+- Master Data Kesehatan — Data pasien, tenaga kesehatan, fasilitas kesehatan, obat, dan tindakan medis.
+- Kunjungan dan Pelayanan — Informasi kunjungan dan aktivitas pelayanan kesehatan.
+- Rekam Medis Elektronik — Informasi diagnosis, pemeriksaan, tindakan, dan pelayanan klinis.
+- Standar Terminologi Kesehatan — Referensi kode dan terminologi kesehatan, termasuk KFA.
+
+Catatan implementasi:
+Empat kelompok tersebut adalah penyederhanaan informasi untuk kebutuhan komunikasi website, bukan nomenklatur modul resmi SATUSEHAT.
+
+Jangan mengklaim seluruh kelompok telah terintegrasi aktif.
+
+### C. DESAIN ACCORDION
+
+Ketiga kartu wajib memiliki:
+- Logo provider di bagian atas.
+- Nama provider.
+- Deskripsi singkat.
+- Divider.
+- Tombol "Lihat Cakupan Integrasi".
+- Chevron down dan up.
+- Area detail expandable.
+- Panel status pengembangan.
+
+Default:
+- Ketiga kartu collapsed.
+- Tinggi kartu konsisten.
+- Tidak ada ruang kosong berlebihan.
+- Ketiga kartu menggunakan struktur visual yang sama.
+
+Interaction:
+- Klik tombol untuk membuka detail.
+- Klik kembali untuk menutup detail.
+- Setiap kartu memiliki state independen.
+- Gunakan animasi transisi 250–300ms.
+- Chevron berputar 180 derajat.
+- Gunakan aria-expanded dan aria-controls.
+- Pastikan interaksi dapat diakses melalui keyboard.
+
+Detail harus tampil di dalam kartu masing-masing, bukan modal atau halaman baru.
+
+### D. PANEL STATUS PENGEMBANGAN
+
+Tampilkan panel status yang konsisten pada ketiga accordion.
+
+Judul:
+Arah Pengembangan TARAMEDIC
+
+Badge:
+Tahap Persiapan
+
+Copywriting:
+TARAMEDIC sedang mempersiapkan pengembangan interoperabilitas dengan ekosistem layanan kesehatan nasional melalui tahapan pemenuhan persyaratan administrasi, perizinan, dokumentasi, serta kesiapan teknis sesuai ketentuan masing-masing penyedia layanan.
+
+Tahapan:
+01 — Persiapan administrasi dan perizinan.
+02 — Penyiapan dokumentasi dan persyaratan teknis.
+03 — Pengembangan dan pengujian interoperabilitas.
+
+Tambahkan disclaimer:
+Informasi ini menjelaskan arah pengembangan dan bukan pernyataan bahwa integrasi telah aktif atau disetujui oleh provider terkait.
+
+### E. VISUAL DESIGN
+
+Gunakan identitas visual TARAMEDIC:
+- Cyan #01A5D0.
+- Navy untuk heading.
+- Background putih.
+- Border tipis cyan-gray.
+- Rounded corner konsisten.
+- Typography Roboto existing.
+- Icon outline.
+- Shadow lembut dan minimal.
+
+Area detail menggunakan background #F0F9FC.
+
+Pastikan:
+- Logo memiliki proporsi yang sesuai.
+- Tinggi ketiga kartu seragam saat collapsed.
+- Konten detail memiliki spacing yang rapi.
+- Tidak ada layout shift yang mengganggu.
+- Tidak ada horizontal overflow.
+
+### F. RESPONSIVE
+
+Desktop:
+Tiga kartu sejajar dalam satu baris.
+
+Tablet:
+Gunakan grid dua kolom bila lebar layar tidak mencukupi.
+
+Mobile:
+Tiga kartu tersusun satu kolom.
+Accordion mudah digunakan dengan sentuhan.
+Tidak ada teks atau elemen yang terpotong.
+
+### G. BATASAN DAN VALIDASI
+
+- Jangan mengubah navbar, footer, atau section lain.
+- Jangan mengubah routing.
+- Jangan mengubah backend.
+- Jangan membuat integrasi API baru.
+- Jangan mengklaim SATUSEHAT, VClaim, P-Care, Aplicares, SIRANAP, atau SISRUTE telah aktif di TARAMEDIC.
+- Jangan mengubah konten provider menjadi klaim kemitraan resmi.
+- Pertahankan aset dan komponen existing selama masih relevan.
+
+Lakukan pengecekan desktop, tablet, dan mobile setelah implementasi.
+
+DELIVERABLE:
+Tiga kartu provider dengan accordion interaktif, copywriting final, status pengembangan yang akurat, dan tampilan visual konsisten dengan identitas TARAMEDIC.

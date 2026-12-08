@@ -1,0 +1,114 @@
+REPLIT PROMPT — HERO ILLUSTRATION IMPLEMENTATION
+
+OUR DEVELOPMENT JOURNEY | TARAMEDIC
+
+Lakukan revisi khusus pada area ilustrasi Hero Section Our Development Journey berdasarkan gambar ilustrasi 4K yang dilampirkan.
+
+1. TUJUAN
+
+Gunakan ilustrasi laptop, medical technology, AI chip, floating dashboard icons, digital grid, dan cyan glow sebagai visual utama di sisi kanan Hero Section.
+
+PENTING:
+
+- Gambar hanya berfungsi sebagai ilustrasi visual.
+- Jangan memasukkan heading, deskripsi, CTA, atau copywriting ke dalam gambar.
+- Seluruh konten teks website harus tetap menggunakan HTML/CSS existing agar responsif, SEO-friendly, dan dapat dikelola secara terpisah.
+
+2. HERO LAYOUT
+
+Gunakan layout desktop dua kolom:
+
+- Kiri: konten existing (eyebrow, heading, deskripsi).
+- Kanan: ilustrasi teknologi 4K.
+
+Ketentuan:
+
+- Proporsi kolom sekitar 50:50.
+- Ilustrasi berada di sisi kanan.
+- Ukuran visual cukup besar tetapi tidak mendominasi heading.
+- Alignment vertikal kedua kolom harus seimbang.
+- Gunakan whitespace yang proporsional.
+- Jangan mengubah redaksi maupun struktur konten existing.
+
+3. IMAGE IMPLEMENTATION
+
+Gunakan file ilustrasi 4K terlampir sebagai asset utama.
+
+Ketentuan teknis:
+
+- Gunakan image asset asli, jangan membuat ulang ilustrasi menggunakan CSS.
+- Gunakan object-fit: contain.
+- Pertahankan aspect ratio asli.
+- Jangan crop objek laptop, AI chip, atau floating icons.
+- Jangan meregangkan gambar.
+- Hindari background container yang membuat gambar terlihat seperti ditempel dalam kotak.
+- Gunakan background transparan secara visual atau blend dengan background section existing jika sesuai dengan karakter aset.
+- Pastikan gambar tetap tajam pada layar desktop resolusi tinggi.
+
+4. VISUAL EFFECT
+
+Tambahkan efek pendukung secara subtle:
+
+- Soft cyan glow di belakang ilustrasi.
+- Radial light yang lembut.
+- Floating animation sangat ringan jika sesuai.
+- Hindari animasi berlebihan.
+- Gunakan prefers-reduced-motion untuk aksesibilitas.
+
+Jangan menambahkan efek yang mengubah warna asli ilustrasi.
+
+5. RESPONSIVE DESIGN
+
+Desktop 1440px:
+
+- Konten di kiri.
+- Ilustrasi di kanan.
+- Pertahankan komposisi 50:50.
+
+Tablet:
+
+- Sesuaikan ukuran ilustrasi dan jarak antarkolom.
+- Pastikan konten tidak bertabrakan.
+
+Mobile:
+
+- Konten ditampilkan terlebih dahulu.
+- Ilustrasi ditempatkan di bawah konten.
+- Gunakan width 100% dan height auto.
+- Jangan sampai ilustrasi terpotong atau menyebabkan horizontal overflow.
+
+6. DESIGN GUIDELINES TARAMEDIC
+
+Pertahankan:
+
+- Primary Cyan #01A5D0.
+- Navy existing.
+- Background light blue existing.
+- Font Roboto existing.
+- Karakter futuristic healthcare technology.
+
+7. SCOPE IMPLEMENTATION
+
+- Hanya modifikasi ilustrasi dan layout Hero Section Our Development Journey.
+- Jangan mengubah timeline tiga tahapan.
+- Jangan mengubah panel detail tahapan.
+- Jangan mengubah navbar atau submenu.
+- Jangan mengubah section lainnya.
+- Jangan mengubah API, database, routing, maupun business logic.
+
+8. ACCEPTANCE CRITERIA
+
+1. Ilustrasi 4K berhasil digunakan sebagai visual hero.
+2. Tidak ada teks atau copywriting di dalam gambar.
+3. Heading dan deskripsi tetap berupa konten HTML website.
+4. Proporsi ilustrasi terjaga.
+5. Tidak ada cropping atau distorsi.
+6. Komposisi desktop seimbang.
+7. Mobile responsif.
+8. Tidak merusak section lainnya.
+
+INSTRUKSI FINAL:
+
+Ikuti ilustrasi terlampir sebagai referensi visual yang wajib digunakan, bukan sekadar inspirasi. Jangan mengganti dengan gambar stok atau membuat ilustrasi alternatif.
+
+Prioritaskan ketajaman gambar, proporsi visual, blending background, dan kesesuaian layout dengan design guidelines TARamedic.

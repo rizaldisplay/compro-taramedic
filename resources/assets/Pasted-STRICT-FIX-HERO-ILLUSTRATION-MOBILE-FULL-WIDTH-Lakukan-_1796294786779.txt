@@ -1,0 +1,69 @@
+STRICT FIX — HERO ILLUSTRATION MOBILE FULL-WIDTH
+
+Lakukan koreksi lanjutan pada ilustrasi section Cerita halaman Tentang Kami versi mobile.
+
+MASALAH EXISTING:
+
+- Ilustrasi masih terlalu kecil.
+- Lebar gambar belum memenuhi viewport.
+- Masih terdapat whitespace berlebihan di sekitar gambar.
+- Visual ilustrasi belum menjadi bagian yang dominan pada area bawah Hero.
+
+1. PERBESAR ILUSTRASI
+
+- Perbesar visual gambar secara signifikan.
+- Targetkan lebar visual mendekati 100% viewport smartphone.
+- Jangan membatasi gambar menggunakan max-width container konten paragraf.
+- Gambar harus terlihat jauh lebih besar dibandingkan kondisi screenshot sekarang.
+- Pertahankan proporsi asli dan jangan mendistorsi ilustrasi.
+
+2. FULL-BLEED IMAGE
+
+Terapkan gambar dengan pendekatan full-bleed:
+
+- Wrapper gambar menggunakan lebar viewport penuh (100vw).
+- Hilangkan pembatas padding kiri dan kanan khusus pada area ilustrasi.
+- Pastikan gambar membentang dari tepi kiri hingga tepi kanan layar.
+- Gunakan overflow hidden pada wrapper.
+- Sesuaikan object-fit dan object-position agar ilustrasi utama tetap terlihat utuh secara proporsional.
+
+Jika diperlukan, gunakan teknik scale pada gambar sekitar 1.2–1.35x untuk menghilangkan whitespace internal yang tidak diperlukan. Sesuaikan berdasarkan hasil visual aktual.
+
+3. ATUR TINGGI AREA ILUSTRASI
+
+- Tingkatkan tinggi area visual agar ilustrasi memiliki ruang tampil yang cukup.
+- Hindari gambar terlihat kecil di tengah area kosong.
+- Fokuskan tampilan pada ilustrasi laptop, ekosistem klinik, dan elemen pendukung.
+- Pastikan crop tidak memotong objek utama secara tidak wajar.
+- Rapikan batas bawah gambar agar menyatu dengan section berikutnya.
+
+4. PERTAHANKAN DESAIN EXISTING
+
+- Gunakan asset gambar yang sama.
+- Jangan mengganti ilustrasi.
+- Jangan mengubah redaksi cerita.
+- Jangan mengubah typography.
+- Jangan mengubah header dan sticky navigation.
+- Jangan mengubah desain desktop.
+- Jangan mengubah section Identitas Brand.
+
+5. VALIDASI VISUAL
+
+Lakukan screenshot ulang pada viewport mobile.
+
+Bandingkan dengan screenshot sebelumnya dan pastikan:
+
+- Ilustrasi benar-benar lebih besar.
+- Lebar visual mendekati lebar layar.
+- Tidak ada margin putih kiri dan kanan pada area gambar.
+- Whitespace internal berkurang.
+- Komposisi gambar tetap proporsional.
+- Tidak ada horizontal overflow.
+
+FINAL DIRECTIVE:
+
+JANGAN HANYA MEMPERLEBAR BACKGROUND.
+
+PERBESAR GAMBAR ILUSTRASI ITU SENDIRI DAN BUAT TAMPILAN VISUALNYA FULL-WIDTH.
+
+Target hasil: ilustrasi tampil besar, memenuhi area visual mobile, lebih dominan, dan menyatu secara natural dengan section Cerita TARAMEDIC.

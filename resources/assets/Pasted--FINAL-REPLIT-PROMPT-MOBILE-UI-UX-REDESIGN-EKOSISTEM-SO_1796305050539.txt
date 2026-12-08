@@ -1,0 +1,210 @@
+# FINAL REPLIT PROMPT — MOBILE UI/UX REDESIGN
+## EKOSISTEM SOLUSI TARAMEDIC
+### MOBILE-FIRST CATEGORY GRID
+
+Lakukan redesign responsif khusus untuk tampilan mobile pada section **Ekosistem Solusi TAR​AMEDIC**, berdasarkan mockup revisi yang dilampirkan.
+
+Tujuan utama adalah menghilangkan pengalaman horizontal scrolling yang kurang nyaman dan menggantinya dengan navigasi kategori yang seluruhnya terlihat dalam satu tampilan grid.
+
+PENTING: Gunakan mockup sebagai acuan visual utama. Jangan mengubah konten, redaksi, maupun fungsi bisnis existing.
+
+## 1. HERO SECTION
+
+Pertahankan seluruh konten existing:
+
+Eyebrow:
+EKOSISTEM SOLUSI TARAMEDIC
+
+Heading:
+Solusi Terintegrasi Bagi Fasilitas Kesehatan.
+
+Deskripsi:
+TARAMEDIC menghadirkan sistem informasi manajemen yang membantu fasilitas kesehatan mengelola pelayanan dan operasional secara lebih terorganisir, sesuai kebutuhan masing-masing fasilitas.
+
+Ketentuan:
+- Pertahankan seluruh redaksi tanpa perubahan.
+- Gunakan text alignment center.
+- Pertahankan identitas warna cyan dan navy.
+- Atur ukuran heading agar proporsional pada layar mobile.
+- Sesuaikan line-height dan jarak antar elemen.
+- Background tetap menggunakan karakter soft blue existing.
+- Hindari ukuran teks yang terlalu besar hingga membuat hero terlalu panjang.
+
+## 2. REDESIGN NAVIGASI KATEGORI MOBILE
+
+UBAH navigasi kategori existing yang menggunakan horizontal scrolling menjadi GRID 2 KOLOM.
+
+Kategori yang harus tetap tersedia:
+
+1. Klinik Utama
+2. Klinik Pratama
+3. SIMRS Rumah Sakit
+4. Solusi Lainnya
+
+Ketentuan desain:
+- Gunakan CSS Grid dengan 2 kolom.
+- Seluruh kategori harus terlihat utuh.
+- Tidak boleh ada horizontal scrolling.
+- Hilangkan scrollbar horizontal.
+- Jangan menggunakan carousel pada mobile.
+- Setiap kategori berupa kartu yang dapat diklik.
+- Tinggi seluruh kartu konsisten.
+- Gunakan jarak antarkartu sekitar 10–12px.
+- Padding kartu sekitar 14–16px.
+- Border radius 16–20px.
+- Ikon Lucide outline dengan ukuran konsisten.
+- Judul kategori menggunakan Roboto Medium/Semibold.
+- Gunakan alignment ikon dan teks yang rapi.
+
+### ACTIVE STATE
+
+Kategori terpilih harus memiliki:
+- Background cyan TAR​AMEDIC #01A5D0.
+- Ikon putih.
+- Teks putih.
+- Subtle shadow.
+- Transisi warna sekitar 200ms.
+
+Kategori tidak aktif:
+- Background putih.
+- Border light blue.
+- Ikon navy.
+- Teks navy.
+
+Pertahankan badge "Fokus Utama" pada kategori Klinik Utama sesuai konten existing.
+
+## 3. DETAIL SOLUSI / PRODUCT INFORMATION CARD
+
+Pertahankan mekanisme existing: ketika pengguna memilih kategori, detail produk di bawah grid berubah sesuai kategori yang dipilih.
+
+Redesign kartu detail untuk mobile:
+
+Urutan elemen:
+1. Icon container.
+2. Badge kategori jika tersedia.
+3. Nama produk.
+4. Tagline atau heading pendukung existing.
+5. Deskripsi produk existing.
+6. Fitur atau informasi pendukung existing.
+7. Tombol CTA existing jika tersedia.
+
+Desain:
+- Background putih.
+- Border radius 22px.
+- Padding 20px.
+- Soft shadow.
+- Icon container menggunakan soft cyan background.
+- Judul menggunakan navy.
+- Deskripsi menggunakan warna slate/gray.
+- Text alignment left.
+- Line-height nyaman dibaca.
+- Hindari text-align justify.
+- Pastikan tidak ada teks yang terpotong.
+
+Jika existing memiliki ilustrasi produk, pertahankan asset dan posisikan secara proporsional di bagian bawah atau sisi kanan sesuai ruang yang tersedia.
+
+Jangan menghapus informasi atau fitur produk yang sudah ada.
+
+## 4. INTERAKSI DAN STATE MANAGEMENT
+
+Pastikan fungsi kategori tetap berjalan dengan benar.
+
+Ketika kategori diklik:
+- Active state langsung berubah.
+- Konten detail berganti sesuai kategori.
+- Tidak melakukan reload halaman.
+- Tidak mengubah URL secara tidak diperlukan.
+- Tidak terjadi horizontal scrolling.
+- Pertahankan state management existing jika masih sesuai.
+- Hindari duplikasi komponen untuk masing-masing kategori.
+
+Jika pergantian konten menggunakan animasi, gunakan transisi ringan sekitar 200ms.
+
+## 5. RESPONSIVE DESIGN
+
+### MOBILE — 360px sampai 767px
+
+- Grid kategori 2 kolom.
+- Tidak ada horizontal overflow.
+- Semua kartu tampil utuh.
+- Detail produk tampil satu kolom.
+- Padding halaman 18–20px.
+- Tombol CTA mudah disentuh.
+- Tidak ada nested scrolling.
+- Seluruh halaman menggunakan vertical scrolling normal.
+
+### TABLET — 768px sampai 1023px
+
+- Sesuaikan jumlah kolom berdasarkan ruang tersedia.
+- Pertahankan proporsi kartu.
+- Pastikan detail produk tetap nyaman dibaca.
+
+### DESKTOP — 1024px ke atas
+
+WAJIB mempertahankan desain existing desktop.
+
+- Jangan mengubah horizontal navigation desktop.
+- Jangan mengubah layout desktop yang sudah berjalan.
+- Jangan mengubah ukuran kartu, spacing, atau komposisi desktop kecuali diperlukan untuk bug responsivitas.
+
+Gunakan breakpoint yang sesuai dengan implementasi existing.
+
+## 6. DESIGN GUIDELINES TARAMEDIC
+
+Pertahankan konsistensi visual:
+
+- Primary Cyan: #01A5D0.
+- Navy: gunakan design token existing.
+- Font: Roboto existing.
+- Background: soft blue / ice blue.
+- Ikon: Lucide outline.
+- Border: light blue.
+- Radius: konsisten dengan komponen existing.
+- Shadow: subtle dan tidak berlebihan.
+
+Jangan menggunakan gradient berlebihan atau gaya visual yang tidak sesuai identitas TAR​AMEDIC.
+
+## 7. SCOPE IMPLEMENTATION
+
+Fokus hanya pada:
+- Section Ekosistem Solusi.
+- Hero section versi mobile.
+- Navigasi kategori versi mobile.
+- Detail informasi produk versi mobile.
+
+Jangan mengubah:
+- Navbar utama.
+- Footer.
+- Section lain pada halaman.
+- Redaksi copywriting.
+- Data kategori.
+- API dan database.
+- Routing.
+- Business logic produk.
+- Desain desktop existing.
+
+Reuse komponen, data, dan fungsi existing.
+
+## 8. ACCEPTANCE CRITERIA
+
+1. Horizontal scrolling kategori sudah dihilangkan pada mobile.
+2. Empat kategori tampil dalam grid 2 kolom.
+3. Tidak ada scrollbar horizontal.
+4. Seluruh kartu dapat diklik.
+5. Active state berjalan dengan benar.
+6. Konten detail berubah sesuai kategori terpilih.
+7. Tidak ada perubahan redaksi existing.
+8. Detail produk nyaman dibaca.
+9. Tidak ada horizontal overflow pada layar 360px.
+10. Desktop tetap mempertahankan desain existing.
+11. Tidak ada runtime error atau broken interaction.
+
+### INSTRUKSI FINAL
+
+Gunakan mockup revisi terlampir sebagai acuan utama implementasi mobile.
+
+Jangan sekadar menyembunyikan scrollbar horizontal. Ubah struktur navigasi kategori menjadi grid 2 kolom yang sesungguhnya.
+
+Prioritaskan kenyamanan navigasi dengan satu arah scrolling vertikal, keterbacaan konten, ukuran area sentuh yang memadai, serta konsistensi visual TAR​AMEDIC.
+
+Setelah implementasi, lakukan pengujian pada viewport 360px, 390px, 430px, tablet, dan desktop 1440px.

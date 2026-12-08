@@ -1,0 +1,1615 @@
+MASTER IMPLEMENTATION PROMPT
+
+TARAMEDIC WEBSITE
+
+COMPLETE REDESIGN & RECREATE
+
+CONTACT & CONSULTATION + REQUEST DEMO
+
+CUSTOMER NEEDS DISCOVERY & CENTRALIZED LEAD MANAGEMENT
+
+---
+
+1. PROJECT OBJECTIVE
+
+Lakukan COMPLETE REDESIGN, RESTRUCTURING, AND RECREATION terhadap dua halaman website TARAMEDIC:
+
+1. Contact & Consultation
+2. Request Demo
+
+Implementasi mencakup:
+
+- Redesign UI/UX.
+- Recreate struktur halaman.
+- Revisi hierarki informasi.
+- Finalisasi copywriting.
+- Redesign formulir.
+- Customer Needs Discovery.
+- Segmentasi calon pelanggan.
+- Conditional form fields.
+- Multi-step form.
+- Demo scheduling preference.
+- WhatsApp follow-up information.
+- CMS lead management.
+- Database persistence.
+- Validation.
+- Responsive optimization.
+- End-to-end testing.
+
+Jangan hanya memperbaiki beberapa field atau mengganti warna komponen existing.
+
+Kedua halaman harus dibangun kembali dengan pengalaman pengguna yang lebih terstruktur, profesional, dan memiliki fungsi konversi yang jelas.
+
+CORE CONCEPT
+
+TWO CONVERSION EXPERIENCES, ONE CENTRALIZED LEAD MANAGEMENT SYSTEM.
+
+CONTACT & CONSULTATION
+
+General Inquiry and Consultation.
+
+Untuk pengunjung yang ingin bertanya, memperoleh informasi, membahas kebutuhan, atau berkonsultasi mengenai TARAMEDIC.
+
+REQUEST DEMO
+
+Customer Needs Discovery and Product Demonstration.
+
+Untuk calon pelanggan yang ingin mengenal sistem melalui demonstrasi sekaligus memberikan informasi mengenai kondisi sistem, masalah operasional, dan kebutuhan klinik.
+
+Kedua halaman menggunakan satu sistem lead management terpusat pada CMS existing.
+
+---
+
+2. REFERENCE SCREENSHOTS AND EXISTING IMPLEMENTATION AUDIT
+
+Gunakan screenshot Contact & Consultation dan Request Demo yang diberikan sebagai referensi kondisi implementasi existing.
+
+Audit secara menyeluruh:
+
+1. Layout halaman.
+2. Hero section.
+3. Typography.
+4. Spacing.
+5. Visual hierarchy.
+6. Form structure.
+7. Form labels.
+8. Input components.
+9. Dropdown.
+10. Multi-select chips.
+11. Checkbox.
+12. CTA.
+13. FAQ.
+14. Footer.
+15. Responsive mobile behavior.
+
+Existing Problems to Resolve
+
+A. Contact & Consultation
+
+Formulir existing terlalu mirip dengan Request Demo.
+
+Terdapat informasi yang tidak perlu ditanyakan pada konsultasi awal, seperti detail kebutuhan modul dan informasi operasional klinik secara mendalam.
+
+Solusi:
+
+- Sederhanakan formulir.
+- Fokus pada identitas, topik konsultasi, dan pesan.
+- Hilangkan pertanyaan discovery yang lebih sesuai untuk Request Demo.
+- Pertahankan FAQ yang relevan.
+- Pertahankan CTA menuju Request Demo.
+- Perjelas tindak lanjut melalui WhatsApp atau email.
+
+B. Request Demo
+
+Formulir existing belum cukup menggali kebutuhan calon pelanggan.
+
+Informasi yang masih perlu ditambahkan:
+
+- Status operasional klinik.
+- Kondisi penggunaan sistem saat ini.
+- Nama sistem existing jika bersedia disebutkan.
+- Alasan mencari sistem baru.
+- Alasan mempertimbangkan pergantian sistem.
+- Kendala operasional.
+- Proses yang ingin ditingkatkan.
+- Kebutuhan modul.
+- Metode demonstrasi.
+- Preferensi jadwal.
+- Informasi tindak lanjut melalui WhatsApp.
+
+Solusi:
+
+Bangun ulang formulir menjadi multi-step form yang terstruktur.
+
+IMPORTANT
+
+Jangan menghapus fungsi existing tanpa audit dependensi.
+
+Pertahankan seluruh data lead lama.
+
+Jangan membuat tabel, API, atau sistem CRM duplikat.
+
+Audit terlebih dahulu arsitektur frontend, backend, database, dan CMS sebelum melakukan perubahan.
+
+---
+
+3. BRAND DESIGN SYSTEM
+
+Gunakan identitas visual TARAMEDIC yang telah diterapkan pada website.
+
+Brand Identity
+
+- Primary Cyan: #01A5D0.
+- Navy: gunakan warna navy dari design system existing.
+- Font: Roboto.
+- Background: white dan light blue-gray.
+- Text: dark navy dan neutral gray.
+- Border: subtle neutral.
+- Accent: cyan.
+
+Visual Direction
+
+Modern Healthcare Technology.
+
+Professional B2B SaaS.
+
+Clean Corporate.
+
+Premium.
+
+Minimalist.
+
+Trustworthy.
+
+Structured.
+
+Conversion-Oriented.
+
+Design Principles
+
+1. Clear visual hierarchy.
+2. Strong headline.
+3. Concise supporting text.
+4. Consistent spacing.
+5. Balanced typography.
+6. Professional form styling.
+7. Subtle interaction.
+8. Clear CTA.
+9. Accessible contrast.
+10. Mobile-first form usability.
+
+Avoid
+
+- Excessive gradients.
+- Excessive card components.
+- Decorative elements without function.
+- Overly large hero sections.
+- Dense text blocks.
+- Long unstructured forms.
+- Repeated information.
+- Excessive animations.
+- Unnecessary icon variations.
+- Inconsistent form components.
+
+Pertahankan header dan footer global existing. Jangan melakukan redesign global website di luar ruang lingkup.
+
+---
+
+4. PAGE ONE — CONTACT & CONSULTATION
+
+4.1 PAGE OBJECTIVE
+
+Halaman ini ditujukan untuk:
+
+- Pertanyaan umum.
+- Informasi produk.
+- Informasi fitur dan modul.
+- Informasi harga dan paket.
+- Konsultasi implementasi.
+- Integrasi layanan kesehatan.
+- Konsultasi kebutuhan klinik.
+- Kerja sama bisnis.
+
+Jadikan halaman ini sebagai jalur komunikasi awal yang sederhana.
+
+Jangan mengubah halaman ini menjadi formulir Request Demo kedua.
+
+4.2 HERO SECTION
+
+Eyebrow:
+
+HUBUNGI KAMI
+
+Headline:
+
+Ada Kebutuhan yang Ingin Didiskusikan?
+
+Description:
+
+Setiap fasilitas kesehatan memiliki kebutuhan dan tantangan operasional tersendiri. Sampaikan pertanyaan atau rencana digitalisasi bersama TARAMEDIC untuk menemukan pendekatan solusi yang relevan.
+
+CTA Primary:
+
+Kirim Pesan.
+
+CTA Secondary:
+
+Ajukan Request Demo.
+
+Hero Layout
+
+Desktop:
+
+- Text di sisi kiri.
+- Visual kontekstual di sisi kanan.
+- Proporsi seimbang.
+- Headline memiliki hierarki kuat.
+- Supporting text maksimal beberapa baris.
+- CTA mudah ditemukan.
+
+Mobile:
+
+- Single-column layout.
+- Headline tidak terlalu besar.
+- Visual tidak mendominasi.
+- CTA mudah dijangkau.
+- Hindari hero terlalu tinggi.
+
+Gunakan visual yang relevan dengan konsultasi healthcare technology.
+
+Jangan menggunakan ilustrasi generik yang tidak memiliki hubungan dengan TARAMEDIC.
+
+4.3 CONSULTATION FORM SECTION
+
+Heading:
+
+Mari Diskusikan Kebutuhan Klinik
+
+Description:
+
+Sampaikan topik konsultasi, pertanyaan, atau informasi terkait TARAMEDIC. Tim kami siap membantu memberikan penjelasan dan membahas kebutuhan lebih lanjut.
+
+FORM FIELDS
+
+1. Nama Lengkap — REQUIRED.
+
+Placeholder:
+Masukkan nama lengkap.
+
+2. Nama Klinik / Organisasi — REQUIRED.
+
+Placeholder:
+Masukkan nama klinik atau organisasi.
+
+3. Jabatan — OPTIONAL.
+
+Placeholder:
+Contoh: Pemilik Klinik, Direktur, Manajer Klinik.
+
+4. Email — REQUIRED.
+
+Placeholder:
+Masukkan alamat email aktif.
+
+5. Nomor WhatsApp — OPTIONAL.
+
+Placeholder:
+Contoh: 0812 3456 7890.
+
+6. Topik Konsultasi — REQUIRED.
+
+Placeholder:
+Pilih topik konsultasi.
+
+Options:
+
+- Informasi Produk TARAMEDIC.
+- Fitur dan Modul Sistem.
+- Harga dan Paket Layanan.
+- Implementasi Sistem.
+- Integrasi Layanan Kesehatan.
+- Konsultasi Kebutuhan Klinik.
+- Kerja Sama Bisnis.
+- Lainnya.
+
+7. Pesan atau Pertanyaan — REQUIRED.
+
+Placeholder:
+
+Tuliskan pertanyaan atau kebutuhan secara singkat agar tim kami dapat memberikan tanggapan yang relevan.
+
+4.4 FOLLOW-UP INFORMATION
+
+Tampilkan informasi berikut sebelum tombol submit.
+
+Heading:
+
+Setelah Pesan Dikirim
+
+Description:
+
+Tim TARAMEDIC akan meninjau pesan dan informasi yang disampaikan. Apabila nomor WhatsApp dicantumkan, tim kami akan menghubungi melalui nomor tersebut untuk memberikan tanggapan atau menindaklanjuti konsultasi.
+
+Jika nomor WhatsApp tidak dicantumkan, tindak lanjut dapat dilakukan melalui alamat email yang terdaftar.
+
+Informasi ini harus mudah ditemukan tetapi tidak mengganggu fokus pengisian formulir.
+
+4.5 CONSENT
+
+Heading:
+
+Persetujuan Pemrosesan Informasi.
+
+Checkbox text:
+
+Saya menyetujui pemrosesan informasi yang disampaikan untuk keperluan penanganan dan tindak lanjut permintaan konsultasi ini.
+
+Supporting text:
+
+Dengan mengirimkan formulir ini, informasi akan diproses sesuai Kebijakan Privasi TARAMEDIC.
+
+Privacy Policy harus mengarah ke halaman legal existing.
+
+Marketing consent tidak boleh menjadi syarat pengiriman konsultasi.
+
+4.6 SUBMIT BUTTON
+
+Button:
+
+Kirim Pesan.
+
+Implement:
+
+- Loading state.
+- Submission state.
+- Backend validation.
+- Duplicate submission prevention.
+- Error state.
+- Success state.
+
+4.7 CONTACT INFORMATION
+
+Heading:
+
+Terhubung dengan Tim TARAMEDIC
+
+Description:
+
+Pilih saluran komunikasi resmi untuk memperoleh informasi mengenai produk, layanan, dan kebutuhan implementasi TARAMEDIC.
+
+Contact items:
+
+EMAIL
+
+Sampaikan pertanyaan dan kebutuhan melalui email resmi TARAMEDIC.
+
+WHATSAPP
+
+Hubungi tim untuk komunikasi dan koordinasi lebih lanjut.
+
+Gunakan alamat email dan nomor WhatsApp resmi dari konfigurasi website.
+
+Jangan mengarang informasi kontak.
+
+4.8 FAQ SECTION
+
+Heading:
+
+Pertanyaan yang Sering Diajukan
+
+Supporting text:
+
+Temukan informasi mengenai produk, layanan, dan proses kerja sama bersama TARAMEDIC.
+
+FAQ 1:
+
+Apa itu TARAMEDIC?
+
+Answer:
+
+TARAMEDIC merupakan sistem informasi manajemen klinik untuk mendukung pengelolaan pelayanan dan operasional fasilitas kesehatan melalui proses kerja yang terintegrasi.
+
+FAQ 2:
+
+Apakah TARAMEDIC dapat digunakan oleh berbagai jenis klinik?
+
+Answer:
+
+TARAMEDIC dirancang untuk mendukung kebutuhan operasional fasilitas klinik dengan cakupan layanan dan konfigurasi sesuai kemampuan sistem.
+
+FAQ 3:
+
+Apakah tersedia demonstrasi produk?
+
+Answer:
+
+Ya. TARAMEDIC menyediakan sesi demonstrasi untuk memperkenalkan fitur, alur kerja, dan kemampuan sistem sesuai kebutuhan klinik.
+
+FAQ 4:
+
+Bagaimana proses implementasi TARAMEDIC?
+
+Answer:
+
+Implementasi diawali dengan identifikasi kebutuhan, pembahasan ruang lingkup, persiapan sistem, konfigurasi, serta tahapan penerapan sesuai kesepakatan.
+
+FAQ 5:
+
+Bagaimana cara memperoleh informasi harga dan paket layanan?
+
+Answer:
+
+Informasi harga dan paket dapat diperoleh melalui konsultasi bersama tim TARAMEDIC dengan mempertimbangkan kebutuhan dan ruang lingkup implementasi.
+
+FAQ 6:
+
+Bagaimana tindak lanjut setelah mengirimkan formulir konsultasi?
+
+Answer:
+
+Setelah pesan diterima, tim TARAMEDIC akan meninjau informasi yang disampaikan. Jika nomor WhatsApp dicantumkan, tim akan menghubungi melalui nomor tersebut. Jika tidak, tindak lanjut dapat dilakukan melalui email yang terdaftar.
+
+Gunakan accordion.
+
+Jangan menampilkan seluruh jawaban FAQ secara terbuka sekaligus.
+
+4.9 FINAL CTA
+
+Heading:
+
+Mulai Diskusikan Kebutuhan Digitalisasi Klinik
+
+Description:
+
+Kenali pendekatan TARAMEDIC dalam mendukung pengelolaan pelayanan dan operasional klinik melalui sistem informasi terintegrasi.
+
+Primary CTA:
+
+Ajukan Request Demo.
+
+Secondary CTA:
+
+Hubungi Tim Kami.
+
+4.10 CONTACT SUCCESS STATE
+
+Title:
+
+Pesan Berhasil Dikirim.
+
+Description:
+
+Terima kasih telah menghubungi TARAMEDIC. Pesan dan informasi yang disampaikan telah berhasil diterima.
+
+Subheading:
+
+Apa Selanjutnya?
+
+Description:
+
+Tim TARAMEDIC akan meninjau pesan dan menghubungi melalui nomor WhatsApp yang dicantumkan pada formulir untuk memberikan tanggapan atau membahas kebutuhan lebih lanjut.
+
+Jika nomor WhatsApp tidak dicantumkan, tim kami akan menggunakan alamat email yang terdaftar.
+
+Closing:
+
+Tidak perlu mengirimkan formulir kembali. Silakan menunggu tindak lanjut dari tim TARAMEDIC.
+
+CTA:
+
+Kembali ke Beranda.
+
+Tampilkan reference number apabila sistem existing mendukungnya.
+
+---
+
+5. PAGE TWO — REQUEST DEMO
+
+5.1 PAGE OBJECTIVE
+
+Halaman ini merupakan jalur Customer Needs Discovery dan Product Demonstration.
+
+Tujuannya:
+
+- Memahami profil klinik.
+- Mengidentifikasi status operasional.
+- Mengetahui sistem yang sedang digunakan.
+- Mengidentifikasi alasan mencari sistem.
+- Mengidentifikasi alasan mempertimbangkan pergantian sistem.
+- Memahami masalah operasional.
+- Mengidentifikasi kebutuhan modul.
+- Menentukan metode demonstrasi.
+- Mengumpulkan preferensi jadwal.
+- Memudahkan tim melakukan tindak lanjut melalui WhatsApp.
+
+5.2 HERO SECTION
+
+Eyebrow:
+
+REQUEST DEMO.
+
+Headline:
+
+Kenali TARAMEDIC Lebih Dekat.
+
+Description:
+
+Lihat bagaimana TARAMEDIC mendukung pengelolaan pelayanan dan operasional klinik melalui sistem informasi terintegrasi. Ajukan demonstrasi untuk mengeksplorasi fitur dan alur kerja sesuai kebutuhan fasilitas kesehatan.
+
+Primary CTA:
+
+Mulai Ajukan Demo.
+
+Supporting message:
+
+Demonstrasi disesuaikan dengan kebutuhan dan kondisi operasional klinik.
+
+5.3 DEMO PROCESS SECTION
+
+Heading:
+
+Bagaimana Proses Demonstrasi Berlangsung?
+
+Description:
+
+Setiap permintaan akan ditinjau untuk memastikan sesi demonstrasi relevan dengan kebutuhan dan ruang lingkup operasional klinik.
+
+Four steps:
+
+01 — Sampaikan Kebutuhan.
+
+Lengkapi formulir dengan informasi PIC, profil klinik, kondisi sistem saat ini, dan kebutuhan demonstrasi.
+
+02 — Peninjauan Permintaan.
+
+Tim TARAMEDIC meninjau informasi serta kebutuhan klinik sebagai dasar persiapan demonstrasi.
+
+03 — Koordinasi dan Konfirmasi.
+
+Tim TARAMEDIC akan menghubungi PIC melalui nomor WhatsApp yang dicantumkan pada formulir untuk membahas metode, waktu, dan teknis pelaksanaan demonstrasi.
+
+04 — Sesi Demonstrasi.
+
+Kenali fitur, alur kerja, dan kemampuan TARAMEDIC melalui demonstrasi sesuai ruang lingkup yang telah disepakati.
+
+Tampilkan empat tahapan menggunakan visual step indicator.
+
+Hindari daftar teks panjang yang tidak memiliki hierarki visual.
+
+---
+
+6. REQUEST DEMO — FIVE-STEP FORM
+
+Buat multi-step form dengan progress indicator yang jelas.
+
+Jangan menampilkan seluruh field dalam satu halaman panjang.
+
+Setiap tahap memiliki:
+
+- Step number.
+- Step title.
+- Short description.
+- Form fields.
+- Validation.
+- Previous button.
+- Next button.
+
+Progress indicator harus menunjukkan posisi pengguna.
+
+Form state tidak boleh hilang ketika pengguna kembali ke tahap sebelumnya.
+
+STEP 01 — INFORMASI PIC
+
+Heading:
+
+Informasi Penanggung Jawab.
+
+Description:
+
+Informasi kontak diperlukan untuk koordinasi dan konfirmasi pelaksanaan demonstrasi.
+
+Fields:
+
+Nama Lengkap — REQUIRED.
+
+Placeholder:
+Masukkan nama lengkap.
+
+Jabatan — REQUIRED.
+
+Placeholder:
+Contoh: Pemilik Klinik, Direktur, Manajer Klinik.
+
+Email Aktif — REQUIRED.
+
+Placeholder:
+Masukkan alamat email aktif.
+
+Nomor WhatsApp — REQUIRED.
+
+Placeholder:
+Masukkan nomor WhatsApp aktif.
+
+Default country code: +62.
+
+Helper text:
+
+Pastikan nomor WhatsApp aktif dan dapat dihubungi. Tim TARAMEDIC akan menggunakan nomor yang dicantumkan untuk menyampaikan tindak lanjut dan konfirmasi demonstrasi.
+
+Validation:
+
+- Valid email.
+- Valid Indonesian phone number.
+- Reject invalid or blank WhatsApp.
+- Normalize phone number before storage.
+- Preserve country code.
+
+STEP 02 — PROFIL KLINIK
+
+Heading:
+
+Informasi Fasilitas Kesehatan.
+
+Description:
+
+Kenali profil dan skala operasional klinik sebagai dasar pemahaman kebutuhan sistem.
+
+Fields:
+
+Nama Klinik — REQUIRED.
+
+Placeholder:
+Masukkan nama klinik.
+
+Jenis Klinik — REQUIRED.
+
+Options:
+
+- Klinik Pratama.
+- Klinik Utama.
+- Klinik Spesialis.
+- Klinik Gigi.
+- Klinik Mata.
+- Lainnya.
+
+Status Operasional — REQUIRED.
+
+Options:
+
+- Sudah beroperasi.
+- Dalam tahap persiapan pembukaan.
+- Belum beroperasi.
+- Sedang mengembangkan layanan atau cabang.
+
+Jumlah Cabang — OPTIONAL.
+
+Placeholder:
+Contoh: 1.
+
+Alamat Klinik — REQUIRED.
+
+Placeholder:
+Masukkan alamat lengkap klinik.
+
+Kota / Kabupaten — REQUIRED.
+
+Placeholder:
+Masukkan kota atau kabupaten.
+
+Provinsi — REQUIRED.
+
+Placeholder:
+Pilih provinsi.
+
+Jumlah Dokter — OPTIONAL.
+
+Placeholder:
+Masukkan perkiraan jumlah dokter.
+
+Jumlah Perawat — OPTIONAL.
+
+Placeholder:
+Masukkan perkiraan jumlah perawat.
+
+Rata-rata Kunjungan Pasien per Hari — OPTIONAL.
+
+Placeholder:
+Contoh: 30 pasien.
+
+STEP 03 — KONDISI SISTEM SAAT INI
+
+Heading:
+
+Bagaimana Kondisi Sistem Informasi Klinik Saat Ini?
+
+Description:
+
+Informasi ini membantu tim memahami lingkungan operasional dan kebutuhan digitalisasi klinik.
+
+Pilihan:
+
+- Sudah menggunakan sistem informasi klinik.
+- Menggunakan beberapa aplikasi terpisah.
+- Masih menggunakan pencatatan manual.
+- Belum memiliki sistem informasi.
+- Sedang mengevaluasi sistem alternatif.
+
+Conditional fields
+
+Jika memilih:
+
+Sudah menggunakan sistem informasi klinik.
+
+Tampilkan:
+
+Nama Sistem yang Digunakan — OPTIONAL.
+
+Placeholder:
+Masukkan nama sistem saat ini.
+
+Helper text:
+
+Opsional. Informasi ini digunakan untuk memahami lingkungan sistem saat ini.
+
+Lama Penggunaan Sistem — OPTIONAL.
+
+Options:
+
+- Kurang dari 1 tahun.
+- 1–2 tahun.
+- 3–5 tahun.
+- Lebih dari 5 tahun.
+- Tidak relevan.
+
+Kendala Utama — OPTIONAL.
+
+Placeholder:
+Ceritakan kendala yang dihadapi pada sistem saat ini.
+
+Jika memilih:
+
+Menggunakan beberapa aplikasi terpisah.
+
+Tampilkan:
+
+Aplikasi yang Digunakan — OPTIONAL.
+
+Placeholder:
+Sebutkan aplikasi yang digunakan untuk mengelola operasional klinik.
+
+Proses yang Belum Terintegrasi — OPTIONAL.
+
+Placeholder:
+Ceritakan proses yang masih dilakukan secara terpisah.
+
+Jika memilih:
+
+Masih menggunakan pencatatan manual atau belum memiliki sistem.
+
+Tampilkan:
+
+Proses Operasional yang Ingin Didigitalisasi — OPTIONAL.
+
+Placeholder:
+Sebutkan proses operasional yang ingin mulai dikelola secara digital.
+
+REASON FOR SEEKING A SYSTEM
+
+Heading:
+
+Apa Alasan Utama Klinik Mencari atau Mengevaluasi Sistem Informasi?
+
+Description:
+
+Pilih alasan yang paling menggambarkan kebutuhan saat ini.
+
+Multi-select options:
+
+- Klinik baru akan beroperasi.
+- Memulai digitalisasi operasional.
+- Sistem saat ini belum memenuhi kebutuhan.
+- Mempertimbangkan pergantian sistem.
+- Membutuhkan integrasi antarbagian.
+- Membutuhkan fitur atau modul tambahan.
+- Meningkatkan efisiensi operasional.
+- Mengembangkan layanan atau cabang.
+- Alasan lainnya.
+
+OPERATIONAL PROBLEMS
+
+Field:
+
+Kendala Operasional yang Dihadapi.
+
+Placeholder:
+
+Ceritakan kendala utama dalam pengelolaan operasional klinik.
+
+Field:
+
+Proses yang Ingin Ditingkatkan.
+
+Placeholder:
+
+Sebutkan proses pelayanan atau administrasi yang menjadi prioritas.
+
+Do not force users to provide lengthy explanations.
+
+STEP 04 — KEBUTUHAN DEMONSTRASI
+
+Heading:
+
+Fitur dan Modul yang Ingin Diketahui.
+
+Description:
+
+Pilih area sistem untuk menjadi fokus demonstrasi.
+
+Multi-select options:
+
+- Pendaftaran dan Antrean.
+- Rekam Medis Elektronik.
+- Pemeriksaan Perawat.
+- Pemeriksaan Dokter.
+- Tindakan Klinis.
+- Farmasi.
+- Laboratorium.
+- Radiologi.
+- Kasir dan Keuangan.
+- Persediaan dan Pengadaan.
+- Laporan dan Dashboard.
+- Integrasi Layanan Kesehatan.
+- Gambaran Keseluruhan Sistem.
+- Belum Menentukan Kebutuhan.
+
+Allow multiple selections.
+
+Field:
+
+Kebutuhan Khusus.
+
+Placeholder:
+
+Sampaikan kebutuhan atau proses operasional tertentu untuk menjadi perhatian dalam sesi demonstrasi.
+
+DEMO METHOD
+
+Heading:
+
+Pilih Metode Demonstrasi.
+
+Create two visually distinct options.
+
+OPTION 1 — ONLINE DEMO.
+
+Description:
+
+Demonstrasi dilakukan secara daring melalui platform pertemuan virtual yang disepakati.
+
+Platform:
+
+- Zoom.
+- Google Meet.
+- Fleksibel.
+
+OPTION 2 — ON-SITE DEMO.
+
+Description:
+
+Demonstrasi dilakukan secara langsung di lokasi klinik setelah koordinasi dan konfirmasi dari tim TARAMEDIC.
+
+Fields:
+
+Alamat Lokasi Demonstrasi.
+
+Placeholder:
+Masukkan alamat lokasi demonstrasi.
+
+Kota / Kabupaten.
+
+Placeholder:
+Masukkan kota atau kabupaten.
+
+Provinsi.
+
+Placeholder:
+Pilih provinsi.
+
+Tautan Google Maps.
+
+Placeholder:
+Masukkan tautan lokasi Google Maps.
+
+Helper text:
+
+Opsional. Tautan lokasi membantu tim mengidentifikasi alamat demonstrasi.
+
+Catatan Lokasi.
+
+Placeholder:
+Tambahkan informasi akses atau petunjuk menuju lokasi.
+
+CONDITIONAL RULES
+
+Jika memilih Online Demo:
+
+- Tampilkan pilihan platform.
+- Sembunyikan field alamat lokasi demonstrasi.
+- Jangan meminta Google Maps URL.
+
+Jika memilih On-site Demo:
+
+- Tampilkan alamat lokasi.
+- Tampilkan kota/kabupaten.
+- Tampilkan provinsi.
+- Tampilkan Google Maps URL.
+- Tampilkan catatan lokasi.
+
+Jangan meminta device GPS permission.
+
+STEP 05 — PREFERENSI JADWAL
+
+Heading:
+
+Kapan Demonstrasi Direncanakan?
+
+Description:
+
+Sampaikan preferensi waktu pelaksanaan untuk membantu proses koordinasi dengan tim TARAMEDIC.
+
+Fields:
+
+Tanggal Preferensi.
+
+Placeholder:
+Pilih tanggal.
+
+Waktu Preferensi.
+
+Options:
+
+- 09.00–10.00 WIB.
+- 10.00–11.00 WIB.
+- 13.00–14.00 WIB.
+- 14.00–15.00 WIB.
+- Fleksibel.
+
+Zona Waktu.
+
+Default:
+WIB (UTC+7).
+
+Catatan Jadwal.
+
+Placeholder:
+Tambahkan informasi terkait preferensi waktu demonstrasi.
+
+Checkbox:
+
+Belum menentukan jadwal demonstrasi.
+
+Helper text:
+
+Tanggal dan waktu merupakan preferensi awal. Tim TARAMEDIC akan menghubungi melalui nomor WhatsApp yang dicantumkan untuk koordinasi dan konfirmasi jadwal.
+
+SCHEDULE RULES
+
+- Preferred date and time are not confirmed bookings.
+- Do not create automatic reservations.
+- Do not display fake availability.
+- Do not label a selected schedule as Confirmed.
+- Confirmed schedule must be updated by authorized staff after agreement with the PIC.
+
+---
+
+7. FORM NAVIGATION AND REVIEW
+
+Implement:
+
+- Progress indicator.
+- Next button.
+- Previous button.
+- Per-step validation.
+- Form state persistence.
+- Conditional fields.
+- Review summary.
+- Edit previous step.
+- Loading state.
+- Error handling.
+- Success state.
+
+Before submission, show:
+
+Heading:
+
+Periksa Kembali Informasi Permintaan.
+
+Description:
+
+Pastikan informasi PIC, profil klinik, kondisi sistem, kebutuhan demonstrasi, dan preferensi jadwal telah sesuai sebelum formulir dikirim.
+
+Provide edit actions for each section.
+
+Primary button:
+
+Kirim Permintaan Demo.
+
+---
+
+8. WHATSAPP FOLLOW-UP — CRITICAL REQUIREMENT
+
+This is a critical part of the implementation.
+
+Pengunjung harus memahami dengan jelas bahwa setelah formulir berhasil dikirim, langkah berikutnya adalah menunggu komunikasi dari tim TARAMEDIC melalui nomor WhatsApp yang dicantumkan.
+
+BEFORE SUBMISSION
+
+Tampilkan informasi ini pada bagian bawah formulir, sebelum tombol submit.
+
+Heading:
+
+Apa yang Terjadi Setelah Formulir Dikirim?
+
+Description:
+
+Setelah permintaan diterima, tim TARAMEDIC akan meninjau informasi yang disampaikan dan menghubungi melalui nomor WhatsApp yang dicantumkan untuk membahas kebutuhan serta mengonfirmasi jadwal demonstrasi.
+
+Jangan membuat informasi ini terlalu kecil atau tersembunyi.
+
+SUCCESS STATE
+
+Title:
+
+Permintaan Demo Berhasil Dikirim.
+
+Description:
+
+Terima kasih atas ketertarikan terhadap TARAMEDIC.
+
+Permintaan demonstrasi telah berhasil diterima. Tim TARAMEDIC akan meninjau informasi dan kebutuhan klinik, kemudian menghubungi melalui nomor WhatsApp yang dicantumkan pada formulir untuk membahas tindak lanjut dan konfirmasi jadwal demonstrasi.
+
+Apa yang Perlu Dilakukan Selanjutnya?
+
+01 — Pastikan Nomor WhatsApp Aktif.
+
+Pastikan nomor WhatsApp yang dicantumkan dapat menerima pesan atau panggilan.
+
+02 — Tunggu Komunikasi dari Tim TARAMEDIC.
+
+Tim kami akan menghubungi melalui nomor WhatsApp yang terdaftar untuk menindaklanjuti permintaan.
+
+03 — Koordinasikan Jadwal.
+
+Diskusikan waktu, metode, dan teknis demonstrasi bersama tim TARAMEDIC.
+
+04 — Ikuti Sesi Demonstrasi.
+
+Demonstrasi dilaksanakan setelah jadwal dan teknis pelaksanaan disepakati.
+
+IMPORTANT NOTICE
+
+Pengiriman formulir belum berarti jadwal demonstrasi terkonfirmasi. Jadwal dan teknis pelaksanaan akan ditetapkan setelah koordinasi dengan tim TARAMEDIC.
+
+Closing:
+
+Tidak perlu mengirimkan permintaan demo kembali selama permintaan sebelumnya masih dalam proses tindak lanjut.
+
+CTA:
+
+Kembali ke Beranda.
+
+Tampilkan reference number jika didukung oleh sistem existing.
+
+WHATSAPP IMPLEMENTATION RULES
+
+1. WhatsApp number is mandatory for Request Demo.
+2. Store the submitted number in the lead record.
+3. Display the number clearly in CMS.
+4. Make it available to authorized staff.
+5. Use the submitted number as the primary follow-up contact.
+6. Do not automatically claim that a WhatsApp message has been sent.
+7. Do not create a fake WhatsApp confirmation.
+8. If WhatsApp API integration is not available, staff must be able to manually contact the submitted number.
+9. If a notification integration exists, reuse it only after auditing its actual capability.
+10. Do not expose internal staff contact information unnecessarily.
+
+---
+
+9. REQUEST DEMO FAQ
+
+Heading:
+
+Pertanyaan Seputar Demonstrasi TARAMEDIC.
+
+FAQ:
+
+1. Apakah demonstrasi TARAMEDIC dikenakan biaya?
+
+Informasi mengenai ketentuan demonstrasi dapat diperoleh melalui koordinasi dengan tim TARAMEDIC.
+
+2. Apakah demonstrasi dapat dilakukan secara online?
+
+Ya. Demonstrasi dapat dikoordinasikan secara daring melalui platform pertemuan virtual yang disepakati.
+
+3. Apakah tersedia demonstrasi langsung di lokasi klinik?
+
+Demonstrasi on-site dapat diajukan dengan menyampaikan informasi lokasi. Pelaksanaannya menyesuaikan koordinasi dan konfirmasi tim TARAMEDIC.
+
+4. Apakah demonstrasi dapat difokuskan pada modul tertentu?
+
+Ya. Kebutuhan dan modul prioritas dapat disampaikan melalui formulir agar tim dapat mempersiapkan materi demonstrasi secara lebih relevan.
+
+5. Apakah pengiriman formulir berarti jadwal langsung terkonfirmasi?
+
+Tidak. Pengiriman formulir merupakan permintaan demonstrasi. Tim TARAMEDIC akan menghubungi melalui nomor WhatsApp yang dicantumkan untuk koordinasi dan konfirmasi jadwal.
+
+6. Bagaimana jika klinik belum memiliki sistem informasi?
+
+Klinik tetap dapat mengajukan demonstrasi. Informasi mengenai tahap operasional dan kebutuhan digitalisasi akan menjadi dasar pembahasan.
+
+7. Bagaimana jika klinik sudah menggunakan sistem lain?
+
+Klinik tetap dapat mengajukan demonstrasi untuk mengeksplorasi kemampuan TARAMEDIC dan mengevaluasi kesesuaian sistem dengan kebutuhan operasional.
+
+---
+
+10. FINAL CTA REQUEST DEMO
+
+Heading:
+
+Temukan Pendekatan Sistem Informasi untuk Operasional Klinik.
+
+Description:
+
+Kenali fitur, alur pelayanan, dan kemampuan TARAMEDIC melalui sesi demonstrasi sesuai kebutuhan fasilitas kesehatan.
+
+CTA:
+
+Ajukan Permintaan Demo.
+
+---
+
+11. CENTRALIZED CMS — LEAD MANAGEMENT
+
+Both forms must connect to one centralized lead management architecture.
+
+Audit existing tables and reuse them wherever possible.
+
+Request types:
+
+- general_inquiry.
+- demo_request.
+
+Do not create a second CRM.
+
+A. LEAD INFORMATION
+
+- Lead ID.
+- Request type.
+- Source.
+- Date received.
+- PIC name.
+- Position.
+- Email.
+- WhatsApp.
+- Clinic name.
+- Internal owner.
+
+B. CLINIC PROFILE
+
+- Clinic type.
+- Operational status.
+- Branch count.
+- Address.
+- City.
+- Province.
+- Doctor count.
+- Nurse count.
+- Patient volume.
+
+C. CURRENT SYSTEM
+
+- System usage status.
+- Current software name.
+- Usage duration.
+- Supporting applications.
+- Manual processes.
+- Existing workflow.
+
+D. DISCOVERY FINDINGS
+
+- Reason for seeking system.
+- Reason for switching.
+- Operational problems.
+- Problem impact.
+- Improvement priorities.
+- Requested modules.
+- Integration requirements.
+- Interview notes.
+
+E. DEMO INFORMATION
+
+- Demo method.
+- Meeting platform.
+- Preferred date.
+- Preferred time.
+- Timezone.
+- Confirmed date.
+- Confirmed time.
+- Meeting link.
+- On-site location.
+- Maps URL.
+- Demo status.
+
+F. FOLLOW-UP
+
+- Assigned staff.
+- Follow-up channel.
+- Follow-up date.
+- Communication history.
+- Discovery notes.
+- Demo outcome.
+- Next action.
+
+LEAD STATUS
+
+- New Lead.
+- Initial Review.
+- Discovery Scheduled.
+- Discovery Completed.
+- Demo Requested.
+- Demo Scheduled.
+- Demo Completed.
+- Proposal Sent.
+- Negotiation.
+- Won.
+- Lost.
+- Nurturing.
+
+Keep preferred schedule separate from confirmed schedule.
+
+PRODUCT SOLUTION MAPPING
+
+Allow authorized staff to classify each requested capability:
+
+- Available.
+- Configurable.
+- In Development.
+- Planned.
+- Not Supported.
+
+Do not claim unavailable product features as available.
+
+---
+
+12. CMS DETAIL VIEW AND WORKFLOW
+
+Create or improve the existing lead detail view.
+
+Authorized staff must be able to:
+
+1. View the submitted request.
+2. View PIC information.
+3. View WhatsApp number.
+4. Contact PIC using the stored number.
+5. View clinic profile.
+6. View current system information.
+7. Review reasons for seeking a system.
+8. Review requested modules.
+9. Add internal discovery notes.
+10. Map customer needs to TARAMEDIC capabilities.
+11. Assign responsible staff.
+12. Update lead status.
+13. Record follow-up activity.
+14. Record confirmed demo schedule.
+15. Record demo outcomes.
+
+Do not make sensitive information visible to unauthorized roles.
+
+Maintain audit history for relevant data changes.
+
+---
+
+13. MARKET INTELLIGENCE DASHBOARD
+
+Use actual lead records.
+
+Suggested analytics:
+
+- Total Leads.
+- General Inquiry.
+- Demo Requests.
+- Existing System Users.
+- New Clinic Prospects.
+- Manual / Partial Digitalization.
+- Top Reasons for Switching.
+- Most Requested Modules.
+- Top Operational Problems.
+- Demo Conversion Rate.
+- Proposal Conversion Rate.
+- Lost Reasons.
+
+Provide filters:
+
+- Date range.
+- Request type.
+- Clinic type.
+- Operational status.
+- Current system status.
+- Lead status.
+- Requested module.
+
+Do not show fabricated numbers or dummy data as actual market results.
+
+---
+
+14. UI/UX RESPONSIVE REQUIREMENTS
+
+Target viewports:
+
+- 1440px desktop.
+- 1280px desktop.
+- 768px tablet.
+- 430px mobile.
+- 390px mobile.
+- 360px mobile.
+
+DESKTOP
+
+- Balanced hero layout.
+- Appropriate max-width.
+- Readable form.
+- Strong content hierarchy.
+- Clean section transitions.
+- No unnecessary horizontal scrolling.
+
+MOBILE
+
+- Single-column form.
+- Comfortable input height.
+- Readable labels.
+- Clear progress indicator.
+- Accessible buttons.
+- No clipped dropdowns.
+- No horizontal overflow.
+- No overlapping fixed elements.
+- Mobile-friendly date picker.
+- Multi-select chips wrap correctly.
+- Success message readable without excessive scrolling.
+
+Ensure both pages have a consistent design system.
+
+Do not simply shrink the desktop layout.
+
+Optimize the mobile experience independently.
+
+---
+
+15. TECHNICAL ARCHITECTURE AND IMPLEMENTATION RULES
+
+Before coding:
+
+1. Audit current frontend framework.
+2. Audit route structure.
+3. Audit reusable components.
+4. Audit API.
+5. Audit database schema.
+6. Audit CMS.
+7. Audit existing lead data.
+8. Audit email or WhatsApp integration.
+9. Audit RBAC.
+10. Audit multilingual implementation.
+
+Implementation requirements:
+
+- Reuse existing form infrastructure when appropriate.
+- Reuse existing lead tables where feasible.
+- Avoid duplicate endpoints.
+- Use safe database migrations.
+- Preserve backward compatibility.
+- Validate input on frontend and backend.
+- Normalize phone numbers.
+- Prevent duplicate submissions.
+- Handle failed network requests.
+- Ensure reliable persistence.
+- Avoid storing unnecessary personal data.
+- Keep consent records where required.
+- Apply existing security practices.
+
+Do not hardcode production contact information if configuration already exists.
+
+Do not invent integrations.
+
+Do not claim notifications were delivered unless the actual integration reports success.
+
+---
+
+16. MULTILINGUAL REQUIREMENTS
+
+The website already has Indonesian and English language options.
+
+Ensure both pages remain compatible with the existing language system.
+
+All new copywriting, field labels, placeholders, helper text, validation errors, FAQ, success states, and buttons must have corresponding translations.
+
+Do not implement an independent translation switch.
+
+Use the existing language configuration and translation architecture.
+
+Ensure Indonesian and English versions have equivalent meaning and professional terminology.
+
+---
+
+17. DATA GOVERNANCE AND PRIVACY
+
+- Apply existing RBAC.
+- Preserve audit logs.
+- Separate operational consent from marketing consent.
+- Marketing consent must not be mandatory.
+- Link to the existing Privacy Policy.
+- Do not request patient medical records.
+- Do not request sensitive patient information.
+- Limit access to lead data.
+- Apply existing retention rules.
+- Do not expose submitted data publicly.
+
+---
+
+18. END-TO-END QUALITY ASSURANCE
+
+Test Contact:
+
+1. Page renders.
+2. All content is correct.
+3. Required fields work.
+4. Optional WhatsApp works.
+5. Topic selection works.
+6. Consent validation works.
+7. Backend submission works.
+8. CMS receives the inquiry.
+9. Success state displays.
+10. WhatsApp or email follow-up information is clear.
+
+Test Request Demo:
+
+1. Page renders.
+2. Five-step progress works.
+3. Previous and Next work.
+4. Form state persists.
+5. PIC validation works.
+6. Clinic profile persists.
+7. Conditional fields work.
+8. Current system status persists.
+9. Reason for seeking a system persists.
+10. Operational problems persist.
+11. Multi-select modules persist.
+12. Online Demo selection works.
+13. On-site Demo selection works.
+14. Conditional location fields work.
+15. Preferred schedule persists.
+16. Review and edit work.
+17. Backend submission works.
+18. CMS displays complete data.
+19. WhatsApp number is stored correctly.
+20. Success state displays correctly.
+21. No fake booking confirmation occurs.
+
+Test CMS:
+
+1. Both request types are correctly classified.
+2. Lead detail displays submitted information.
+3. Staff can add discovery notes.
+4. Staff can update status.
+5. Staff can record follow-up.
+6. Staff can set confirmed schedule separately.
+7. Activity history is recorded.
+8. RBAC works.
+9. Existing data remains intact.
+
+Test responsive behavior on all specified breakpoints.
+
+---
+
+19. IMPLEMENTATION PRIORITY
+
+P0 — Mandatory:
+
+- Recreate Contact & Consultation.
+- Recreate Request Demo.
+- Final copywriting.
+- Five-step form.
+- Customer Needs Discovery.
+- WhatsApp follow-up communication.
+- Backend validation.
+- Database persistence.
+- CMS integration.
+- Responsive UI.
+
+P1 — Important:
+
+- Discovery management.
+- Solution mapping.
+- Activity history.
+- Lead assignment.
+- Demo outcome tracking.
+
+P2 — Enhancement:
+
+- Market Intelligence dashboard.
+- Advanced lead analytics.
+- Additional reporting.
+
+Do not delay P0 functionality because of P2 enhancements.
+
+---
+
+20. FINAL ACCEPTANCE CRITERIA
+
+CONTACT & CONSULTATION:
+
+A professional, concise consultation page with a clear purpose, simple form, relevant FAQ, contact information, and Request Demo CTA.
+
+REQUEST DEMO:
+
+A professional five-step Customer Needs Discovery form that identifies:
+
+- Who is requesting the demo.
+- What kind of clinic is involved.
+- Whether the clinic is already operating.
+- Whether the clinic uses an existing system.
+- Why the clinic is seeking or considering a different system.
+- What operational problems need to be addressed.
+- Which TARAMEDIC modules are relevant.
+- Whether the demo should be online or on-site.
+- When the clinic prefers the demonstration.
+
+WHATSAPP FOLLOW-UP:
+
+The user clearly understands that the TARAMEDIC team will contact the submitted WhatsApp number after reviewing the request.
+
+CMS:
+
+All submitted information is stored and accessible to authorized staff through one centralized lead management system.
+
+TECHNICAL:
+
+All forms, validations, API calls, database operations, CMS workflows, and responsive behavior are tested.
+
+---
+
+STRICT IMPLEMENTATION INSTRUCTIONS
+
+1. Do not redesign unrelated website pages.
+2. Do not change the global header and footer unnecessarily.
+3. Do not remove existing lead data.
+4. Do not create a duplicate CRM.
+5. Do not create duplicate database tables without architectural justification.
+6. Do not use fake production data.
+7. Do not invent contact details.
+8. Do not claim unsupported product capabilities.
+9. Do not claim WhatsApp messages have been sent unless actual integration confirms delivery.
+10. Do not claim a demo schedule is confirmed before staff and PIC agree.
+11. Do not mark implementation complete based only on frontend appearance.
+12. Verify actual backend and database behavior.
+
+REQUIRED FINAL REPORT
+
+After implementation, provide:
+
+- Architecture audit findings.
+- Pages recreated.
+- Components created or reused.
+- Files modified.
+- Database migrations.
+- API changes.
+- CMS integration.
+- WhatsApp follow-up implementation.
+- Multilingual implementation.
+- Test results.
+- Responsive QA results.
+- Known limitations.
+- Remaining work.
+
+FINAL DELIVERABLE:
+
+Two completely redesigned and recreated TARAMEDIC conversion pages, integrated with Customer Needs Discovery and one centralized CMS lead management system, with reliable data persistence and a clear WhatsApp follow-up process.

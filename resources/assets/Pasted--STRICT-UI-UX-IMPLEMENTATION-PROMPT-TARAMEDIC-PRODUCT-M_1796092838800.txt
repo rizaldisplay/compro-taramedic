@@ -1,0 +1,484 @@
+# STRICT UI/UX IMPLEMENTATION PROMPT
+# TARAMEDIC — PRODUCT MODULES REDESIGN
+## REFERENCE-LOCKED DESIGN IMPLEMENTATION
+
+### 1. INSTRUKSI UTAMA — WAJIB DIPATUHI
+
+Lakukan redesign pada section **Product Modules** website TARAMEDIC dengan mengikuti mockup UI/UX yang telah diberikan sebagai referensi desain utama.
+
+**MOCKUP YANG DIBERIKAN ADALAH DESIGN SOURCE OF TRUTH.**
+
+Implementasi harus semirip mungkin dengan mockup, termasuk:
+- Komposisi layout.
+- Posisi setiap elemen.
+- Proporsi dan ukuran komponen.
+- Struktur navigasi.
+- Spacing dan alignment.
+- Typography.
+- Warna.
+- Bentuk kartu.
+- Tampilan screenshot aplikasi.
+- Hierarki informasi.
+- Responsive behavior.
+
+DILARANG:
+- Membuat desain alternatif berdasarkan interpretasi sendiri.
+- Mengganti konsep layout.
+- Mengubah komposisi menjadi grid katalog biasa.
+- Menghilangkan elemen penting pada mockup.
+- Menambahkan dekorasi yang tidak terdapat pada referensi.
+- Mengubah desain menjadi dashboard internal aplikasi.
+- Membuat tampilan yang hanya menyerupai secara umum.
+
+Targetnya adalah **faithful implementation**, bukan redesign ulang berdasarkan kreativitas developer.
+
+Jika terdapat perbedaan antara desain existing dan mockup, prioritaskan mockup untuk section Product Modules, tetapi pertahankan fungsi existing yang sudah berjalan.
+
+---
+
+### 2. SCOPE PEKERJAAN
+
+Hanya lakukan perubahan pada section Product Modules.
+
+Jangan mengubah:
+- Header dan navbar.
+- Hero section.
+- Section Solusi.
+- Section Klinik Utama dan Klinik Pratama.
+- Section lainnya.
+- Footer.
+- Routing.
+- Authentication.
+- CMS yang tidak berkaitan.
+- Request Demo.
+
+Pertahankan seluruh fungsi existing.
+
+---
+
+### 3. STRUKTUR LAYOUT — WAJIB SAMA DENGAN MOCKUP
+
+#### A. HEADER SECTION
+
+Pertahankan header website TARAMEDIC existing:
+- Logo TARAMEDIC di kiri.
+- Navigasi Beranda, Solusi, Produk, Tentang Kami, Artikel.
+- Masuk CMS.
+- Tombol Request Demo di kanan.
+
+Jangan melakukan redesign header.
+
+#### B. PRODUCT MODULES INTRODUCTION
+
+Tampilkan bagian pengantar secara terpusat.
+
+Eyebrow:
+PRODUCT MODULES
+
+Headline:
+Jelajahi Modul TARAMEDIC
+
+Subheadline:
+Kenali modul-modul yang mendukung pengelolaan pelayanan dan operasional klinik dalam satu sistem terintegrasi.
+
+Gunakan alignment center.
+
+Pertahankan hierarki tipografi seperti mockup.
+
+#### C. CATEGORY NAVIGATION
+
+Tampilkan tepat enam kartu kategori secara horizontal pada desktop.
+
+Urutan kategori:
+
+1. Pelayanan Pasien
+2. Manajemen Persetujuan
+3. Logistik & Pengadaan
+4. Laporan & Informasi Klinik
+5. Master Data
+6. Sistem
+
+Ketentuan:
+- Enam kartu memiliki ukuran konsisten.
+- Ikon berada di bagian atas.
+- Nama kategori berada di bawah ikon.
+- Gunakan alignment center.
+- Active category menggunakan background light cyan dan aksen cyan.
+- Kategori tidak aktif menggunakan background putih.
+- Border tipis dan radius mengikuti mockup.
+- Hover state sederhana dan profesional.
+
+Jangan mengubah jumlah atau nama kategori.
+
+#### D. MAIN PRODUCT SHOWCASE
+
+Bagian ini wajib mengikuti komposisi mockup.
+
+Gunakan layout dua kolom:
+
+KOLOM KIRI:
+Navigasi modul sistem.
+
+KOLOM KANAN:
+Preview screenshot aplikasi dan deskripsi modul.
+
+Proporsi:
+- Kolom kiri sekitar 28–30%.
+- Kolom kanan sekitar 70–72%.
+
+Keduanya berada dalam satu container utama dengan background putih, border halus, dan rounded corner.
+
+Jangan memisahkan kedua kolom menjadi dua section yang berbeda.
+
+---
+
+### 4. DATA KATEGORI DAN MODUL SISTEM
+
+Gunakan struktur berikut.
+
+KATEGORI 01 — PELAYANAN PASIEN
+- Dasbor
+- Administrasi
+- Antrean Publik
+- Pelayanan Klinis
+- Farmasi
+- Laboratorium
+- Radiologi
+- Kasir
+
+KATEGORI 02 — MANAJEMEN PERSETUJUAN
+- Pusat Persetujuan
+
+KATEGORI 03 — LOGISTIK & PENGADAAN
+- Pembelian & Pengadaan
+- Persediaan
+
+KATEGORI 04 — LAPORAN & INFORMASI KLINIK
+- Laporan
+- Informasi Klinik
+
+KATEGORI 05 — MASTER DATA
+- Master Data Pasien
+- Master Radiologi
+- Master Klinis
+- Master Tindakan
+- Master Layanan
+- Master Laboratorium
+- Master Data Farmasi
+- Organisasi
+- SDMK
+
+KATEGORI 06 — SISTEM
+- Pengguna & Hak Akses
+- Pengaturan
+
+TOTAL:
+6 kategori dan 24 modul sistem.
+
+PENTING:
+Daftar di atas merupakan menu utama aplikasi TARAMEDIC.
+
+Jangan menampilkan submenu internal seperti Pendaftaran Rajal, Penjadwalan Kunjungan, Rujukan Pasien, Produk, Pemasok, dan lainnya sebagai modul website tersendiri.
+
+Submenu tetap menjadi bagian dari fungsi modul sistem.
+
+---
+
+### 5. LEFT SIDEBAR — MODULE NAVIGATION
+
+Saat pengunjung memilih kategori, tampilkan judul:
+
+Modul dalam [Nama Kategori]
+
+Di bawahnya tampilkan daftar modul sistem kategori tersebut.
+
+Contoh Pelayanan Pasien:
+
+- Dasbor
+- Administrasi
+- Antrean Publik
+- Pelayanan Klinis
+- Farmasi
+- Laboratorium
+- Radiologi
+- Kasir
+
+Setiap item memiliki:
+- Ikon Lucide.
+- Nama modul.
+- Active state.
+- Hover state.
+
+Active state:
+- Background light cyan.
+- Ikon cyan.
+- Teks navy dengan font weight semibold.
+
+Ikon harus konsisten menggunakan satu keluarga ikon Lucide outline.
+
+Jangan membuat ikon custom atau menggambar ikon sendiri.
+
+Jangan menggunakan emoji.
+
+---
+
+### 6. RIGHT AREA — APPLICATION SCREENSHOT PREVIEW
+
+Area kanan merupakan fokus visual utama.
+
+Ketika pengunjung memilih modul, tampilkan screenshot aplikasi sesuai modul terpilih.
+
+Struktur:
+
+1. Screenshot aplikasi.
+2. Tombol expand untuk memperbesar gambar.
+3. Nama modul.
+4. Deskripsi singkat modul.
+
+Ketentuan screenshot:
+
+- Screenshot harus berasal dari aplikasi TARAMEDIC existing.
+- Jangan membuat screenshot palsu.
+- Jangan mengganti screenshot dengan ilustrasi dashboard buatan.
+- Gunakan object-fit: contain.
+- Jangan memotong bagian penting aplikasi.
+- Pertahankan rasio gambar.
+- Berikan rounded corner yang halus.
+- Gunakan background netral.
+- Pastikan gambar terlihat jelas.
+
+Gunakan gambar asli yang nantinya diunggah oleh administrator.
+
+#### SCREENSHOT PLACEHOLDER
+
+Jika screenshot belum tersedia:
+
+Tampilkan neutral image placeholder dengan:
+- Background light gray atau light blue.
+- Ikon monitor atau image.
+- Teks "Preview Tampilan Aplikasi".
+- Rasio dan dimensi sama dengan screenshot sebenarnya.
+
+Placeholder tidak boleh menyerupai dashboard aktual.
+
+Jangan menampilkan label "Dalam Pengembangan" hanya karena screenshot belum tersedia.
+
+#### LIGHTBOX
+
+Ketika tombol expand atau screenshot diklik:
+- Buka gambar dalam modal/lightbox.
+- Tampilkan gambar dengan ukuran lebih besar.
+- Sediakan tombol close.
+- Klik area luar modal dapat menutupnya.
+- Escape dapat menutup modal.
+- Pastikan responsif.
+
+---
+
+### 7. DESKRIPSI MODUL
+
+Deskripsi hanya ditampilkan untuk modul yang sedang dipilih.
+
+Posisi:
+Tepat di bawah screenshot aplikasi.
+
+Format:
+
+[NAMA MODUL]
+
+[Deskripsi singkat fungsi dan manfaat modul.]
+
+Gunakan bahasa Indonesia profesional yang berorientasi marketing.
+
+Panjang ideal 1–3 kalimat.
+
+Jangan menampilkan deskripsi seluruh modul sekaligus.
+
+Jangan membuat klaim fitur yang tidak sesuai dengan implementasi aplikasi existing.
+
+Jika deskripsi belum tersedia, gunakan redaksi netral berdasarkan fungsi modul yang sudah dapat diverifikasi.
+
+---
+
+### 8. INTERACTION BEHAVIOR
+
+Semua elemen harus benar-benar interaktif.
+
+Skenario:
+
+1. Default category adalah Pelayanan Pasien.
+2. Default module adalah Dasbor.
+3. Screenshot Dasbor tampil jika tersedia.
+4. Jika tidak tersedia, tampilkan placeholder.
+5. Ketika kategori berubah, daftar modul berubah.
+6. Modul pertama dari kategori baru menjadi pilihan default.
+7. Screenshot dan deskripsi ikut berubah ketika modul dipilih.
+8. State kategori dan modul harus konsisten.
+9. Jangan menyebabkan page reload ketika berpindah kategori atau modul.
+10. Gunakan state management yang sesuai dengan arsitektur frontend existing.
+
+Pastikan tidak ada modul kategori sebelumnya yang tertinggal setelah pergantian kategori.
+
+---
+
+### 9. BRANDING DAN DESIGN SYSTEM
+
+Gunakan design system TARAMEDIC.
+
+Warna:
+- Primary Cyan: #01A5D0
+- Navy: #102D4D
+- Light Cyan: #EAF8FC
+- White: #FFFFFF
+- Border: #DCEAF2
+- Secondary Text: gunakan warna teks existing.
+
+Typography:
+- Pertahankan font existing website.
+- Heading tegas.
+- Body text mudah dibaca.
+- Gunakan hierarki ukuran konsisten.
+
+Visual direction:
+- Modern healthcare SaaS.
+- Clean.
+- Minimalist.
+- Professional.
+- Spacious.
+- Enterprise-ready.
+
+Jangan menggunakan:
+- Gradient berlebihan.
+- Warna tambahan yang tidak sesuai brand.
+- Shadow terlalu tebal.
+- Animasi berlebihan.
+- Ornamen dekoratif yang tidak diperlukan.
+
+Ikon:
+- Gunakan Lucide outline.
+- Konsisten dalam ukuran dan stroke.
+- Warna utama #01A5D0.
+- Jangan menggunakan ikon dari keluarga berbeda.
+
+---
+
+### 10. RESPONSIVE IMPLEMENTATION
+
+Desktop:
+- Enam kategori dalam satu baris.
+- Navigasi modul di kiri.
+- Screenshot di kanan.
+- Komposisi harus menyerupai mockup.
+
+Tablet:
+- Kategori menyesuaikan lebar layar.
+- Layout dua kolom tetap dipertahankan jika ruang memungkinkan.
+
+Mobile:
+- Kategori menggunakan horizontal scroll atau grid yang proporsional.
+- Navigasi modul ditempatkan di atas preview.
+- Preview berada di bawah navigasi.
+- Tidak boleh ada horizontal overflow.
+- Tombol dan teks tetap nyaman digunakan.
+
+Jangan mengorbankan struktur informasi utama saat responsive.
+
+---
+
+### 11. TECHNICAL IMPLEMENTATION
+
+Sebelum coding:
+1. Periksa source code section Product Modules existing.
+2. Identifikasi komponen yang dapat digunakan kembali.
+3. Periksa sistem routing dan state management.
+4. Periksa sumber data kategori dan modul.
+5. Periksa mekanisme pengelolaan screenshot.
+6. Identifikasi komponen global yang tidak boleh berubah.
+
+Implementasi:
+- Gunakan framework dan library existing.
+- Jangan mengganti tech stack.
+- Jangan membuat duplikasi section.
+- Jangan membuat hardcoded komponen terpisah untuk setiap kategori jika dapat menggunakan struktur data.
+- Jangan mengubah database produksi tanpa kebutuhan.
+- Jangan merusak CMS existing.
+- Jangan mengganti URL atau route yang sudah berjalan.
+
+Untuk pengelolaan screenshot, gunakan mekanisme existing jika tersedia. Jika belum ada, buat dokumentasi kebutuhan CMS terpisah sebelum mengubah backend.
+
+---
+
+### 12. STRICT DESIGN COMPLIANCE
+
+Sebelum menyelesaikan implementasi, lakukan pemeriksaan visual berdampingan antara mockup referensi dan hasil implementasi.
+
+Periksa:
+
+- Apakah headline berada di posisi yang sama?
+- Apakah enam kategori memiliki komposisi yang sama?
+- Apakah container utama memiliki proporsi yang sama?
+- Apakah sidebar berada di kiri?
+- Apakah preview screenshot berada di kanan?
+- Apakah deskripsi berada di bawah screenshot?
+- Apakah ukuran dan spacing menyerupai mockup?
+- Apakah warna sesuai identitas TARAMEDIC?
+- Apakah keseluruhan tampilan memiliki visual hierarchy yang sama?
+
+Jika ada perbedaan visual yang signifikan, lakukan koreksi sebelum menyatakan selesai.
+
+Jangan menganggap implementasi selesai hanya karena semua komponen sudah berfungsi.
+
+**VISUAL FIDELITY DAN FUNCTIONALITY SAMA-SAMA WAJIB.**
+
+---
+
+### 13. ACCEPTANCE CRITERIA
+
+Pekerjaan hanya dianggap selesai jika:
+
+[ ] Layout mengikuti mockup referensi.
+[ ] Tidak ada perubahan konsep desain secara sepihak.
+[ ] Enam kategori tampil sesuai urutan.
+[ ] Terdapat 24 modul sistem sesuai struktur.
+[ ] Tidak ada submenu internal ditampilkan sebagai modul website.
+[ ] Navigasi kategori berfungsi.
+[ ] Navigasi modul berfungsi.
+[ ] Screenshot berubah mengikuti modul.
+[ ] Placeholder tampil ketika screenshot belum tersedia.
+[ ] Deskripsi mengikuti modul terpilih.
+[ ] Lightbox berfungsi.
+[ ] Responsive desktop, tablet, dan mobile.
+[ ] Navbar existing tidak berubah.
+[ ] Request Demo tetap berfungsi.
+[ ] Section website lainnya tidak berubah.
+[ ] Tidak ada error console.
+[ ] Tidak ada broken image.
+[ ] Tidak ada horizontal overflow.
+
+---
+
+### 14. FINAL EXECUTION
+
+JANGAN hanya memberikan penjelasan atau rekomendasi desain.
+
+JANGAN hanya membuat prototype statis.
+
+LANGSUNG IMPLEMENTASIKAN pada section Product Modules existing.
+
+Gunakan mockup yang diberikan sebagai referensi visual wajib.
+
+Jangan melakukan improvisasi desain tanpa alasan teknis yang benar-benar diperlukan.
+
+Jika terdapat keterbatasan teknis, pertahankan desain sedekat mungkin dengan mockup dan laporkan keterbatasannya.
+
+Setelah implementasi:
+1. Jalankan aplikasi.
+2. Periksa hasil rendering.
+3. Bandingkan dengan mockup.
+4. Koreksi perbedaan visual.
+5. Uji seluruh interaksi.
+6. Pastikan fitur existing tetap berjalan.
+
+Berikan laporan akhir mengenai file yang diubah, hasil implementasi, dan hasil pengujian.
+
+**TARGET AKHIR: HASIL IMPLEMENTASI REPLIT HARUS SECARA VISUAL MENGIKUTI MOCKUP UI/UX TARAMEDIC YANG DIBERIKAN, BUKAN DESAIN ALTERNATIF VERSI REPLIT.**

@@ -1,0 +1,474 @@
+# REPLIT AGENT — STRICT SECTION-ONLY UI/UX REDESIGN
+# TARAMEDIC PRODUCT ECOSYSTEM SECTION
+
+## 1. OBJECTIVE
+
+Lakukan redesign UI/UX hanya pada section **Ekosistem Produk TARAMEDIC** di halaman Produk (`/id/produk` dan pasangan locale English jika section yang sama digunakan).
+
+Gunakan mockup revisi yang dilampirkan sebagai acuan visual utama.
+
+Konsep desain:
+**Premium Healthcare Technology — Product Ecosystem Showcase**
+
+Target hasil:
+- Hero section memiliki komposisi visual yang lebih kuat.
+- Ekosistem software dan hardware TARAMEDIC terlihat jelas.
+- Product cards memiliki visual produk yang lebih representatif.
+- Informasi produk lebih mudah dipindai.
+- Hubungan kedua produk dijelaskan secara proporsional.
+- Tampilan responsif dan konsisten dengan identitas TARAMEDIC.
+
+## 2. STRICT SCOPE BOUNDARY — WAJIB DIPATUHI
+
+<IMPORTANT>
+HANYA UBAH SECTION EKOSISTEM PRODUK TARAMEDIC YANG MENJADI OBJEK MOCKUP.
+
+JANGAN MEMODIFIKASI KOMPONEN, SECTION, ATAU HALAMAN LAIN.
+</IMPORTANT>
+
+Batas area yang boleh diubah:
+
+1. Hero section:
+   - Eyebrow EKOSISTEM PRODUK TARAMEDIC.
+   - Heading Ekosistem Teknologi untuk Operasional Klinik.
+   - Deskripsi hero.
+   - Visual representasi ekosistem produk.
+   - CTA yang berada di dalam hero.
+   - Ringkasan keunggulan yang berada di dalam hero.
+
+2. Product showcase:
+   - Kartu TARAMEDIC Clinic.
+   - Kartu TARAMEDIC Kios Q.
+   - Visual produk.
+   - Deskripsi produk.
+   - Ringkasan fitur produk.
+   - Tombol Pelajari Produk.
+
+3. Ecosystem overview:
+   - Panel penjelasan ekosistem software dan hardware.
+   - Visual hubungan kedua produk.
+   - Narasi pendukung panel tersebut.
+
+BATAS AKHIR:
+Setelah panel Ecosystem Overview selesai, seluruh elemen berikutnya harus tetap persis seperti kondisi existing.
+
+### DILARANG MENGUBAH:
+
+- Navbar global.
+- Logo TARAMEDIC pada navbar.
+- Menu Beranda, Produk, Skema Pengadaan, Tentang Kami, dan Kontak.
+- Tombol Masuk CMS.
+- Tombol Jadwalkan Demo pada navbar.
+- Language switcher ID/EN pada navbar.
+- Footer.
+- Section lain di halaman Produk.
+- Halaman Beranda.
+- Halaman detail TARAMEDIC Clinic.
+- Halaman detail TARAMEDIC Kios Q.
+- Halaman Harga.
+- Halaman Tentang Kami.
+- Halaman Kontak.
+- Halaman Skema Pengadaan.
+- CMS global.
+- Database dan backend.
+- Routing global.
+- Global CSS dan design system yang berdampak ke halaman lain.
+
+Jangan memperluas pekerjaan ke luar batas tersebut.
+
+## 3. PRE-IMPLEMENTATION AUDIT
+
+Sebelum coding:
+
+1. Identifikasi komponen yang membentuk section target.
+2. Identifikasi batas DOM section awal dan akhir.
+3. Identifikasi aset visual TARAMEDIC Clinic.
+4. Identifikasi aset visual TARAMEDIC Kios Q.
+5. Identifikasi data deskripsi dan fitur dari sumber existing.
+6. Identifikasi URL tujuan tombol Pelajari Produk.
+7. Identifikasi dukungan locale Indonesia dan English.
+8. Catat file komponen dan stylesheet yang benar-benar diperlukan.
+
+Gunakan komponen existing jika memungkinkan.
+
+Jangan membuat ulang komponen global.
+
+Jangan membuat duplikasi data produk.
+
+## 4. HERO SECTION — ECOSYSTEM SHOWCASE
+
+Redesign hero mengikuti mockup.
+
+### Layout
+
+Gunakan komposisi editorial dua kolom:
+
+- Kiri: heading, deskripsi, CTA, dan keunggulan.
+- Kanan: visual ekosistem TARAMEDIC Clinic dan Kios Q.
+
+Proporsi rekomendasi:
+- Kolom kiri sekitar 48%.
+- Kolom kanan sekitar 52%.
+- Container maksimal sekitar 1.280px.
+- Kedua kolom memiliki alignment vertikal yang seimbang.
+
+### Konten existing
+
+Eyebrow:
+EKOSISTEM PRODUK TARAMEDIC
+
+Heading:
+Ekosistem Teknologi untuk Operasional Klinik
+
+Deskripsi:
+Solusi teknologi terintegrasi melalui perangkat lunak dan perangkat pendukung untuk membantu meningkatkan efisiensi pengelolaan fasilitas kesehatan.
+
+Pertahankan makna dan informasi existing. Jangan menambahkan klaim baru.
+
+### CTA
+
+Tombol utama:
+Jadwalkan Demo
+
+Tombol sekunder:
+Lihat Seluruh Produk
+
+Ketentuan:
+- Gunakan handler atau tujuan navigasi existing jika tersedia.
+- Jangan membuat endpoint baru.
+- Jangan mengubah alur request demo.
+- Jangan membuat tombol dekoratif tanpa fungsi.
+
+### Ringkasan keunggulan
+
+Tampilkan tiga ringkasan berikut:
+
+1. Operasional Lebih Efisien.
+2. Data Pasien Lebih Akurat.
+3. Mendukung Layanan Modern.
+
+Gunakan ikon outline yang konsisten.
+
+Jangan menambahkan klaim baru di luar informasi produk yang sudah tersedia.
+
+### Visual hero
+
+Gunakan aset produk existing:
+- Visual TARAMEDIC Clinic.
+- Visual TARAMEDIC Kios Q.
+
+Jika tersedia screenshot dashboard resmi dan gambar perangkat resmi, gunakan aset tersebut.
+
+Jangan mengganti aset produk dengan gambar generik atau hasil AI.
+
+Jangan mengubah bentuk perangkat, logo, tampilan produk, maupun identitas visual.
+
+Jika aset visual ekosistem gabungan belum tersedia, susun komposisi dari aset existing secara proporsional. Jangan membuat visual integrasi teknis yang belum terbukti.
+
+## 5. PRODUCT SHOWCASE — TWO PRODUCT CARDS
+
+Tampilkan dua kartu produk dengan bobot visual setara.
+
+Desktop:
+- Grid dua kolom.
+- Lebar kartu seragam.
+- Tinggi kartu mengikuti konten dengan komposisi konsisten.
+- Visual produk menjadi elemen utama.
+- Padding dan spacing seragam.
+
+### CARD 01 — TARAMEDIC CLINIC
+
+Badge:
+SOFTWARE
+
+Nama:
+TARAMEDIC Clinic
+
+Subtitle:
+Clinic Management Information System
+
+Deskripsi:
+Sistem Informasi Manajemen Klinik terintegrasi untuk mendukung pengelolaan administrasi, pelayanan klinis, farmasi, persediaan, dan operasional klinik.
+
+Ringkasan fitur:
+- Administrasi Klinik.
+- Pelayanan Klinis.
+- Farmasi dan Persediaan.
+- Operasional Klinik.
+
+Visual:
+Gunakan screenshot dashboard atau aset resmi TARAMEDIC Clinic existing.
+
+CTA:
+Pelajari Produk
+
+Pertahankan URL tujuan existing.
+
+### CARD 02 — TARAMEDIC KIOS Q
+
+Badge:
+HARDWARE
+
+Nama:
+TARAMEDIC Kios Q
+
+Subtitle:
+Anjungan Pendaftaran dan Antrean Mandiri
+
+Deskripsi:
+Perangkat kios mandiri untuk pendaftaran pasien, pemindaian identitas, pengambilan nomor antrean, serta pencetakan tiket dan stiker identitas.
+
+Ringkasan fitur:
+- Layar Sentuh.
+- Pemindai Barcode.
+- Kamera Wajah.
+- Printer Stiker dan Tiket.
+
+Visual:
+Gunakan gambar perangkat Kios Q existing.
+
+Prioritaskan gambar produk asli yang memiliki kualitas dan resolusi terbaik.
+
+CTA:
+Pelajari Produk
+
+Pertahankan URL tujuan existing.
+
+### CARD DESIGN
+
+- Background putih.
+- Border soft blue.
+- Radius 18–20px.
+- Shadow sangat halus.
+- Badge kategori dengan soft cyan.
+- Heading produk bold.
+- Deskripsi mudah dibaca.
+- Ikon outline cyan.
+- CTA konsisten pada kedua kartu.
+
+Jangan membuat salah satu produk terlihat lebih unggul secara visual tanpa alasan bisnis.
+
+Jangan menambahkan fitur yang belum tersedia.
+
+## 6. ECOSYSTEM OVERVIEW — SHARED PANEL
+
+Tambahkan atau redesign satu panel bersama setelah kedua product cards.
+
+Panel ini menjelaskan hubungan peran software dan hardware.
+
+JANGAN membuat panel terpisah di masing-masing product card.
+
+JANGAN menduplikasi panel.
+
+### Layout
+
+Gunakan satu panel horizontal dengan tiga area:
+
+1. Kiri: heading Ekosistem Produk TARAMEDIC.
+2. Tengah: visual TARAMEDIC Clinic dan Kios Q.
+3. Kanan: penjelasan peran perangkat lunak dan perangkat keras.
+
+### Konten
+
+Heading:
+Ekosistem Produk TARAMEDIC
+
+Subheading:
+Perangkat Lunak dan Perangkat Keras yang Saling Melengkapi
+
+Deskripsi:
+TARAMEDIC Clinic dan TARAMEDIC Kios Q dirancang untuk mendukung proses pelayanan di fasilitas kesehatan agar lebih efisien, terstruktur, dan modern.
+
+Pertahankan makna konten.
+
+### Visual
+
+- Gunakan aset produk existing.
+- Representasikan kedua produk secara seimbang.
+- Gunakan connector visual yang sederhana.
+- Hindari diagram arsitektur teknis yang tidak didukung fakta.
+- Jangan menyatakan integrasi langsung atau otomatis apabila belum terverifikasi.
+
+### Styling
+
+- Background soft blue.
+- Radius sekitar 24px.
+- Padding proporsional.
+- Border minimal.
+- Tidak menggunakan shadow berlebihan.
+- Heading menggunakan navy.
+- Aksen cyan digunakan secukupnya.
+
+Panel harus menjadi penutup section target.
+
+## 7. RESPONSIVE DESIGN
+
+### Desktop 1440px
+
+- Hero dua kolom.
+- Product cards dua kolom.
+- Ecosystem overview satu panel horizontal.
+- Semua container memiliki lebar dan alignment konsisten.
+
+### Desktop 1920px
+
+- Batasi max-width container.
+- Jangan membiarkan konten melebar berlebihan.
+- Pertahankan proporsi hero dan product cards.
+
+### Tablet
+
+- Hero menyesuaikan dua kolom apabila ruang mencukupi.
+- Product cards dapat tetap dua kolom atau berubah menjadi satu kolom sesuai breakpoint.
+- Panel ecosystem menyesuaikan komposisi.
+
+### Mobile
+
+- Hero menjadi satu kolom.
+- Visual produk tidak terpotong.
+- Product cards menjadi satu kolom.
+- Ecosystem overview menjadi satu kolom.
+- CTA mudah dijangkau.
+- Tidak ada horizontal overflow.
+- Tidak ada teks bertumpuk atau terpotong.
+
+## 8. VISUAL DESIGN SYSTEM
+
+Pertahankan standar visual TARAMEDIC:
+
+- Primary cyan: #01A5D0.
+- Navy: #19354A.
+- Soft blue: #F0F9FC.
+- White: #FFFFFF.
+- Typography: Roboto.
+
+Karakter:
+- Premium healthcare technology.
+- Clean corporate.
+- Minimalist.
+- Professional.
+- Product-centric.
+- Balanced whitespace.
+
+Jangan memperkenalkan design system baru.
+
+Jangan mengubah token global.
+
+Gunakan styling lokal pada section target.
+
+## 9. MULTILINGUAL COMPATIBILITY
+
+Website existing mendukung Bahasa Indonesia dan English.
+
+Pastikan section target tetap mendukung kedua bahasa.
+
+Ketentuan:
+- Pertahankan mekanisme i18n existing.
+- Jangan mengubah language switcher.
+- Jangan membuat sistem terjemahan baru.
+- Jangan hardcode satu bahasa jika konten existing sudah menggunakan translation key.
+- Pastikan seluruh teks section memiliki pasangan terjemahan.
+- Pertahankan nama resmi produk.
+
+## 10. IMPLEMENTATION RESTRICTIONS
+
+WAJIB:
+
+- Gunakan aset resmi existing.
+- Pertahankan data produk.
+- Pertahankan fungsi CTA.
+- Pertahankan URL navigasi.
+- Pertahankan mekanisme CMS existing.
+- Gunakan CSS scoped.
+- Gunakan komponen existing jika sesuai.
+- Batasi perubahan pada section target.
+
+DILARANG:
+
+- Mengubah navbar.
+- Mengubah footer.
+- Mengubah halaman detail produk.
+- Mengubah halaman lain.
+- Mengubah routing global.
+- Mengubah backend.
+- Mengubah database.
+- Mengubah CMS global.
+- Menghapus konten existing.
+- Membuat produk atau fitur baru.
+- Mengarang klaim integrasi.
+- Mengganti gambar produk asli dengan visual generik.
+- Mengubah global stylesheet yang memengaruhi halaman lain.
+
+Jika ditemukan kebutuhan perubahan di luar scope, jangan implementasikan. Laporkan sebagai temuan terpisah.
+
+## 11. QUALITY CONTROL — SCOPE VERIFICATION
+
+Setelah implementasi:
+
+### Visual QA
+- Hero sesuai mockup.
+- Ruang kosong hero sudah ditangani.
+- Visual kedua produk terlihat jelas.
+- Product cards memiliki proporsi setara.
+- Ecosystem overview hanya muncul satu kali.
+- Spacing dan alignment konsisten.
+- Responsive berjalan baik.
+
+### Functional QA
+- Tombol Jadwalkan Demo berfungsi seperti sebelumnya.
+- Tombol Lihat Seluruh Produk berfungsi sesuai tujuan existing.
+- Kedua tombol Pelajari Produk mengarah ke halaman detail yang benar.
+- Language ID/EN tetap bekerja.
+- Tidak ada broken image.
+
+### Regression QA
+
+Bandingkan sebelum dan sesudah implementasi.
+
+Pastikan TIDAK ADA PERUBAHAN pada:
+- Navbar.
+- Footer.
+- Halaman detail TARAMEDIC Clinic.
+- Halaman detail TARAMEDIC Kios Q.
+- Halaman Beranda.
+- Halaman Harga.
+- Halaman Tentang Kami.
+- Halaman Kontak.
+- Halaman Skema Pengadaan.
+
+Jika ada perubahan yang tidak disengaja, rollback perubahan di luar scope.
+
+## 12. DEFINITION OF DONE
+
+Pekerjaan selesai apabila:
+
+1. Hanya section Ekosistem Produk TARAMEDIC yang berubah.
+2. Hero mengikuti komposisi mockup.
+3. Dua product cards memiliki visual yang seimbang.
+4. Aset produk existing tetap digunakan.
+5. CTA tetap berfungsi.
+6. Ecosystem overview tampil satu kali di bawah product cards.
+7. Bahasa ID dan EN tetap berfungsi.
+8. Desktop, tablet, dan mobile tervalidasi.
+9. Tidak ada regresi pada section atau halaman lain.
+
+## FINAL INSTRUCTION — NO SCOPE EXPANSION
+
+Prioritaskan kesesuaian hasil dengan mockup.
+
+JANGAN melakukan redesign seluruh halaman Produk.
+
+JANGAN menyentuh navbar, footer, maupun halaman detail produk.
+
+JANGAN melakukan refactor global.
+
+JANGAN mengubah komponen di luar section yang ditentukan.
+
+Setelah implementasi, berikan laporan:
+- File yang diubah.
+- Komponen yang dimodifikasi.
+- Aset existing yang digunakan.
+- Hasil pengujian responsive.
+- Konfirmasi bahwa section di luar scope tidak diubah.
+
+**SCOPE AKHIR: HANYA SECTION EKOSISTEM PRODUK TARAMEDIC SESUAI MOCKUP.**

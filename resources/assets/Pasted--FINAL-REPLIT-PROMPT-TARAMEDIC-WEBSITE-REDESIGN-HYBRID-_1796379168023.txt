@@ -1,0 +1,357 @@
+# FINAL REPLIT PROMPT
+# TARAMEDIC WEBSITE REDESIGN — HYBRID HEALTHCARE TECHNOLOGY & AI
+
+## 1. OBJECTIVE
+
+Lakukan pengembangan dan penyempurnaan homepage website TARAMEDIC berdasarkan mockup revisi yang telah diberikan.
+
+Arah positioning perusahaan:
+
+**TARAMEDIC — Integrated Healthcare Technology**
+
+Strategic positioning:
+**Intelligent Healthcare. Integrated by Technology.**
+
+TARAMEDIC merupakan platform manajemen klinik terintegrasi yang mengembangkan kemampuan teknologi melalui integrasi sistem informasi, interoperabilitas, healthcare data intelligence, dan Artificial Intelligence.
+
+PENTING:
+Ini merupakan pengembangan dari website existing, BUKAN pembuatan website baru.
+
+Pertahankan struktur, identitas visual, komponen, dan karakter desain existing. Lakukan penyesuaian pada section, hierarki informasi, copywriting, dan penambahan section AI sesuai mockup.
+
+---
+
+## 2. NON-NEGOTIABLE BRAND PRESERVATION
+
+### WAJIB DIPERTAHANKAN — FILOSOFI NAMA BRAND TARAMEDIC
+
+Bagian berikut merupakan identitas fundamental brand dan TIDAK BOLEH DIUBAH:
+
+**TARA + MEDIC = TARAMEDIC**
+
+Pertahankan:
+- Makna nama TARA.
+- Makna nama MEDIC.
+- Filosofi penggabungan TARA dan MEDIC.
+- Redaksi penjelasan yang sudah ada.
+- Struktur visual section TARA + MEDIC = TARAMEDIC.
+- Logo dan identitas visual TARAMEDIC.
+
+DILARANG:
+- Mengganti arti TARA.
+- Mengganti arti MEDIC.
+- Membuat interpretasi atau akronim baru.
+- Menambahkan filosofi nama yang tidak pernah ditetapkan.
+- Mengubah copywriting pada bagian filosofi nama.
+- Mengganti nama TARAMEDIC dengan nama produk atau brand lain.
+
+Gunakan konten existing dari CMS atau komponen website sebagai sumber kebenaran.
+
+Jika perlu menyesuaikan layout, lakukan tanpa mengubah substansi filosofinya.
+
+### BRAND IDENTITY
+
+Pertahankan:
+- Logo existing TARAMEDIC.
+- Primary color Cyan Blue #01A5D0.
+- Navy sebagai warna pendukung.
+- Font Roboto.
+- Karakter clean, modern, profesional, minimalis.
+- Border radius dan gaya card existing.
+- Konsistensi ikon dan ilustrasi.
+
+Jangan membuat identitas visual baru.
+
+---
+
+## 3. HOMEPAGE STRUCTURE
+
+Pertahankan alur halaman existing dengan penyesuaian berikut.
+
+### SECTION 01 — HERO
+
+Eyebrow:
+INTEGRATED HEALTHCARE TECHNOLOGY
+
+Headline:
+Mitra Transformasi Digital dan Inovasi Teknologi Kesehatan.
+
+Supporting copy:
+
+TARAMEDIC menghadirkan platform manajemen klinik terintegrasi yang menghubungkan pelayanan, operasional, dan informasi kesehatan, dengan pengembangan teknologi Artificial Intelligence untuk mendukung masa depan pelayanan kesehatan yang lebih cerdas.
+
+Tagline:
+Integrated Healthcare. Intelligent Innovation.
+
+Pertahankan ilustrasi hero existing jika masih sesuai. Sesuaikan komposisi visual agar arah inovasi AI dapat terlihat secara natural.
+
+### SECTION 02 — MENGAPA TARAMEDIC DIKEMBANGKAN?
+
+Pertahankan section existing.
+
+Perkuat narasi mengenai:
+- Kompleksitas pelayanan kesehatan.
+- Kebutuhan integrasi sistem.
+- Efisiensi operasional.
+- Kebutuhan pengelolaan informasi kesehatan.
+- Perkembangan teknologi kesehatan.
+
+Jangan menghilangkan ilustrasi ekosistem klinik existing.
+
+### SECTION 03 — IDENTITAS DAN FILOSOFI BRAND TARAMEDIC
+
+Pertahankan section ini sebagai representasi identitas perusahaan.
+
+Subsection:
+
+A. TARA + MEDIC = TARAMEDIC
+
+WAJIB mempertahankan seluruh redaksi filosofi existing tanpa perubahan.
+
+B. FILOSOFI UTAMA TARAMEDIC
+
+Headline:
+Menyeimbangkan Kebutuhan dalam Ekosistem Pelayanan Kesehatan.
+
+Supporting copy:
+
+TARAMEDIC dibangun untuk menyelaraskan kebutuhan tenaga kesehatan, pasien, operasional klinik, dan teknologi dalam satu ekosistem digital yang terintegrasi.
+
+Empat pilar:
+
+1. TENAGA KESEHATAN
+Mendukung alur kerja klinis melalui sistem yang memudahkan pencatatan, koordinasi, dan pengelolaan pelayanan.
+
+2. PASIEN
+Menghadirkan pengalaman pelayanan yang lebih mudah, nyaman, dan terhubung.
+
+3. OPERASIONAL KLINIK
+Mengoptimalkan proses administrasi dan operasional melalui sistem yang terintegrasi dan terstruktur.
+
+4. TEKNOLOGI
+Menghadirkan platform digital yang aman, andal, dan adaptif terhadap kebutuhan fasilitas kesehatan.
+
+Tambahkan dimensi inovasi teknologi dan AI pada narasi pendukung, tanpa mengubah makna filosofi utama.
+
+Hapus redundansi antara card Fokus Kami dan empat pilar filosofi.
+
+C. MAKNA DI BALIK LOGO TARAMEDIC
+
+Pertahankan bagian ini.
+
+Fokus pada:
+- Simbol logo.
+- Identitas visual.
+- Makna bentuk.
+- Warna.
+- Representasi teknologi dan pelayanan kesehatan.
+
+Jangan mengulang deskripsi empat pilar.
+
+### SECTION 04 — TARAMEDIC SEBAGAI MEDICAL IT PARTNER
+
+Pertahankan section existing.
+
+Perkuat positioning sebagai mitra teknologi kesehatan yang mengembangkan sistem terintegrasi dan inovasi berkelanjutan.
+
+### SECTION 05 — INTELLIGENT HEALTHCARE TECHNOLOGY
+
+TAMBAHKAN SECTION BARU.
+
+Section ini merupakan pengenalan arah pengembangan teknologi AI TARAMEDIC.
+
+Eyebrow:
+INTELLIGENT HEALTHCARE TECHNOLOGY
+
+Headline:
+Menghubungkan Teknologi. Mengembangkan Kecerdasan untuk Pelayanan Kesehatan.
+
+Supporting copy:
+
+TARAMEDIC mengembangkan ekosistem teknologi kesehatan yang mengintegrasikan sistem informasi, interoperabilitas, analisis data, dan Artificial Intelligence untuk mendukung pelayanan yang lebih efektif, adaptif, dan berkelanjutan.
+
+Tampilkan empat domain inovasi:
+
+01. INTEGRATED HEALTHCARE SYSTEM
+Menghubungkan pelayanan klinis, administrasi, dan operasional dalam satu platform.
+
+02. AI-ENABLED INNOVATION
+Mengembangkan pemanfaatan kecerdasan buatan untuk membantu dokumentasi, analisis, dan efisiensi proses kerja.
+
+03. HEALTHCARE DATA INTELLIGENCE
+Mengembangkan kemampuan analisis data untuk menghasilkan informasi dan insight yang bermakna.
+
+04. RESPONSIBLE AI
+Mengutamakan keamanan, privasi, transparansi, validasi, dan pengawasan manusia dalam pengembangan AI.
+
+Closing statement:
+
+Beyond Digital Healthcare. Towards Intelligent Healthcare.
+
+DESIGN:
+- Gunakan komposisi ilustrasi teknologi kesehatan di sebelah kiri.
+- Konten utama di sebelah kanan.
+- Gunakan aksen visual AI, data intelligence, dan healthcare connectivity.
+- Hindari ilustrasi robot AI generik.
+- Visual harus tetap berhubungan dengan aktivitas tenaga kesehatan dan pengelolaan klinik.
+- Pertahankan karakter cyan, navy, dan white.
+
+### SECTION 06 — KOMITMEN KAMI DAN TUJUAN KAMI
+
+Pertahankan struktur existing.
+
+Pastikan redaksinya konsisten dengan positioning teknologi kesehatan terintegrasi dan inovasi AI.
+
+Jangan membuat klaim fitur AI sudah tersedia apabila belum diimplementasikan.
+
+### SECTION 07 — ROADMAP INOVASI
+
+Perkuat section roadmap existing.
+
+Headline:
+Terus Berkembang Menuju Ekosistem Kesehatan yang Lebih Cerdas.
+
+Tampilkan lima tahapan:
+
+01. INTEGRATED HEALTHCARE SYSTEM
+Fondasi digitalisasi pelayanan, administrasi, dan operasional klinik.
+
+02. HEALTHCARE INTEROPERABILITY
+Integrasi data dan konektivitas dengan ekosistem layanan kesehatan.
+
+03. HEALTHCARE DATA INTELLIGENCE
+Pengembangan kemampuan analisis dan pemanfaatan data kesehatan.
+
+04. AI-ASSISTED HEALTHCARE
+Eksplorasi kecerdasan buatan untuk membantu dokumentasi, analisis, dan efisiensi.
+
+05. INTELLIGENT HEALTHCARE ECOSYSTEM
+Visi jangka panjang menuju ekosistem kesehatan yang terintegrasi, adaptif, dan cerdas.
+
+Gunakan status milestone yang membedakan:
+- Core Platform.
+- Technology Foundation.
+- Development Direction.
+- Innovation Roadmap.
+- Long-Term Vision.
+
+Jangan menyatakan semua milestone sudah selesai atau tersedia.
+
+### SECTION 08 — PT PADAT KARYA TEKNOLOGI
+
+Pertahankan seluruh identitas perusahaan, logo, foto gedung, dan informasi existing.
+
+Jangan mengubah nama badan usaha atau informasi legal perusahaan.
+
+### SECTION 09 — CTA DAN FOOTER
+
+Pertahankan desain existing.
+
+Sesuaikan CTA agar relevan dengan positioning baru.
+
+Headline:
+Bangun Layanan Kesehatan yang Lebih Cerdas Bersama TARAMEDIC.
+
+Supporting copy:
+
+Kembangkan pengelolaan klinik melalui teknologi terintegrasi dan inovasi berkelanjutan.
+
+---
+
+## 4. DESIGN SYSTEM & VISUAL DIRECTION
+
+Gunakan design system existing TARAMEDIC.
+
+Warna:
+- Cyan Blue: #01A5D0
+- Navy: warna identitas pendukung.
+- White: background utama.
+- Light Blue: background section alternatif.
+
+Typography:
+- Roboto.
+- Heading menggunakan weight semibold/bold.
+- Body text mudah dibaca.
+- Hindari ukuran font terlalu kecil.
+
+Visual:
+- Clean healthcare technology.
+- Modern enterprise design.
+- Minimalist corporate interface.
+- Consistent iconography.
+- Subtle gradients.
+- Soft shadows.
+- Rounded containers.
+
+Hindari:
+- Terlalu banyak nested cards.
+- Penggunaan warna neon berlebihan.
+- Ilustrasi robot futuristik generik.
+- Efek glassmorphism berlebihan.
+- Animasi yang mengganggu.
+- Pengulangan informasi antarsection.
+
+---
+
+## 5. RESPONSIVE IMPLEMENTATION
+
+Desktop:
+- Gunakan layout desktop existing.
+- Pertahankan komposisi visual dan proporsi section.
+- Pastikan seluruh konten memiliki alignment yang konsisten.
+
+Mobile:
+- Reflow layout secara natural.
+- Hindari horizontal scrolling.
+- Gunakan grid satu atau dua kolom sesuai kebutuhan.
+- Jangan mengecilkan seluruh konten desktop secara otomatis.
+- Pastikan heading dan deskripsi tetap terbaca.
+- Pastikan ilustrasi tidak terpotong.
+
+---
+
+## 6. CMS AND DATA INTEGRITY
+
+Jika konten terhubung dengan CMS:
+- Pertahankan seluruh struktur data existing.
+- Jangan menghapus field yang masih digunakan.
+- Jangan mengubah filosofi nama TARA dan MEDIC.
+- Jangan membuat duplikasi section atau data.
+- Jangan merusak hubungan antara CMS dan komponen frontend.
+- Gunakan content existing untuk seluruh bagian yang tidak diminta berubah.
+
+---
+
+## 7. IMPLEMENTATION RULES
+
+1. Audit struktur komponen dan halaman existing sebelum melakukan perubahan.
+2. Gunakan komponen existing jika masih relevan.
+3. Implementasikan hanya perubahan yang dijelaskan dalam prompt.
+4. Jangan melakukan redesign seluruh website di luar scope.
+5. Jangan mengubah navigasi utama tanpa kebutuhan.
+6. Jangan menghapus konten existing yang tidak disebutkan.
+7. Jangan mengganti logo atau brand asset.
+8. Jangan membuat klaim AI yang belum memiliki implementasi.
+9. Pastikan semua perubahan konsisten dengan mockup referensi.
+10. Validasi desktop dan mobile setelah implementasi.
+
+## 8. FINAL ACCEPTANCE CRITERIA
+
+Implementasi dinyatakan selesai apabila:
+
+- Website existing tetap berfungsi.
+- Filosofi nama TARA + MEDIC tidak berubah sedikit pun.
+- Identitas visual TARAMEDIC tetap konsisten.
+- Redundansi empat pilar sudah dihilangkan.
+- Section Intelligent Healthcare Technology tersedia.
+- Roadmap inovasi mencerminkan arah pengembangan AI.
+- Informasi existing yang tidak termasuk scope tetap utuh.
+- CMS dan frontend tetap sinkron.
+- Tidak ada broken layout atau broken component.
+- Desktop dan mobile sudah diuji.
+
+**FINAL DESIGN DIRECTION**
+
+TARAMEDIC tetap merupakan Integrated Healthcare Management Platform yang mengembangkan Artificial Intelligence sebagai lapisan inovasi dan kecerdasan teknologi.
+
+Pertahankan fondasi brand. Kembangkan kemampuan teknologi. Bangun arah menuju Intelligent Healthcare Ecosystem.

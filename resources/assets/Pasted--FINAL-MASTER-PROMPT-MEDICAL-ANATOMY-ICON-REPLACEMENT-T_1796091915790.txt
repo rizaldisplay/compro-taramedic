@@ -1,0 +1,277 @@
+# FINAL MASTER PROMPT
+# MEDICAL ANATOMY ICON REPLACEMENT — TARAMEDIC
+
+## 1. TUJUAN
+
+Lakukan penggantian ikon pada 12 kartu spesialisasi di section Ekosistem Solusi TARAMEDIC.
+
+Ikon sebelumnya belum memenuhi standar visual profesional karena terlihat seperti ilustrasi anatomi buatan sendiri, bentuknya kurang natural, dan gaya visualnya tidak konsisten.
+
+Gunakan ikon medis existing dari icon library profesional.
+
+**PRINSIP UTAMA: GUNAKAN IKON YANG SUDAH TERSEDIA, JANGAN MENGGAMBAR ULANG ATAU MEMBUAT IKON SENDIRI.**
+
+Ikon harus:
+- Merepresentasikan organ, anatomi, atau sistem tubuh manusia.
+- Sesuai dengan bidang spesialisasi medis.
+- Memiliki bentuk anatomis yang natural dan mudah dikenali.
+- Menggunakan satu keluarga desain visual.
+- Mengikuti identitas warna TARAMEDIC.
+
+## 2. SUMBER ICON LIBRARY
+
+Prioritaskan satu sumber utama:
+
+**Health Icons**
+
+https://healthicons.org/
+
+Gunakan koleksi ikon existing yang tersedia, terutama:
+- Body
+- Anatomy
+- Organs
+- Medical Specialties
+
+Pilih gaya Outline yang tersedia pada library.
+
+Alternatif jika ikon yang dibutuhkan tidak tersedia:
+https://iconpantry.com/category/anatomy
+
+Ketentuan:
+- Utamakan satu library untuk seluruh ikon.
+- Jangan mencampur berbagai library jika tidak diperlukan.
+- Periksa lisensi dan ketentuan atribusi aset sebelum digunakan.
+- Jangan mengklaim seluruh ikon tersedia sebelum melakukan verifikasi.
+
+## 3. LARANGAN KERAS
+
+JANGAN:
+- Menggambar ulang ikon.
+- Membuat custom SVG.
+- Menggunakan AI image generation.
+- Membuat ilustrasi anatomi menggunakan CSS.
+- Menggabungkan beberapa ikon menjadi ilustrasi baru.
+- Menggunakan emoji.
+- Menggunakan ikon suntikan, stetoskop, gunting, atau peralatan medis sebagai representasi spesialisasi.
+- Menggunakan ikon dekoratif yang tidak menggambarkan anatomi.
+- Mengubah bentuk anatomis asli SVG.
+- Membuat ikon sendiri ketika ikon yang dicari tidak tersedia.
+
+Gunakan aset SVG existing dari library yang dipilih.
+
+Jika ikon yang tepat tidak ditemukan, gunakan alternatif terdekat dari library yang sama atau laporkan bahwa ikon belum tersedia.
+
+## 4. MAPPING 12 IKON SPESIALISASI
+
+Gunakan mapping berikut sebagai panduan pencarian.
+
+| No. | Spesialisasi | Representasi Ikon |
+|---|---|---|
+| 1 | Penyakit Dalam | Organ internal manusia atau sistem pencernaan |
+| 2 | Kesehatan Anak | Anatomi tubuh anak |
+| 3 | Kebidanan dan Kandungan | Uterus / sistem reproduksi wanita |
+| 4 | Jantung dan Pembuluh Darah | Anatomi jantung |
+| 5 | Mata | Anatomi bola mata |
+| 6 | Kulit dan Kelamin | Struktur lapisan kulit |
+| 7 | Saraf | Otak dan sistem saraf |
+| 8 | THT | Anatomi telinga, hidung, atau tenggorokan |
+| 9 | Gigi dan Mulut | Anatomi gigi |
+| 10 | Bedah | Anatomi organ atau sistem tubuh |
+| 11 | Rehabilitasi Medik | Otot, tulang, dan sendi |
+| 12 | Multi-Spesialis | Anatomi tubuh manusia atau kumpulan organ |
+
+### Ketentuan khusus
+
+- Penyakit Dalam: gunakan representasi organ internal, bukan stetoskop.
+- Kesehatan Anak: gunakan anatomi tubuh anak, bukan ikon orang generik jika tersedia alternatif anatomis.
+- Kebidanan dan Kandungan: prioritaskan uterus atau organ reproduksi wanita.
+- Jantung: gunakan anatomi jantung, bukan simbol hati dekoratif.
+- Mata: gunakan anatomi bola mata yang natural.
+- Kulit dan Kelamin: gunakan struktur lapisan kulit.
+- Saraf: gunakan anatomi otak atau sistem saraf.
+- THT: gunakan anatomi organ THT.
+- Gigi dan Mulut: gunakan anatomi gigi.
+- Bedah: gunakan anatomi tubuh atau organ, bukan alat bedah.
+- Rehabilitasi Medik: gunakan anatomi otot, tulang, atau sendi.
+- Multi-Spesialis: gunakan representasi anatomi tubuh manusia, bukan ikon grid atau kumpulan kotak.
+
+Jangan memaksakan ikon yang tidak sesuai hanya untuk memenuhi jumlah 12.
+
+## 5. STANDAR WARNA — IDENTITAS TARAMEDIC
+
+<badge color="info">PRIMARY BRAND COLOR</badge>
+
+**Cyan TARAMEDIC: #01A5D0**
+
+Seluruh ikon wajib memiliki warna yang seragam.
+
+Ketentuan:
+1. Semua ikon menggunakan warna #01A5D0.
+2. Tidak boleh menggunakan warna bawaan library yang berbeda-beda.
+3. Tidak boleh menggunakan multicolor.
+4. Tidak menggunakan gradient.
+5. Tidak menggunakan warna hitam, hijau, merah, atau warna lain pada ikon.
+6. Bentuk dan path SVG asli harus dipertahankan.
+7. Jika SVG menggunakan currentColor, atur warna melalui CSS.
+8. Jika SVG memiliki warna hardcoded, sesuaikan atribut warnanya tanpa mengubah bentuk ikon.
+
+Jangan mengubah anatomi atau detail asli ikon.
+
+## 6. STANDAR TAMPILAN IKON — TANPA BORDER
+
+Ini merupakan ketentuan wajib.
+
+**Ikon harus tampil langsung tanpa border, tanpa lingkaran, dan tanpa kotak pembungkus.**
+
+JANGAN menambahkan:
+- Border pada ikon.
+- Circle container.
+- Square container.
+- Background khusus pada ikon.
+- Badge pembungkus.
+- Frame atau outline tambahan di sekitar ikon.
+- Shadow pada ikon.
+- Decorative shape di belakang ikon.
+
+Tampilkan SVG secara langsung di tengah area kartu.
+
+Spesifikasi:
+
+| Elemen | Standar |
+|---|---|
+| Format | SVG existing |
+| Style | Outline |
+| Ukuran | 28–32 px |
+| Warna | #01A5D0 |
+| Posisi | Center |
+| Background ikon | Transparan |
+| Border ikon | Tidak ada |
+| Container ikon | Tidak ada |
+| Shadow ikon | Tidak ada |
+
+**Catatan:** Larangan border ini berlaku pada ikon dan pembungkus ikonnya. Jangan menghapus border kartu spesialisasi atau mengubah desain kartu existing.
+
+## 7. SELECTED STATE DAN DEFAULT STATE
+
+### Default State
+- Ikon cyan #01A5D0.
+- Tanpa background khusus pada ikon.
+- Tanpa border atau container ikon.
+- Kartu menggunakan background putih.
+- Border kartu mengikuti desain existing.
+- Teks menggunakan navy #102D4D.
+
+### Selected State
+- Ikon tetap cyan #01A5D0.
+- Tidak menggunakan border atau container tambahan pada ikon.
+- Background kartu menggunakan light cyan.
+- Border kartu menggunakan cyan #01A5D0.
+- Indikator selected tetap mengikuti implementasi existing.
+
+Hover effect harus ringan dan tidak mengubah warna utama ikon.
+
+## 8. IMPLEMENTASI TEKNIS
+
+Sebelum implementasi:
+
+1. Audit icon library yang sudah digunakan pada project.
+2. Periksa ketersediaan ikon medis existing.
+3. Cari ikon dari Health Icons.
+4. Unduh file SVG yang diperlukan.
+5. Periksa lisensi dan ketentuan atribusi.
+6. Simpan aset secara lokal pada folder assets/icons atau struktur aset existing.
+7. Gunakan file SVG existing sebagai sumber ikon.
+
+Ketentuan:
+- Jangan menggunakan URL eksternal langsung untuk ikon website produksi.
+- Jangan menambahkan dependency baru jika tidak diperlukan.
+- Jangan menggambar ulang path SVG.
+- Jangan mengubah bentuk anatomis asli.
+- Gunakan CSS untuk mengatur warna dan ukuran.
+- Pastikan SVG tampil tajam dan proporsional.
+- Pastikan tidak ada broken asset.
+
+## 9. BATASAN PERUBAHAN
+
+Perubahan hanya dilakukan pada ikon 12 kartu spesialisasi.
+
+JANGAN mengubah:
+- Nama spesialisasi.
+- Copywriting.
+- Headline.
+- Deskripsi.
+- Ukuran kartu.
+- Layout grid.
+- Spacing.
+- Struktur kartu.
+- Background keseluruhan.
+- Logika selected state.
+- Interaksi kartu.
+- Detail panel Klinik Mata.
+- Struktur cakupan menu TARAMEDIC.
+- Tombol Request Demo.
+- Navbar.
+- Hero section.
+- Footer.
+- Section website lainnya.
+
+Pertahankan seluruh implementasi existing yang tidak berkaitan dengan penggantian ikon.
+
+## 10. ACCEPTANCE CRITERIA
+
+Implementasi dianggap selesai apabila:
+
+1. Seluruh 12 ikon berasal dari aset existing icon library.
+2. Tidak ada ikon yang digambar ulang.
+3. Tidak ada custom SVG buatan sendiri.
+4. Seluruh ikon menggambarkan anatomi atau organ yang relevan.
+5. Tidak ada ikon alat medis sebagai representasi spesialisasi.
+6. Seluruh ikon menggunakan satu keluarga desain visual.
+7. Seluruh ikon menggunakan warna #01A5D0.
+8. Tidak ada ikon multicolor.
+9. Tidak ada border pada ikon.
+10. Tidak ada lingkaran atau kotak pembungkus ikon.
+11. Tidak ada background khusus pada ikon.
+12. Ukuran dan alignment seluruh ikon konsisten.
+13. Tidak ada ikon yang terdistorsi.
+14. Tidak ada broken asset.
+15. Lisensi penggunaan aset telah diperiksa.
+16. Layout dan fungsi existing tidak berubah.
+
+## 11. LAPORAN IMPLEMENTASI
+
+Setelah selesai, berikan laporan:
+
+1. Nama icon library yang digunakan.
+2. Sumber setiap ikon.
+3. Nama file SVG yang digunakan.
+4. Mapping 12 spesialisasi dengan ikon.
+5. Status pemeriksaan lisensi.
+6. Konfirmasi seluruh ikon menggunakan warna #01A5D0.
+7. Konfirmasi tidak ada border atau container ikon.
+8. File source code yang diubah.
+9. Hasil pengujian visual.
+
+Jika ada ikon yang tidak tersedia, laporkan secara spesifik. Jangan membuat pengganti berupa ilustrasi custom.
+
+## 12. FINAL EXECUTION INSTRUCTION
+
+Implementasikan langsung pada source code website TARAMEDIC.
+
+Jangan membuat mockup baru.
+
+Jangan membuat ilustrasi baru.
+
+Jangan menggambar ulang ikon.
+
+Gunakan ikon medis existing dari library profesional.
+
+Prioritas utama:
+- Keaslian ikon.
+- Ketepatan representasi anatomi.
+- Keseragaman gaya visual.
+- Keseragaman warna brand TARAMEDIC.
+- Tidak adanya border dan container ikon.
+- Konsistensi dengan desain website existing.
+
+**HASIL AKHIR HARUS MENAMPILKAN MEDICAL ANATOMY ICONS YANG PROFESIONAL, NATURAL, SERAGAM, BERWARNA CYAN TARAMEDIC (#01A5D0), TANPA BORDER, TANPA CONTAINER, DAN TANPA ILUSTRASI BUATAN SENDIRI.**

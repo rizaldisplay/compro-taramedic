@@ -1,0 +1,130 @@
+# FINAL REPLIT PROMPT — DEVELOPED BY CORPORATE BUILDING VISUAL
+## TARAMEDIC | PT PADAT KARYA TEKNOLOGI
+
+Lakukan redesign khusus pada section **Developed By — PT Padat Karya Teknologi** di halaman Tentang Kami.
+
+Gunakan foto gedung kantor PT Padat Karya Teknologi yang dilampirkan sebagai visual utama untuk menggantikan panel logo existing.
+
+Ikuti konsep Premium Corporate Identity Showcase.
+
+### 1. PENGGANTIAN VISUAL KIRI
+
+Hapus panel ilustrasi logo existing yang memiliki:
+- Background biru muda polos.
+- Logo PKT kecil di tengah.
+- Badge Corporate Identity.
+- Dekorasi wave di bagian bawah.
+
+Ganti dengan foto gedung PT Padat Karya Teknologi yang dilampirkan.
+
+Ketentuan:
+- WAJIB menggunakan file foto terlampir.
+- Jangan membuat ulang gambar menggunakan CSS.
+- Jangan mencari gambar pengganti dari internet.
+- Jangan menggunakan ilustrasi stok.
+- Jangan mengubah atau memodifikasi foto sumber.
+
+### 2. DESAIN FOTO
+
+Buat foto menjadi visual utama dengan karakter premium corporate photography.
+
+Spesifikasi:
+- Gunakan rasio landscape atau portrait yang proporsional mengikuti komposisi layout.
+- Gunakan `width: 100%`.
+- Gunakan `height: 100%` pada image wrapper.
+- Gunakan `object-fit: cover`.
+- Atur `object-position: center`.
+- Border radius sekitar 20–24px.
+- Tambahkan subtle shadow.
+- Hindari border yang terlalu tebal.
+- Jangan memberikan overlay yang mengubah warna foto secara berlebihan.
+
+Pastikan logo gedung tetap terlihat jelas dan tidak terpotong.
+
+### 3. KOMPOSISI LAYOUT DESKTOP
+
+Pertahankan layout dua kolom existing.
+
+**Kolom kiri:**
+- Foto gedung PT Padat Karya Teknologi.
+- Ukuran visual lebih dominan dan proporsional.
+- Foto memenuhi area kolom tanpa ruang kosong yang tidak diperlukan.
+
+**Kolom kanan:**
+Pertahankan seluruh konten existing:
+- DEVELOPED BY.
+- PT Padat Karya Teknologi.
+- Deskripsi perusahaan.
+- Informasi Perusahaan.
+- Nama Badan Usaha.
+- Nomor Induk Berusaha (NIB).
+- Alamat Perusahaan.
+- Kontak Resmi.
+
+Jangan mengubah redaksi, nilai data, maupun urutan informasi.
+
+### 4. PENYEMPURNAAN VISUAL KOLOM KANAN
+
+Pertahankan desain existing dengan penyempurnaan ringan:
+- Heading perusahaan tetap menjadi focal point.
+- Pertahankan accent line cyan.
+- Deskripsi menggunakan alignment kiri.
+- Informasi perusahaan tetap dalam structured information card.
+- Pertahankan ikon Lucide dan warna cyan.
+- Rapikan jarak antarbaris informasi.
+- Gunakan background putih atau soft blue sesuai desain existing.
+
+Jangan membuat kolom kanan terlalu padat.
+
+### 5. RESPONSIVE MOBILE
+
+Untuk mobile:
+- Foto ditampilkan terlebih dahulu.
+- Konten profil perusahaan berada di bawah foto.
+- Gunakan lebar 100%.
+- Pertahankan rasio gambar.
+- Jangan sampai logo gedung terpotong.
+- Gunakan jarak antar elemen yang konsisten.
+- Hindari horizontal overflow.
+
+### 6. DESIGN GUIDELINES
+
+Pertahankan identitas visual TAR​AMEDIC:
+- Primary Cyan: #01A5D0.
+- Navy existing.
+- Soft Blue.
+- Font Roboto.
+- Border radius konsisten.
+- Subtle shadow.
+- Tampilan modern, profesional, dan corporate.
+
+### 7. SCOPE DAN BATASAN
+
+Hanya modifikasi section Developed By.
+
+Jangan mengubah:
+- Navbar utama.
+- Submenu Tentang Kami.
+- Redaksi copywriting.
+- Data legal perusahaan.
+- Section lainnya.
+- Footer.
+- Routing.
+- Database dan API.
+
+Gunakan kembali komponen existing jika memungkinkan.
+
+### 8. ACCEPTANCE CRITERIA
+
+1. Foto gedung berhasil menggantikan panel logo existing.
+2. Menggunakan file gambar asli yang dilampirkan.
+3. Foto tampil proporsional dan tajam.
+4. Logo pada gedung tetap terlihat.
+5. Tidak ada distorsi atau cropping yang merusak.
+6. Kolom kanan tetap menampilkan seluruh informasi perusahaan.
+7. Desktop dan mobile responsif.
+8. Tidak ada perubahan pada section lain.
+
+**INSTRUKSI FINAL:**
+
+Gunakan foto gedung PT Padat Karya Teknologi terlampir sebagai visual utama kolom kiri. Jangan membuat ulang, mengganti, atau mengarang foto. Pertahankan seluruh konten existing dan fokus pada penyempurnaan layout agar section Developed By terlihat seperti corporate profile perusahaan teknologi profesional.

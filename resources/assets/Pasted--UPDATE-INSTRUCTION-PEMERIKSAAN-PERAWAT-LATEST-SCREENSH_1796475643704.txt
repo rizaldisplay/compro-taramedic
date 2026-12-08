@@ -1,0 +1,92 @@
+# UPDATE INSTRUCTION — PEMERIKSAAN PERAWAT
+## LATEST SCREENSHOT REVISION
+
+The newly attached screenshot replaces the previous Pemeriksaan Perawat reference.
+
+Use this latest screenshot as the authoritative reference for the current interface state.
+
+### 1. UPDATED KESADARAN PANEL
+
+The Kesadaran panel is now displayed in its expanded state.
+
+Reconstruct the visible component exactly as shown.
+
+Section title:
+Kesadaran
+
+Field label:
+Tingkat Kesadaran Pasien
+
+Available selection options:
+- Compos Mentis
+- Apatis
+- Delirium
+- Somnolen
+- Sopor
+- Koma
+
+Requirements:
+- Preserve the original panel position and dimensions.
+- Preserve icon, typography, spacing, and border styling.
+- Reproduce the pill-shaped selection controls.
+- Implement clickable selection states.
+- Allow only one selected option at a time.
+- Provide subtle visual feedback when selected.
+- Preserve accordion expand/collapse behavior.
+
+### 2. SCREENSHOT PRIORITY
+
+Use the latest screenshot as the primary reference for:
+- Expanded Kesadaran panel.
+- Clinical workspace arrangement.
+- Visible form sections.
+- Panel positioning.
+
+Use the previously supplied full screenshot as supplementary reference for:
+- Complete sidebar structure.
+- Overall application layout.
+- Lower clinical workspace sections.
+
+Do not treat the older collapsed Kesadaran state as the final reference.
+
+### 3. EXISTING IMPLEMENTATION
+
+Update the existing Pemeriksaan Perawat Interactive Preview.
+
+Do not create a duplicate page or duplicate clinical workspace.
+
+Preserve all previously specified components:
+- Vital signs and anthropometry.
+- Keluhan Utama.
+- NRS 0–10 pain scale.
+- Anamnesis Tambahan.
+- Status Alergi.
+- Hasil Pemeriksaan Fisik.
+- Temuan pada Peta Tubuh.
+- Single sticky action footer.
+
+### 4. PRIVACY AND FUNCTIONAL RESTRICTIONS
+
+Continue using generic demonstration patient identity.
+
+Do not expose actual patient name or medical record number.
+
+Do not implement actual autosave, database storage, clinical processing, or doctor handoff.
+
+All interactions remain frontend-only and temporary.
+
+### 5. QUALITY CONTROL
+
+Verify:
+- Kesadaran panel is expanded initially.
+- All six options are visible.
+- Options are clickable.
+- Only one option can be selected.
+- Accordion can be collapsed and expanded.
+- Panel dimensions match the latest screenshot.
+- No existing clinical sections are removed.
+- No duplicate action footer is created.
+- Existing preview frame dimensions remain unchanged.
+
+STRICT RULE:
+Update only the existing Pemeriksaan Perawat preview. Do not redesign unrelated components or website sections.

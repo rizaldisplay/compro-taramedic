@@ -1,0 +1,71 @@
+# REPLIT PROMPT — FINAL HERO EDITORIAL REVISION
+## TARAMEDIC WEBSITE
+
+### OBJECTIVE
+Lakukan revisi copywriting pada headline dan deskripsi Hero Section TARAMEDIC menggunakan redaksi final berikut.
+
+### 1. HEADLINE
+
+Ganti seluruh teks headline existing menjadi:
+
+"Sistem Informasi Manajemen Fasilitas Pelayanan Kesehatan"
+
+Pastikan penulisan tampil utuh, tidak disingkat, dan tidak diubah menjadi istilah lain.
+
+### 2. DESCRIPTION
+
+Ganti deskripsi existing menjadi:
+
+"TARAMEDIC menghadirkan solusi teknologi informasi untuk mendukung manajemen administrasi, pelayanan medis, rekam medis elektronik, farmasi, persediaan, dan pelaporan sesuai karakteristik setiap fasilitas pelayanan kesehatan."
+
+### 3. EDITORIAL REQUIREMENTS
+
+Pastikan:
+- Headline menggunakan istilah lengkap.
+- Tidak menggunakan singkatan yang belum dijelaskan.
+- Tidak menambahkan kata penghubung yang tidak diperlukan pada headline.
+- Tidak menggunakan istilah Fasyankes sebagai pengganti istilah lengkap.
+- Tidak mengulang makna headline pada deskripsi.
+- Menggunakan Bahasa Indonesia profesional.
+- Tidak menambahkan klaim produk yang belum terverifikasi.
+
+### 4. BRAND POSITIONING
+
+Redaksi harus merepresentasikan tiga kategori solusi TARAMEDIC:
+
+1. Klinik Utama.
+2. Klinik Pratama.
+3. Sistem Informasi Manajemen Rumah Sakit (SIMRS) — Dalam Tahap Pengembangan.
+
+Jangan membuat headline seolah-olah TARAMEDIC hanya menyediakan sistem informasi untuk klinik.
+
+### 5. STRICT IMPLEMENTATION BOUNDARIES
+
+Hanya ubah:
+- Hero headline.
+- Hero description.
+
+Jangan mengubah:
+- UI/UX.
+- Layout dan struktur section.
+- Font, ukuran teks, warna, dan tipografi.
+- Spacing dan alignment.
+- Background dan ilustrasi.
+- CTA dan URL.
+- Animasi dan interaksi.
+- Komponen lainnya.
+- Data atau konfigurasi CMS selain field teks yang menjadi target revisi.
+
+Jika teks Hero bersumber dari CMS, perbarui record CMS yang benar agar perubahan tampil pada website, bukan hanya mengubah fallback text di source code.
+
+### 6. FINAL VERIFICATION
+
+Setelah perubahan:
+1. Pastikan headline dan deskripsi tampil sesuai redaksi final.
+2. Pastikan tidak ada duplikasi teks antara CMS dan fallback.
+3. Pastikan tampilan desktop dan mobile tidak mengalami perubahan desain.
+4. Pastikan seluruh CTA dan fungsi Hero tetap berjalan.
+
+Laporkan field dan sumber data yang diperbarui.
+
+**STRICT SCOPE: CONTENT-ONLY. NO UI/UX MODIFICATION. NO FUNCTIONAL CHANGES.**

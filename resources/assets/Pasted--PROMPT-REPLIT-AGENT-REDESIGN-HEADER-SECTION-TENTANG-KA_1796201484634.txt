@@ -1,0 +1,167 @@
+# PROMPT REPLIT AGENT — REDESIGN HEADER SECTION TENTANG KAMI TARAMEDIC
+
+## 1. TUJUAN PEKERJAAN
+
+Lakukan penggantian desain Header/Hero Section pada halaman **Tentang Kami** website TARAMEDIC menggunakan aset desain gambar yang akan saya lampirkan.
+
+Aset gambar terlampir merupakan **MASTER DESIGN / VISUAL REFERENCE** yang harus dijadikan acuan utama implementasi.
+
+Pekerjaan ini merupakan implementasi desain ke dalam website yang sudah berjalan, bukan pembuatan halaman baru atau redesign keseluruhan website.
+
+## 2. INSTRUKSI UTAMA
+
+Sebelum melakukan perubahan:
+
+1. Identifikasi halaman Tentang Kami dan komponen Header/Hero Section yang saat ini digunakan.
+2. Periksa struktur komponen, stylesheet, responsive breakpoint, serta mekanisme navigasi yang sudah berjalan.
+3. Identifikasi lokasi penyimpanan aset gambar dan mekanisme pemanggilan aset.
+4. Periksa apakah terdapat komponen Header/Hero yang digunakan bersama halaman lain.
+5. Pastikan perubahan hanya diterapkan pada Header/Hero Section halaman Tentang Kami.
+
+Jangan langsung mengubah kode sebelum memahami struktur implementasi yang sudah tersedia.
+
+## 3. IMPLEMENTASI DESAIN BERDASARKAN ASET
+
+Gunakan gambar desain terlampir sebagai referensi visual utama.
+
+Ketentuan implementasi:
+
+- Pertahankan desain, komposisi, proporsi, dan elemen visual sesuai gambar referensi.
+- Gunakan file gambar yang dilampirkan sebagai aset visual utama.
+- Jangan membuat ulang ilustrasi menggunakan CSS, SVG, Canvas, atau AI.
+- Jangan mengganti ilustrasi dengan gambar stok atau ilustrasi generik.
+- Pertahankan kualitas gambar dan rasio aspek aslinya.
+- Gunakan object-fit dan object-position secara tepat agar bagian penting ilustrasi tidak terpotong.
+- Pastikan teks dan tombol tidak tertimpa ilustrasi.
+- Pertahankan identitas visual TARAMEDIC dengan warna cyan dan navy.
+
+Apabila desain menggunakan teks dan tombol yang sudah menjadi bagian dari gambar, jangan menduplikasi teks atau tombol tersebut menggunakan HTML.
+
+Sebaliknya, apabila aset hanya berupa ilustrasi tanpa teks, implementasikan teks dan tombol menggunakan komponen HTML agar tetap responsif dan interaktif.
+
+## 4. STRUKTUR VISUAL HEADER
+
+Ikuti hierarki visual pada desain referensi:
+
+**Area kiri:**
+- Label section: TENTANG KAMI.
+- Headline utama: Mitra Transformasi Digital Klinik.
+- Deskripsi singkat TARAMEDIC.
+- Tombol CTA: Kenali Lebih Dekat.
+- Tombol CTA: Jadwalkan Demo.
+
+**Area kanan:**
+- Ilustrasi karakter petugas TARAMEDIC.
+- Dokter dan tenaga kesehatan.
+- Monitor sistem informasi klinik.
+- Elemen pendukung seperti meja, laptop, dan tanaman.
+
+Jaga keseimbangan antara area teks dan ilustrasi sehingga informasi tetap mudah dibaca.
+
+## 5. RESPONSIVE DESIGN
+
+Implementasikan desain untuk tiga kategori perangkat:
+
+### Desktop
+- Pertahankan komposisi horizontal sesuai referensi.
+- Area teks berada di kiri dan ilustrasi di kanan.
+- Gunakan ukuran container yang proporsional.
+- Hindari overflow horizontal.
+- Pastikan ilustrasi tidak mengganggu keterbacaan teks.
+
+### Tablet
+- Sesuaikan ukuran headline, deskripsi, dan ilustrasi.
+- Pertahankan hierarki visual.
+- Atur ulang proporsi jika lebar layar tidak mencukupi.
+
+### Mobile
+- Susun konten secara vertikal.
+- Headline dan deskripsi harus terbaca dengan nyaman.
+- Ilustrasi tetap terlihat utuh dan tidak terdistorsi.
+- Tombol CTA harus mudah disentuh.
+- Hindari teks terlalu kecil.
+- Pastikan tidak ada elemen yang keluar dari viewport.
+
+Jangan sekadar mengecilkan tampilan desktop menjadi mobile. Buat penyesuaian layout yang sesuai dengan ukuran layar.
+
+## 6. FUNGSIONALITAS CTA
+
+Pastikan kedua tombol tetap memiliki fungsi:
+
+**Kenali Lebih Dekat**
+- Mengarahkan pengguna ke bagian informasi lanjutan tentang TARAMEDIC pada halaman Tentang Kami.
+- Gunakan anchor atau mekanisme navigasi yang sesuai dengan struktur website.
+
+**Jadwalkan Demo**
+- Hubungkan dengan mekanisme penjadwalan demo yang sudah tersedia.
+- Jangan membuat URL, halaman, atau endpoint baru tanpa memeriksa implementasi yang sudah ada.
+
+Jika fungsi sebelumnya belum tersedia, identifikasi terlebih dahulu dan laporkan sebelum membuat mekanisme baru.
+
+## 7. STANDAR UI/UX DAN BRANDING
+
+Gunakan standar visual TARAMEDIC:
+
+- Primary Cyan: #01A5D0.
+- Navy sebagai warna teks utama.
+- Background bernuansa biru muda.
+- Typography menggunakan Roboto jika sudah menjadi standar website.
+- Heading menggunakan bobot font tebal.
+- Spacing konsisten.
+- Border radius proporsional.
+- Tampilan bersih, profesional, dan modern.
+
+Jangan menambahkan dekorasi, efek, gradient, atau animasi yang tidak terdapat dalam referensi tanpa kebutuhan desain yang jelas.
+
+## 8. TECHNICAL REQUIREMENTS
+
+- Gunakan komponen dan arsitektur yang sudah digunakan proyek.
+- Jangan membuat duplikasi komponen yang tidak diperlukan.
+- Hindari perubahan global pada CSS.
+- Hindari penggunaan !important secara berlebihan.
+- Jangan mengubah navbar, footer, section lainnya, maupun routing.
+- Optimalkan ukuran aset gambar tanpa mengurangi kualitas visual secara signifikan.
+- Gunakan lazy loading jika sesuai, tetapi prioritaskan loading gambar hero agar tidak menyebabkan keterlambatan tampilan awal.
+- Pastikan tidak terjadi layout shift (CLS) saat gambar dimuat.
+- Pertahankan aksesibilitas, semantic HTML, dan alt text.
+
+## 9. VALIDASI SEBELUM SELESAI
+
+Lakukan pemeriksaan:
+
+1. Bandingkan hasil implementasi dengan desain referensi.
+2. Pastikan ukuran dan posisi ilustrasi sesuai.
+3. Pastikan tidak ada teks atau elemen visual yang terpotong.
+4. Pastikan CTA berfungsi.
+5. Uji tampilan desktop, tablet, dan mobile.
+6. Pastikan tidak ada horizontal scrollbar.
+7. Periksa console error dan network error.
+8. Pastikan halaman lain tidak mengalami perubahan visual atau fungsional.
+
+## 10. BATASAN PERUBAHAN
+
+Pekerjaan hanya mencakup penggantian Header/Hero Section halaman Tentang Kami.
+
+DILARANG:
+- Mengubah keseluruhan halaman Tentang Kami.
+- Mengubah navbar dan footer.
+- Mengubah desain halaman lain.
+- Menghapus section yang sudah tersedia.
+- Mengubah konfigurasi global tanpa alasan teknis.
+- Mengganti aset referensi dengan ilustrasi buatan sendiri.
+- Mengubah identitas visual TARAMEDIC.
+
+## 11. FINAL DELIVERABLE
+
+Setelah implementasi:
+
+- Tampilkan hasil Header/Hero Section yang sudah diperbarui.
+- Pastikan hasil sesuai dengan desain referensi.
+- Laporkan file komponen dan stylesheet yang diubah.
+- Laporkan aset gambar yang digunakan.
+- Laporkan hasil pengujian responsive.
+- Laporkan jika terdapat fungsi CTA yang belum tersedia.
+
+**PRIORITAS UTAMA: AKURASI DESAIN REFERENSI, KONSISTENSI BRANDING TARAMEDIC, RESPONSIVE DESIGN, DAN MINIMALISASI DAMPAK TERHADAP KOMPONEN WEBSITE LAINNYA.**
+
+Jangan melakukan improvisasi desain yang mengubah konsep visual dari aset yang dilampirkan.

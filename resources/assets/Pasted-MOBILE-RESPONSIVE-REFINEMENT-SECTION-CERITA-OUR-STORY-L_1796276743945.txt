@@ -1,0 +1,74 @@
+MOBILE RESPONSIVE REFINEMENT — SECTION CERITA / OUR STORY
+
+Lakukan revisi khusus pada ilustrasi di SECTION CERITA halaman Tentang Kami TARAMEDIC untuk tampilan mobile.
+
+1. MASALAH EXISTING
+
+- Ilustrasi terlihat terlalu kecil.
+- Posisi ilustrasi cenderung berada di kiri bawah.
+- Terdapat whitespace berlebihan pada aset gambar.
+- Pemanfaatan lebar layar mobile belum optimal.
+
+2. REVISI ILUSTRASI
+
+Gunakan aset ilustrasi existing tanpa menggantinya.
+
+Lakukan cropping pada area kosong atau whitespace di sekeliling objek ilustrasi.
+
+Ketentuan:
+
+- Crop whitespace atas, bawah, kiri, dan kanan seperlunya.
+- Pertahankan seluruh objek ilustrasi secara utuh.
+- Jangan memotong laptop, tenaga medis, ikon fasilitas kesehatan, jaringan konektivitas, atau elemen visual penting lainnya.
+- Jangan mengubah bentuk, warna, proporsi, maupun komposisi objek.
+- Jangan melakukan zoom berlebihan atau stretching.
+
+3. FULL-WIDTH LAYOUT
+
+Setelah cropping:
+
+- Width: 100% container mobile.
+- Height: auto.
+- Display: block.
+- Margin-left/right: auto.
+- Object-fit: contain.
+- Object-position: center.
+- Jangan membatasi gambar dengan max-width kecil.
+- Jangan menyisakan whitespace aset yang tidak diperlukan.
+
+Ilustrasi harus terlihat besar, proporsional, dan memenuhi lebar area konten mobile.
+
+4. POSITIONING
+
+Letakkan ilustrasi setelah seluruh paragraf deskripsi pada section Cerita.
+
+Urutan:
+
+1. Seluruh redaksi Cerita existing.
+2. Ilustrasi hasil cropping full-width.
+
+Jarak paragraf terakhir ke ilustrasi sekitar 20–24px.
+
+5. BACKGROUND
+
+- Pertahankan background light cyan existing.
+- Pertahankan dekorasi geometris existing.
+- Jangan menghapus atau mengubah background section.
+- Pastikan ilustrasi menyatu secara natural dengan background.
+
+6. RESTRICTIONS
+
+- Jangan mengubah satu kata pun dari copywriting existing.
+- Jangan mengubah font dan warna.
+- Jangan mengganti aset ilustrasi.
+- Jangan mengubah header dan secondary navigation.
+- Jangan mengubah section Visi & Misi, Filosofi, Nilai, Perjalanan, dan Komitmen.
+- Desktop dan tablet harus tetap identik dengan desain existing.
+
+7. VALIDATION
+
+Uji pada viewport 375px, 390px, dan 430px.
+
+Pastikan ilustrasi tampil full-width, rata tengah, tidak terpotong, dan tidak menyisakan whitespace berlebihan.
+
+Implementasikan hanya pada ilustrasi SECTION CERITA versi mobile.

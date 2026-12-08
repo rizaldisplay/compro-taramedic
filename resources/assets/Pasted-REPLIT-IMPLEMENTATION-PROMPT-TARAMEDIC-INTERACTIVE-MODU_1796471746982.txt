@@ -1,0 +1,323 @@
+REPLIT IMPLEMENTATION PROMPT
+
+TARAMEDIC INTERACTIVE MODULE PREVIEW — DASHBOARD / DASBOR
+
+1. PROJECT OBJECTIVE
+
+Implement an interactive reconstruction of the existing TARAMEDIC Dashboard (Dasbor) inside the existing Interactive Module Preview section of the TARAMEDIC company profile website.
+
+The actual TARAMEDIC application already exists and is operational.
+
+This task is NOT to develop a new dashboard, redesign the application, or build a second operational system.
+
+The objective is to reproduce the actual application interface as closely as possible and add limited frontend interactions so website visitors can experience how the real TARAMEDIC application looks and feels.
+
+2. MANDATORY VISUAL REFERENCE
+
+Use the attached screenshot:
+
+"TARAMEDIC Dashboard — Existing Application Screenshot"
+
+This screenshot is the PRIMARY and AUTHORITATIVE visual reference.
+
+Mandatory requirements:
+
+- Reconstruct the interface based on the attached screenshot.
+- Preserve the original layout, hierarchy, spacing, proportions, typography, colors, icons, borders, and component positioning.
+- Do not introduce a new visual design.
+- Do not replace the existing interface with generic hospital dashboard templates.
+- Do not invent components that are absent from the screenshot.
+- Do not omit visible components.
+- Do not arbitrarily change the dashboard content.
+
+The result must visually resemble the actual TARAMEDIC application.
+
+3. IMPLEMENTATION SCOPE
+
+ONLY implement:
+
+Category: Pelayanan Pasien
+Page: Dasbor
+
+Do not implement other modules or pages in this task.
+
+4. UI RECONSTRUCTION SPECIFICATION
+
+Reconstruct the following components from the screenshot:
+
+A. APPLICATION TOPBAR
+
+- TARAMEDIC logo.
+- Sidebar collapse control.
+- Current page indicator: Dasbor.
+- Date and time display.
+- WIB timezone indicator.
+- Dark/light mode control.
+- Fullscreen control.
+- Notification icon.
+- User profile and dropdown.
+
+B. LEFT SIDEBAR NAVIGATION
+
+Preserve the exact grouping and menu hierarchy visible in the screenshot:
+
+PELAYANAN PASIEN
+
+- Dasbor
+- Administrasi
+- Antrean Publik
+- Pelayanan Klinis
+  - Poli Rawat Jalan
+  - Pemeriksaan Perawat
+  - Pemeriksaan Dokter
+  - Tindakan Klinis
+- Farmasi
+- Laboratorium
+- Radiologi
+- Kasir
+
+MANAJEMEN PERSETUJUAN
+
+- Pusat Persetujuan
+
+LOGISTIK & PENGADAAN
+
+- Pembelian & Pengadaan
+- Persediaan
+
+LAPORAN & INFORMASI KLINIK
+
+- Laporan
+- Informasi Klinik
+
+MASTER DATA
+
+- Master Data Pasien
+- Master Radiologi
+- Master Klinis
+- Master Tindakan
+- Master Layanan
+- Master Laboratorium
+- Master Data Farmasi
+- Organisasi
+- SDMK
+
+SISTEM
+
+- Pengguna & Hak Akses
+- Pengaturan
+
+PENGEMBANGAN
+
+- Documentation Center
+
+Bottom navigation:
+
+- Keluar
+
+C. DASHBOARD HEADER
+
+- Page title: Dasbor.
+- Description: Ringkasan lintas modul tanpa data identitas pasien.
+- Date and last updated information.
+- Perbarui button.
+
+D. STATISTICS CARDS
+
+Reproduce all five cards:
+
+1. Kunjungan tercatat
+2. Antrean poli
+3. Sedang dilayani
+4. Selesai di poli
+5. Pembayaran pasien
+
+Preserve their original icons, colors, layout, labels, numerical positions, and descriptions.
+
+E. MAIN DASHBOARD CONTENT
+
+Reproduce:
+
+- Kunjungan Tercatat chart.
+- Seven-day date labels.
+- Antrean Hari Ini panel.
+- Three queue status indicators.
+- Buka Antrean link.
+
+F. PANDUAN LINTAS MODUL
+
+Reproduce the three cards:
+
+- Handoff dokter.
+- Farmasi.
+- Kasir.
+
+Preserve their status labels, numerical positions, icons, and footer navigation links.
+
+G. FOOTNOTE
+
+Preserve the payment transaction explanation displayed at the bottom of the dashboard.
+
+5. INTERACTION SPECIFICATION
+
+Add interaction only to elements that are visually present in the reference screenshot.
+
+Permitted interactions:
+
+- Sidebar collapse and expand.
+- Expand and collapse sidebar submenus.
+- Active menu selection.
+- Hover effects on navigation items and cards.
+- Profile dropdown.
+- Notification dropdown.
+- Dark/light appearance toggle.
+- Fullscreen preview control.
+- Tooltip on relevant icons.
+- Tab switching if present in the actual interface.
+- Hover tooltip on chart elements.
+- Modal or dropdown opening where visually appropriate.
+- Buttons providing visual interaction feedback.
+
+Dashboard navigation links may only navigate to another preview page when that page has actually been implemented and its screenshot reference is available.
+
+If the destination is not available, do not invent another page.
+
+6. FUNCTIONAL RESTRICTIONS
+
+THIS IS AN INTERACTION-ONLY FRONTEND DEMONSTRATION.
+
+Do not implement:
+
+- Backend functionality.
+- API integration.
+- Database connections.
+- Authentication.
+- Actual patient registration.
+- Actual patient records.
+- Real transaction processing.
+- Data submission.
+- Data persistence.
+- Actual queue processing.
+- Real-time operational updates.
+- Actual business workflows.
+
+No form submissions or operational actions are required.
+
+All interactions must be visual and local to the preview component.
+
+Use static presentation values based on the reference screenshot. Do not fabricate patient identities or operational records.
+
+7. PREVIEW FRAME AND SCALING
+
+CRITICAL REQUIREMENT:
+
+The reconstructed dashboard must fit inside the EXISTING preview frame on the company profile website.
+
+Do not create a new preview container.
+
+Do not change the dimensions, layout, border, or positioning of the existing preview section.
+
+Requirements:
+
+- Read the existing preview container dimensions.
+- Reconstruct the dashboard using a consistent desktop application viewport.
+- Apply proportional scaling to fit the available frame.
+- Preserve the original UI aspect ratio.
+- Never stretch or distort the application interface.
+- Ensure sidebar, cards, charts, and topbar remain proportionally consistent.
+- Prevent content from overflowing outside the preview boundary.
+- Support the existing website viewport changes.
+- Keep all interactive elements clickable at their scaled positions.
+- If the content exceeds the available viewport, use an appropriate internal scrolling mechanism rather than cropping essential content.
+
+Use a scaled application viewport, not a flattened screenshot.
+
+The interface must remain composed of actual HTML/CSS components so interaction is possible.
+
+8. VISUAL QUALITY REQUIREMENTS
+
+The final result must:
+
+- Closely match the attached screenshot.
+- Preserve the original TARAMEDIC visual identity.
+- Maintain consistent typography and iconography.
+- Preserve card dimensions and alignment.
+- Maintain sidebar proportions.
+- Avoid unnecessary animations.
+- Avoid excessive hover effects.
+- Avoid generic UI redesign.
+- Look like the actual TARAMEDIC application embedded inside the website.
+
+9. IMPLEMENTATION ISOLATION
+
+STRICT SCOPE CONTROL:
+
+Only modify the existing Interactive Module Preview implementation necessary to display this Dashboard preview.
+
+Do not modify:
+
+- Website header.
+- Website navigation.
+- Other website sections.
+- Website copywriting.
+- Existing module category navigation.
+- Pricing section.
+- Footer.
+- Other unrelated components.
+- Existing application production code.
+
+Do not modify the actual TARAMEDIC operational application.
+
+Use isolated preview components and scoped CSS to prevent style conflicts.
+
+10. QUALITY CONTROL BEFORE COMPLETION
+
+Perform the following checks:
+
+VISUAL:
+
+- Compare the result against the attached screenshot.
+- Verify sidebar hierarchy and positioning.
+- Verify topbar composition.
+- Verify all five statistic cards.
+- Verify chart and queue panels.
+- Verify the three cross-module cards.
+- Verify spacing, font sizes, colors, and proportions.
+
+INTERACTION:
+
+- Test sidebar collapse and expansion.
+- Test submenu interactions.
+- Test profile and notification dropdowns.
+- Test fullscreen.
+- Test appearance toggle.
+- Test chart tooltip.
+- Verify interactions do not trigger real business operations.
+
+FRAME:
+
+- Verify the preview fits the existing container.
+- Verify proportional scaling.
+- Verify no distortion.
+- Verify no content escapes the frame.
+- Verify interactive click targets remain aligned.
+
+REGRESSION:
+
+- Confirm other website sections remain unchanged.
+- Confirm no production application functionality has been affected.
+
+11. FINAL DELIVERABLE
+
+Deliver one completed Interactive Dashboard Preview.
+
+The result should allow website visitors to explore the Dasbor interface and experience its navigation and visual components as if they were exploring the actual TARAMEDIC application.
+
+FINAL PRINCIPLE:
+
+REPLICATE THE REAL PRODUCT.
+PRESERVE ITS VISUAL IDENTITY.
+ADD LIMITED INTERACTIVITY.
+DO NOT REBUILD ITS BUSINESS FUNCTIONALITY.
+
+Do not consider this task complete until visual fidelity, interaction behavior, and preview-frame scaling have all been verified.

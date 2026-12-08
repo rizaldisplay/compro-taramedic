@@ -1,0 +1,343 @@
+# REPLIT IMPLEMENTATION PROMPT
+# TARAMEDIC INTERACTIVE MODULE PREVIEW
+## CATEGORY: LABORATORIUM
+## MODULE: PELAYANAN LABORATORIUM
+## PAGE: RINGKASAN EPISODE PEMERIKSAAN
+
+---
+
+### PART A — PROJECT OBJECTIVE
+
+Reconstruct the existing TARAMEDIC Laboratory workspace as an interactive frontend demonstration inside the existing Interactive Module Preview section of the company profile website.
+
+The actual TARAMEDIC Laboratory application already exists.
+
+The task is to recreate the existing interface faithfully while providing limited frontend-only interactions.
+
+This is NOT a redesign.
+This is NOT a new laboratory information system.
+This is NOT a functional laboratory processing application.
+
+The attached screenshot is the authoritative visual reference.
+
+### PART B — APPLICATION HEADER
+
+Reconstruct:
+- TARAMEDIC logo.
+- Breadcrumb: Laboratorium.
+- Date and time.
+- WIB indicator.
+- Theme control.
+- Fullscreen.
+- Notifications.
+- User profile.
+
+Preserve the existing application header and sidebar.
+
+The Laboratorium category must remain highlighted in the application sidebar.
+
+Do not redesign unrelated sidebar menus.
+
+### PART C — PATIENT CONTEXT
+
+Reconstruct:
+- Kembali ke Antrean.
+- Patient avatar.
+- Patient information.
+- Medical record information.
+- Patient gender and age.
+- Patient context dropdown.
+
+PRIVACY REQUIREMENT:
+
+Replace the actual patient identity with:
+- Patient name: Pasien Demo.
+- Medical record number: DEMO-00001.
+
+Do not reproduce actual patient identifiers or clinician identities.
+
+Use generic demonstration information only.
+
+### PART D — LABORATORY NAVIGATION TABS
+
+Reconstruct all seven navigation tabs:
+
+1. Ringkasan
+2. Permintaan Pemeriksaan
+3. Spesimen
+4. Input Hasil
+5. Validasi
+6. Hasil & Dokumen
+7. Riwayat
+
+Set Ringkasan as the initial active tab.
+
+Preserve:
+- Original tab sequence.
+- Original icons.
+- Active underline.
+- Typography.
+- Spacing.
+- Border treatment.
+- Background.
+
+All tabs must be clickable.
+
+For tabs without a supplied screenshot, provide a restrained demonstration state. Do not invent detailed laboratory workflows or unseen components.
+
+### PART E — RINGKASAN EPISODE
+
+#### 1. SECTION HEADER
+
+Reconstruct:
+- RINGKASAN EPISODE.
+- Status Pemeriksaan.
+- Supporting description.
+- Status badge Dalam proses.
+
+Preserve the original position, typography, colors, and dimensions.
+
+#### 2. SUMMARY INFORMATION CARDS
+
+Reconstruct all four cards:
+
+A. Permintaan dibuat
+- Date and time information.
+
+B. Unit pemeriksa
+- Laboratorium.
+
+C. Dokter peminta
+- Generic demonstration clinician identity.
+
+D. Catatan permintaan
+- Tidak ada catatan.
+
+Preserve:
+- Card arrangement.
+- Border.
+- Background.
+- Typography.
+- Label and value hierarchy.
+
+Use generic demonstration values.
+
+#### 3. EXAMINATION PROGRESS
+
+Reconstruct the four progress indicators:
+
+1. Spesimen diterima.
+2. Hasil tersimpan.
+3. Siap diterbitkan.
+4. Sudah diterbitkan.
+
+Preserve:
+- Original numeric progress presentation.
+- Progress bars.
+- Colors.
+- Horizontal arrangement.
+- Labels.
+- Supporting spacing.
+
+Use the screenshot's illustrative progress values as static demonstration data.
+
+Do not connect progress indicators to actual laboratory records.
+
+#### 4. INPUT HASIL BUTTON
+
+Reconstruct the blue Input hasil button.
+
+This is an important interactive entry point.
+
+When clicked:
+- Display a frontend-only demonstration form.
+- Use the same visual language as the existing TARAMEDIC application.
+- Allow temporary input interaction where appropriate.
+- Provide a clear demonstration-mode indicator.
+- Do not save, transmit, validate, or publish actual results.
+
+Do not invent an extensive laboratory form unsupported by the supplied screenshot.
+
+### PART F — DETAIL ORDER & TINDAKAN LANJUTAN
+
+Reconstruct the bottom expandable panel:
+
+Title:
+Detail order & tindakan lanjutan
+
+Supporting text:
+Spesimen, komunikasi kritis, koreksi, dan audit.
+
+Requirements:
+- Preserve original panel height and styling.
+- Implement expand/collapse interaction.
+- Provide a restrained demonstration state when expanded.
+- Do not fabricate detailed clinical records or audit history that are not visible in the reference.
+
+### PART G — INTERACTION SPECIFICATION
+
+All interactions must remain frontend-only.
+
+PERMITTED:
+
+- Switch between seven navigation tabs.
+- Open the Input Hasil demonstration form.
+- Expand/collapse Detail order & tindakan lanjutan.
+- Provide visual progress states.
+- Hover over information cards.
+- Show focus states.
+- Display temporary input values.
+- Provide visual feedback on buttons.
+
+FORBIDDEN:
+
+- Actual laboratory result entry.
+- Actual specimen processing.
+- Real validation.
+- Actual result publication.
+- Actual patient record updates.
+- Actual critical result communication.
+- Actual audit persistence.
+- Actual laboratory integration.
+
+All temporary interactions must use local component state.
+
+No backend.
+No database.
+No API.
+
+### PART H — DEMONSTRATION MODE AND PRIVACY
+
+Replace operational synchronization or persistence claims with:
+
+"Mode Demonstrasi — Tidak ada data yang disimpan."
+
+Do not expose:
+- Actual patient name.
+- Actual medical record number.
+- Actual doctor identity.
+- Actual laboratory result data.
+- Original patient-specific information.
+
+Use generic demonstration information.
+
+Do not store original identifiers in hidden elements, HTML, JavaScript, metadata, or frontend state.
+
+### PART I — VISUAL FIDELITY
+
+Preserve the original screenshot's visual identity:
+
+- TARAMEDIC application sidebar.
+- Application topbar.
+- Patient context card.
+- Seven navigation tabs.
+- Light blue-gray workspace background.
+- White information cards.
+- Cyan and blue accents.
+- Navy typography.
+- Original border treatments.
+- Progress bar appearance.
+- Button dimensions.
+- Spacing and layout.
+
+Do not introduce a new design system.
+
+Do not redesign the existing workspace.
+
+Do not add unnecessary decorative components.
+
+### PART J — PREVIEW FRAME SCALING
+
+CRITICAL:
+
+The entire Laboratory interface must fit within the existing Interactive Module Preview frame.
+
+Requirements:
+- Reuse the existing preview container.
+- Do not create another outer frame.
+- Preserve the original desktop layout.
+- Apply proportional scaling.
+- Do not stretch or distort the interface.
+- Maintain sidebar proportions.
+- Maintain tab and card alignment.
+- Support internal scrolling where required.
+- Preserve click accuracy after scaling.
+- Prevent content clipping.
+
+Use real HTML/CSS components.
+
+Do not use a flattened screenshot.
+
+### PART K — IMPLEMENTATION ISOLATION
+
+Only modify the existing Laboratory Interactive Preview.
+
+Do not modify:
+- Existing Pelayanan Pasien previews.
+- Existing Farmasi preview.
+- Existing Pemeriksaan Perawat.
+- Existing Pemeriksaan Dokter.
+- Website header.
+- Website navigation.
+- Pricing section.
+- Footer.
+- Other module categories.
+- Actual TARAMEDIC production application.
+
+Use isolated components and scoped CSS.
+
+### PART L — QUALITY CONTROL
+
+VISUAL QC:
+
+Verify:
+- Application header.
+- Sidebar.
+- Patient context.
+- Seven navigation tabs.
+- Ringkasan Episode heading.
+- Four summary cards.
+- Four progress indicators.
+- Input hasil button.
+- Detail order & tindakan lanjutan panel.
+
+INTERACTION QC:
+
+Verify:
+- All tabs are clickable.
+- Input hasil opens a demonstration form.
+- Detail panel expands and collapses.
+- Visual progress is preserved.
+- Temporary input works.
+- No actual data is submitted.
+
+PRIVACY QC:
+
+Verify:
+- No real patient identity.
+- No real medical record number.
+- No actual clinician identifiers.
+- No real laboratory result information.
+- No data persistence.
+
+REGRESSION QC:
+
+Confirm:
+- Other module previews remain unchanged.
+- Existing website navigation remains unchanged.
+- Existing preview dimensions remain unchanged.
+- Production TARAMEDIC remains untouched.
+
+### FINAL ACCEPTANCE
+
+Deliver a faithful interactive reconstruction of the existing TARAMEDIC Laboratory — Ringkasan Episode Pemeriksaan.
+
+Visitors must be able to explore the interface and experience selected interactions without accessing or modifying actual clinical information.
+
+FINAL PRINCIPLE:
+
+REPLICATE THE EXISTING LABORATORY WORKSPACE.
+PRESERVE THE ORIGINAL APPLICATION DESIGN.
+PROVIDE LIMITED FRONTEND INTERACTIONS.
+PROTECT PATIENT PRIVACY.
+DO NOT EXECUTE LABORATORY OPERATIONS.

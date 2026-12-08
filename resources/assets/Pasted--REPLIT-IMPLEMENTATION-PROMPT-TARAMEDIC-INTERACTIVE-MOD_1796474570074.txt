@@ -1,0 +1,269 @@
+# REPLIT IMPLEMENTATION PROMPT
+# TARAMEDIC INTERACTIVE MODULE PREVIEW
+## MODULE: MESIN ANTREAN
+## PAGE: PILIH JENIS PENDAFTARAN — STEP 1 OF 2
+
+### 1. OBJECTIVE
+
+Reconstruct the existing TARAMEDIC Mesin Antrean interface as an interactive frontend demonstration inside the existing Interactive Module Preview section of the company profile website.
+
+The actual Mesin Antrean application already exists.
+
+This task is to reproduce its existing visual interface and provide limited interactive exploration.
+
+This is NOT a redesign.
+This is NOT a new kiosk application.
+This is NOT an operational queue management system.
+
+### 2. MANDATORY SOURCE REFERENCE
+
+Use the attached screenshot:
+
+TARAMEDIC MESIN ANTREAN — PILIH JENIS PENDAFTARAN.
+
+The screenshot is the primary and authoritative visual reference.
+
+Reproduce the interface as closely as possible.
+
+Do not:
+- Redesign the interface.
+- Change the card arrangement.
+- Replace the visual identity.
+- Invent additional interface components.
+- Add an administrative sidebar.
+- Introduce unrelated navigation elements.
+
+### 3. APPLICATION LAYOUT
+
+This is a standalone fullscreen kiosk interface.
+
+It must NOT inherit the sidebar or topbar from the TARAMEDIC administrative application.
+
+A. HEADER
+
+Reconstruct:
+- TARAMEDIC logo on the upper-left.
+- MESIN ANTREAN title on the upper-right.
+- Digital clock.
+- WIB timezone label.
+- Operational date.
+- Fullscreen button.
+
+Preserve the original positioning, typography, colors, and spacing.
+
+B. MAIN CONTENT
+
+Preserve the centered composition:
+
+Step indicator:
+LANGKAH 1 DARI 2
+
+Main heading:
+PILIH JENIS PENDAFTARAN
+
+Subtitle:
+Silakan Pilih Sesuai Kepesertaan Anda.
+
+C. REGISTRATION SELECTION CARDS
+
+Reproduce all three cards with their original colors, typography, icons, proportions, and descriptions.
+
+CARD A — PASIEN BPJS
+- Blue color treatment.
+- Letter A.
+- Title: Pasien BPJS.
+- Description: Peserta BPJS / JKN.
+- Supporting description: Menggunakan kartu BPJS untuk berobat di klinik ini.
+- Original circular arrow icon.
+- BPJS-related icon.
+
+CARD B — PASIEN UMUM
+- Green color treatment.
+- Letter B.
+- Title: Pasien Umum.
+- Description: Pembayaran pribadi.
+- Supporting description: Pasien umum / non-BPJS membayar secara pribadi.
+- Original circular arrow icon.
+- Payment-related icon.
+
+CARD C — PASIEN ASURANSI
+- Orange color treatment.
+- Letter C.
+- Title: Pasien Asuransi.
+- Description: Penjamin asuransi.
+- Supporting description: Gunakan penjamin asuransi sesuai otorisasi klinik.
+- Original circular arrow icon.
+- Insurance shield icon.
+
+All three cards must remain horizontally aligned on the desktop preview.
+
+D. FOOTER — LEFT
+
+Reconstruct:
+- Lock icon.
+- Privasi terjaga.
+- Tiket antrean tidak menampilkan data pribadi.
+
+E. FOOTER — RIGHT
+
+Reconstruct:
+- Butuh bantuan?
+- Question mark icon.
+- Silakan hubungi petugas klinik.
+
+Preserve the original footer placement and appearance.
+
+### 4. INTERACTION SPECIFICATION
+
+Add frontend-only interactions to the existing visible components.
+
+REGISTRATION CARDS:
+
+- Make all three cards clickable.
+- Add subtle hover elevation.
+- Add border emphasis on hover.
+- Add a visual selected state when clicked.
+- Highlight the selected card.
+- Provide subtle feedback on the arrow icon.
+- Maintain the original card design.
+
+IMPORTANT:
+Do not invent or generate Step 2 because its actual reference screenshot has not been provided yet.
+
+For now, selecting a card must only demonstrate visual selection feedback.
+
+Do not navigate to an invented registration screen.
+
+FULLSCREEN:
+- Implement fullscreen for the preview experience.
+- Keep the fullscreen control consistent with the original screenshot.
+
+HELP:
+- The Butuh bantuan? control can display a small informational popover.
+- Do not invent clinic phone numbers or contact details.
+
+CLOCK:
+- Reproduce the clock and date presentation.
+- A local frontend clock is permitted if needed.
+- Preserve the WIB label.
+
+### 5. VISUAL FIDELITY
+
+Maintain:
+- Original pale blue background.
+- Original TARAMEDIC logo placement.
+- Original typography.
+- Original dark navy heading.
+- Original blue, green, and orange card treatments.
+- Original card widths and heights.
+- Original icon sizes.
+- Original rounded corners.
+- Original spacing.
+- Original footer composition.
+- Original decorative background crosses.
+
+Do not introduce excessive animation.
+
+Use subtle and professional interactions only.
+
+### 6. PREVIEW FRAME SCALING
+
+CRITICAL:
+
+The kiosk interface must fit inside the existing Interactive Module Preview frame.
+
+The existing website preview container must remain unchanged.
+
+Requirements:
+- Use a dedicated kiosk application viewport.
+- Preserve the screenshot's original 16:9 aspect ratio.
+- Scale the complete kiosk interface proportionally.
+- Do not stretch the content.
+- Do not crop the logo, title, cards, or footer.
+- Preserve card proportions and typography.
+- Maintain interactive click coordinates after scaling.
+- Ensure all three registration cards remain visible.
+- Support fullscreen exploration when requested.
+
+Use real HTML/CSS components, not a flattened screenshot.
+
+### 7. TECHNICAL BOUNDARIES
+
+Frontend-only demonstration.
+
+No:
+- Database.
+- Backend.
+- API.
+- BPJS integration.
+- Insurance verification.
+- Patient registration.
+- Queue number generation.
+- Queue ticket printing.
+- Transaction processing.
+- Persistent data.
+- Real clinic operations.
+
+Do not connect the preview to the actual TARAMEDIC application.
+
+Keep all interactions isolated within the preview.
+
+### 8. IMPLEMENTATION ISOLATION
+
+Only modify the existing Interactive Module Preview implementation required for this kiosk page.
+
+Do not modify:
+- Existing company profile sections.
+- Website header.
+- Website navigation.
+- Existing category tabs.
+- Other module previews.
+- Pricing.
+- Footer.
+- Production TARAMEDIC application.
+
+Use isolated components and scoped styles.
+
+### 9. QUALITY CONTROL
+
+Verify:
+
+VISUAL:
+- Logo placement.
+- Header alignment.
+- Clock and date positioning.
+- Main title and subtitle.
+- Three registration cards.
+- Card colors and dimensions.
+- Footer positioning.
+- Decorative background elements.
+
+INTERACTION:
+- All three cards are clickable.
+- Hover effects work.
+- Selected state works.
+- Fullscreen works.
+- Help popover works.
+- No unintended navigation occurs.
+
+FRAME:
+- Complete kiosk interface fits inside the existing preview.
+- Original 16:9 aspect ratio is maintained.
+- No stretching or cropping.
+- Click targets remain aligned.
+
+REGRESSION:
+- No unrelated website sections are modified.
+- No production system functionality is affected.
+
+### 10. FINAL ACCEPTANCE
+
+Deliver one faithful, interactive reconstruction of the TARAMEDIC Mesin Antrean — Pilih Jenis Pendaftaran screen.
+
+FINAL PRINCIPLE:
+
+REPLICATE THE EXISTING KIOSK.
+PRESERVE THE ORIGINAL EXPERIENCE.
+MAKE THE THREE OPTIONS INTERACTIVE.
+DO NOT INVENT THE NEXT SCREEN.
+DO NOT IMPLEMENT REAL QUEUE OPERATIONS.

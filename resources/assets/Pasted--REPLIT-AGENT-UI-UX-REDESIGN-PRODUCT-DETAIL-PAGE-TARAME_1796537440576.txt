@@ -1,0 +1,198 @@
+# REPLIT AGENT — UI/UX REDESIGN PRODUCT DETAIL PAGE
+# TARAMEDIC KIOS Q
+
+## 1. OBJECTIVE
+
+Lakukan redesign UI/UX pada halaman detail produk **TARAMEDIC Kios Q** berdasarkan mockup visual yang dilampirkan.
+
+Gunakan konsep:
+
+**PREMIUM HEALTHCARE TECHNOLOGY — PRODUCT SHOWCASE**
+
+Tujuan:
+- Mengubah tampilan halaman menjadi product showcase profesional.
+- Memperkuat visualisasi perangkat Kios Q.
+- Memperbaiki hierarki informasi produk.
+- Membuat fitur utama lebih mudah dipindai.
+- Memvisualisasikan alur penggunaan secara interaktif dan informatif.
+- Menampilkan spesifikasi teknis secara terstruktur.
+- Mempertahankan identitas visual TARAMEDIC.
+
+Mockup merupakan acuan utama untuk komposisi layout, proporsi, spacing, dan hierarki visual.
+
+## 2. STRICT SCOPE CONTROL
+
+Hanya lakukan perubahan pada area konten halaman detail produk TARAMEDIC Kios Q.
+
+JANGAN mengubah:
+- Navbar global.
+- Logo TARAMEDIC.
+- Navigasi utama.
+- Language switcher ID/EN.
+- Tombol Masuk CMS.
+- Tombol Jadwalkan Demo pada navbar.
+- Footer.
+- Halaman Beranda.
+- Halaman Produk lainnya.
+- Halaman Harga.
+- Halaman Tentang Kami.
+- Halaman Kontak.
+- CMS secara keseluruhan.
+- Routing yang tidak berkaitan dengan halaman produk ini.
+
+Jika halaman produk menggunakan komponen bersama, pastikan perubahan styling tidak memengaruhi halaman produk lainnya.
+
+Gunakan CSS scoped atau komponen khusus halaman Kios Q.
+
+## 3. PRODUCT HERO — REDESIGN
+
+Ubah area pembuka menjadi layout dua kolom dengan komposisi seimbang.
+
+### LEFT COLUMN — PRODUCT INFORMATION
+
+Tampilkan:
+
+Eyebrow:
+PERANGKAT LAYANAN MANDIRI
+
+Main heading:
+TARAMEDIC Kios Q
+
+Subtitle:
+Anjungan Pendaftaran dan Antrean Mandiri
+
+Description:
+Perangkat kios mandiri untuk pendaftaran pasien, pemindaian identitas, pengambilan nomor antrean, serta pencetakan tiket dan stiker identitas.
+
+Tambahkan dua CTA:
+
+Primary:
+Jadwalkan Demo
+
+Secondary:
+Lihat Spesifikasi
+
+Di bawah CTA, tampilkan tiga keunggulan ringkas menggunakan ikon:
+
+- Proses Mandiri dan Cepat.
+- Identifikasi Akurat.
+- Terintegrasi dengan Sistem Klinik.
+
+Jangan membuat klaim kemampuan baru. Seluruh informasi harus sesuai dengan fitur dan konfigurasi perangkat existing.
+
+### RIGHT COLUMN — PRODUCT SHOWCASE
+
+Tampilkan visual produk Kios Q secara dominan.
+
+PENTING:
+- Gunakan aset gambar produk existing dari project.
+- Jangan menggunakan gambar generik hasil AI sebagai pengganti produk resmi.
+- Jangan mengubah bentuk fisik perangkat.
+- Jangan mengarang komponen perangkat.
+- Jangan mengubah logo produk.
+- Jangan menggunakan gambar kolase kecil sebagai satu-satunya visual utama apabila tersedia gambar produk individual.
+
+Jika tersedia aset tampak depan, belakang, belakang terbuka, dan samping:
+- Gunakan sebagai product gallery.
+- Sediakan navigasi Previous dan Next.
+- Tambahkan indikator posisi gambar.
+- Klik thumbnail atau indikator untuk mengganti gambar utama.
+- Gunakan transisi ringan.
+
+Jika aset belum lengkap, gunakan gambar existing terbaik tanpa membuat gambar produk baru.
+
+Layout:
+- Visual produk mendapatkan sekitar 55–60% area hero.
+- Informasi produk mendapatkan sekitar 40–45%.
+- Gambar menggunakan object-fit: contain.
+- Pastikan perangkat terlihat utuh.
+- Jangan memotong bagian perangkat.
+- Gunakan background soft blue.
+- Hindari card kecil yang membuat produk terlihat seperti thumbnail.
+
+## 4. FITUR UTAMA — GRID 3 KOLOM
+
+Buat section Fitur Utama dengan enam fitur existing.
+
+Heading:
+Fitur Utama
+
+Deskripsi:
+Berbagai fitur terintegrasi untuk mendukung proses pendaftaran dan pengelolaan antrean di fasilitas kesehatan.
+
+Gunakan grid tiga kolom dan dua baris pada desktop.
+
+### DATA FITUR WAJIB DIPERTAHANKAN
+
+01 — Layar Sentuh
+
+Antarmuka interaktif untuk navigasi dan pengisian data pendaftaran.
+
+02 — Pemindai Barcode
+
+Pemindaian kode identitas atau dokumen pasien sesuai format yang didukung sistem.
+
+03 — Kamera Wajah
+
+Kamera untuk pengambilan citra wajah sebagai bagian dari proses identifikasi pasien.
+
+04 — Sensor Sidik Jari
+
+Perangkat pemindai sidik jari untuk proses autentikasi apabila fitur tersebut dikonfigurasi.
+
+05 — Printer Stiker Identitas
+
+Pencetakan stiker identitas pasien sesuai format yang tersedia.
+
+06 — Printer Tiket Antrean
+
+Pencetakan tiket berisi nomor antrean pasien.
+
+### DESAIN KARTU FITUR
+
+Setiap kartu memiliki:
+- Ikon besar di sisi kiri atau area atas.
+- Nomor fitur sebagai label kecil.
+- Judul fitur bold.
+- Deskripsi ringkas.
+- Background putih.
+- Border soft blue.
+- Radius 16px.
+- Shadow sangat halus.
+- Padding konsisten.
+
+Gunakan ikon yang relevan dan konsisten.
+
+Jangan mengubah arti fitur.
+
+Jangan membuat fitur baru.
+
+Jangan menghilangkan keterangan konfigurasi pada fitur yang bersifat opsional.
+
+## 5. ALUR PENGGUNAAN — VISUAL WORKFLOW
+
+Ubah bullet list existing menjadi visualisasi workflow lima tahapan.
+
+Heading:
+Alur Penggunaan
+
+Deskripsi:
+Proses pendaftaran pasien yang mudah, cepat, dan terstruktur.
+
+Gunakan lima tahapan berikut sesuai konten existing:
+
+01 — Mulai Pendaftaran
+
+Pasien memulai proses melalui layar sentuh.
+
+02 — Identifikasi Pasien
+
+Pemindaian barcode, pengambilan citra wajah, atau pemindaian sidik jari sesuai metode identifikasi yang tersedia.
+
+03 — Konfirmasi Data
+
+Pasien memeriksa data pendaftaran sebelum melanjutkan.
+
+04 — Cetak Stiker Identitas
+
+St

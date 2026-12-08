@@ -1,0 +1,169 @@
+# TARAMEDIC — FAQ SECTION BACKGROUND COLOR HARMONIZATION
+## STRICT MOCKUP-DRIVEN UI/UX REFINEMENT
+### SCOPE: FAQ SECTION ONLY
+
+### OBJECTIVE
+
+Lakukan perbaikan visual khusus pada background section FAQ website TARAMEDIC.
+
+Masalah saat ini adalah terdapat perbedaan warna antara background aset ilustrasi staf TARAMEDIC dengan background utama section FAQ.
+
+Akibatnya, ilustrasi terlihat seperti gambar persegi panjang yang ditempelkan pada section, sehingga komposisi visual kurang menyatu.
+
+**SOLUSI UTAMA: UBAH BACKGROUND SECTION FAQ AGAR MENGIKUTI WARNA DAN KARAKTER BACKGROUND ASET ILUSTRASI.**
+
+Gunakan screenshot terbaru sebagai referensi visual utama.
+
+### 1. BACKGROUND COLOR MATCHING
+
+Jadikan background ilustrasi sebagai sumber referensi warna utama.
+
+Lakukan analisis warna dari file aset ilustrasi yang benar-benar digunakan oleh website.
+
+Sesuaikan background keseluruhan section FAQ agar memiliki:
+- Hue yang sama dengan background ilustrasi.
+- Tingkat brightness yang konsisten.
+- Saturation yang seimbang.
+- Nuansa soft light blue / pale cyan.
+- Karakter gradasi yang menyatu dengan ilustrasi.
+
+Gunakan pendekatan color sampling dari area background ilustrasi yang tidak tertutup karakter maupun objek.
+
+Jangan menebak warna jika warna asli dapat diambil langsung dari aset.
+
+### 2. APPLY TO ENTIRE FAQ SECTION
+
+Terapkan harmonisasi warna pada seluruh area section FAQ, mencakup:
+
+- Area heading FAQ di sebelah kiri.
+- Area deskripsi.
+- Area tombol CTA.
+- Area di belakang ilustrasi.
+- Area kosong di bawah ilustrasi.
+- Area accordion di sebelah kanan.
+- Seluruh background section hingga batas atas dan bawah section.
+
+Background harus terlihat sebagai satu kesatuan visual.
+
+JANGAN hanya mengubah background container gambar.
+
+JANGAN hanya mengubah background kolom kiri.
+
+JANGAN membuat background kiri dan kanan berbeda warna secara tidak konsisten.
+
+### 3. VISUAL DIRECTION
+
+Pertahankan karakter visual background aset:
+
+- Soft pale blue.
+- Light cyan.
+- Subtle blue gradient.
+- Clean healthcare technology aesthetic.
+- Soft and bright appearance.
+- Minimalist corporate design.
+
+Background section harus terasa seperti perpanjangan natural dari background ilustrasi.
+
+Jika aset menggunakan gradasi, gunakan gradasi dengan arah dan transisi warna yang serupa.
+
+Hindari:
+- Background abu-abu.
+- Background putih polos.
+- Perbedaan warna yang mencolok.
+- Gradient biru terlalu kuat.
+- Warna cyan terlalu jenuh.
+- Background gelap.
+- Efek glassmorphism.
+
+### 4. ILUSTRASI — PRESERVE ORIGINAL ASSET
+
+Jangan mengubah aset ilustrasi.
+
+Pertahankan:
+- Karakter staf TARAMEDIC.
+- Kemeja PDL Emerald Blue / Teal.
+- Logo resmi putih pada dada.
+- Bendera Merah Putih.
+- Laptop silver.
+- Gelas putih.
+- Buku dan pena.
+- Tanaman dekoratif.
+- Background ilustrasi asli.
+
+Jangan menggambar ulang karakter.
+
+Jangan mengubah logo.
+
+Jangan menghapus atau mengganti objek.
+
+Jangan melakukan crop atau stretching.
+
+Pertahankan aspect ratio dan object-fit: contain.
+
+### 5. ACCORDION AND CONTENT PRESERVATION
+
+Seluruh komponen FAQ harus tetap seperti desain saat ini.
+
+Jangan mengubah:
+- Heading.
+- Deskripsi.
+- CTA.
+- Lima pertanyaan FAQ.
+- Isi jawaban.
+- Struktur dua kolom.
+- Ukuran accordion.
+- Border accordion.
+- Border radius.
+- Typography.
+- Interaksi expand/collapse.
+- Hover dan active state.
+
+Accordion tetap menggunakan background putih agar kontras dengan background section yang baru.
+
+Pastikan teks navy dan ikon cyan tetap memiliki kontras yang baik.
+
+### 6. STRICT IMPLEMENTATION SCOPE
+
+Hanya modifikasi background styling pada section FAQ.
+
+DILARANG mengubah:
+- Navbar.
+- Hero section.
+- Section Solusi.
+- Section Produk.
+- Section Tahapan Implementasi.
+- Section Tentang Kami.
+- Footer.
+- Global CSS.
+- Global color tokens.
+- Komponen lain yang digunakan bersama.
+
+Gunakan scoped CSS khusus FAQ.
+
+Jangan melakukan redesign keseluruhan website.
+
+### 7. VISUAL VALIDATION
+
+Setelah implementasi:
+
+1. Bandingkan warna background aset dengan background section.
+2. Pastikan tidak terlihat batas kotak persegi panjang di sekitar ilustrasi.
+3. Pastikan transisi warna terlihat natural.
+4. Pastikan seluruh section memiliki satu kesatuan warna.
+5. Pastikan accordion putih tetap terlihat jelas.
+6. Pastikan teks tetap terbaca.
+7. Periksa tampilan desktop dan mobile.
+
+Lakukan iterasi sampai background ilustrasi dan background section terlihat menyatu secara visual.
+
+### FINAL DIRECTIVE
+
+**MAKE THE FAQ SECTION BACKGROUND MATCH THE ORIGINAL ILLUSTRATION BACKGROUND.**
+
+Jangan mengubah ilustrasi untuk menyesuaikan background section.
+
+Sebaliknya, sesuaikan background section FAQ mengikuti warna dan karakter background aset ilustrasi.
+
+Hasil akhir harus membuat ilustrasi terlihat menyatu secara natural dengan keseluruhan section FAQ, tanpa terlihat seperti gambar berbentuk kotak yang ditempelkan.
+
+FAQ SECTION ONLY. ZERO REGRESSION OUTSIDE FAQ.

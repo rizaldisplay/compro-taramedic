@@ -1,0 +1,169 @@
+# PROMPT REVISI UI/UX – TARAMEDIC KIOS Q PRODUCT DETAIL
+
+Lakukan revisi UI/UX pada halaman detail produk **TARAMEDIC Kios Q** berdasarkan desain referensi terbaru.
+
+## 1. BATASAN SCOPE
+
+- Revisi hanya section Hero Produk dan area Informasi Produk TARAMEDIC Kios Q jika diperlukan untuk menjaga konsistensi visual.
+- Dilarang mengubah section lain pada website.
+- Jangan mengubah navbar, footer, halaman produk lain, routing, maupun struktur navigasi.
+- Pertahankan seluruh konten, aset gambar, dan fungsi existing.
+- Jangan membuat halaman baru atau mengganti desain keseluruhan website.
+
+## 2. STRUKTUR UTAMA
+
+Gabungkan tiga section existing:
+1. Fitur Utama.
+2. Alur Penggunaan.
+3. Spesifikasi Teknis.
+
+Menjadi satu container induk dengan judul:
+
+**INFORMASI PRODUK**
+TARAMEDIC Kios Q
+
+Deskripsi:
+Ringkasan fitur, alur penggunaan, dan spesifikasi perangkat anjungan pendaftaran mandiri.
+
+Gunakan satu card utama dengan:
+- Background putih.
+- Border tipis cyan kebiruan.
+- Border radius 16 px.
+- Shadow lembut.
+- Padding konsisten 28–32 px.
+- Lebar mengikuti container website existing.
+
+Tidak boleh ada tiga background section terpisah.
+
+## 3. BAGIAN FITUR UTAMA
+
+Gunakan layout:
+- Kolom kiri untuk judul dan deskripsi fitur.
+- Kolom kanan untuk grid fitur 3 kolom × 2 baris.
+
+Pertahankan keenam fitur existing:
+1. Layar Sentuh.
+2. Pemindai Barcode.
+3. Kamera Wajah.
+4. Pemindai Sidik Jari.
+5. Printer Stiker Identitas.
+6. Printer Tiket Antrean.
+
+Ketentuan:
+- Setiap fitur memiliki ikon outline cyan.
+- Judul fitur tegas dan mudah dibaca.
+- Deskripsi maksimal 2–3 baris jika memungkinkan.
+- Ukuran seluruh kartu seragam.
+- Hindari padding berlebihan.
+
+## 4. BAGIAN ALUR PENGGUNAAN
+
+Ubah tampilan lima kartu menjadi horizontal stepper.
+
+Urutan tahapan:
+01. Mulai Pendaftaran.
+02. Identifikasi Pasien.
+03. Konfirmasi Data.
+04. Cetak Stiker Identitas.
+05. Cetak Tiket Antrean.
+
+Ketentuan:
+- Tampilkan nomor tahapan di atas setiap langkah.
+- Gunakan ikon yang relevan.
+- Hubungkan tahapan menggunakan garis atau chevron.
+- Seluruh tahapan berada dalam satu baris pada desktop.
+- Jangan menggunakan kartu besar yang menghabiskan ruang.
+- Pastikan tetap responsif di tablet dan mobile.
+
+## 5. BAGIAN SPESIFIKASI TEKNIS — REVISI PENTING
+
+**HAPUS GAMBAR PERANGKAT DARI BAGIAN SPESIFIKASI TEKNIS.**
+
+Jangan menampilkan:
+- Foto perangkat.
+- Render perangkat.
+- Thumbnail produk.
+- Ilustrasi tambahan.
+- Placeholder gambar.
+
+Gambar perangkat cukup ditampilkan pada Hero Product Carousel.
+
+Gunakan seluruh lebar area spesifikasi untuk satu tabel dua kolom:
+
+| Parameter | Spesifikasi |
+|---|---|
+| Nama Perangkat | TARAMEDIC Kios Q |
+| Layar | Antarmuka interaktif untuk navigasi dan pengisian data pendaftaran. |
+| Pemindai | Pemindaian kode identitas atau dokumen pasien sesuai format yang didukung sistem. |
+| Kamera | Pengambilan citra wajah sebagai bagian dari proses identifikasi pasien. |
+| Sensor | Sensor sidik jari untuk autentikasi apabila fitur tersebut dikonfigurasi. |
+| Printer | Pencetakan stiker identitas pasien dan tiket nomor antrean. |
+
+Ketentuan tabel:
+- Lebar 100% dari area konten spesifikasi.
+- Kolom Parameter sekitar 30%.
+- Kolom Spesifikasi sekitar 70%.
+- Header tabel menggunakan cyan muda.
+- Border tipis dan konsisten.
+- Tinggi baris proporsional.
+- Typography mudah dibaca.
+- Tidak menggunakan horizontal scroll pada desktop.
+
+Pertahankan disclaimer existing di bawah tabel:
+
+"Detail spesifikasi teknis seperti dimensi, material, dan konfigurasi komponen masih menunggu verifikasi. Informasi dapat berubah sesuai pengembangan produk."
+
+## 6. VISUAL DESIGN SYSTEM
+
+Pertahankan identitas visual TARAMEDIC:
+
+- Primary Cyan: #01A5D0.
+- Navy: #102B46.
+- Background: #FFFFFF.
+- Secondary Background: #F2FAFD.
+- Border: #D5EAF2.
+- Typography: Roboto.
+- Ikon: Lucide Outline.
+
+Hindari:
+- Gradient berlebihan.
+- Shadow terlalu tebal.
+- Kartu bertumpuk.
+- Ukuran font terlalu kecil.
+- Jarak vertikal yang tidak konsisten.
+- Dekorasi yang tidak memiliki fungsi.
+
+## 7. RESPONSIVE LAYOUT
+
+Desktop:
+- Fitur utama: 3 kolom.
+- Alur penggunaan: 5 tahapan horizontal.
+- Spesifikasi: tabel penuh.
+
+Tablet:
+- Fitur utama: 2 kolom.
+- Alur penggunaan: menyesuaikan lebar layar.
+- Tabel tetap terbaca.
+
+Mobile:
+- Fitur utama: 1 kolom atau 2 kolom sesuai lebar.
+- Alur penggunaan: vertikal.
+- Tabel menggunakan layout responsif tanpa memotong informasi.
+
+## 8. VALIDASI IMPLEMENTASI
+
+Sebelum menyelesaikan pekerjaan:
+1. Pastikan ketiga kelompok informasi berada dalam satu card induk.
+2. Pastikan tidak ada gambar perangkat pada spesifikasi teknis.
+3. Pastikan gambar perangkat Hero tetap menggunakan aset existing.
+4. Pastikan seluruh enam fitur tetap tersedia.
+5. Pastikan lima tahapan alur tidak berubah urutannya.
+6. Pastikan disclaimer tetap tersedia.
+7. Pastikan tidak ada perubahan pada section website di luar scope.
+8. Periksa konsistensi spacing, typography, alignment, dan responsive breakpoint.
+
+**INSTRUKSI FINAL:**
+
+Implementasikan langsung pada komponen existing. Jangan membuat duplikasi komponen atau data. Pertahankan fungsi dan konten existing. Prioritaskan konsistensi desain dengan referensi visual, efisiensi ruang vertikal, keterbacaan, dan kesederhanaan antarmuka.
+
+Jangan melakukan redesign di luar scope yang telah ditentukan.

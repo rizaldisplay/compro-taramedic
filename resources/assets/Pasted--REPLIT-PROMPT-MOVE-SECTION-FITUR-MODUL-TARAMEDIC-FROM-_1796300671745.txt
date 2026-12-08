@@ -1,0 +1,114 @@
+# REPLIT PROMPT — MOVE SECTION FITUR & MODUL TARAMEDIC
+## FROM BERANDA TO PRODUK PAGE
+
+Lakukan pemindahan section **FITUR & MODUL TARAMEDIC** dari halaman Beranda ke halaman Produk berdasarkan dua screenshot referensi yang dilampirkan.
+
+### 1. SUMBER SECTION — GAMBAR 1
+
+Identifikasi dan pindahkan seluruh section dengan eyebrow:
+
+**FITUR & MODUL TARAMEDIC**
+
+Section yang dipindahkan mencakup seluruh elemen berikut:
+
+- Heading dan deskripsi pengantar.
+- Enam kategori navigasi modul:
+  1. Pelayanan Pasien
+  2. Persetujuan & Alur Kerja
+  3. Pengadaan & Persediaan
+  4. Laporan & Informasi Klinik
+  5. Data & Organisasi Klinik
+  6. Pengaturan & Hak Akses
+- Panel daftar modul di sebelah kiri.
+- Panel preview tampilan aplikasi di sebelah kanan.
+- Seluruh ikon, konten, informasi, dan elemen visual.
+- Seluruh fungsi interaksi dan pergantian kategori.
+
+Pindahkan section secara utuh, bukan membuat ulang dengan konten berbeda.
+
+### 2. TUJUAN PEMINDAHAN — GAMBAR 2
+
+Tempatkan section tersebut pada halaman:
+
+`/produk`
+
+Posisi penempatan:
+
+1. Section Produk existing.
+2. **FITUR & MODUL TARAMEDIC** (section yang dipindahkan).
+3. **PERANGKAT LAYANAN MANDIRI — TARAMEDIC Kios Q**.
+4. Section-section berikutnya tetap mengikuti urutan existing.
+
+Dengan demikian, section Fitur & Modul harus tampil tepat sebelum section Perangkat Layanan Mandiri.
+
+### 3. PERTAHANKAN SELURUH FUNGSI
+
+Pastikan seluruh fungsi existing tetap berjalan:
+
+- Navigasi enam kategori modul.
+- Perubahan daftar modul berdasarkan kategori terpilih.
+- Pemilihan modul pada panel kiri.
+- Pergantian preview aplikasi pada panel kanan.
+- Active state kategori dan modul.
+- Responsive behavior.
+- Event handler dan state management.
+
+Jangan menghilangkan fungsi interaktif yang sudah berjalan pada section sumber.
+
+### 4. PENYESUAIAN LAYOUT
+
+Setelah dipindahkan ke halaman Produk:
+
+- Sesuaikan lebar container dengan layout halaman Produk.
+- Gunakan alignment yang konsisten dengan section di sekitarnya.
+- Pertahankan desain dua panel: daftar modul di kiri dan preview aplikasi di kanan.
+- Pertahankan enam kategori dalam susunan yang proporsional.
+- Pastikan jarak antarsection tidak terlalu jauh.
+- Gunakan background, border, radius, dan tipografi sesuai design guidelines TARamedic.
+- Pastikan transisi dari section sebelumnya ke Fitur & Modul dan dari Fitur & Modul ke TARAMEDIC Kios Q terlihat natural.
+
+Jangan mengubah desain secara drastis. Prioritaskan konsistensi visual dengan desain existing.
+
+### 5. HAPUS DARI HALAMAN BERANDA
+
+Setelah section berhasil dipindahkan:
+
+- Hapus rendering section Fitur & Modul dari halaman Beranda.
+- Jangan hanya menyembunyikannya menggunakan CSS.
+- Bersihkan import dan dependency khusus yang tidak lagi diperlukan di halaman Beranda.
+- Jangan menghapus komponen atau data global yang masih digunakan halaman Produk.
+- Pastikan tidak ada duplikasi section di kedua halaman.
+
+### 6. SCOPE DAN BATASAN
+
+Jangan mengubah:
+- Navbar utama.
+- Routing halaman Beranda dan Produk.
+- Konten produk existing.
+- Section Perangkat Layanan Mandiri.
+- Section TARAMEDIC Kios Q.
+- CTA dan footer.
+- Database, API, dan business logic yang tidak terkait.
+
+Reuse komponen existing jika memungkinkan. Hindari membuat implementasi duplikat.
+
+### 7. ACCEPTANCE CRITERIA
+
+1. Section Fitur & Modul sudah tidak tampil di Beranda.
+2. Section Fitur & Modul tampil di halaman Produk.
+3. Posisinya tepat sebelum Perangkat Layanan Mandiri.
+4. Enam kategori tetap lengkap.
+5. Seluruh fungsi interaktif tetap bekerja.
+6. Panel preview aplikasi tetap berfungsi.
+7. Tidak ada duplikasi komponen.
+8. Tidak ada layout kosong pada halaman Beranda.
+9. Halaman Produk responsif pada desktop dan mobile.
+10. Tidak ada runtime error.
+
+**INSTRUKSI FINAL:**
+
+Lakukan pemindahan komponen secara langsung dari halaman Beranda ke halaman Produk. Utamakan reuse komponen existing beserta seluruh state, data, dan interaksinya.
+
+Jangan sekadar menyalin tampilan atau membuat section baru. Pastikan section sumber benar-benar dipindahkan dan hanya memiliki satu lokasi rendering, yaitu halaman Produk.
+
+Lakukan verifikasi visual pada kedua halaman setelah implementasi.

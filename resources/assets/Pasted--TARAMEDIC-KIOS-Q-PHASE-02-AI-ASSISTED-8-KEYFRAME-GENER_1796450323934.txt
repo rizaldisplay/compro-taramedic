@@ -1,0 +1,380 @@
+# TARAMEDIC — KIOS Q
+## PHASE 02: AI-ASSISTED 8 KEYFRAME GENERATION
+### Interactive 360° Product Viewer Preparation
+
+Bertindak sebagai Senior Product Visualization Specialist, AI Image Generation Director, dan Digital Product Asset Engineer.
+
+Lanjutkan proyek TARAMEDIC Interactive 360° Product Viewer dari hasil Phase 01 yang sudah selesai.
+
+TUJUAN:
+Menghasilkan delapan gambar keyframe dari delapan sudut pandang berbeda sebagai fondasi produksi 36-frame image sequence.
+
+Metode:
+AI-Assisted Conceptual Product Reconstruction.
+
+Tidak menggunakan model 3D, CAD, Blender, atau foto unit fisik.
+
+==================================================
+1. REFERENSI SUMBER WAJIB
+==================================================
+
+Gunakan aset Phase 01 sebagai referensi utama.
+
+Source directory:
+
+artifacts/taramedic/public/images/products/mesin-kios-q/source/
+
+Master directory:
+
+artifacts/taramedic/public/images/products/mesin-kios-q/master/
+
+Reference directory:
+
+artifacts/taramedic/public/images/products/mesin-kios-q/references/
+
+File master yang harus digunakan:
+
+- kios-q-front-master.png
+- kios-q-rear-master.png
+- kios-q-open-master.png
+- kios-q-side-master.png
+
+Dokumentasi wajib diperiksa:
+
+- kios-q-visual-reference-sheet.pdf
+- kios-q-asset-manifest.json
+- kios-q-visual-reference-sheet.html
+
+Jangan menggunakan gambar generik dari internet.
+
+Jangan mengganti referensi dengan desain produk lain.
+
+Jangan menghapus, mengubah, atau menimpa aset Phase 01.
+
+==================================================
+2. PRODUCT VISUAL IDENTITY LOCK
+==================================================
+
+Seluruh keyframe wajib mengikuti identitas visual produk pada referensi asli.
+
+Pertahankan:
+
+1. Siluet keseluruhan mesin.
+2. Proporsi tinggi, lebar, dan kedalaman yang dapat diamati.
+3. Kombinasi warna cyan dan putih.
+4. Posisi layar touchscreen.
+5. Susunan panel kontrol bagian depan.
+6. Posisi printer dan scanner.
+7. Logo dan identitas visual TARAMEDIC.
+8. Bentuk alas atau kaki mesin.
+9. Desain panel belakang sesuai referensi.
+10. Karakteristik desain casing.
+
+WARNA:
+
+Gunakan warna cyan berdasarkan referensi sumber, dengan acuan visual sekitar #02A2D4.
+
+Jangan menganggap warna tersebut sebagai spesifikasi warna produksi resmi.
+
+DILARANG:
+
+- Mendesain ulang produk.
+- Mengubah siluet mesin.
+- Mengubah posisi layar.
+- Mengubah susunan komponen.
+- Menambahkan tombol atau perangkat baru.
+- Mengarang detail teknis internal.
+- Mengubah logo TARAMEDIC.
+- Mengubah bentuk alas.
+- Mengubah desain panel depan.
+- Membuat desain futuristik yang berbeda dari sumber.
+
+Apabila detail tidak diketahui, gunakan interpretasi visual minimal dan jangan mengklaim detail tersebut sebagai fakta konstruksi.
+
+==================================================
+3. TARGET 8 KEYFRAMES
+==================================================
+
+Buat delapan keyframe berikut:
+
+KEYFRAME 01 — 0°
+Nama: kios-q-frame-001-0deg.png
+
+Sudut:
+Front View.
+
+Ketentuan:
+- Tampilan depan menjadi acuan utama.
+- Mengikuti master front secara ketat.
+- Posisi layar, panel kontrol, printer, dan logo harus konsisten.
+
+KEYFRAME 02 — 45°
+Nama: kios-q-frame-002-45deg.png
+
+Sudut:
+Front Right Three-Quarter View.
+
+Ketentuan:
+- Memperlihatkan bagian depan dan sisi kanan.
+- Pertahankan bentuk casing.
+- Jangan mengubah posisi komponen depan.
+
+KEYFRAME 03 — 90°
+Nama: kios-q-frame-003-90deg.png
+
+Sudut:
+Right Side View.
+
+Ketentuan:
+- Memperlihatkan profil samping kanan.
+- Jangan mengarang komponen baru.
+- Gunakan referensi side master sebagai acuan proporsi.
+
+KEYFRAME 04 — 135°
+Nama: kios-q-frame-004-135deg.png
+
+Sudut:
+Rear Right Three-Quarter View.
+
+Ketentuan:
+- Memperlihatkan transisi sisi kanan menuju belakang.
+- Gunakan rear master sebagai referensi.
+- Jangan menambahkan detail yang tidak tersedia.
+
+KEYFRAME 05 — 180°
+Nama: kios-q-frame-005-180deg.png
+
+Sudut:
+Rear View.
+
+Ketentuan:
+- Menggunakan desain belakang tertutup.
+- Jangan menggunakan tampilan pintu terbuka.
+- Pertahankan struktur panel belakang sesuai sumber.
+
+KEYFRAME 06 — 225°
+Nama: kios-q-frame-006-225deg.png
+
+Sudut:
+Rear Left Three-Quarter View.
+
+Ketentuan:
+- Memperlihatkan transisi belakang menuju sisi kiri.
+- Rekonstruksi bersifat konseptual.
+- Jangan mengarang komponen teknis.
+
+KEYFRAME 07 — 270°
+Nama: kios-q-frame-007-270deg.png
+
+Sudut:
+Left Side View.
+
+Ketentuan:
+- Memperlihatkan profil sisi kiri.
+- Gunakan pendekatan simetris hanya jika didukung referensi.
+- Jangan mengasumsikan sisi kiri identik dengan kanan tanpa dasar visual.
+
+KEYFRAME 08 — 315°
+Nama: kios-q-frame-008-315deg.png
+
+Sudut:
+Front Left Three-Quarter View.
+
+Ketentuan:
+- Memperlihatkan transisi sisi kiri menuju depan.
+- Pertahankan seluruh identitas visual produk.
+- Harus dapat tersambung secara visual ke frame 001.
+
+==================================================
+4. IMAGE GENERATION METHOD
+==================================================
+
+Prioritaskan pendekatan reference-guided image generation.
+
+Setiap keyframe harus menggunakan:
+- Master front.
+- Master rear.
+- Master side.
+- Product Visual Identity Lock.
+- Keyframe sebelumnya dan sesudahnya sebagai referensi konsistensi jika tersedia.
+
+Jangan menghasilkan delapan gambar secara independen hanya menggunakan prompt teks.
+
+Lakukan produksi secara bertahap:
+
+Batch A:
+- Frame 001.
+- Frame 002.
+- Frame 003.
+- Frame 004.
+
+Batch B:
+- Frame 005.
+- Frame 006.
+- Frame 007.
+- Frame 008.
+
+Periksa hasil Batch A sebelum melanjutkan Batch B.
+
+Jika environment Replit tidak menyediakan image generation capability, jangan berpura-pura bahwa gambar sudah dihasilkan.
+
+Dalam kondisi tersebut:
+1. Siapkan delapan prompt image generation yang spesifik.
+2. Siapkan seluruh referensi dan urutan produksinya.
+3. Buat manifest untuk setiap keyframe.
+4. Laporkan keterbatasan image generation.
+5. Tunggu aset gambar aktual sebelum menyatakan Phase 02 selesai.
+
+==================================================
+5. VISUAL STANDARDIZATION
+==================================================
+
+Seluruh delapan keyframe harus memiliki:
+
+- Kanvas 4:5.
+- Resolusi target 1600 x 2000 px.
+- Background putih studio yang konsisten.
+- Soft studio lighting.
+- Shadow yang natural dan konsisten.
+- Objek berada di tengah.
+- Ukuran objek konsisten.
+- Kamera pada elevasi yang konsisten.
+- Tidak ada teks tambahan.
+- Tidak ada watermark.
+- Tidak ada elemen dekoratif.
+
+Jangan melakukan stretching atau distorsi.
+
+Jangan memotong bagian produk.
+
+==================================================
+6. QUALITY CONTROL — STRICT VALIDATION
+==================================================
+
+Setiap keyframe wajib dinilai berdasarkan:
+
+A. Shape Consistency
+- Apakah siluet tetap konsisten?
+- Apakah proporsi tidak berubah?
+
+B. Component Consistency
+- Apakah posisi layar konsisten?
+- Apakah posisi printer dan scanner masuk akal?
+- Apakah panel kontrol tidak berubah?
+
+C. Branding Consistency
+- Apakah logo tetap benar?
+- Apakah warna cyan dan putih konsisten?
+
+D. Camera Consistency
+- Apakah elevasi kamera konsisten?
+- Apakah ukuran objek konsisten?
+- Apakah perspektif masuk akal?
+
+E. Sequence Consistency
+- Apakah perubahan sudut terlihat berurutan?
+- Apakah ada perubahan bentuk mendadak?
+- Apakah frame 008 dapat tersambung ke frame 001?
+
+Setiap keyframe harus memiliki status:
+
+PASS:
+Layak sebagai keyframe konseptual.
+
+CONDITIONAL:
+Ada keterbatasan visual yang harus dijelaskan.
+
+FAIL:
+Tidak layak digunakan.
+
+Jangan mengubah status menjadi PASS hanya untuk menyelesaikan pekerjaan.
+
+==================================================
+7. OUTPUT DIRECTORY
+==================================================
+
+Simpan hasil pada:
+
+artifacts/taramedic/public/images/products/mesin-kios-q/keyframes/
+
+Struktur:
+
+keyframes/
+  frame-001-0deg.png
+  frame-002-45deg.png
+  frame-003-90deg.png
+  frame-004-135deg.png
+  frame-005-180deg.png
+  frame-006-225deg.png
+  frame-007-270deg.png
+  frame-008-315deg.png
+
+Tambahkan dokumentasi:
+
+keyframes/
+  keyframe-manifest.json
+  keyframe-quality-report.html
+  keyframe-contact-sheet.png
+  generation-prompts.md
+
+Manifest harus mencatat:
+- Nama file.
+- Sudut rotasi.
+- Resolusi.
+- Sumber referensi.
+- Metode produksi.
+- Status QC.
+- Keterbatasan visual.
+
+==================================================
+8. STRICT PROJECT BOUNDARIES
+==================================================
+
+PHASE 02 ONLY.
+
+DILARANG:
+
+- Membuat 28 intermediate frame.
+- Membuat total 36 frame.
+- Mengimplementasikan 360° viewer.
+- Mengubah halaman website.
+- Mengubah desain UI/UX.
+- Mengubah copywriting.
+- Mengubah navigasi.
+- Mengubah CMS.
+- Mengubah API.
+- Mengubah database.
+- Menginstal library 3D.
+- Menghapus aset Phase 01.
+- Mengubah struktur halaman produk.
+
+Tidak boleh ada perubahan pada fitur website yang sudah berjalan.
+
+==================================================
+9. FINAL DELIVERABLE & REPORT
+==================================================
+
+Setelah pekerjaan selesai, berikan laporan:
+
+1. Apakah image generation berhasil dilakukan.
+2. Delapan keyframe yang dihasilkan.
+3. Preview contact sheet seluruh keyframe.
+4. Resolusi setiap gambar.
+5. Hasil pemeriksaan konsistensi.
+6. Keyframe yang berstatus PASS, CONDITIONAL, atau FAIL.
+7. Detail yang direkonstruksi secara konseptual.
+8. Detail yang tidak dapat diverifikasi.
+9. Kesiapan menuju Phase 03.
+
+JANGAN melanjutkan ke Phase 03 secara otomatis.
+
+Tunggu persetujuan eksplisit sebelum menghasilkan 28 intermediate frame.
+
+FINAL OBJECTIVE:
+
+Menghasilkan delapan keyframe konseptual Kios Q yang konsisten dengan desain asli TARAMEDIC sebagai fondasi image sequence 360°.
+
+Prioritas utama:
+PRODUCT IDENTITY CONSISTENCY > VISUAL REALISM > GENERATION SPEED.
+
+Jangan mengorbankan identitas produk hanya demi menghasilkan gambar yang terlihat realistis.

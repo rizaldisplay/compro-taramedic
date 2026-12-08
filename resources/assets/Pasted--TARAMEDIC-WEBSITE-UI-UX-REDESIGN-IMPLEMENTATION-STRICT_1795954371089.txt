@@ -1,0 +1,541 @@
+# TARAMEDIC WEBSITE — UI/UX REDESIGN IMPLEMENTATION
+## STRICT VISUAL REFERENCE / PIXEL-ACCURATE DESIGN MATCHING
+
+### 1. ROLE & OBJECTIVE
+
+Bertindak sebagai Senior UI/UX Designer, Senior Frontend Engineer, dan Design System Specialist.
+
+Lakukan redesign pada website publik TARAMEDIC berdasarkan mockup UI/UX yang saya lampirkan.
+
+**TUJUAN UTAMA:**
+Mengimplementasikan tampilan website yang sedekat mungkin dengan mockup referensi, bukan membuat desain baru berdasarkan interpretasi sendiri.
+
+Mockup yang dilampirkan merupakan SINGLE SOURCE OF TRUTH untuk:
+- Visual design.
+- Layout dan komposisi.
+- Typography.
+- Font family dan font weight.
+- Warna.
+- Spacing.
+- Navigation.
+- Button.
+- Border radius.
+- Shadow.
+- Image positioning.
+- Component proportions.
+
+Jangan membuat desain alternatif.
+Jangan menambahkan elemen dekoratif yang tidak terdapat pada mockup.
+Jangan mengubah identitas visual TARAMEDIC.
+
+### 2. WAJIB: AUDIT SEBELUM IMPLEMENTASI
+
+Sebelum melakukan perubahan:
+
+1. Audit struktur project dan framework yang sedang digunakan.
+2. Identifikasi homepage website TARAMEDIC.
+3. Identifikasi komponen Header, Navigation, Hero Section, Feature Strip, dan Footer.
+4. Identifikasi CSS global, font yang sudah digunakan, design tokens, dan asset gambar.
+5. Identifikasi logo resmi TARAMEDIC.
+6. Identifikasi gambar hero yang tersedia.
+7. Pastikan tidak ada komponen existing yang digunakan halaman lain dan berisiko rusak akibat perubahan global.
+
+Jangan mengganti framework, routing, backend, database, atau arsitektur aplikasi.
+
+Gunakan komponen dan teknologi yang sudah tersedia.
+
+### 3. DESIGN SYSTEM — TARAMEDIC
+
+Terapkan design system berikut secara konsisten.
+
+#### Typography
+
+FONT FAMILY WAJIB: ROBOTO.
+
+Gunakan Google Fonts Roboto apabila belum tersedia secara lokal.
+
+Gunakan variasi:
+- Roboto Regular 400.
+- Roboto Medium 500.
+- Roboto SemiBold 600.
+- Roboto Bold 700.
+
+Jangan menggunakan:
+- Inter.
+- Poppins.
+- Montserrat.
+- Arial sebagai pengganti.
+- Font dekoratif lainnya.
+
+Hierarki typography desktop:
+
+| Element | Font Size | Weight |
+|---|---:|---|
+| Hero Heading | 52px | 700 |
+| Section Heading | 34px | 700 |
+| Navigation | 14px | 500 |
+| Body Text | 16px | 400 |
+| Card Heading | 15px | 600 |
+| Card Description | 13px | 400 |
+| Button | 14px | 600 |
+| Caption | 12px | 400 |
+
+Gunakan line-height yang proporsional dan konsisten.
+
+#### Color Palette
+
+Gunakan warna identitas TARAMEDIC:
+
+- Primary Cyan: #01A5D0
+- Dark Navy: #102D49
+- Body Text: #526A83
+- Light Background: #F5FAFC
+- White: #FFFFFF
+- Border: #DCEAF1
+
+Ketentuan:
+- Cyan untuk primary CTA, active state, dan highlight.
+- Navy untuk heading dan navigasi.
+- Body text menggunakan warna abu-abu kebiruan.
+- Background dominan putih dan light blue.
+- Hindari gradient yang berlebihan.
+- Jangan memperkenalkan warna brand baru.
+
+#### Visual Style
+
+Gunakan gaya:
+
+MINIMALIST CORPORATE HEALTHCARE TECHNOLOGY.
+
+Karakteristik:
+- Clean.
+- Modern.
+- Professional.
+- Premium corporate.
+- Minimalist.
+- Consistent.
+- Spacious.
+- Trustworthy.
+
+Hindari:
+- Terlalu banyak floating cards.
+- Card bertumpuk.
+- Shadow berlebihan.
+- Gradient dekoratif.
+- Glassmorphism berlebihan.
+- Ornamen yang tidak diperlukan.
+- Icon dengan gaya berbeda-beda.
+- Efek animasi yang mengganggu.
+
+### 4. HEADER — SIMPLIFIED NAVIGATION
+
+Redesign header mengikuti mockup referensi.
+
+Header hanya boleh menampilkan lima menu utama:
+
+1. Beranda
+2. Solusi
+3. Produk
+4. Tentang Kami
+5. Artikel
+
+Menu dengan dropdown:
+- Solusi.
+- Produk.
+
+Menu lainnya jangan ditampilkan sebagai menu utama.
+
+Pindahkan atau integrasikan:
+- Fitur Utama ke dalam halaman Solusi atau Produk.
+- Kustomisasi ke dalam halaman Solusi.
+- Implementasi ke dalam halaman Solusi.
+- Harga ke dalam halaman Produk atau penawaran.
+- Hubungi Kami ke dalam CTA dan Footer.
+
+Jangan menghapus halaman, route, konten, atau fungsionalitas yang sudah tersedia.
+
+#### Header Layout
+
+Struktur horizontal:
+
+LEFT:
+- Logo resmi TARAMEDIC.
+- Tagline tetap dipertahankan apabila tersedia pada logo.
+
+CENTER:
+- Beranda.
+- Solusi dropdown.
+- Produk dropdown.
+- Tentang Kami.
+- Artikel.
+
+RIGHT:
+- Masuk CMS.
+- Request Demo.
+
+#### Header Specification
+
+- Background: #FFFFFF.
+- Tinggi desktop: sekitar 76–94px, sesuaikan proporsi mockup.
+- Full-width header.
+- Inner container menggunakan alignment yang konsisten.
+- Logo di sebelah kiri.
+- Navigasi berada di tengah.
+- Action buttons di kanan.
+- Navigation font: Roboto Medium 14px.
+- Active menu: #01A5D0.
+- Inactive menu: #102D49.
+- Active underline tipis.
+- Border bottom sangat tipis.
+- Tidak menggunakan shadow tebal.
+- Sticky header ketika scrolling jika sesuai dengan perilaku existing.
+
+Masuk CMS:
+- Gunakan text link sederhana dengan ikon kecil.
+- Jangan dibuat sebagai tombol besar.
+
+Request Demo:
+- Primary button.
+- Background #01A5D0.
+- Text putih.
+- Border radius sekitar 9px.
+- Padding proporsional.
+- Hover state sederhana.
+
+Header harus terlihat bersih, tidak padat, dan tidak memiliki menu tambahan.
+
+### 5. HERO SECTION — STRICT MOCKUP MATCHING
+
+Ini merupakan bagian paling penting.
+
+Gunakan layout dua kolom.
+
+LEFT COLUMN:
+- Eyebrow text.
+- Headline.
+- Description.
+- Two CTA buttons.
+
+RIGHT COLUMN:
+- Foto dokter dan perawat.
+- Monitor komputer dengan visual teknologi kesehatan.
+- Dua floating information cards.
+
+#### Eyebrow
+
+Teks:
+
+PARTNER TEKNOLOGI KESEHATAN INDONESIA
+
+Style:
+- Roboto Bold.
+- Cyan #01A5D0.
+- Uppercase.
+- Letter spacing sekitar 1.5px.
+- Font size 16px.
+
+#### Main Headline
+
+Pertahankan teks asli:
+
+"Teknologi Terintegrasi untuk Pelayanan Kesehatan yang Lebih Baik."
+
+Jangan mengubah substansi copywriting.
+
+Gunakan:
+- Roboto Bold 700.
+- Desktop 48–52px.
+- Navy #102D49.
+- Line-height sekitar 1.12.
+- Cyan highlight pada kata "Terintegrasi" dan "Lebih Baik."
+
+Headline harus memiliki komposisi maksimal tiga baris apabila lebar kolom memungkinkan.
+
+Jangan membuat headline terlalu lebar sehingga bertabrakan dengan gambar.
+
+#### Description
+
+Pertahankan konten:
+
+"TARAMEDIC menghadirkan solusi teknologi informasi yang membantu klinik mengelola pelayanan pasien, rekam medis, operasional, farmasi, hingga manajemen klinik dalam satu ekosistem digital."
+
+Style:
+- Roboto Regular.
+- 16px.
+- Line-height 1.7.
+- Warna #526A83.
+- Lebar maksimal sekitar 600px.
+
+#### CTA Buttons
+
+Primary:
+"Konsultasikan Kebutuhan Anda"
+
+Secondary:
+"Jelajahi Solusi TARAMEDIC"
+
+Primary:
+- Background cyan.
+- Text white.
+- Rounded corner.
+- Ikon panah di sebelah kanan.
+- Shadow ringan.
+
+Secondary:
+- Background white.
+- Border cyan.
+- Text navy.
+- Ikon outline.
+
+Jangan mengubah fungsi dan destination tombol yang sudah tersedia.
+
+### 6. HERO IMAGE & COMPOSITION
+
+Gunakan asset foto dokter dan perawat yang sudah tersedia apabila sesuai dengan mockup.
+
+Prioritaskan:
+1. Asset existing dengan kualitas terbaik.
+2. Asset yang sudah digunakan pada homepage.
+3. Jangan mengganti foto dengan ilustrasi kartun atau gambar generik yang tidak relevan.
+
+Jika menggunakan gambar baru, pastikan tampilannya memiliki karakter:
+- Healthcare professional.
+- Dokter dan perawat.
+- Lingkungan klinik modern.
+- Penggunaan komputer untuk sistem informasi kesehatan.
+- Professional photography.
+- Natural lighting.
+
+Image positioning:
+- Berada pada sisi kanan hero.
+- Proporsi besar.
+- Menyatu dengan background.
+- Object-fit dan object-position disesuaikan.
+- Jangan terpotong secara tidak proporsional.
+- Jangan menutupi teks.
+
+Pertahankan komposisi visual mockup dengan latar belakang light blue dan transisi visual yang lembut.
+
+### 7. FLOATING INFORMATION CARDS
+
+Gunakan hanya dua kartu informasi.
+
+CARD 1:
+Administrasi Pasien
+
+Description:
+Cakupan dikaji bersama.
+
+CARD 2:
+Dokumentasi Klinis
+
+Description:
+Sesuai alur yang diverifikasi.
+
+Style:
+- White background.
+- Border tipis.
+- Rounded corner sekitar 14px.
+- Shadow sangat ringan.
+- Icon cyan.
+- Heading navy.
+- Description abu-abu kebiruan.
+
+Kedua kartu harus terlihat menyatu dengan komposisi hero.
+
+Jangan menambahkan kartu ketiga.
+
+Jangan membuat ukuran kartu terlalu besar.
+
+### 8. BENEFIT / FEATURE STRIP
+
+Pertahankan empat informasi berikut:
+
+1. Akses & Audit
+   Cakupan peran dan pencatatan dikonfirmasi.
+
+2. Integrasi Alur
+   Mengikuti modul dan konfigurasi yang tersedia.
+
+3. Pelaporan
+   Sumber data dan cakupan akses diverifikasi.
+
+4. Implementasi
+   Tahapan layanan disepakati sesuai kebutuhan.
+
+#### Layout
+
+- Satu container horizontal.
+- Empat kolom dengan proporsi sama.
+- Background putih.
+- Border tipis.
+- Rounded corner sekitar 16px.
+- Shadow lembut.
+- Ikon outline cyan.
+- Heading navy.
+- Description abu-abu kebiruan.
+- Divider vertikal tipis di antara kolom.
+
+Jangan menjadikan masing-masing item sebagai card terpisah.
+
+Jangan menambahkan informasi baru.
+
+### 9. SPACING & LAYOUT SYSTEM
+
+Gunakan sistem spacing berbasis kelipatan 4 atau 8.
+
+Rekomendasi:
+- Container desktop: max-width sekitar 1500px.
+- Horizontal padding: 32–60px sesuai viewport.
+- Header dan hero memiliki alignment yang konsisten.
+- Hero memiliki ruang vertikal yang cukup.
+- Jarak headline ke deskripsi konsisten.
+- Jarak deskripsi ke CTA konsisten.
+- Feature strip memiliki jarak yang proporsional dari hero.
+
+Hindari:
+- Elemen terlalu menempel.
+- Ruang kosong yang tidak terencana.
+- Padding yang terlalu besar.
+- Layout yang terlalu padat.
+- Horizontal overflow.
+
+### 10. RESPONSIVE DESIGN
+
+Implementasikan responsive layout tanpa menghilangkan karakter desain desktop.
+
+Desktop:
+- Header horizontal dengan lima menu.
+- Hero dua kolom.
+- Feature strip empat kolom.
+
+Tablet:
+- Navigasi menyesuaikan lebar.
+- Hero tetap proporsional.
+- Feature strip dapat menjadi dua kolom.
+
+Mobile:
+- Gunakan hamburger navigation.
+- Logo tetap terlihat.
+- Request Demo dapat ditampilkan sebagai CTA pada mobile menu.
+- Hero menjadi satu kolom.
+- Headline sekitar 30–34px.
+- Deskripsi sekitar 14–15px.
+- CTA ditata agar tidak melampaui viewport.
+- Gambar ditampilkan dengan proporsi yang baik.
+- Floating cards dibuat lebih ringkas.
+- Feature strip menjadi satu kolom atau dua kolom sesuai lebar layar.
+
+PENTING:
+Mobile harus tetap minimalis.
+Jangan sekadar mengecilkan desktop.
+Jangan membuat header penuh dengan banyak menu.
+
+### 11. INTERACTION & FUNCTIONALITY
+
+Pastikan semua interaksi tetap berfungsi:
+
+- Navigation links.
+- Dropdown Solusi.
+- Dropdown Produk.
+- Masuk CMS.
+- Request Demo.
+- CTA konsultasi.
+- CTA jelajahi solusi.
+- Responsive navigation.
+- Sticky header jika diterapkan.
+
+Jangan membuat tombol dekoratif yang tidak memiliki fungsi.
+
+Jangan mengubah URL tujuan yang sudah berjalan tanpa alasan teknis.
+
+### 12. STRICT IMPLEMENTATION RULES
+
+WAJIB DIPATUHI:
+
+1. Jangan mengubah konten utama website.
+2. Jangan menghapus halaman existing.
+3. Jangan mengubah backend dan database.
+4. Jangan merusak routing.
+5. Jangan mengganti logo resmi.
+6. Jangan mengganti font Roboto.
+7. Jangan menambahkan menu baru ke header.
+8. Jangan membuat redesign berdasarkan selera pribadi.
+9. Jangan membuat komponen yang tidak ada dalam mockup.
+10. Jangan melakukan refactor besar yang tidak berkaitan dengan redesign.
+11. Pertahankan semua fungsi existing.
+12. Gunakan CSS/component architecture yang sudah ada.
+13. Jangan menggunakan inline style secara berlebihan.
+14. Buat reusable design tokens.
+15. Pastikan tidak ada error pada browser console.
+
+Jika ada bagian mockup yang tidak dapat direplikasi karena keterbatasan asset, gunakan alternatif terdekat tanpa mengubah karakter desain.
+
+### 13. DESIGN QUALITY ASSURANCE
+
+Setelah implementasi:
+
+Lakukan visual comparison antara website hasil implementasi dan mockup.
+
+Periksa:
+
+- Header height.
+- Logo size.
+- Navigation alignment.
+- Navigation spacing.
+- Font family.
+- Font size.
+- Font weight.
+- Headline line wrapping.
+- Text width.
+- Image position.
+- Image cropping.
+- Card dimensions.
+- Button dimensions.
+- Border radius.
+- Shadow intensity.
+- Section spacing.
+- Feature strip proportions.
+- Responsive layout.
+
+Gunakan browser screenshot untuk melakukan perbandingan pada viewport desktop 1648 × 926 dan mobile 390 × 844.
+
+Lakukan koreksi sampai hasil visual mendekati referensi.
+
+Jangan berhenti hanya karena halaman berhasil dirender.
+
+### 14. FINAL ACCEPTANCE CRITERIA
+
+Implementasi dinyatakan selesai apabila:
+
+- Header hanya menampilkan lima menu utama.
+- Logo dan identitas TARAMEDIC tetap dipertahankan.
+- Font menggunakan Roboto.
+- Warna sesuai design system.
+- Hero memiliki komposisi sesuai mockup.
+- Floating cards hanya dua.
+- Feature strip terdiri dari empat kolom.
+- Seluruh konten asli tetap tersedia.
+- Seluruh tombol berfungsi.
+- Tidak ada horizontal overflow.
+- Desktop dan mobile responsive.
+- Tidak ada regression pada halaman lain.
+
+**FINAL DIRECTIVE:**
+
+Implementasikan redesign ini langsung pada website TARAMEDIC yang sudah ada.
+
+Prioritaskan visual fidelity terhadap mockup, bukan kreativitas desain baru.
+
+Jangan hanya memberikan rekomendasi atau contoh kode.
+
+Lakukan perubahan pada source code, jalankan aplikasi, buka website melalui browser, periksa hasil rendering, ambil screenshot, dan lakukan perbaikan visual sampai sesuai dengan mockup referensi.
+
+Sebelum selesai, berikan laporan:
+1. File yang diubah.
+2. Komponen yang diperbarui.
+3. Perubahan design system.
+4. Hasil pengujian desktop.
+5. Hasil pengujian mobile.
+6. Status fungsi existing.
+7. Temuan yang belum dapat diselesaikan.

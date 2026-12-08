@@ -1,0 +1,67 @@
+# UI REFINEMENT — RESCALING FEATURE HIGHLIGHT CARDS
+## HOMEPAGE TARAMEDIC
+
+Lakukan penyesuaian tipografi dan proporsi pada lima card highlight di bawah Hero Section berdasarkan screenshot terlampir.
+
+### 1. TUJUAN
+
+Perkecil ukuran teks dan sesuaikan kembali proporsi seluruh elemen agar lima card terlihat lebih ringkas, seimbang, dan profesional.
+
+### 2. TYPOGRAPHY RESCALING
+
+**Judul card:**
+- Font: Roboto.
+- Font size: 15–16 px.
+- Font weight: 600.
+- Line height: 1.35.
+- Warna: Navy existing.
+
+**Deskripsi card:**
+- Font size: 13 px.
+- Font weight: 400.
+- Line height: 1.5.
+- Warna: gunakan warna teks sekunder existing.
+
+Pastikan judul dan deskripsi memiliki hierarki visual yang jelas.
+
+### 3. ICON RESCALING
+
+- Ukuran ikon: 22–24 px.
+- Pertahankan warna cyan #01A5D0.
+- Pertahankan gaya ikon outline.
+- Pertahankan background ikon jika sudah tersedia.
+- Sesuaikan jarak ikon terhadap judul agar lebih proporsional.
+
+### 4. CARD SPACING
+
+- Padding internal: sekitar 16–18 px.
+- Jarak judul dan deskripsi: 6 px.
+- Pertahankan garis pemisah antarcard.
+- Pertahankan border radius dan shadow existing.
+- Hindari card terlalu tinggi akibat spacing berlebihan.
+
+### 5. LAYOUT
+
+Pertahankan lima card dalam satu baris pada desktop.
+
+Jangan mengubah:
+- Urutan lima card.
+- Redaksi judul.
+- Redaksi deskripsi.
+- Ikon masing-masing card.
+- Posisi section terhadap Hero Section.
+- Warna dan identitas visual existing.
+
+Untuk tablet dan mobile, pertahankan responsive behavior yang sudah ada dan pastikan tidak ada teks terpotong.
+
+### 6. BATASAN IMPLEMENTASI
+
+Perubahan hanya mencakup rescaling tipografi, ikon, padding, dan spacing pada lima card highlight yang ditandai merah.
+
+Dilarang melakukan redesign, mengubah struktur section, atau memengaruhi komponen lain.
+
+### FINAL DIRECTIVE
+
+Lakukan rescaling secara proporsional berdasarkan ukuran aktual card pada screenshot. Prioritaskan keterbacaan, keseimbangan visual, dan konsistensi antarkolom.
+
+Implementasikan langsung tanpa meminta konfirmasi tambahan.

@@ -1,0 +1,186 @@
+# REVISI UI/UX SECTION – OUR VISION, MISSION & VALUES TARAMEDIC
+
+Lakukan redesign pada section **Visi, Misi & Nilai Kami** di halaman Tentang Kami.
+
+Fokus pekerjaan hanya pada tampilan UI/UX, layouting, komposisi, visual hierarchy, iconography, spacing, dan interaksi.
+
+## 1. KETENTUAN UTAMA
+
+- WAJIB mengikuti TARAMEDIC Clean Mode Guidelines.
+- Gunakan font Roboto existing.
+- Pertahankan seluruh redaksi copywriting existing secara verbatim.
+- DILARANG mengubah, meringkas, menambahkan, menghapus, atau menulis ulang konten.
+- Jangan mengubah makna maupun urutan informasi.
+- Jangan mengubah header, navbar, secondary navigation, footer, atau section lainnya.
+- Jangan membuat desain dark mode.
+- Jangan mengganti identitas visual TARAMEDIC.
+
+## 2. VISUAL IDENTITY
+
+Gunakan standar visual berikut:
+
+- Primary Cyan: #01A5D0
+- Navy: gunakan warna navy existing TARAMEDIC.
+- Background: putih dengan pale cyan yang sangat lembut.
+- Card: putih bersih.
+- Border: cyan muda atau neutral blue tipis.
+- Typography: Roboto.
+- Heading: bold navy.
+- Body text: navy/blue-gray.
+- Icon: cyan dengan gaya outline atau duotone minimalis.
+
+Hindari gradient berlebihan, shadow tebal, glassmorphism, warna gelap, dan dekorasi yang terlalu ramai.
+
+## 3. KONSEP LAYOUT UTAMA
+
+Gunakan komposisi horizontal seperti referensi:
+
+Setiap kelompok informasi memiliki tiga elemen visual:
+
+1. Icon Panel – menampilkan ikon identitas.
+2. Label Panel – menampilkan judul Visi, Misi, atau Nilai Kami.
+3. Content Panel – menampilkan redaksi existing.
+
+Gunakan layout yang proporsional, memiliki alignment konsisten, dan tidak menyisakan ruang kosong berlebihan.
+
+### A. VISI – EYE ICON
+
+Gunakan ikon mata (eye) sebagai representasi visi dan arah pandang perusahaan.
+
+- Icon menggunakan Lucide Eye.
+- Gunakan ukuran ikon sekitar 34–40 px.
+- Tempatkan ikon dalam panel cyan dengan bentuk rounded rectangle.
+- Label Visi ditampilkan dengan tipografi tegas.
+- Konten visi ditampilkan pada panel putih di sebelah kanan.
+- Gunakan ukuran font deskripsi yang nyaman dibaca.
+- Berikan hover state yang halus.
+
+### B. MISI – DART / TARGET ARROW ICON
+
+Gunakan ikon target dengan anak panah (target atau bullseye) sebagai representasi misi dan sasaran perusahaan.
+
+- Gunakan ikon target dengan panah yang mengarah ke sasaran.
+- Hindari ikon roket atau ikon dekoratif yang tidak relevan.
+- Tempatkan ikon dalam panel cyan/pale cyan.
+- Label Misi berada dalam panel tersendiri.
+- Seluruh empat poin misi existing ditampilkan dalam satu content panel besar.
+- Pertahankan urutan nomor 01, 02, 03, dan 04.
+- Setiap poin memiliki nomor, judul, dan deskripsi.
+- Gunakan separator horizontal cyan muda yang tipis.
+- Pastikan setiap poin mudah dipindai tanpa membuat panel terlalu padat.
+
+### C. NILAI KAMI – MEDAL BADGE ICON
+
+Gunakan ikon Award atau Medal sebagai representasi nilai dan prinsip perusahaan.
+
+- Gunakan Lucide Award atau Medal.
+- Gunakan panel ikon dengan treatment visual yang sama dengan Visi dan Misi.
+- Label menggunakan teks existing "Nilai Kami" jika memang tersedia pada konten halaman.
+- Tampilkan seluruh konten nilai yang sudah tersedia dalam sistem.
+- Jangan membuat nilai perusahaan baru atau mengarang deskripsi.
+- Pertahankan urutan dan redaksi existing.
+
+Jika konten Nilai Kami tidak tersedia pada section yang sedang direvisi, jangan membuat konten pengganti. Jangan mengarang copywriting.
+
+## 4. INTERACTIVE UI / HOVER EFFECT
+
+Terapkan interaksi profesional dan konsisten pada ketiga kelompok:
+
+**Default State**
+- Background putih.
+- Border cyan muda.
+- Icon cyan.
+- Label navy.
+- Konten navy/blue-gray.
+
+**Hover State**
+- Border berubah menjadi #01A5D0.
+- Icon mengalami perubahan warna atau aksen cyan yang sedikit lebih kuat.
+- Icon panel mendapatkan highlight cyan yang lembut.
+- Card memiliki shadow tipis.
+- Card bergerak naik maksimal 2–3 px.
+- Transition 200–250 ms ease.
+- Jangan mengubah warna seluruh background menjadi gelap.
+- Jangan menggunakan animasi berlebihan.
+
+**Interaction State**
+- Efek hover harus konsisten pada seluruh kelompok.
+- Pastikan interaksi tetap nyaman pada perangkat touchscreen.
+- Jangan membuat card seolah-olah clickable jika tidak memiliki fungsi navigasi.
+
+## 5. SPACING DAN PROPORTION
+
+Prioritaskan komposisi yang padat, rapi, dan profesional.
+
+- Gunakan container mengikuti lebar section existing.
+- Icon panel memiliki lebar konsisten.
+- Label panel memiliki proporsi yang sama.
+- Content panel menggunakan sisa ruang secara optimal.
+- Jarak antarkelompok sekitar 16–20 px.
+- Padding internal sekitar 20–24 px.
+- Border radius sekitar 12–16 px.
+- Hindari tinggi card yang berlebihan.
+- Gunakan vertical alignment yang konsisten.
+- Pastikan teks tidak terlalu rapat maupun terlalu renggang.
+
+## 6. RESPONSIVE DESIGN
+
+Desktop:
+- Gunakan layout horizontal tiga elemen.
+- Pertahankan alignment antarbaris.
+- Konten Misi tetap dalam satu panel dengan empat poin vertikal.
+
+Tablet:
+- Pertahankan komposisi yang proporsional.
+- Sesuaikan lebar icon dan label panel.
+
+Mobile:
+- Ubah layout menjadi vertikal.
+- Icon dan label ditempatkan dalam satu header kelompok.
+- Content berada tepat di bawahnya.
+- Poin Misi disusun vertikal.
+- Hindari horizontal scrolling.
+- Pastikan seluruh teks tetap terbaca.
+
+## 7. IMPLEMENTATION RULES
+
+Sebelum melakukan perubahan:
+
+1. Periksa komponen dan struktur section existing.
+2. Identifikasi sumber seluruh redaksi Visi, Misi, dan Nilai Kami.
+3. Gunakan komponen dan typography existing jika masih relevan.
+4. Pertahankan seluruh konten dan urutannya.
+5. Lakukan perubahan hanya pada komponen section yang menjadi target.
+6. Jangan membuat duplikasi section.
+7. Jangan mengubah business logic atau routing.
+8. Jangan mengubah komponen global yang berdampak pada halaman lain.
+
+Gunakan Lucide React untuk ikon dengan nama:
+- Eye
+- Target
+- Award atau Medal
+
+Pastikan tidak ada dependency baru jika ikon tersebut sudah tersedia.
+
+## 8. ACCEPTANCE CRITERIA
+
+Implementasi dianggap selesai apabila:
+
+- Desain mengikuti TARAMEDIC Clean Mode.
+- Visi menggunakan ikon mata.
+- Misi menggunakan ikon target dengan panah.
+- Nilai Kami menggunakan ikon medali.
+- Layout horizontal tiga elemen diterapkan secara konsisten.
+- Seluruh redaksi existing tetap identik 100%.
+- Empat poin Misi tetap lengkap dan berurutan.
+- Hover dan transition berfungsi dengan baik.
+- Desktop, tablet, dan mobile tampil proporsional.
+- Tidak ada perubahan pada section lain.
+
+**FINAL INSTRUCTION:**
+
+Jangan sekadar mengubah warna atau mempercantik card existing. Lakukan redesign layout secara menyeluruh pada section target dengan pendekatan Clean Corporate Healthcare Technology.
+
+Prioritaskan kualitas komposisi, visual hierarchy, proporsi, keterbacaan, dan konsistensi TARAMEDIC Design Guidelines.
+
+Jangan mengubah satu karakter pun dari redaksi copywriting existing.

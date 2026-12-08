@@ -1,0 +1,82 @@
+# PROMPT REPLIT — REMOVE PRODUCT CATEGORY & PUBLISHED PRODUCT SECTION
+
+Lakukan penghapusan permanen pada halaman **Produk** (`/produk#software-catalog`) khusus area yang ditandai garis merah pada screenshot referensi.
+
+### 1. SECTION YANG DIHAPUS
+
+Hapus seluruh area berikut:
+
+**A. Deskripsi pengantar**
+- Teks deskripsi pendek di atas kategori produk.
+
+**B. Kategori**
+- Heading "Kategori".
+- Seluruh 10 kartu kategori beserta ikon, judul, dan deskripsinya:
+  1. Patient Administration
+  2. Clinical Management & EMR
+  3. Laboratory Management
+  4. Radiology Management
+  5. Pharmacy & Cashier
+  6. Inventory & Procurement
+  7. Master Data, Organization & Workforce
+  8. Clinic Management & Reporting
+  9. Approval & Governance
+  10. System Administration & Public Devices
+
+**C. Produk Terpublikasi**
+- Heading "Produk Terpublikasi".
+- Container katalog dalam proses verifikasi.
+- Ikon dan seluruh informasi status verifikasi.
+- Tombol "Konsultasikan Kebutuhan Anda".
+- Tombol "Request Demo" yang berada di dalam container tersebut.
+
+### 2. PENGHAPUSAN SAMPAI KE AKAR
+
+Jangan hanya menyembunyikan tampilan menggunakan CSS atau display:none.
+
+Lakukan pemeriksaan pada implementasi:
+- Page component.
+- Child components.
+- Section wrappers.
+- Import komponen yang sudah tidak digunakan.
+- State dan event handler khusus section tersebut.
+- Styling dan responsive rules yang hanya digunakan section tersebut.
+
+Hapus komponen dari rendering halaman dan bersihkan dependency yang benar-benar sudah tidak digunakan.
+
+Jika kategori atau katalog masih digunakan pada halaman atau fitur lain, jangan menghapus data master, API, database, maupun fungsi globalnya.
+
+### 3. BAGIAN YANG HARUS DIPERTAHANKAN
+
+JANGAN menghapus atau mengubah:
+
+- Navbar utama.
+- Header dan navigasi halaman Produk.
+- CTA section berwarna cyan/biru dengan heading "Siap Tingkatkan Layanan Klinik Anda?"
+- Tombol konsultasi dan Request Demo pada CTA tersebut.
+- Footer website.
+- Routing halaman Produk.
+- Section lain di luar area yang ditandai merah.
+
+### 4. LAYOUT SETELAH PENGHAPUSAN
+
+Setelah section dihapus:
+
+- CTA "Siap Tingkatkan Layanan Klinik Anda?" langsung mengikuti konten terakhir halaman Produk.
+- Rapikan margin dan padding agar tidak meninggalkan ruang kosong.
+- Pastikan tidak ada blank section atau container kosong.
+- Pastikan transisi menuju CTA dan footer terlihat natural.
+- Pertahankan responsive layout desktop dan mobile.
+
+### 5. ACCEPTANCE CRITERIA
+
+1. Seluruh area yang ditandai merah sudah tidak tampil.
+2. Tidak ada kartu kategori yang tersisa.
+3. Tidak ada section Produk Terpublikasi yang tersisa.
+4. Tidak ada ruang kosong bekas section.
+5. CTA utama tetap utuh.
+6. Footer tetap utuh.
+7. Tidak ada broken import atau runtime error.
+8. Halaman Produk tetap berjalan normal.
+
+**INSTRUKSI FINAL:** Hapus section tersebut sampai ke komponen sumbernya dari halaman Produk. Jangan mengubah section lain. Gunakan screenshot terlampir sebagai batas area penghapusan.

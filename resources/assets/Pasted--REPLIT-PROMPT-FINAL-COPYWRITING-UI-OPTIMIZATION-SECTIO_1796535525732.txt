@@ -1,0 +1,186 @@
+# REPLIT PROMPT — FINAL COPYWRITING & UI OPTIMIZATION
+## SECTION 5 KARTU KEUNGGULAN TARAMEDIC
+
+### ROLE
+Bertindak sebagai Senior UI/UX Designer dan Frontend Engineer.
+
+Implementasikan revisi final pada section lima kartu Keunggulan TARAMEDIC berdasarkan spesifikasi berikut.
+
+Fokus pekerjaan:
+1. Memperbarui seluruh copywriting lima kartu.
+2. Mengoptimalkan layout horizontal.
+3. Menyeimbangkan visual ikon, judul, dan deskripsi.
+4. Memastikan responsivitas desktop, tablet, dan mobile.
+
+---
+
+### 1. COPYWRITING FINAL — WAJIB PERSIS
+
+**KARTU 1**
+
+Judul:
+Kendali Berbasis Data
+
+Deskripsi:
+Sajikan informasi kunjungan, keuangan, dan kinerja layanan sebagai dasar evaluasi serta pengambilan keputusan manajemen.
+
+**KARTU 2**
+
+Judul:
+Efisiensi Operasional
+
+Deskripsi:
+Satukan alur administrasi dan pelayanan sesuai karakteristik fasilitas.
+
+**KARTU 3**
+
+Judul:
+Hak Akses dan Audit Trail
+
+Deskripsi:
+Atur kewenangan pengguna, telusuri aktivitas dan perubahan data.
+
+**KARTU 4**
+
+Judul:
+Inovasi Berkelanjutan
+
+Deskripsi:
+Pengembangan mengikuti regulasi kesehatan, kemajuan teknologi, dan potensi penerapan Artificial Intelligence (AI).
+
+**KARTU 5**
+
+Judul:
+Dukungan Purnajual
+
+Deskripsi:
+Dukungan teknis dengan standar waktu respons dan penyelesaian kendala sesuai Service Level Agreement (SLA).
+
+Seluruh redaksi di atas sudah final.
+
+DILARANG mengubah, mempersingkat, menambah, atau menghilangkan kata tanpa persetujuan.
+
+---
+
+### 2. OPTIMALISASI LAYOUT DESKTOP
+
+Pertahankan lima kartu dalam satu baris horizontal pada desktop.
+
+Ketentuan:
+- Lima kolom dengan lebar proporsional.
+- Tinggi kartu konsisten.
+- Ikon, judul, dan deskripsi tersusun rapi.
+- Jarak antar-elemen konsisten.
+- Hindari ruang kosong berlebihan.
+- Hindari ukuran kartu terlalu besar.
+- Tidak menggunakan horizontal scrolling.
+- Jangan memaksakan lima kolom pada layar sempit.
+
+Rekomendasi ukuran:
+- Ikon: 27–30 px.
+- Judul: 14–15 px.
+- Deskripsi: 12–13 px.
+- Padding kartu: 16–20 px.
+- Jarak ikon ke konten: 12 px.
+- Line height deskripsi: 1.45–1.55.
+
+Jangan mengecilkan font secara ekstrem hanya untuk memaksakan keseragaman tinggi kartu.
+
+---
+
+### 3. KONSISTENSI VISUAL
+
+- Pertahankan identitas warna TARAMEDIC: Cyan #01A5D0 dan Navy.
+- Gunakan font Roboto sesuai desain website saat ini.
+- Pertahankan gaya ikon yang konsisten.
+- Pastikan judul mudah dipindai.
+- Pastikan deskripsi mudah dibaca.
+- Hindari dekorasi berlebihan.
+- Jangan menambahkan ilustrasi baru.
+- Jangan mengubah karakter desain section.
+
+---
+
+### 4. RESPONSIVE BEHAVIOR
+
+**Desktop**
+- Lima kartu dalam satu baris horizontal.
+
+**Tablet**
+- Tiga kartu pada baris pertama dan dua kartu pada baris kedua apabila lebar layar tidak mencukupi.
+
+**Mobile**
+- Satu atau dua kolom sesuai lebar perangkat.
+- Tidak ada horizontal overflow.
+- Tidak ada teks terpotong.
+- Ukuran ikon dan tipografi tetap nyaman dibaca.
+
+Jangan menggunakan horizontal scrolling untuk menampilkan kartu.
+
+---
+
+### 5. STRICT SCOPE — BATASAN PEKERJAAN
+
+Hanya ubah section lima kartu Keunggulan TARAMEDIC.
+
+DILARANG:
+- Mengubah Hero Section.
+- Mengubah navbar atau footer.
+- Mengubah section Ekosistem Produk.
+- Mengubah section lain pada halaman.
+- Mengubah urutan lima kartu.
+- Menghapus atau menambahkan kartu.
+- Mengubah warna global.
+- Mengubah font global.
+- Mengubah struktur CMS yang tidak diperlukan.
+- Mengubah backend, database, atau API.
+- Melakukan redesign keseluruhan halaman.
+
+Pertahankan struktur dan fungsi yang sudah berjalan.
+
+---
+
+### 6. QUALITY CONTROL
+
+Lakukan pemeriksaan berikut:
+
+- [ ] Kelima judul sesuai redaksi final.
+- [ ] Kelima deskripsi sesuai redaksi final.
+- [ ] Kartu 1 menyebut informasi kunjungan, keuangan, dan kinerja layanan.
+- [ ] Kartu 1 menegaskan fungsi informasi sebagai dasar evaluasi dan pengambilan keputusan manajemen.
+- [ ] Tidak ada kata pendapatan.
+- [ ] Tidak ada nominal keuangan.
+- [ ] Artificial Intelligence (AI) ditulis lengkap.
+- [ ] Service Level Agreement (SLA) ditulis lengkap.
+- [ ] Lima kartu tampil horizontal pada desktop.
+- [ ] Tinggi dan jarak kartu seimbang.
+- [ ] Tidak ada teks terpotong.
+- [ ] Tidak ada horizontal overflow.
+- [ ] Tampilan tablet dan mobile responsif.
+- [ ] Section lain tidak berubah.
+- [ ] Tidak ada error pada browser console.
+
+Uji pada viewport:
+- Desktop: 1440 px.
+- Tablet: 768 px.
+- Mobile: 390 px.
+
+---
+
+### 7. LAPORAN IMPLEMENTASI
+
+Setelah implementasi selesai, sampaikan:
+1. File komponen yang diperbarui.
+2. Perubahan copywriting.
+3. Perubahan layout dan responsive behavior.
+4. Hasil pengujian ketiga viewport.
+5. Screenshot hasil akhir.
+6. Konfirmasi tidak ada perubahan di luar scope.
+
+### FINAL INSTRUCTION
+
+Implementasikan seluruh revisi sesuai spesifikasi ini.
+
+Prioritaskan keterbacaan, keseimbangan visual, konsistensi desain, dan ketepatan redaksi.
+
+Jangan melakukan improvisasi di luar instruksi atau mengubah section lainnya.

@@ -1,0 +1,314 @@
+IMPLEMENTATION PROMPT — TARAMEDIC BRAND IDENTITY & PHILOSOPHY
+
+1. OBJECTIVE
+
+Implementasikan section baru Identitas Brand pada halaman "/tentang-kami" berdasarkan mockup desain yang dilampirkan.
+
+Gunakan dua materi berikut sebagai sumber konten utama:
+
+1. "01 Taramedic Overview Branding Name"
+2. "02 Taramedic Overview Logo"
+
+Gunakan screenshot halaman Tentang Kami existing sebagai acuan utama struktur website dan design system.
+
+PENTING: Ini merupakan pekerjaan implementasi UI/UX, bukan redesign keseluruhan website.
+
+2. STRICT CONTENT PRESERVATION — WAJIB
+
+Seluruh redaksi copywriting dari kedua materi sumber HARUS dipertahankan 100%.
+
+DILARANG:
+
+- Menghapus kalimat, paragraf, maupun poin informasi.
+- Meringkas atau mempersingkat copywriting.
+- Mengubah susunan kata atau redaksi.
+- Mengganti istilah dan terminologi.
+- Mengubah makna filosofi TARA, MEDIC, maupun logo.
+- Mengarang copywriting baru untuk menggantikan konten existing.
+- Menghilangkan bagian komitmen, tujuan, fokus brand, maupun closing statement.
+
+Seluruh konten dari kedua gambar harus diakomodasi dalam layout website, termasuk:
+
+Materi 01 — Overview Brand Name
+
+- Overview Brand Name.
+- Deskripsi makna nama TARAMEDIC.
+- TARA + MEDIC = TARAMEDIC.
+- Penjelasan TARA.
+- Penjelasan MEDIC.
+- Filosofi Utama TARAMEDIC.
+- Empat elemen keseimbangan: Tenaga Kesehatan, Pasien, Operasional Klinik, dan Teknologi.
+- Pernyataan kemudahan, integrasi, efisiensi, dan keandalan.
+- Komitmen Kami beserta seluruh lima poin.
+- Tujuan Kami.
+- Kutipan tujuan perusahaan.
+- Closing statement TARAMEDIC.
+- Tagline TRUSTED TECHNOLOGY. BETTER HEALTHCARE.
+
+Materi 02 — Overview Logo
+
+- Overview Logo.
+- Deskripsi filosofi perancangan logo.
+- Medical Cross.
+- EKG / Detak Jantung.
+- Huruf T & M.
+- Warna Biru.
+- Makna Keseluruhan.
+- Fokus Kami beserta empat elemen: Tenaga Kesehatan, Pasien, Operasional Klinik, dan Teknologi.
+- Closing statement tentang TARAMEDIC sebagai mitra teknologi.
+
+Gunakan redaksi persis sebagaimana tertulis dalam kedua gambar referensi. Jangan melakukan koreksi atau perubahan copywriting secara sepihak.
+
+Jika ada konten yang belum terakomodasi, buat komponen tambahan. Jangan menghilangkannya demi menyesuaikan panjang desain.
+
+3. NAVIGATION
+
+Tambahkan submenu baru:
+
+Cerita | Identitas Brand | Visi & Misi | Nilai | Perjalanan | Komitmen | Perusahaan
+
+Ketentuan:
+
+- Letakkan Identitas Brand setelah Cerita.
+- Gunakan active state cyan seperti submenu existing.
+- Pertahankan tinggi, alignment, typography, dan spacing secondary navigation.
+- Pastikan seluruh submenu tetap responsif.
+- Jangan membuat menu utama baru pada navbar.
+
+4. DESIGN DIRECTION
+
+Terapkan konsep:
+
+MODERN CORPORATE HEALTHCARE TECHNOLOGY
+
+Karakter desain:
+
+- Clean
+- Professional
+- Modern
+- Minimalist
+- Premium
+- Informative
+- Responsive
+
+Ikuti sepenuhnya design system website TARAMEDIC yang sudah berjalan.
+
+Design tokens:
+
+- Primary Cyan: #01A5D0
+- Navy: gunakan warna heading existing.
+- Background: gunakan light blue existing.
+- Card: white dengan border tipis.
+- Font: gunakan Roboto existing.
+- Icon: Lucide outline yang konsisten.
+- Border radius: mengikuti komponen existing.
+- Shadow: subtle, tidak berlebihan.
+
+Jangan memperkenalkan font, warna, atau design system baru.
+
+5. SECTION LAYOUT
+
+SECTION A — BRAND INTRODUCTION
+
+Heading:
+OUR BRAND IDENTITY
+
+Judul:
+Identitas dan Filosofi Brand TARAMEDIC.
+
+Gunakan deskripsi pembuka dari materi Overview Brand Name tanpa mengubah redaksi.
+
+Layout:
+
+- Heading rata kiri.
+- Deskripsi tepat di bawah heading.
+- Aksen garis cyan.
+- Spacing mengikuti section Visi & Misi existing.
+
+SECTION B — THE MEANING BEHIND OUR NAME
+
+Tampilkan logo resmi TARAMEDIC di sisi kiri.
+
+Di sisi kanan tampilkan:
+
+TARA + MEDIC = TARAMEDIC
+
+Buat dua area informasi:
+
+1. TARA.
+2. MEDIC.
+
+Masing-masing memiliki ikon, heading, dan seluruh deskripsi asli.
+
+Gunakan layout dua kolom asimetris yang proporsional.
+
+Logo harus menggunakan asset resmi yang tersedia di project, bukan hasil gambar ulang AI.
+
+SECTION C — THE PHILOSOPHY BEHIND OUR NAME
+
+Tampilkan seluruh materi Filosofi Utama TARAMEDIC.
+
+Gunakan komposisi:
+
+- Ilustrasi keseimbangan di sisi kiri.
+- Heading dan deskripsi filosofi di sisi kanan.
+- Empat elemen ekosistem kesehatan ditampilkan horizontal.
+- Pernyataan penutup di bagian bawah.
+
+Pertahankan seluruh copywriting asli.
+
+SECTION D — THE MEANING BEHIND OUR LOGO
+
+Tampilkan logo utama sebagai visual pendukung.
+
+Jelaskan empat elemen:
+
+1. Medical Cross.
+2. EKG / Detak Jantung.
+3. Huruf T & M.
+4. Warna Biru.
+
+Gunakan empat kartu informatif dengan ikon, judul, dan deskripsi lengkap.
+
+Desktop:
+
+- Empat kartu sejajar dalam satu grid.
+- Ukuran dan tinggi kartu konsisten.
+
+Mobile:
+
+- Grid 2 × 2.
+- Tidak ada horizontal overflow.
+
+SECTION E — LOGO MEANING & BRAND FOCUS
+
+Akomodasi seluruh konten Makna Keseluruhan dan Fokus Kami dari materi Overview Logo.
+
+Tampilkan:
+
+- Deskripsi makna keseluruhan TARAMEDIC.
+- Penjelasan empat fokus brand.
+- Tenaga Kesehatan.
+- Pasien.
+- Operasional Klinik.
+- Teknologi.
+
+Jangan menggabungkan atau menghapus deskripsi yang berbeda antara materi Overview Brand Name dan Overview Logo.
+
+Apabila substansinya berdekatan, tetap pertahankan keduanya dalam komponen visual yang berbeda.
+
+SECTION F — OUR COMMITMENT & PURPOSE
+
+Buat layout dua kolom.
+
+Kolom kiri:
+KOMITMEN KAMI
+
+Tampilkan seluruh lima poin komitmen dengan ikon checklist.
+
+Kolom kanan:
+TUJUAN KAMI
+
+Tampilkan deskripsi tujuan dan kutipan asli dalam quotation card.
+
+Jangan mengubah redaksi.
+
+SECTION G — BRAND CLOSING STATEMENT
+
+Buat banner horizontal dengan background gradient biru yang mengikuti karakter visual TARAMEDIC.
+
+Tampilkan:
+
+- Ikon healthcare partnership.
+- Closing statement lengkap.
+- Tagline TRUSTED TECHNOLOGY. BETTER HEALTHCARE.
+
+Pertahankan seluruh redaksi dari materi sumber.
+
+6. UI/UX REQUIREMENTS
+
+- Jaga hierarki visual yang jelas.
+- Hindari tampilan terlalu padat.
+- Jangan membuat paragraf terlalu melebar.
+- Gunakan line-height yang nyaman dibaca.
+- Gunakan spacing konsisten dan terkontrol.
+- Jangan membuat jarak antarsection terlalu jauh.
+- Gunakan card grouping untuk informasi yang berkaitan.
+- Hindari dekorasi dan gradient berlebihan.
+- Animasi cukup subtle fade-in atau reveal ketika scrolling.
+- Tidak perlu animasi yang mengganggu pembacaan.
+- Pertahankan konsistensi dengan section Visi & Misi existing.
+
+7. RESPONSIVE REQUIREMENTS
+
+Desktop:
+
+- Maksimal content width mengikuti container existing, sekitar 1200 px.
+- Gunakan layout dua kolom dan grid sesuai kebutuhan.
+- Pertahankan proporsi logo dan teks.
+
+Tablet:
+
+- Sesuaikan grid menjadi dua kolom.
+- Hindari teks terlalu sempit.
+
+Mobile:
+
+- Semua layout berubah menjadi satu kolom jika diperlukan.
+- Logo tampil proporsional.
+- Kartu logo menggunakan grid 2 × 2 jika ruang mencukupi.
+- Seluruh teks tetap ditampilkan.
+- Tidak ada elemen terpotong atau horizontal scrolling.
+- Pertahankan keterbacaan seluruh copywriting.
+
+8. IMPLEMENTATION RESTRICTIONS
+
+WAJIB:
+
+- Audit struktur project sebelum coding.
+- Gunakan komponen existing apabila tersedia.
+- Gunakan asset logo resmi.
+- Pertahankan header dan footer existing.
+- Pertahankan navbar dan secondary navigation existing.
+- Pertahankan seluruh section Tentang Kami lainnya.
+- Jangan mengubah halaman Beranda, Fitur, Modul, Produk, Harga, dan Kontak.
+- Jangan mengubah routing yang tidak berkaitan.
+- Jangan mengubah data atau business logic.
+- Jangan melakukan refactoring di luar kebutuhan section ini.
+
+REPLIT TIDAK BOLEH MENGINTERPRETASIKAN ULANG DESAIN SESUKA HATI. IKUTI MOCKUP DAN INSTRUKSI INI SECARA KONSISTEN.
+
+9. QUALITY CONTROL & ACCEPTANCE CRITERIA
+
+Sebelum menyatakan pekerjaan selesai, lakukan pemeriksaan:
+
+1. Seluruh copywriting dari Overview Brand Name tersedia.
+2. Seluruh copywriting dari Overview Logo tersedia.
+3. Tidak ada kalimat yang dihapus atau dipersingkat.
+4. Tidak ada perubahan redaksi tanpa persetujuan.
+5. Seluruh aset logo menggunakan sumber resmi.
+6. Active state Identitas Brand berfungsi.
+7. Tampilan desktop sesuai mockup.
+8. Tampilan mobile responsif.
+9. Tidak ada horizontal overflow.
+10. Tidak ada error console.
+11. Tidak ada regresi pada section Tentang Kami lainnya.
+12. Header, footer, dan navigasi tetap berfungsi.
+
+Lakukan content audit dengan membandingkan seluruh teks hasil implementasi terhadap kedua gambar sumber.
+
+Jika ditemukan konten yang hilang, perbaiki sebelum menyelesaikan pekerjaan.
+
+FINAL INSTRUCTION
+
+Prioritas implementasi:
+
+1. Akurasi 100% copywriting.
+2. Konsistensi dengan design system TARAMEDIC.
+3. Ketepatan layout sesuai mockup.
+4. Responsivitas desktop, tablet, dan mobile.
+5. Tidak mengganggu halaman existing.
+
+Jangan mengorbankan kelengkapan informasi demi estetika. Desain harus menyesuaikan konten, bukan konten yang dipotong agar menyesuaikan desain.
+
+Implementasikan hanya section Identitas Brand pada halaman Tentang Kami.

@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TARAMEDIC Kios Q — Phase 02 Keyframe Quality Report</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #17354f;
+      --muted: #526a83;
+      --cyan: #01a5d0;
+      --line: #d7e4eb;
+      --surface: #f3f8fa;
+      --pass-bg: #e6f6ed;
+      --pass-text: #14633d;
+      --conditional-bg: #fff3dd;
+      --conditional-text: #77530b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #edf3f6;
+      color: var(--navy);
+      font: 16px/1.55 Arial, Helvetica, sans-serif;
+    }
+    main { width: min(1440px, 100% - 32px); margin: 24px auto 48px; }
+    header, section, .frame {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+    }
+    header { padding: 28px clamp(20px, 4vw, 48px); }
+    .eyebrow {
+      margin: 0 0 8px;
+      color: #0789ae;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    h1, h2, h3 { line-height: 1.2; }
+    h1 { margin: 0; font-size: clamp(26px, 4vw, 42px); }
+    h2 { margin: 0 0 14px; font-size: clamp(21px, 2.5vw, 28px); }
+    h3 { margin: 0; font-size: 17px; }
+    p { margin: 8px 0; color: var(--muted); }
+    .warning {
+      margin-top: 18px;
+      border-left: 4px solid var(--cyan);
+      background: #eaf8fb;
+      border-radius: 8px;
+      padding: 14px 16px;
+    }
+    .warning strong { color: #075978; }
+    section { margin-top: 18px; padding: clamp(18px, 3vw, 28px); }
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .metric {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 14px;
+      background: var(--surface);
+    }
+    .metric strong { display: block; font-size: 22px; color: var(--navy); }
+    .sheet { display: block; width: 100%; height: auto; border-radius: 10px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .frame { overflow: hidden; }
+    .frame img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: contain;
+      background: #fff;
+    }
+    .frame-content { padding: 14px; }
+    .frame-title {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .status {
+      flex: 0 0 auto;
+      border-radius: 999px;
+      padding: 4px 8px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .04em;
+    }
+    .status.pass { background: var(--pass-bg); color: var(--pass-text); }
+    .status.conditional { background: var(--conditional-bg); color: var(--conditional-text); }
+    .frame p { font-size: 13px; }
+    ul { margin: 8px 0 0; padding-left: 20px; color: var(--muted); }
+    li { margin: 5px 0; }
+    .two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .callout {
+      border: 1px solid #b8e4ed;
+      border-radius: 10px;
+      background: #f0fbfd;
+      padding: 16px;
+    }
+    code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .92em; }
+    footer { margin: 18px 4px 0; color: var(--muted); font-size: 12px; }
+    @media (max-width: 1000px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 640px) {
+      main { width: min(100% - 20px, 560px); margin-top: 10px; }
+      header, section { border-radius: 12px; }
+      .grid, .summary-grid, .two-col { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">TARAMEDIC · Kios Q · Phase 02</p>
+      <h1>AI-Assisted Conceptual 8-Keyframe Set</h1>
+      <p>Mesin Kios Q – Anjungan Antrean Mandiri</p>
+      <div class="warning">
+        <strong>CONCEPT VISUALIZATION — NOT A VERIFIED PRODUCT MODEL.</strong>
+        The source is a design mockup. No physical unit, CAD, or 3D model was provided. Generated angles and unseen surfaces must not be treated as engineering facts.
+      </div>
+      <div class="summary-grid">
+        <div class="metric"><strong>8</strong><span>keyframes · 0° through 315°</span></div>
+        <div class="metric"><strong>1600 × 2000</strong><span>PNG · portrait 4:5</span></div>
+        <div class="metric"><strong>2 PASS · 6 CONDITIONAL</strong><span>0 failed frames</span></div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Sequence Contact Sheet</h2>
+      <p>The images are ordered clockwise by the requested angles. The 90° and 270° side orientations are conceptual; the source side view does not identify which physical side it shows.</p>
+      <img class="sheet" src="keyframe-contact-sheet.png" alt="Contact sheet of the eight conceptual Kios Q keyframes">
+    </section>
+
+    <section>
+      <h2>Per-Frame Quality Review</h2>
+      <div class="grid">
+        <article class="frame">
+          <img src="frame-001-0deg.png" alt="Frame 001 front view">
+          <div class="frame-content">
+            <div class="frame-title"><h3>001 · 0° · Front</h3><span class="status pass">PASS</span></div>
+            <p>Direct standardization of the supplied front crop. Source silhouette, artwork, controls, perspective, and base are retained.</p>
+            <p><strong>Limit:</strong> source remains a design mockup, not a production-unit photograph.</p>
+          </div>
+        </article>
+        <article class="frame">
+          <img src="frame-002-45deg.png" alt="Frame 002 front-right three-quarter view">
+          <div class="frame-content">
+            <div class="frame-title"><h3>002 · 45° · Front-right</h3><span class="status conditional">CONDITIONAL</span></div>
+            <p>AI edit anchored to the front master. The plain side surface and exact camera angle are conceptual.</p>
+            <p><strong>Limit:</strong> fine text and logo detail are AI-rendered approximations.</p>
+          </div>
+        </article>
+        <article class="frame">
+          <img src="frame-003-90deg.png" alt="Frame 003 conceptual side profile">
+          <div class="frame-content">
+            <div class="frame-title"><h3>003 · 90° · Side</h3><span class="status conditional">CONDITIONAL</span></div>
+            <p>Refined using Frame 002 for continuity and the side master for shape and proportions only. No automatic mirroring or added side hardware.</p>
+            <p><strong>Limit:</strong> the supplied side master does not prove right/left orientation.</p>
+          </div>
+        </article>
+        <article class="frame">
+          <img src="frame-004-135deg.png" alt="Frame 004 rear-right three-quarter view">
+          <div class="frame-content">
+            <div class="frame-title"><h3>004 · 135° · Rear-right</h3><span class="status conditional">CONDITIONAL</span></div>
+            <p>Rear-closed perspective with a plain conceptual side transition; no internal components added.</p>
+            <p><strong>Limit:</strong> the oblique rear geometry is not shown in the source.</p>
+          </div>
+        </article>
+        <article class="frame">
+          <img src="frame-005-180deg.png" alt="Frame 005 closed rear view">
+          <div class="frame-content">
+            <div class="frame-title"><h3>005 · 180° · Rear</h3><span class="status pass">PASS</span></div>
+            <p>Direct standardization of the supplied rear-closed crop. The door remains closed and source details are retained.</p>
+            <p><strong>Limit:</strong> technical function of perforations and openings is unverified.</p>
+          </div>
+        </article>
+        <article class="frame">
+          <img src="frame-006-225deg.png" alt="Frame 006 rear-left three-quarter view">
+          <div class="frame-content">
+            <div class="frame-title"><h3>006 · 225° · Rear-left</h3><span class="status conditional">CONDITIONAL</span></div>
+            <p>Rear design remains consistent; the unseen opposite-side surface is kept plain.</p>
+            <p><strong>Limit:</strong> left-side casing geometry is reconstructed conceptually.</p>
+          </div>
+        </article>
+        <article class="frame">
+          <img src="frame-007-270deg.png" alt="Frame 007 conceptual opposite-side profile">
+          <div class="frame-content">
+            <div class="frame-title"><h3>007 · 270° · Opposite side</h3><span class="status conditional">CONDITIONAL</span></div>
+            <p>Opposite profile is distinguished from Frame 003 without copying or mirroring its components.</p>
+            <p><strong>Limit:</strong> the side surface and its orientation are not verified.</p>
+          </div>
+        </article>
+        <article class="frame">
+          <img src="frame-008-315deg.png" alt="Frame 008 front-left three-quarter view">
+          <div class="frame-content">
+            <div class="frame-title"><h3>008 · 315° · Front-left</h3><span class="status conditional">CONDITIONAL</span></div>
+            <p>Front artwork is guided by the front master; the opposite side is kept minimal and plain.</p>
+            <p><strong>Limit:</strong> fine print and branding may vary from original artwork.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="two-col">
+      <div>
+        <h2>Identity Lock Checks</h2>
+        <ul>
+          <li>Tall, freestanding cabinet silhouette and white floor base retained.</li>
+          <li>Cyan-and-white arrangement, upper touchscreen, and front component order maintained.</li>
+          <li>Rear-closed design retained for 135°, 180°, and 225° views.</li>
+          <li>No 3D model, internal components, or unsupported technical features added.</li>
+          <li>No automatic mirroring used for the unknown side.</li>
+        </ul>
+      </div>
+      <div class="callout">
+        <h2>Phase 03 Readiness</h2>
+        <p><strong>CONDITIONAL — 28 AI CONCEPT FRAMES GENERATED.</strong></p>
+        <p>The user accepted possible visual deviations. All 28 intermediate images remain conditional: requested angles are prompts, not measured camera positions, and some views vary in screen, casing, labels, or angle progression. Review the <a href="../intermediate-frames/references/phase-03-qc-report.html">Phase 03 QC report</a> and <a href="../intermediate-frames/references/phase-03-sequence-contact-sheet.png">36-position contact sheet</a>. These assets are not verified product geometry and are not production-ready for a viewer claiming a smooth, accurate 360-degree rotation.</p>
+      </div>
+    </section>
+    <footer>
+      Files: <code>keyframe-manifest.json</code>, <code>generation-prompts.md</code>, eight Phase 02 anchor PNGs, and the Phase 03 sequence/report in the sibling folder. No website UI, API, CMS, or database was changed.
+    </footer>
+  </main>
+</body>
+</html>

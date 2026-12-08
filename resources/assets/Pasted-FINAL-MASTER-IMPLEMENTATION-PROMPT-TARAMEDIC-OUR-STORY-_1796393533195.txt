@@ -1,0 +1,559 @@
+FINAL MASTER IMPLEMENTATION PROMPT
+
+TARAMEDIC — OUR STORY
+
+CONTENT REFINEMENT · INTERACTIVE TIMELINE · PRODUCT VERSIONING
+
+---
+
+A. PROJECT OBJECTIVE
+
+Lakukan optimasi dan penyempurnaan section Our Story pada halaman Tentang Kami website TARAMEDIC.
+
+Fokus pekerjaan mencakup:
+
+1. Penyederhanaan dan optimasi narasi sejarah perusahaan.
+2. Koreksi kronologi enam milestone.
+3. Implementasi Compact Interactive Accordion Timeline.
+4. Penambahan identitas peluncuran produk TARAMEDIC V1.0.0.
+5. Penerapan standar Semantic Versioning.
+6. Optimasi pengalaman pengguna desktop dan mobile.
+7. Konsistensi CMS dan multilingual.
+
+Hasil akhir harus menghadirkan storytelling perusahaan yang ringkas, profesional, informatif, dan interaktif.
+
+IMPORTANT:
+Ini adalah refinement terhadap section existing, bukan redesign keseluruhan halaman.
+
+Jangan mengubah section website lainnya.
+
+B. MANDATORY PRE-IMPLEMENTATION AUDIT
+
+Sebelum melakukan perubahan kode:
+
+1. Periksa implementasi section Our Story saat ini.
+2. Identifikasi komponen timeline yang digunakan.
+3. Identifikasi sumber data milestone.
+4. Periksa apakah konten terhubung dengan CMS.
+5. Periksa struktur multilingual Bahasa Indonesia dan English.
+6. Identifikasi mekanisme responsive layout.
+7. Periksa komponen accordion atau disclosure yang sudah tersedia.
+
+Jangan langsung membuat komponen baru apabila komponen existing masih dapat digunakan.
+
+Pertahankan arsitektur aplikasi dan pola implementasi yang sudah berjalan.
+
+C. FINAL TIMELINE CHRONOLOGY
+
+Gunakan enam milestone berikut sebagai satu-satunya acuan kronologi final.
+
+No.| Periode| Judul
+01| 2019| Sebuah Gagasan Dimulai
+02| 2022–2023| Mengembangkan dan Belajar
+03| 2023–2026| Belajar dari Keterbatasan
+04| Mei 2026| Menemukan Kembali Momentum
+05| Agustus 2026| Memasuki Babak Baru
+06| 1 Januari 2027| Menjadi Karya
+
+PENTING:
+
+- Jangan mengubah periode.
+- Jangan mengubah urutan.
+- Jangan menambah atau menghapus milestone.
+- Milestone 03 menggambarkan fase pembelajaran 2023–2026.
+- Milestone 04 merupakan momentum perubahan pada Mei 2026.
+- Pertahankan keduanya sebagai peristiwa dengan fungsi naratif berbeda.
+
+D. FINAL APPROVED CONTENT
+
+Gunakan redaksi berikut sebagai konten final Bahasa Indonesia.
+
+MILESTONE 01 — 2019
+
+TITLE:
+Sebuah Gagasan Dimulai
+
+SUMMARY:
+Berawal dari persoalan nyata di lapangan, sebuah gagasan teknologi mulai dikembangkan.
+
+EXPANDED STORY:
+
+Perjalanan dimulai pada 2019 ketika persoalan di lapangan mendorong lahirnya sebuah gagasan teknologi. Gagasan tersebut kemudian dikembangkan melalui proses perancangan dan pengembangan produk.
+
+MILESTONE 02 — 2022–2023
+
+TITLE:
+Mengembangkan dan Belajar
+
+SUMMARY:
+Produk berkembang melalui proses pengembangan dan perubahan identitas.
+
+EXPANDED STORY:
+
+Dalam prosesnya, produk mengalami beberapa fase pengembangan dan perubahan identitas. Setiap fase memberikan pengalaman baru dalam memahami kebutuhan pengguna serta tantangan implementasi teknologi.
+
+MILESTONE 03 — 2023–2026
+
+TITLE:
+Belajar dari Keterbatasan
+
+SUMMARY:
+Sebuah fase jeda dan pembelajaran yang membentuk pemahaman lebih matang dalam membangun teknologi.
+
+EXPANDED STORY:
+
+Perjalanan kemudian memasuki fase jeda. Pengalaman tersebut memberikan pemahaman bahwa membangun teknologi membutuhkan lebih dari sekadar kemampuan teknis, tetapi juga sumber daya manusia, pengalaman, kepercayaan, relasi, dan ekosistem pendukung.
+
+Jeda menjadi bagian dari proses pembelajaran yang membentuk cara pandang dalam mengembangkan sebuah produk.
+
+MILESTONE 04 — MEI 2026
+
+TITLE:
+Menemukan Kembali Momentum
+
+SUMMARY:
+Kebutuhan lapangan membuka perspektif baru untuk melanjutkan perjalanan.
+
+EXPANDED STORY:
+
+Seiring waktu, kebutuhan terhadap solusi teknologi terus berkembang. Pemahaman terhadap pasar, kedekatan dengan pengguna, dan kolaborasi menjadi fondasi untuk melanjutkan perjalanan.
+
+Pemahaman tersebut membuka momentum baru untuk menyempurnakan produk dan membangun fondasi pengembangan yang lebih matang.
+
+MILESTONE 05 — AGUSTUS 2026
+
+TITLE:
+Memasuki Babak Baru
+
+SUMMARY:
+Perjalanan berlanjut dengan fondasi, arah, dan pemahaman yang lebih matang.
+
+EXPANDED STORY:
+
+Pada Agustus 2026, perjalanan kembali dilanjutkan dengan semangat membangun dan mengembangkan produk.
+
+Pengalaman sebelumnya menjadi bekal untuk memperkuat fondasi, membangun kepercayaan, meningkatkan kolaborasi, dan mempersiapkan TARAMEDIC agar dapat berkembang lebih jauh.
+
+MILESTONE 06 — 1 JANUARI 2027
+
+TITLE:
+Menjadi Karya
+
+RELEASE LABEL:
+OFFICIAL PRODUCT LAUNCH
+
+PRODUCT NAME:
+TARAMEDIC
+
+PRODUCT VERSION:
+V1.0.0
+
+RELEASE CLASSIFICATION:
+FIRST STABLE RELEASE
+
+SUMMARY:
+
+Perjalanan panjang sejak 2019 mencapai babak baru melalui peluncuran perdana TARAMEDIC V1.0.0, sebagai solusi digital untuk mendukung pengelolaan pelayanan dan operasional klinik.
+
+EXPANDED STORY:
+
+Perjalanan panjang yang dimulai sejak 2019 akhirnya memasuki babak baru pada 1 Januari 2027 melalui peluncuran perdana TARAMEDIC V1.0.0.
+
+Versi pertama TARAMEDIC menjadi wujud dari proses pengembangan, pembelajaran, dan penyempurnaan berkelanjutan dalam menghadirkan solusi digital untuk mendukung pengelolaan pelayanan, administrasi, dan operasional klinik.
+
+Peluncuran ini menandai dimulainya perjalanan TARAMEDIC sebagai produk teknologi kesehatan yang terus dikembangkan untuk menjawab kebutuhan fasilitas pelayanan kesehatan.
+
+IMPORTANT RELEASE CONDITION:
+
+Tanggal 1 Januari 2027 merupakan tanggal peluncuran yang direncanakan.
+
+Status FIRST STABLE RELEASE dan OFFICIAL PRODUCT LAUNCH hanya boleh dipublikasikan sebagai status aktual setelah produk benar-benar memenuhi kriteria rilis stabil dan peluncuran telah terlaksana.
+
+Jangan mengklaim peluncuran sudah terjadi sebelum tanggal dan peristiwa tersebut benar-benar terealisasi.
+
+E. COMPACT INTERACTIVE TIMELINE
+
+Ubah presentasi timeline existing menjadi Compact Interactive Accordion Timeline.
+
+Jangan mengubah konsep dasar timeline vertikal.
+
+Default Card Structure
+
+Setiap milestone dalam kondisi tertutup hanya menampilkan:
+
+1. Nomor milestone.
+2. Periode atau tanggal.
+3. Judul milestone.
+4. Satu kalimat ringkasan.
+5. Chevron expand/collapse.
+
+Detail cerita disembunyikan secara default.
+
+Tujuannya agar pengunjung dapat memahami keseluruhan perjalanan perusahaan tanpa harus membaca seluruh paragraf.
+
+Accordion Behavior
+
+Implementasikan single-open accordion.
+
+Ketentuan:
+
+- Semua milestone tertutup ketika halaman pertama kali dimuat.
+- Tidak ada milestone yang otomatis terbuka.
+- Klik kartu atau chevron untuk membuka detail.
+- Klik kembali untuk menutup detail.
+- Hanya satu milestone boleh terbuka dalam satu waktu.
+- Membuka milestone lain otomatis menutup milestone sebelumnya.
+- Semua milestone dapat dikembalikan ke kondisi tertutup.
+- Detail ditampilkan di dalam kartu milestone yang sama.
+
+Animation
+
+Gunakan transisi halus:
+
+- Height expansion.
+- Opacity transition.
+- Chevron rotation 180 degrees.
+- Subtle background transition.
+
+Hindari:
+
+- Animasi terlalu lambat.
+- Gerakan berlebihan.
+- Layout jumping.
+- Scroll position yang berubah secara tidak terduga.
+
+Accessibility
+
+- Gunakan semantic button atau disclosure control.
+- Terapkan aria-expanded.
+- Terapkan aria-controls.
+- Mendukung keyboard interaction.
+- Sediakan visible focus indicator.
+- Pastikan touch target memadai.
+
+F. MILESTONE 06 — PREMIUM PRODUCT RELEASE PANEL
+
+Milestone 06 harus memiliki identitas visual khusus sebagai pencapaian peluncuran produk pertama.
+
+Panel ini hanya muncul ketika accordion Milestone 06 dibuka.
+
+Jangan membuat banner besar yang mendominasi seluruh timeline.
+
+Panel Content
+
+01 JANUARI 2027
+
+MENJADI KARYA
+
+OFFICIAL PRODUCT LAUNCH
+
+TARAMEDIC
+
+V1.0.0
+
+FIRST STABLE RELEASE
+
+Deskripsi:
+
+Solusi digital untuk mendukung pengelolaan pelayanan dan operasional klinik.
+
+Visual Direction
+
+Gunakan karakter visual:
+
+- Midnight Navy background.
+- Cyan accent #01A5D0.
+- White typography.
+- Product name sebagai identitas utama.
+- Version number sebagai identitas pendukung.
+- Minimal release icon.
+- Subtle border.
+- Restrained lighting effect.
+- Premium and professional appearance.
+
+Visual hierarchy:
+
+1. TARAMEDIC.
+2. V1.0.0.
+3. OFFICIAL PRODUCT LAUNCH.
+4. FIRST STABLE RELEASE.
+5. Deskripsi singkat.
+
+Hindari:
+
+- Cyberpunk styling.
+- Neon berlebihan.
+- Excessive gradients.
+- Excessive glow.
+- Large promotional banner.
+- Unnecessary animations.
+
+Panel harus menyatu dengan desain timeline existing.
+
+G. SEMANTIC VERSIONING STANDARD
+
+Gunakan Semantic Versioning dengan format:
+
+MAJOR.MINOR.PATCH
+
+Contoh:
+1.0.0
+
+Penjelasan:
+
+MAJOR:
+Perubahan besar yang tidak kompatibel dengan versi sebelumnya.
+
+MINOR:
+Penambahan fitur baru yang tetap kompatibel.
+
+PATCH:
+Perbaikan bug dan penyempurnaan tanpa mengubah kompatibilitas.
+
+Development Version Reference
+
+Gunakan referensi tahapan berikut:
+
+0.0.1 — Initial Development
+
+0.1.0 — Early Development
+
+0.2.0–0.5.0 — Feature Development
+
+0.8.0-beta — Beta Testing
+
+0.9.0-rc.1 — Release Candidate
+
+1.0.0 — First Stable Release
+
+Ketentuan:
+
+- Versi pengembangan internal tidak harus seluruhnya dipublikasikan.
+- Jangan menetapkan versi hanya berdasarkan tanggal.
+- Setiap perubahan versi harus mengikuti dampak perubahan produk.
+- Jangan menggunakan versi beta sebagai versi stable.
+- Gunakan satu sumber versi produk yang konsisten.
+- Dokumentasikan perubahan versi melalui Release Notes atau Changelog.
+
+Untuk Our Story, tampilkan hanya versi rilis pertama TARAMEDIC V1.0.0.
+
+Jangan menampilkan seluruh riwayat versi development pada halaman About Us.
+
+H. VISUAL DESIGN PRESERVATION
+
+Pertahankan desain existing TARAMEDIC.
+
+Brand identity:
+
+Primary Cyan:
+#01A5D0
+
+Typography:
+Roboto
+
+Secondary color:
+Existing Navy palette.
+
+Pertahankan:
+
+- Existing timeline connector.
+- Existing milestone icon.
+- Existing card border.
+- Existing card radius.
+- Existing typography hierarchy.
+- Existing section background.
+- Existing layout proportions.
+
+Jangan:
+
+- Mengganti seluruh layout.
+- Mengubah timeline menjadi carousel.
+- Mengubah timeline menjadi grid.
+- Menghapus identitas visual existing.
+- Menambahkan dekorasi yang tidak relevan.
+- Mengubah section lain.
+
+I. RESPONSIVE OPTIMIZATION
+
+MOBILE
+
+Prioritaskan kenyamanan penggunaan pada perangkat Android dan mobile browser.
+
+Ketentuan:
+
+- Card height harus compact.
+- Kurangi padding vertikal yang berlebihan.
+- Ringkasan maksimal 1–2 baris jika memungkinkan.
+- Judul tetap terbaca.
+- Chevron mudah dijangkau.
+- Timeline connector sejajar dengan milestone icon.
+- Detail accordion tidak terpotong.
+- Tidak terjadi horizontal overflow.
+- Scrolling harus tetap natural.
+
+DESKTOP
+
+Pertahankan struktur dua kolom existing.
+
+Kolom kiri:
+
+- Nomor milestone.
+- Periode.
+- Ikon.
+
+Kolom kanan:
+
+- Judul.
+- Ringkasan.
+- Expandable detail.
+
+Pastikan expanded card tetap rapi dan tidak merusak alignment timeline.
+
+J. CLOSING STATEMENT
+
+Pertahankan closing statement di bagian bawah timeline.
+
+Gunakan redaksi:
+
+"Sebuah gagasan telah berkembang menjadi karya. Dan perjalanan untuk terus bertumbuh masih berlanjut."
+
+Tampilkan sebagai closing highlight menggunakan background cyan yang sangat lembut.
+
+Closing statement selalu terlihat dan tidak dimasukkan ke accordion.
+
+K. CMS AND MULTILINGUAL
+
+Jika Our Story terhubung dengan CMS:
+
+- Update data pada sumber CMS existing.
+- Jangan membuat data milestone duplikat.
+- Pisahkan field period, title, summary, dan detail.
+- Pastikan versi produk dapat diperbarui dari satu sumber data.
+- Pertahankan seluruh mekanisme multilingual existing.
+
+Untuk English version:
+
+- Gunakan terjemahan profesional.
+- Pertahankan makna sejarah.
+- Jangan mencampur Bahasa Indonesia dan English.
+- Nama TARAMEDIC dan nomor versi tidak boleh berubah.
+- Tanggal dan urutan milestone harus konsisten.
+- Jangan menggunakan terjemahan otomatis yang mengubah konteks narasi.
+
+L. TECHNICAL IMPLEMENTATION
+
+Gunakan kembali komponen existing jika memungkinkan.
+
+Ketentuan teknis:
+
+1. Gunakan structured milestone data.
+2. Hindari hardcoded content duplikat.
+3. Gunakan controlled accordion state.
+4. Gunakan single-open state management.
+5. Pertahankan CMS integration.
+6. Pertahankan multilingual integration.
+7. Jangan menambah dependency tanpa kebutuhan.
+8. Jangan mengubah routing.
+9. Jangan memodifikasi section lain.
+10. Pastikan tidak terjadi regression pada fitur existing.
+
+M. FINAL QUALITY CONTROL
+
+Lakukan pengujian menyeluruh.
+
+CONTENT VALIDATION
+
+Pastikan:
+
+- Enam milestone tampil lengkap.
+- Urutan dan periode sesuai acuan.
+- Milestone 03 menampilkan 2023–2026.
+- Milestone 04 menampilkan Mei 2026.
+- Milestone 05 menampilkan Agustus 2026.
+- Milestone 06 menampilkan 1 Januari 2027.
+- Tidak ada label Hari Ini pada Milestone 06.
+- Tidak ada narasi ritel atau POS.
+- Semua narasi fokus pada perjalanan TARAMEDIC.
+
+PRODUCT VERSION VALIDATION
+
+Pastikan:
+
+- Format Semantic Versioning benar.
+- Versi peluncuran direncanakan sebagai V1.0.0.
+- Tidak ada penulisan V.1 atau V1.0 yang tidak konsisten.
+- First Stable Release tidak ditampilkan sebagai status aktual sebelum memenuhi persyaratan rilis.
+- Release label dan tanggal konsisten di semua tampilan.
+
+INTERACTION VALIDATION
+
+Pastikan:
+
+- Semua accordion tertutup secara default.
+- Semua accordion dapat dibuka dan ditutup.
+- Hanya satu accordion terbuka pada satu waktu.
+- Chevron menunjukkan state yang benar.
+- Animasi berjalan dengan baik.
+- Tidak ada konten terpotong.
+
+RESPONSIVE VALIDATION
+
+Uji:
+
+- Android mobile.
+- Mobile browser.
+- Desktop.
+- Tablet.
+- Berbagai ukuran viewport.
+
+CMS VALIDATION
+
+Pastikan:
+
+- Data tersimpan pada sumber CMS yang benar.
+- Tidak ada data duplikat.
+- Bahasa Indonesia dan English berfungsi.
+- Tidak ada konflik dengan data existing.
+
+N. FINAL ACCEPTANCE CRITERIA
+
+Hasil akhir harus memenuhi karakter berikut:
+
+COMPACT.
+INTERACTIVE.
+PROFESSIONAL.
+EASY TO SCAN.
+MOBILE FRIENDLY.
+CONSISTENT.
+HISTORICALLY ACCURATE.
+
+Pengunjung harus dapat memahami perjalanan TARAMEDIC dari 2019 hingga target peluncuran 1 Januari 2027 hanya dengan membaca enam ringkasan milestone.
+
+Pengunjung dapat membuka detail sejarah melalui accordion tanpa harus membaca seluruh narasi sejak awal.
+
+Milestone terakhir harus memperkenalkan identitas:
+
+TARAMEDIC V1.0.0
+OFFICIAL PRODUCT LAUNCH
+FIRST STABLE RELEASE
+
+Semua perubahan harus terintegrasi dengan desain, CMS, dan multilingual existing.
+
+IMPORTANT FINAL INSTRUCTION:
+
+Jangan melakukan redesign keseluruhan website.
+
+Jangan mengubah section selain Our Story.
+
+Jangan menghapus data atau fitur existing yang tidak termasuk dalam ruang lingkup.
+
+Sebelum menyelesaikan pekerjaan, lakukan regression testing dan laporkan:
+
+1. Komponen yang diperbarui.
+2. Data CMS yang diubah.
+3. Interaksi accordion yang diuji.
+4. Hasil pengujian responsive.
+5. Hasil pengujian multilingual.
+6. Temuan yang belum terselesaikan.
+
+Implementasikan seluruh spesifikasi ini secara konsisten dan tuntas.

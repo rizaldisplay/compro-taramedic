@@ -1,0 +1,80 @@
+# TASK: REVISI COPYWRITING SECTION IMPLEMENTASI SISTEM
+
+## 1. TUJUAN
+
+Lakukan revisi redaksi pada section Implementasi Sistem berdasarkan screenshot referensi.
+
+Fokus hanya pada penyempurnaan judul dan deskripsi agar:
+- Lebih ringkas dan profesional.
+- Menggunakan bahasa Indonesia yang tegas.
+- Tidak menggunakan kata penghubung seperti "dan", "atau", "hingga", "dengan", "untuk", "melalui", dan "serta".
+- Mempertahankan seluruh informasi tahapan implementasi.
+
+## 2. REDAKSI FINAL — WAJIB DIGUNAKAN
+
+**Label section:**
+
+IMPLEMENTASI SISTEM
+
+**Judul:**
+
+Tahapan Persiapan Implementasi Sistem
+
+**Deskripsi:**
+
+Identifikasi kebutuhan fasilitas, persiapan infrastruktur, konfigurasi sistem, pengujian fungsi, pelatihan pengguna, pendampingan operasional.
+
+Gunakan redaksi tersebut secara persis. Jangan menambahkan kalimat atau kata penghubung baru.
+
+## 3. BATASAN SCOPE
+
+HANYA revisi tiga elemen berikut:
+1. Label section.
+2. Judul section.
+3. Deskripsi section.
+
+DILARANG mengubah:
+- Layout section.
+- Posisi elemen.
+- Ukuran dan jenis font.
+- Warna teks.
+- Background.
+- Spacing dan alignment.
+- Animasi.
+- Section lain.
+- Navbar, footer, atau komponen global.
+- Data CMS di luar konten section ini.
+
+## 4. ATURAN IMPLEMENTASI
+
+- Gunakan sumber konten existing.
+- Jika konten dikelola melalui CMS, perbarui hanya field terkait pada record aktif.
+- Jangan membuat section baru.
+- Jangan menduplikasi konten.
+- Jangan mengubah komponen atau styling yang tidak diperlukan.
+- Pertahankan tampilan visual sesuai screenshot referensi.
+
+## 5. QUALITY CONTROL
+
+Setelah revisi:
+1. Pastikan label tetap "IMPLEMENTASI SISTEM".
+2. Pastikan judul sesuai redaksi final.
+3. Pastikan deskripsi sesuai redaksi final.
+4. Periksa tidak ada kata penghubung yang dilarang.
+5. Pastikan seluruh tahapan implementasi tetap tercantum.
+6. Pastikan tampilan desktop dan mobile tidak mengalami kerusakan.
+7. Pastikan tidak ada perubahan pada section lain.
+
+## 6. LAPORAN PENYELESAIAN
+
+Laporkan:
+- Redaksi sebelum dan sesudah.
+- Field atau komponen yang diperbarui.
+- Hasil pemeriksaan tampilan.
+- Konfirmasi tidak ada perubahan di luar scope.
+
+**INSTRUKSI FINAL:**
+
+ONLY COPYWRITING REVISION.
+
+Jangan melakukan redesign. Jangan melakukan improvisasi redaksi. Jangan mengubah elemen visual. Implementasikan hanya teks final yang telah ditentukan.

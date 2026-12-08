@@ -1,0 +1,521 @@
+# REPLIT IMPLEMENTATION PROMPT
+# TARAMEDIC INTERACTIVE MODULE PREVIEW
+## CATEGORY: FARMASI
+## MODULE: PELAYANAN RESEP
+## PAGE: VERIFIKASI RESEP
+
+---
+
+### PART A — PROJECT OBJECTIVE
+
+Reconstruct the existing TARAMEDIC Farmasi — Pelayanan Resep workspace as an interactive frontend demonstration inside the existing Interactive Module Preview section of the company profile website.
+
+The actual TARAMEDIC Pharmacy application already exists.
+
+The task is to reproduce the existing interface faithfully and provide limited frontend-only interactions.
+
+This is NOT a redesign.
+This is NOT a new pharmacy management system.
+This is NOT a functional prescription verification system.
+
+The attached screenshot is the authoritative visual reference.
+
+### PART B — APPLICATION STRUCTURE
+
+#### 1. APPLICATION HEADER
+
+Reconstruct:
+- TARAMEDIC logo.
+- Breadcrumb: Farmasi > Pelayanan Resep.
+- Date and time.
+- WIB indicator.
+- Theme control.
+- Fullscreen.
+- Notifications.
+- User profile.
+
+Preserve the existing TARAMEDIC application layout.
+
+#### 2. PATIENT CONTEXT HEADER
+
+Reconstruct:
+- Kembali ke Antrean.
+- Patient avatar.
+- Patient information.
+- Patient context dropdown.
+
+PRIVACY:
+- Replace actual patient name with Pasien Demo.
+- Replace actual medical record number with DEMO-00001.
+- Do not reproduce actual patient identifiers.
+- Use generic demonstration information.
+
+#### 3. PHARMACY NAVIGATION TABS
+
+Reconstruct the six tabs:
+
+1. Ringkasan
+2. Resep
+3. Verifikasi
+4. Dispensing
+5. Serah Obat
+6. Riwayat
+
+Set Verifikasi as the initial active tab.
+
+Preserve:
+- Original tab order.
+- Icons.
+- Active underline.
+- Typography.
+- Spacing.
+- Border treatment.
+
+Tabs must be clickable.
+
+For tabs without supplied screenshots, provide a restrained demonstration state without inventing complete workflows.
+
+---
+
+### PART C — VERIFICATION WORKSPACE
+
+#### 4. TABS: TELAAH RESEP & KLARIFIKASI DOKTER
+
+Reconstruct the two-level navigation:
+- Telaah Resep.
+- Klarifikasi Dokter.
+
+Preserve the initial selected state shown in the screenshot.
+
+Also reproduce:
+- Klarifikasi status indicator.
+- Supporting information.
+- Original tab dimensions.
+
+Interaction:
+- Allow switching between the two tabs.
+- For Klarifikasi Dokter, provide a simple demonstration state only.
+- Do not implement actual doctor communication.
+
+#### 5. RINGKASAN RESEP & REVISI
+
+Reconstruct the summary panel:
+
+- Ringkasan Resep & Revisi.
+- Active revision indicator.
+- Supporting description.
+- Revisi tercatat.
+- Item berubah pada resep aktif.
+- Versi aktif.
+
+Preserve the original three summary cards and their arrangement.
+
+Use generic illustrative demonstration values.
+
+#### 6. RECIPE REVISION TIMELINE
+
+Reconstruct the vertical revision timeline.
+
+Visible structure:
+- Revisi 1 — Resep awal.
+- Revisi 2.
+- Revisi 3.
+
+Each revision card includes:
+- Revision number.
+- Revision title.
+- Date/time information.
+- Approval status.
+- Expand/collapse control.
+- Active revision indicator.
+
+The latest revision must initially be expanded.
+
+Preserve:
+- Timeline connector.
+- Numbered circular markers.
+- Active green styling.
+- Revision card borders.
+- Status badges.
+- Original spacing.
+
+All revision cards must be expandable and collapsible.
+
+#### 7. ACTIVE REVISION DETAILS
+
+Reconstruct the expanded revision detail.
+
+Components:
+- Alasan Revisi Dari Dokter.
+- Perbandingan item resep.
+- Item count changed.
+- Discontinued medication item.
+- Added medication item.
+- Approval information.
+- Catatan keputusan Farmasi.
+- Revision locked indicator.
+
+Preserve the visual distinction:
+- Discontinued items use the original red treatment.
+- Added items use the original green treatment.
+
+Use generic medication and demonstration data. Do not expose original patient-specific prescription or clinician information.
+
+The comparison must be visual only.
+
+No real medication changes or prescription processing.
+
+#### 8. REVISION APPROVAL INFORMATION
+
+Reconstruct the information strip showing:
+- Revision approval.
+- Pharmacist role.
+- Date/time.
+- Locked decision status.
+
+Use generic demonstration identity information.
+
+---
+
+### PART D — VERIFIKASI KLINIS & KEAMANAN OBAT
+
+#### 9. VERIFICATION PANEL
+
+Reconstruct:
+- Verifikasi Klinis & Keamanan Obat heading.
+- Supporting description.
+- Completion indicator.
+- Expand/collapse control.
+- Pilih Semua checkbox.
+
+Preserve the original panel structure.
+
+#### 10. VERIFICATION CHECKLIST
+
+Reconstruct all eight verification cards:
+
+1. Alergi obat.
+2. Interaksi obat.
+3. Duplikasi terapi.
+4. Kontraindikasi.
+5. Kesesuaian dosis.
+6. Rute pemberian.
+7. Kondisi khusus.
+8. Catatan dokter.
+
+Each card must contain:
+- Checkbox.
+- Icon.
+- Title.
+- Supporting explanation.
+- Status dropdown.
+
+Preserve the original 4-column grid arrangement on desktop.
+
+Interaction:
+- Checkbox selection.
+- Select all.
+- Individual status selection.
+- Visual completion indicator.
+- Expand/collapse section.
+
+Status choices may be explored visually.
+
+Do not implement actual clinical decision support.
+
+Do not evaluate real drug interactions, contraindications, or dosing.
+
+---
+
+### PART E — VERIFIKASI FARMASI PER ITEM OBAT
+
+#### 11. ITEM VERIFICATION PANEL
+
+Reconstruct:
+- Verifikasi Farmasi — Setiap Item Obat.
+- Supporting description.
+- Item summary.
+- Pilih Semua Item & Racikan.
+- Expand/collapse control.
+
+#### 12. MEDICATION ITEM CARD
+
+Reconstruct the visible medication item layout:
+
+- Checkbox.
+- Item number.
+- Medication name.
+- Quantity.
+- Preparation information.
+- Dosage instructions.
+- Dropdown control.
+- Verification status.
+
+Preserve the original card layout.
+
+Use generic demonstration medication names and values.
+
+Allow:
+- Item selection.
+- Select all.
+- Dropdown status changes.
+- Expand/collapse.
+
+Do not implement:
+- Stock deduction.
+- Medication reservation.
+- Lot selection.
+- Real prescription verification.
+- Dispensing.
+- Drug delivery.
+
+---
+
+### PART F — KEPUTUSAN & JEJAK TELAAH
+
+#### 13. DECISION PANEL
+
+Reconstruct:
+- Keputusan & Jejak Telaah.
+- Approval status.
+- Revision/version indicator.
+- Expand/collapse control.
+
+#### 14. SUMMARY CARDS
+
+Reconstruct:
+- Revisi / versi telaah.
+- Disimpan terakhir.
+- Sinkronisasi SATUSEHAT.
+
+Use demonstration-only content.
+
+Do not claim actual synchronization.
+
+#### 15. AUDIT HISTORY
+
+Reconstruct:
+- Riwayat audit semua revisi.
+- Expand/collapse interaction.
+- Original information hierarchy.
+
+Use generic demonstration records.
+
+Do not expose real personnel identities or actual audit information.
+
+#### 16. REVIEW ACTIONS
+
+Reconstruct:
+- Simpan Hasil Telaah.
+- Supporting status message.
+- Telaah Disetujui button.
+
+Both actions must provide visual feedback only.
+
+No actual approval.
+No actual data persistence.
+No actual audit record creation.
+
+---
+
+### PART G — ALUR INTERNAL FARMASI
+
+#### 17. INTERNAL WORKFLOW PANEL
+
+Reconstruct:
+- Alur Internal Farmasi heading.
+- Siap diserahkan status.
+- Expand/collapse control.
+- Original card design.
+
+Preserve the screenshot's initial state.
+
+Do not implement actual handoff, dispensing, or medication delivery.
+
+---
+
+### PART H — INTERACTION SPECIFICATION
+
+#### 18. PERMITTED INTERACTIONS
+
+All interactions must remain frontend-only.
+
+Allowed:
+- Switch pharmacy tabs.
+- Switch Telaah Resep and Klarifikasi Dokter.
+- Expand/collapse revision timeline.
+- Expand/collapse revision details.
+- Select verification checkboxes.
+- Select all.
+- Change verification status dropdowns.
+- Select individual medication items.
+- Expand/collapse decision history.
+- Expand/collapse internal pharmacy workflow.
+- Hover and focus feedback.
+- Demonstration-only button responses.
+
+All temporary selections must use local component state.
+
+No backend calls.
+
+No database operations.
+
+No prescription processing.
+
+No clinical decisions.
+
+### PART I — PRIVACY AND SAFETY
+
+#### 19. DEMONSTRATION MODE
+
+Replace operational claims with a clear but subtle indicator:
+
+"Mode Demonstrasi — Tidak ada data yang disimpan."
+
+Do not reproduce actual patient identity, clinician names, medical record numbers, or identifiable clinical notes.
+
+Use generic demonstration values for all prescription and revision details.
+
+Do not expose the original source data in hidden elements, source code, metadata, or application state.
+
+#### 20. STRICT FUNCTIONAL RESTRICTIONS
+
+Do not implement:
+- Real prescription approval.
+- Actual medication verification.
+- Actual drug interaction checking.
+- Real dosage calculations.
+- Real stock reservation.
+- Inventory deduction.
+- Dispensing.
+- Medication handoff.
+- Patient record updates.
+- SATUSEHAT synchronization.
+- Audit persistence.
+- Database integration.
+- Backend processing.
+
+---
+
+### PART J — PREVIEW FRAME
+
+#### 21. SCALING AND SCROLLING
+
+Reuse the existing Interactive Module Preview frame.
+
+Do not create another outer container.
+
+Requirements:
+- Preserve original desktop layout proportions.
+- Maintain the original pharmacy sidebar.
+- Proportional scaling.
+- Internal vertical scrolling.
+- Preserve card dimensions.
+- Maintain interactive click positions after scaling.
+- Avoid content clipping.
+- Avoid overlapping components.
+- Keep all visible sections accessible.
+
+Use actual HTML/CSS components.
+
+Do not use a flattened screenshot.
+
+The long workspace must remain scrollable inside the existing preview frame.
+
+---
+
+### PART K — IMPLEMENTATION ISOLATION
+
+#### 22. SCOPE RESTRICTIONS
+
+Only implement the Farmasi — Pelayanan Resep preview.
+
+Do not modify:
+- Pelayanan Pasien previews.
+- Pemeriksaan Perawat.
+- Pemeriksaan Dokter.
+- Existing company profile navigation.
+- Website header.
+- Pricing.
+- Footer.
+- Other module categories.
+- Actual TARAMEDIC production application.
+
+Use isolated components and scoped CSS.
+
+---
+
+### PART L — QUALITY CONTROL
+
+#### 23. VISUAL QC
+
+Compare against the attached screenshot.
+
+Verify:
+- Application header.
+- Patient context.
+- Pharmacy navigation tabs.
+- Telaah Resep and Klarifikasi Dokter.
+- Revision summary.
+- Revision timeline.
+- Medication comparison.
+- Clinical verification grid.
+- Individual medication verification.
+- Decision and audit history.
+- Internal pharmacy workflow.
+- Original card proportions.
+- Original colors and typography.
+
+#### 24. INTERACTION QC
+
+Test:
+- Tab switching.
+- Revision accordion.
+- Checklist selections.
+- Select all.
+- Dropdown statuses.
+- Medication item selection.
+- Decision history.
+- Internal workflow.
+- Button feedback.
+- Vertical scrolling.
+
+#### 25. PRIVACY QC
+
+Verify:
+- No actual patient identity.
+- No original medical record number.
+- No actual clinician identifiers.
+- No original patient-specific prescription details.
+- No actual audit information.
+- No real data persistence.
+
+#### 26. REGRESSION QC
+
+Confirm:
+- Existing previews remain unchanged.
+- Existing website navigation remains unchanged.
+- Existing preview frame dimensions remain unchanged.
+- Production TARAMEDIC application remains untouched.
+
+---
+
+### FINAL ACCEPTANCE
+
+Deliver one faithful interactive reconstruction of the TARAMEDIC Farmasi — Pelayanan Resep workspace, initially displaying the Verifikasi tab.
+
+Preserve the original application appearance.
+
+Allow limited frontend-only interactions.
+
+Protect patient privacy.
+
+Do not implement actual pharmacy operations.
+
+FINAL PRINCIPLE:
+
+REPLICATE THE EXISTING PHARMACY WORKSPACE.
+PRESERVE THE ORIGINAL INTERFACE.
+ALLOW INTERACTION-ONLY EXPLORATION.
+PROTECT PATIENT INFORMATION.
+DO NOT EXECUTE PHARMACY OPERATIONS.

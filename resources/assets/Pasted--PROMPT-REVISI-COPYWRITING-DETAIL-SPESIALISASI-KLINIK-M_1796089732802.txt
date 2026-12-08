@@ -1,0 +1,147 @@
+# PROMPT REVISI COPYWRITING — DETAIL SPESIALISASI KLINIK MATA TARAMEDIC
+
+## 1. TUJUAN
+
+Lakukan revisi redaksi pada detail panel spesialisasi Klinik Mata (Oftalmologi) di section Ekosistem Solusi TARAMEDIC.
+
+Redaksi existing masih terlalu umum dan belum menggambarkan cakupan menu yang tersedia pada sistem TARAMEDIC.
+
+Gunakan screenshot sidebar sistem TARAMEDIC sebagai referensi utama untuk memahami cakupan menu dan layanan yang dikelola.
+
+Tujuan revisi:
+- Menampilkan positioning TARAMEDIC sebagai sistem informasi manajemen klinik mata.
+- Mengomunikasikan cakupan pengelolaan sistem secara profesional.
+- Menggunakan bahasa marketing yang mudah dipahami pemilik klinik, dokter, dan calon pelanggan.
+- Menghindari redaksi seperti dokumentasi teknis aplikasi.
+- Membuat informasi lebih ringkas, informatif, dan menarik.
+
+## 2. REDAKSI FINAL YANG DIGUNAKAN
+
+Nama:
+**Klinik Mata (Oftalmologi)**
+
+Headline:
+**Satu Sistem untuk Mengelola Seluruh Aktivitas Klinik Mata.**
+
+Deskripsi:
+
+TARAMEDIC membantu klinik mata mengelola pelayanan pasien, pemeriksaan dokter, rekam medis elektronik, tindakan medis, layanan optik, farmasi, persediaan, hingga administrasi dan keuangan klinik dalam satu sistem.
+
+Subheading:
+**CAKUPAN PENGELOLAAN SISTEM**
+
+## 3. KELOMPOK CAKUPAN PENGELOLAAN
+
+Tampilkan cakupan sistem dalam bentuk kartu ikon yang rapi, bukan paragraf panjang.
+
+Gunakan pengelompokan berikut:
+
+### Pelayanan Pasien
+- Antrean
+- Pendaftaran
+- Rujukan
+
+### Rekam Medis dan Pelayanan Klinis
+- Rekam Medis
+- RME Dokter Mata
+- Rawat Jalan
+
+### Pelayanan Medis Lanjutan
+- Rawat Inap
+- Operasi
+- IGD
+
+### Farmasi dan Optik
+- Farmasi
+- Optik
+
+### Persediaan
+- Inventory
+
+### Keuangan
+- Kasir
+- Akunting
+
+### Administrasi dan Pendukung
+- BPJS
+- Administrator
+- RO
+
+CATATAN:
+Gunakan nama menu sebagaimana terdapat pada sistem existing. Jangan mengarang kepanjangan atau fungsi RO apabila belum dikonfirmasi.
+
+## 4. DESAIN UI/UX
+
+Pertahankan desain detail panel existing dengan penyempurnaan berikut:
+
+- Ikon utama menggunakan eye dengan warna cyan #01A5D0.
+- Judul Klinik Mata (Oftalmologi) tetap dipertahankan.
+- Headline menggunakan font lebih tegas dan profesional.
+- Deskripsi menggunakan body text yang nyaman dibaca.
+- Subheading menggunakan uppercase dengan ukuran proporsional.
+- Cakupan pengelolaan menggunakan kartu ikon.
+- Ikon menggunakan Lucide outline yang konsisten.
+- Background putih atau light blue.
+- Border tipis dengan warna #DCEAF2.
+- Border radius 12–16 px.
+- Gunakan spacing yang konsisten.
+- Hindari tampilan seperti sidebar aplikasi atau daftar menu administratif.
+
+## 5. CTA REQUEST DEMO — WAJIB DIPERTAHANKAN
+
+Pertahankan tombol:
+
+**Request Demo**
+
+Ketentuan:
+- Jangan mengubah label.
+- Jangan mengubah ikon kalender.
+- Pertahankan warna cyan #01A5D0.
+- Pertahankan posisi dan styling existing.
+- Pertahankan fungsi, modal, form, routing, dan integrasi Request Demo yang sudah berjalan.
+- Jangan membuat tombol atau form Request Demo baru.
+- Jangan mengganti dengan tombol Hubungi Kami atau Konsultasi.
+
+## 6. BATASAN IMPLEMENTASI
+
+Perubahan hanya dilakukan pada redaksi dan tampilan detail panel Klinik Mata.
+
+JANGAN mengubah:
+- Navbar.
+- Hero section.
+- Tiga kategori utama Ekosistem Solusi.
+- Struktur Specialty Explorer.
+- Daftar 12 spesialisasi.
+- Interaksi pemilihan spesialisasi.
+- Fungsi Request Demo.
+- Section website lainnya.
+- Backend, API, database, dan routing.
+
+Jangan menambahkan klaim fitur yang belum tersedia.
+
+Khusus Rawat Inap, jangan memasarkan sebagai fitur siap digunakan karena masih dalam tahap pengembangan.
+
+## 7. ACCEPTANCE CRITERIA
+
+Implementasi dinyatakan selesai apabila:
+
+1. Headline dan deskripsi sudah menggunakan redaksi final.
+2. Cakupan sistem tergambar lebih jelas.
+3. Nama menu sesuai dengan sistem existing.
+4. Tampilan lebih berorientasi marketing.
+5. Ikon dan kartu konsisten dengan identitas TARAMEDIC.
+6. Request Demo tetap berfungsi.
+7. Tidak ada perubahan pada section lain.
+8. Tidak ada klaim fitur yang belum tersedia.
+
+## 8. FINAL INSTRUCTION
+
+Implementasikan langsung pada source code existing.
+
+Jangan hanya membuat mockup atau rekomendasi.
+
+Gunakan screenshot sidebar sistem TARAMEDIC sebagai referensi menu dan screenshot detail panel sebagai referensi komponen yang harus diperbaiki.
+
+Setelah selesai, laporkan file yang diubah dan hasil pengujian.
+
+Prioritaskan tampilan website marketing yang profesional, ringkas, dan berorientasi pada kebutuhan calon pelanggan TARAMEDIC.

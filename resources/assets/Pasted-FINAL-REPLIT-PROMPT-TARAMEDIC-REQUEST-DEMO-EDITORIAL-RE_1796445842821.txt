@@ -1,0 +1,773 @@
+FINAL REPLIT PROMPT
+
+TARAMEDIC — REQUEST DEMO
+
+EDITORIAL REVISION & COPYWRITING QUALITY CONTROL
+
+1. OBJECTIVE
+
+Lakukan pembaruan editorial dan copywriting secara menyeluruh pada halaman Request Demo website TARAMEDIC berdasarkan standar komunikasi dan konten final yang telah ditetapkan.
+
+Fokus pekerjaan:
+
+1. Memperbaiki headline dan subheadline.
+2. Memperbaiki seluruh deskripsi section.
+3. Menyempurnakan judul dan deskripsi setiap tahapan formulir.
+4. Memperbaiki field label, placeholder, helper text, dan pilihan dropdown.
+5. Memperbaiki informasi tindak lanjut melalui WhatsApp.
+6. Menyempurnakan tombol, validation message, error message, dan success state.
+7. Memastikan konsistensi terminologi di seluruh halaman.
+8. Memastikan bahasa Indonesia terdengar profesional, natural, dan komunikatif.
+
+PENTING:
+
+Jangan hanya mengganti beberapa kalimat yang terlihat pada halaman utama.
+
+Lakukan audit seluruh sumber teks pada halaman Request Demo, termasuk reusable components, form configuration, translation files, dan komponen responsif.
+
+Gunakan copywriting final dalam instruksi ini sebagai sumber konten utama.
+
+---
+
+2. EDITORIAL STANDARD — WAJIB DIIKUTI
+
+A. Karakter Bahasa
+
+Gunakan bahasa dengan karakter:
+
+- Profesional.
+- Natural.
+- Komunikatif.
+- Institusional.
+- Informatif.
+- Ringkas.
+- Mudah dipahami.
+- Tidak kaku.
+- Tidak terasa seperti hasil terjemahan otomatis.
+- Tidak menggunakan gaya bahasa robotik.
+
+Bahasa harus sesuai untuk komunikasi perusahaan teknologi kesehatan kepada pemilik, direktur, penanggung jawab, dan pengelola fasilitas pelayanan kesehatan.
+
+B. Larangan Penggunaan Kata dan Frasa
+
+JANGAN menggunakan:
+
+- Anda.
+- Klinik Anda.
+- Fasilitas Kesehatan Anda.
+- Operasional Klinik Anda.
+- Kebutuhan Klinik Anda.
+- Alur Kerja Klinik Anda.
+- Lihat Bagaimana.
+- Ceritakan kepada Kami secara berulang.
+- Frasa personal lain yang tidak sesuai dengan karakter komunikasi institusional TARAMEDIC.
+
+Jangan mengganti frasa tersebut hanya dengan susunan kalimat yang secara makna tetap menggunakan sapaan personal.
+
+C. Terminologi Utama
+
+Gunakan terminologi berikut sesuai konteks:
+
+- Fasilitas Pelayanan Kesehatan.
+- Fasilitas.
+- Pengelola Fasilitas.
+- Penanggung Jawab.
+- Kebutuhan Operasional.
+- Kondisi Sistem Saat Ini.
+- Proses Pelayanan.
+- Demonstrasi Sistem.
+- Preferensi Jadwal.
+- Tim TARAMEDIC.
+- Sistem Informasi Klinik.
+
+Gunakan istilah "Fasilitas Pelayanan Kesehatan" sebagai padanan institusional utama.
+
+Namun, jangan memaksakan istilah tersebut dalam setiap kalimat. Gunakan variasi seperti "fasilitas", "pengelola", "operasional", dan "proses pelayanan" apabila konteks sudah jelas.
+
+Hindari pengulangan istilah panjang yang membuat kalimat terasa kaku.
+
+---
+
+3. HERO SECTION — REPLACE COPY EXISTING
+
+Eyebrow:
+
+REQUEST DEMO
+
+Headline:
+
+Kenali TARAMEDIC dan Solusi Digital untuk Fasilitas Pelayanan Kesehatan
+
+Description:
+
+Kenali fitur, alur pelayanan, dan kemampuan TARAMEDIC melalui sesi demonstrasi sesuai kebutuhan operasional fasilitas pelayanan kesehatan.
+
+Primary CTA:
+
+Mulai Ajukan Demo
+
+HAPUS headline lama:
+
+"Lihat TARAMEDIC dalam Alur Kerja Klinik Anda".
+
+Jangan membuat headline alternatif tanpa persetujuan.
+
+Pastikan headline tampil proporsional pada desktop dan mobile, dengan line-height dan lebar teks yang sesuai.
+
+---
+
+4. DEMO PROCESS SECTION
+
+Heading:
+
+Bagaimana Proses Demonstrasi Berlangsung?
+
+Description:
+
+Setiap permintaan akan ditinjau agar demonstrasi dapat dipersiapkan sesuai kebutuhan dan ruang lingkup operasional fasilitas pelayanan kesehatan.
+
+Tahapan:
+
+01 — Lengkapi Informasi Fasilitas
+
+Sampaikan informasi penanggung jawab dan profil fasilitas pelayanan kesehatan.
+
+02 — Identifikasi Kebutuhan Operasional
+
+Informasikan kondisi sistem saat ini, kendala yang dihadapi, serta proses yang ingin ditingkatkan.
+
+03 — Koordinasi Demonstrasi
+
+Tentukan metode demonstrasi dan sampaikan preferensi waktu pelaksanaan.
+
+04 — Konfirmasi dan Pelaksanaan
+
+Tim TARAMEDIC akan menghubungi melalui nomor WhatsApp yang dicantumkan untuk koordinasi dan konfirmasi demonstrasi.
+
+Pastikan setiap deskripsi singkat dan mudah dibaca pada mobile.
+
+---
+
+5. FORM INTRODUCTION
+
+Eyebrow:
+
+DEMONSTRASI PRODUK
+
+Heading:
+
+Kenali Kebutuhan Operasional
+
+Description:
+
+Lengkapi informasi berikut agar demonstrasi dapat dipersiapkan sesuai profil, kondisi, dan kebutuhan fasilitas pelayanan kesehatan.
+
+Jangan menggunakan:
+
+"Kenali Kebutuhan Klinik Anda".
+
+---
+
+6. MULTI-STEP FORM — FINAL COPY
+
+Pertahankan lima tahapan formulir existing.
+
+STEP 01 — INFORMASI PENANGGUNG JAWAB
+
+Title:
+
+Informasi Penanggung Jawab
+
+Description:
+
+Informasi kontak diperlukan agar tim TARAMEDIC dapat berkoordinasi mengenai permintaan demonstrasi.
+
+Fields:
+
+Nama Lengkap
+
+Placeholder:
+Masukkan nama lengkap.
+
+Jabatan
+
+Placeholder:
+Contoh: Pemilik Fasilitas, Direktur, atau Manajer Operasional.
+
+Email Aktif
+
+Placeholder:
+Masukkan alamat email aktif.
+
+Nomor WhatsApp
+
+Placeholder:
+Contoh: 0812 3456 7890.
+
+Helper text:
+
+Pastikan nomor WhatsApp aktif dan dapat dihubungi untuk koordinasi serta konfirmasi demonstrasi.
+
+STEP 02 — PROFIL FASILITAS PELAYANAN KESEHATAN
+
+Title:
+
+Profil Fasilitas Pelayanan Kesehatan
+
+Description:
+
+Informasi ini membantu tim memahami jenis layanan, skala operasional, dan karakteristik fasilitas.
+
+Fields:
+
+Nama Fasilitas Pelayanan Kesehatan
+
+Placeholder:
+Masukkan nama fasilitas.
+
+Jenis Fasilitas Pelayanan Kesehatan
+
+Placeholder:
+Pilih jenis fasilitas.
+
+Pilihan:
+
+- Klinik Pratama
+- Klinik Utama
+- Klinik Spesialis
+- Klinik Gigi
+- Klinik Mata
+- Lainnya
+
+Status Operasional
+
+Placeholder:
+Pilih status operasional.
+
+Pilihan:
+
+- Sudah beroperasi
+- Dalam tahap persiapan pembukaan
+- Belum beroperasi
+- Sedang mengembangkan layanan atau cabang
+
+Jumlah Lokasi atau Cabang
+
+Placeholder:
+Contoh: 1.
+
+Alamat Fasilitas
+
+Placeholder:
+Masukkan alamat lengkap.
+
+Kota/Kabupaten
+
+Placeholder:
+Masukkan kota atau kabupaten.
+
+Provinsi
+
+Placeholder:
+Pilih provinsi.
+
+Jumlah Dokter
+
+Placeholder:
+Masukkan perkiraan jumlah dokter.
+
+Jumlah Perawat
+
+Placeholder:
+Masukkan perkiraan jumlah perawat.
+
+Rata-rata Kunjungan Pasien per Hari
+
+Placeholder:
+Contoh: 30 pasien.
+
+STEP 03 — KONDISI SISTEM DAN KEBUTUHAN OPERASIONAL
+
+Title:
+
+Kondisi Sistem dan Kebutuhan Operasional
+
+Description:
+
+Kenali kondisi pengelolaan saat ini, termasuk sistem yang digunakan dan proses yang masih perlu ditingkatkan.
+
+Pertanyaan:
+
+Bagaimana Kondisi Penggunaan Sistem Saat Ini?
+
+Pilihan:
+
+- Sudah menggunakan sistem informasi klinik.
+- Menggunakan beberapa aplikasi terpisah.
+- Masih menggunakan pencatatan manual.
+- Belum memiliki sistem informasi.
+- Sedang mengevaluasi sistem alternatif.
+
+Nama Sistem yang Digunakan
+
+Placeholder:
+Masukkan nama sistem saat ini.
+
+Helper text:
+
+Opsional. Informasi ini membantu tim memahami sistem yang telah digunakan.
+
+Lama Penggunaan Sistem
+
+Placeholder:
+Pilih durasi penggunaan.
+
+Pilihan:
+
+- Kurang dari 1 tahun
+- 1–2 tahun
+- 3–5 tahun
+- Lebih dari 5 tahun
+- Tidak relevan
+
+Aplikasi yang Digunakan
+
+Placeholder:
+Sebutkan aplikasi yang digunakan untuk mengelola operasional.
+
+Proses yang Belum Terintegrasi
+
+Placeholder:
+Jelaskan proses yang masih dikelola secara terpisah.
+
+Pertanyaan:
+
+Apa Alasan Utama Mencari atau Mengevaluasi Sistem Informasi?
+
+Description:
+
+Pilih alasan yang paling menggambarkan kebutuhan saat ini.
+
+Pilihan:
+
+- Fasilitas baru akan beroperasi.
+- Memulai digitalisasi operasional.
+- Sistem saat ini belum memenuhi kebutuhan.
+- Mempertimbangkan pergantian sistem.
+- Membutuhkan integrasi antarbagian.
+- Membutuhkan fitur atau modul tambahan.
+- Meningkatkan efisiensi operasional.
+- Mengembangkan layanan atau cabang.
+- Alasan lainnya.
+
+Kendala Operasional
+
+Placeholder:
+
+Jelaskan kendala utama dalam pengelolaan pelayanan atau administrasi.
+
+Proses yang Ingin Ditingkatkan
+
+Placeholder:
+
+Sebutkan proses operasional yang menjadi prioritas untuk ditingkatkan.
+
+STEP 04 — KEBUTUHAN DEMONSTRASI
+
+Title:
+
+Kebutuhan Demonstrasi
+
+Description:
+
+Pilih area sistem yang ingin menjadi fokus pembahasan dalam demonstrasi.
+
+Pertanyaan:
+
+Fitur dan Modul yang Ingin Dipelajari
+
+Pilihan:
+
+- Pendaftaran dan Antrean
+- Rekam Medis Elektronik
+- Pemeriksaan Perawat
+- Pemeriksaan Dokter
+- Tindakan Klinis
+- Farmasi
+- Laboratorium
+- Radiologi
+- Kasir dan Keuangan
+- Persediaan dan Pengadaan
+- Laporan dan Dashboard
+- Integrasi Layanan Kesehatan
+- Gambaran Keseluruhan Sistem
+- Belum Menentukan Kebutuhan
+
+Kebutuhan Khusus
+
+Placeholder:
+
+Sampaikan kebutuhan atau proses operasional tertentu sebagai bahan persiapan demonstrasi.
+
+METODE DEMONSTRASI
+
+Online Demo
+
+Description:
+
+Demonstrasi melalui pertemuan daring menggunakan platform yang disepakati.
+
+Pilihan:
+
+- Zoom
+- Google Meet
+- Fleksibel
+
+On-site Demo
+
+Description:
+
+Demonstrasi secara langsung di lokasi fasilitas setelah koordinasi dan konfirmasi.
+
+Alamat Lokasi Demonstrasi
+
+Placeholder:
+Masukkan alamat lokasi demonstrasi.
+
+Kota/Kabupaten
+
+Placeholder:
+Masukkan kota atau kabupaten.
+
+Provinsi
+
+Placeholder:
+Pilih provinsi.
+
+Tautan Google Maps
+
+Placeholder:
+Masukkan tautan lokasi Google Maps.
+
+Helper text:
+
+Tautan lokasi bersifat opsional dan membantu tim mengidentifikasi alamat demonstrasi.
+
+Catatan Lokasi
+
+Placeholder:
+Tambahkan informasi akses atau petunjuk menuju lokasi.
+
+STEP 05 — PREFERENSI JADWAL DEMONSTRASI
+
+Title:
+
+Preferensi Jadwal Demonstrasi
+
+Description:
+
+Sampaikan waktu yang diharapkan untuk membantu proses koordinasi pelaksanaan demonstrasi.
+
+Tanggal Preferensi
+
+Placeholder:
+Pilih tanggal.
+
+Waktu Preferensi
+
+Pilihan:
+
+- 09.00–10.00 WIB
+- 10.00–11.00 WIB
+- 13.00–14.00 WIB
+- 14.00–15.00 WIB
+- Fleksibel
+
+Zona Waktu
+
+Default:
+WIB (UTC+7).
+
+Catatan Jadwal
+
+Placeholder:
+Tambahkan informasi terkait waktu pelaksanaan demonstrasi.
+
+Checkbox:
+
+Belum menentukan jadwal demonstrasi.
+
+Helper text:
+
+Tanggal dan waktu merupakan preferensi awal. Tim TARAMEDIC akan menghubungi untuk koordinasi dan konfirmasi jadwal.
+
+---
+
+7. FORM NAVIGATION AND BUTTON COPY
+
+Gunakan istilah secara konsisten:
+
+Previous:
+Kembali.
+
+Next:
+Lanjut.
+
+Review:
+Periksa Kembali.
+
+Edit:
+Ubah Informasi.
+
+Submit:
+Kirim Permintaan Demo.
+
+Loading:
+Mengirim Permintaan...
+
+Error:
+Permintaan belum dapat dikirim. Periksa kembali informasi dan coba beberapa saat lagi.
+
+Success:
+Permintaan Demo Berhasil Dikirim.
+
+Jangan mencampur istilah bahasa Indonesia dan bahasa Inggris dalam satu rangkaian kontrol, kecuali nama platform atau istilah produk.
+
+---
+
+8. WHATSAPP FOLLOW-UP COPY
+
+Informasi ini harus terlihat sebelum tombol submit.
+
+Heading:
+
+Informasi Tindak Lanjut
+
+Description:
+
+Setelah permintaan diterima, tim TARAMEDIC akan meninjau informasi yang disampaikan dan menghubungi melalui nomor WhatsApp yang dicantumkan untuk membahas kebutuhan serta mengonfirmasi jadwal demonstrasi.
+
+Pastikan nomor WhatsApp aktif dan dapat dihubungi.
+
+Jangan menyembunyikan informasi ini di dalam FAQ.
+
+Nomor WhatsApp wajib untuk Request Demo.
+
+Nomor yang dikirim harus disimpan di database dan ditampilkan pada detail lead CMS.
+
+Jangan menyatakan pesan WhatsApp telah terkirim jika tidak ada integrasi pengiriman yang benar-benar berjalan.
+
+---
+
+9. SUCCESS STATE
+
+Title:
+
+Permintaan Demo Berhasil Dikirim
+
+Description:
+
+Terima kasih atas ketertarikan terhadap TARAMEDIC.
+
+Permintaan demonstrasi telah berhasil diterima. Tim TARAMEDIC akan meninjau informasi dan kebutuhan fasilitas, kemudian menghubungi melalui nomor WhatsApp yang dicantumkan untuk membahas tindak lanjut dan konfirmasi jadwal demonstrasi.
+
+Subheading:
+
+Apa yang Perlu Dilakukan Selanjutnya?
+
+01 — Pastikan Nomor WhatsApp Aktif.
+
+Pastikan nomor yang dicantumkan dapat menerima pesan atau panggilan.
+
+02 — Tunggu Komunikasi dari Tim TARAMEDIC.
+
+Tim kami akan menghubungi melalui nomor WhatsApp terdaftar untuk menindaklanjuti permintaan.
+
+03 — Koordinasikan Jadwal.
+
+Diskusikan waktu, metode, dan teknis demonstrasi bersama tim TARAMEDIC.
+
+04 — Ikuti Sesi Demonstrasi.
+
+Demonstrasi dilaksanakan setelah jadwal dan teknis pelaksanaan disepakati.
+
+Important notice:
+
+Pengiriman formulir belum berarti jadwal demonstrasi terkonfirmasi. Jadwal ditetapkan setelah koordinasi dengan tim TARAMEDIC.
+
+Closing:
+
+Tidak perlu mengirimkan permintaan demo kembali selama permintaan sebelumnya masih dalam proses tindak lanjut.
+
+CTA:
+
+Kembali ke Beranda.
+
+---
+
+10. FAQ COPYWRITING
+
+Heading:
+
+Pertanyaan Seputar Demonstrasi TARAMEDIC
+
+FAQ 1:
+
+Apakah demonstrasi TARAMEDIC dikenakan biaya?
+
+Answer:
+
+Informasi mengenai ketentuan demonstrasi dapat diperoleh melalui koordinasi dengan tim TARAMEDIC.
+
+FAQ 2:
+
+Apakah demonstrasi dapat dilakukan secara online?
+
+Answer:
+
+Ya. Demonstrasi dapat dikoordinasikan secara daring melalui platform pertemuan virtual yang disepakati.
+
+FAQ 3:
+
+Apakah tersedia demonstrasi langsung di lokasi fasilitas?
+
+Answer:
+
+Demonstrasi on-site dapat diajukan dengan menyampaikan informasi lokasi. Pelaksanaannya menyesuaikan koordinasi dan konfirmasi tim TARAMEDIC.
+
+FAQ 4:
+
+Apakah demonstrasi dapat difokuskan pada modul tertentu?
+
+Answer:
+
+Ya. Kebutuhan dan modul prioritas dapat disampaikan melalui formulir agar tim dapat mempersiapkan materi demonstrasi secara lebih relevan.
+
+FAQ 5:
+
+Apakah pengiriman formulir berarti jadwal langsung terkonfirmasi?
+
+Answer:
+
+Tidak. Pengiriman formulir merupakan permintaan demonstrasi. Tim TARAMEDIC akan menghubungi melalui nomor WhatsApp yang dicantumkan untuk koordinasi dan konfirmasi jadwal.
+
+FAQ 6:
+
+Bagaimana jika fasilitas belum memiliki sistem informasi?
+
+Answer:
+
+Permintaan demonstrasi tetap dapat diajukan. Informasi mengenai tahap operasional dan kebutuhan digitalisasi akan menjadi dasar pembahasan.
+
+FAQ 7:
+
+Bagaimana jika fasilitas sudah menggunakan sistem lain?
+
+Answer:
+
+Demonstrasi tetap dapat diajukan untuk mengeksplorasi kemampuan TARAMEDIC dan mengevaluasi kesesuaian sistem dengan kebutuhan operasional.
+
+---
+
+11. GLOBAL EDITORIAL QUALITY CONTROL
+
+Lakukan pencarian terhadap seluruh teks yang berkaitan dengan halaman Request Demo.
+
+Periksa:
+
+- Page source.
+- React/Vue components sesuai stack existing.
+- Reusable form components.
+- Form configuration.
+- Translation files.
+- CMS-configured content.
+- Validation messages.
+- Error messages.
+- Success messages.
+- Responsive content.
+- Accessibility labels.
+- Tooltip dan helper text.
+
+Pastikan tidak ada teks lama yang masih ditampilkan pada mobile atau desktop.
+
+Jangan menggunakan blind string replacement yang merusak tata bahasa.
+
+Baca ulang setiap kalimat setelah revisi.
+
+---
+
+12. RESPONSIVE COPY QUALITY
+
+Periksa pada:
+
+- 1440px desktop.
+- 1280px desktop.
+- 768px tablet.
+- 430px mobile.
+- 390px mobile.
+- 360px mobile.
+
+Pastikan:
+
+- Headline tidak terpotong secara buruk.
+- Deskripsi tidak terlalu padat.
+- Form label tetap terbaca.
+- Helper text tidak terlalu kecil.
+- Button tidak memotong teks.
+- Tidak terjadi horizontal overflow.
+- Tidak ada teks lama yang muncul pada tampilan mobile.
+
+---
+
+13. SCOPE CONTROL
+
+Pekerjaan ini merupakan editorial refinement.
+
+Jangan:
+
+- Membangun ulang seluruh halaman.
+- Mengubah database tanpa kebutuhan.
+- Mengubah API.
+- Menghapus data existing.
+- Mengubah workflow form yang sudah berfungsi.
+- Mengganti route.
+- Membuat CRM baru.
+- Mengubah header dan footer global.
+- Mengubah halaman website lain tanpa kebutuhan yang jelas.
+
+Pertahankan desain dan fungsi existing yang sudah benar.
+
+---
+
+14. FINAL ACCEPTANCE CRITERIA
+
+Hasil akhir harus memenuhi:
+
+1. Seluruh copywriting menggunakan konten final.
+2. Tidak ada kata "Anda".
+3. Tidak ada frasa "Klinik Anda".
+4. Tidak ada frasa "Lihat Bagaimana".
+5. Terminologi Fasilitas Pelayanan Kesehatan digunakan secara tepat.
+6. Bahasa Indonesia profesional dan natural.
+7. Tidak ada kalimat yang terasa seperti terjemahan otomatis.
+8. Seluruh lima tahap memiliki istilah konsisten.
+9. WhatsApp follow-up dijelaskan dengan jelas.
+10. Success state memberi arahan tindakan selanjutnya.
+11. Tidak ada duplikasi konten yang tidak perlu.
+12. Fungsi form, CMS, database, dan responsive layout tetap berjalan.
+
+REQUIRED IMPLEMENTATION REPORT
+
+Setelah selesai, berikan:
+
+- Daftar file yang diubah.
+- Daftar copywriting yang diperbarui.
+- Hasil pencarian frasa terlarang.
+- Status konsistensi bahasa.
+- Hasil pengujian desktop dan mobile.
+- Konfirmasi bahwa fungsi form existing tidak terganggu.
+- Kendala yang masih tersisa.
+
+DELIVERABLE:
+
+A fully proofread, professionally refined, natural Indonesian Request Demo experience that follows the approved TARAMEDIC editorial standard without breaking existing application functionality.

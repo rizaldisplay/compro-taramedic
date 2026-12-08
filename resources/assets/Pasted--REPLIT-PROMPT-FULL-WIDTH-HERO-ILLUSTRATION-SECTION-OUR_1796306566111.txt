@@ -1,0 +1,110 @@
+# REPLIT PROMPT — FULL WIDTH HERO ILLUSTRATION
+## SECTION: OUR STORY — MENGAPA TARAMEDIC DIKEMBANGKAN?
+
+Lakukan revisi layout ilustrasi pada section **Our Story — Mengapa TARAMEDIC Dikembangkan?** berdasarkan screenshot yang dilampirkan.
+
+### 1. MASALAH EXISTING
+
+Saat ini ilustrasi healthcare technology hanya mengisi sebagian area sebelah kiri karena dibatasi oleh container kolom.
+
+Akibatnya:
+- Ilustrasi terlihat terlalu kecil.
+- Area visual section kurang maksimal.
+- Komposisi antara ilustrasi dan teks kurang seimbang.
+- Ilustrasi belum memberikan kesan full-width hero visual.
+
+### 2. PERUBAHAN LAYOUT — FULL WIDTH
+
+Ubah pendekatan visual menjadi **Full-Width Background Illustration**.
+
+Ketentuan:
+- Ilustrasi harus membentang dari sisi kiri hingga sisi kanan section.
+- Jangan membatasi gambar hanya pada kolom kiri.
+- Gunakan ilustrasi sebagai visual layer dengan lebar 100% section.
+- Gunakan position relative pada section dan position absolute pada image layer jika diperlukan.
+- Image width: 100%.
+- Image height: 100%.
+- Gunakan object-fit: cover dengan object-position yang disesuaikan agar objek utama tidak terpotong.
+- Pertahankan rasio dan kualitas ilustrasi.
+- Jangan meregangkan atau mendistorsi gambar.
+
+### 3. KOMPOSISI VISUAL
+
+Gunakan ilustrasi sebagai background visual full-width.
+
+Atur komposisi:
+- Area kiri: ilustrasi healthcare technology terlihat lebih dominan.
+- Area tengah: laptop dan jaringan sistem medis tetap terlihat jelas.
+- Area kanan: ilustrasi berangsur memudar menggunakan soft gradient agar teks tetap mudah dibaca.
+
+Tambahkan blending:
+- Soft ice blue background.
+- Radial cyan glow secara subtle.
+- Gradient fade menuju area teks.
+- Hindari batas gambar yang terlihat seperti potongan atau tempelan.
+
+### 4. KONTEN TEKS
+
+Pertahankan seluruh konten existing tanpa perubahan:
+
+- OUR STORY
+- Mengapa TARAMEDIC Dikembangkan?
+- Seluruh paragraf deskripsi yang berada di sisi kanan.
+
+Teks tetap menggunakan HTML/CSS existing, bukan menjadi bagian dari gambar.
+
+Pastikan teks memiliki z-index lebih tinggi daripada visual background agar selalu terbaca.
+
+### 5. UKURAN DAN SPACING
+
+- Section menggunakan width: 100%.
+- Hilangkan max-width yang membatasi image wrapper.
+- Jangan memberikan padding horizontal berlebihan pada image layer.
+- Tinggi section disesuaikan dengan konten.
+- Hindari cropping pada objek utama ilustrasi.
+- Pastikan ilustrasi tidak terpotong pada bagian bawah.
+- Pertahankan keseimbangan antara visual dan konten teks.
+
+### 6. RESPONSIVE
+
+Desktop:
+- Ilustrasi membentang sepanjang section.
+- Visual utama dominan di sebelah kiri dan tengah.
+- Teks tetap terbaca di sebelah kanan.
+
+Tablet:
+- Sesuaikan skala ilustrasi dan posisi objek.
+- Pastikan tidak bertabrakan dengan teks.
+
+Mobile:
+- Jangan memaksakan background full-width desktop.
+- Atur ilustrasi secara responsif di bawah heading atau di antara heading dan deskripsi sesuai ruang yang tersedia.
+- Gunakan width 100% dan height auto.
+- Jangan sampai objek utama terpotong.
+
+### 7. BATASAN IMPLEMENTASI
+
+- Hanya modifikasi section Our Story.
+- Jangan mengubah redaksi copywriting.
+- Jangan mengganti ilustrasi dengan gambar lain.
+- Gunakan asset ilustrasi existing.
+- Jangan mengubah section lain.
+- Jangan mengubah navbar dan footer.
+- Pertahankan font Roboto dan identitas warna TAR​AMEDIC.
+
+### 8. ACCEPTANCE CRITERIA
+
+1. Ilustrasi membentang full-width sepanjang section.
+2. Tidak lagi terkunci pada kolom kiri.
+3. Tidak ada ruang kosong yang tidak disengaja.
+4. Objek utama ilustrasi tetap terlihat utuh.
+5. Area teks tetap terbaca jelas.
+6. Tidak ada distorsi gambar.
+7. Tidak ada cropping yang merusak komposisi.
+8. Desktop dan mobile responsif.
+
+**INSTRUKSI FINAL:**
+
+Gunakan screenshot existing sebagai acuan. Fokus mengubah ilustrasi dari visual terbatas dalam satu kolom menjadi full-width visual layer yang menyatu dengan keseluruhan background section.
+
+Jangan mengubah konten atau membuat ulang ilustrasi. Prioritaskan full-width coverage, seamless blending, dan keseimbangan visual.

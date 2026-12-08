@@ -1,0 +1,411 @@
+TASK: REVISI WEBSITE TARAMEDIC – REGULATORY-BASED INFORMATION & UI/UX IMPROVEMENT
+
+1. TUJUAN PEKERJAAN
+
+Lakukan audit dan perbaikan pada halaman pemilihan solusi fasilitas kesehatan TARAMEDIC berdasarkan hasil kajian Research & Development (R&D), regulasi kesehatan Indonesia, standardisasi terminologi medis, dan penyempurnaan User Interface/User Experience (UI/UX).
+
+Fokus utama pekerjaan adalah memperbaiki:
+
+1. Struktur klasifikasi fasilitas kesehatan.
+2. Pengelompokan jenis pelayanan medis.
+3. Pemisahan konfigurasi Rawat Jalan dan Rawat Inap.
+4. Penempatan Pelayanan Kegawatdaruratan (UGD).
+5. Penambahan cakupan pelayanan estetika medis.
+6. Standardisasi nomenklatur bidang spesialisasi.
+7. Penjelasan kapabilitas produk.
+8. Transparansi status fitur tersedia dan dalam pengembangan.
+9. Redaksi bahasa Indonesia profesional sesuai EYD V dan terminologi medis.
+
+JANGAN melakukan redesign total. Pertahankan identitas visual, struktur dasar, dan komponen yang sudah ada. Fokus pada koreksi informasi, hierarki, interaksi, dan penyempurnaan UI/UX.
+
+2. WAJIB: AUDIT IMPLEMENTASI SEBELUM MELAKUKAN PERUBAHAN
+
+Sebelum mengedit kode:
+
+- Periksa halaman website yang menampilkan Klinik Utama, Klinik Pratama, dan SIMRS/HIS.
+- Identifikasi seluruh komponen, route, state, data master, konfigurasi, dan sumber data yang digunakan.
+- Periksa apakah pilihan kategori sudah terhubung dengan panel detail dinamis.
+- Periksa apakah terdapat data spesialisasi yang hardcoded.
+- Identifikasi komponen yang dapat digunakan kembali.
+- Periksa status implementasi fitur pada aplikasi, jangan hanya mengandalkan informasi di halaman marketing.
+- Buat daftar file yang akan diubah.
+
+Jangan membuat halaman baru apabila halaman yang tersedia dapat diperbaiki.
+
+Jangan mengubah database, schema, API, autentikasi, RBAC, maupun workflow klinis yang tidak berhubungan langsung dengan pekerjaan ini.
+
+3. STRUKTUR INFORMASI FINAL
+
+Susun hierarki informasi sebagai berikut:
+
+LEVEL 1 – JENIS FASILITAS KESEHATAN
+
+A. Klinik Utama
+B. Klinik Pratama
+C. Rumah Sakit – SIMRS/HIS (Dalam Pengembangan)
+
+SIMRS/HIS merupakan produk sistem informasi untuk rumah sakit, bukan klasifikasi fasilitas yang setara dengan Klinik Utama dan Klinik Pratama. Karena itu, tampilkan secara hierarkis sebagai solusi rumah sakit.
+
+LEVEL 2 – JENIS DAN BIDANG PELAYANAN
+
+Klinik Utama:
+
+- Pelayanan kesehatan lanjutan.
+- Bidang pelayanan spesialistik dan subspesialistik sesuai kemampuan fasilitas.
+- Pelayanan estetika medis sesuai ketentuan.
+- Pelayanan kesehatan lainnya sesuai perizinan.
+
+Klinik Pratama:
+
+- Pelayanan medik dasar.
+- Pelayanan kesehatan gigi dan mulut.
+- Pelayanan estetika berdasarkan kompetensi tambahan dan kewenangan.
+- Pelayanan lainnya sesuai ketentuan.
+
+LEVEL 3 – PENYELENGGARAAN PELAYANAN
+
+Kedua kategori klinik harus memiliki pilihan:
+
+- Rawat Jalan.
+- Rawat Inap.
+
+Jangan menempatkan Rawat Jalan dan Rawat Inap sebagai bidang spesialisasi.
+
+Klinik Rawat Inap juga menyelenggarakan pelayanan Rawat Jalan.
+
+LEVEL 4 – KAPABILITAS SISTEM
+
+Tampilkan modul dan kapabilitas TARAMEDIC berdasarkan status implementasi aktual.
+
+4. REVISI HALAMAN KLINIK UTAMA
+
+Gunakan judul:
+
+"BIDANG PELAYANAN KESEHATAN LANJUTAN"
+
+Deskripsi:
+
+"Pilih bidang pelayanan yang diselenggarakan oleh klinik untuk melihat cakupan solusi dan kapabilitas sistem TARAMEDIC Klinik Utama."
+
+Gunakan daftar bidang pelayanan berikut:
+
+1. Penyakit Dalam
+2. Kesehatan Anak
+3. Obstetri dan Ginekologi
+4. Jantung dan Pembuluh Darah
+5. Kesehatan Mata (Oftalmologi)
+6. Dermatologi, Venereologi, dan Estetika
+7. Neurologi
+8. THT-KL
+9. Kedokteran Gigi Spesialistik
+10. Bedah
+11. Kedokteran Fisik dan Rehabilitasi
+12. Bedah Plastik Rekonstruksi dan Estetik
+
+Catatan:
+
+- Daftar merupakan pilihan informasi produk, bukan daftar wajib setiap klinik.
+- Jangan menyimpulkan seluruh bidang dapat diselenggarakan tanpa persyaratan.
+- Multi-Spesialis bukan bidang spesialisasi. Pindahkan menjadi konfigurasi fasilitas.
+- Klinik Estetika Medis dapat ditampilkan sebagai kategori kebutuhan solusi, tetapi jangan dijadikan klasifikasi fasilitas kesehatan tersendiri.
+
+5. REVISI HALAMAN KLINIK PRATAMA
+
+Gunakan judul:
+
+"CAKUPAN PELAYANAN KLINIK PRATAMA"
+
+Deskripsi:
+
+"Pilih jenis pelayanan yang diselenggarakan oleh klinik untuk melihat cakupan solusi TARAMEDIC Klinik Pratama."
+
+Kelompokkan pilihan menjadi:
+
+A. Jenis Pelayanan:
+
+1. Pelayanan Medik Dasar.
+2. Pelayanan Kesehatan Gigi dan Mulut.
+3. Pelayanan Estetika Medis.
+4. Pelayanan dengan Kompetensi Tambahan.
+
+B. Penyelenggaraan Pelayanan:
+
+1. Rawat Jalan.
+2. Rawat Inap.
+
+Jangan mencampurkan jenis pelayanan dan jenis penyelenggaraan dalam satu daftar.
+
+6. PENEMPATAN PELAYANAN KEGAWATDARURATAN (UGD)
+
+UGD bukan jenis fasilitas kesehatan dan bukan bidang spesialisasi.
+
+Tampilkan sebagai informasi cakupan pelayanan:
+
+"PELAYANAN KEGAWATDARURATAN (UGD)"
+
+Deskripsi:
+
+"Pelayanan untuk menangani pasien dengan kondisi kegawatdaruratan medis sesuai kemampuan pelayanan, kompetensi tenaga medis, sarana, prasarana, dan ketentuan yang berlaku."
+
+STATUS: DALAM PENGEMBANGAN.
+
+PENTING:
+
+- Jangan membuat UGD sebagai pilihan jenis klinik.
+- Jangan menampilkan modul UGD sebagai fitur aktif.
+- Jangan menyediakan tombol yang mengarahkan pengguna ke modul yang belum tersedia.
+- Jangan mengklaim seluruh alur pelayanan kegawatdaruratan sudah terintegrasi.
+- Bedakan pelayanan kegawatdaruratan, ruang gawat darurat, dan modul UGD TARAMEDIC.
+- Ketentuan ruang gawat darurat harus mengikuti standar fasilitas Klinik Pratama dan Klinik Utama sesuai jenis penyelenggaraannya.
+
+7. PENEMPATAN RAWAT INAP
+
+Rawat Inap merupakan konfigurasi penyelenggaraan pelayanan, bukan spesialisasi.
+
+Tampilkan pada Klinik Utama dan Klinik Pratama.
+
+Deskripsi publik:
+
+"Manajemen Rawat Inap TARAMEDIC sedang dalam tahap pengembangan untuk mendukung pengelolaan administrasi dan pelayanan pasien yang menjalani perawatan dengan menginap."
+
+Pengembangan direncanakan mencakup:
+
+- Admisi pasien.
+- Pengelolaan tempat tidur.
+- Dokumentasi pelayanan.
+- Perpindahan ruang perawatan.
+- Administrasi biaya pelayanan rawat inap.
+
+STATUS: DALAM PENGEMBANGAN.
+
+Jangan mengklaim seluruh fungsi tersebut telah selesai.
+
+Jangan menampilkan Rawat Inap sebagai modul operasional yang dapat digunakan sebelum selesai dikembangkan dan melalui UAT.
+
+CATATAN REGULASI:
+
+- Klinik Pratama: maksimal lama rawat inap 5 hari.
+- Klinik Utama: maksimal lama rawat inap 7 hari.
+- Kedua jenis klinik wajib memenuhi persyaratan rawat inap dan ruang gawat darurat sesuai standar.
+
+Ketentuan tersebut adalah informasi regulasi, bukan fitur aplikasi.
+
+8. REDAKSI PANEL IDENTITAS PRODUK
+
+KLINIK UTAMA:
+
+"TARAMEDIC Klinik Utama
+
+Sistem Informasi Manajemen Klinik yang dirancang untuk mendukung pengelolaan fasilitas pelayanan kesehatan yang menyelenggarakan pelayanan kesehatan lanjutan, termasuk pelayanan spesialistik dan subspesialistik.
+
+TARAMEDIC mengintegrasikan proses administrasi, pendaftaran pasien, pemeriksaan medis, Rekam Medis Elektronik (RME), tindakan klinis, pelayanan kefarmasian, pengelolaan persediaan, serta administrasi dan keuangan klinik.
+
+Cakupan sistem dapat disesuaikan dengan bidang pelayanan, penyelenggaraan rawat jalan atau rawat inap, serta kebutuhan operasional fasilitas kesehatan."
+
+KLINIK PRATAMA:
+
+"TARAMEDIC Klinik Pratama
+
+Sistem Informasi Manajemen Klinik yang dirancang untuk mendukung pengelolaan fasilitas pelayanan kesehatan tingkat pertama yang menyelenggarakan pelayanan kesehatan primer.
+
+TARAMEDIC mengintegrasikan proses administrasi, pendaftaran pasien, pemeriksaan medis, Rekam Medis Elektronik (RME), pelayanan kesehatan gigi dan mulut, pelayanan kefarmasian, pengelolaan persediaan, serta administrasi dan keuangan klinik.
+
+Cakupan sistem dapat disesuaikan dengan jenis pelayanan, penyelenggaraan rawat jalan atau rawat inap, serta kebutuhan operasional fasilitas kesehatan."
+
+SIMRS/HIS:
+
+"TARAMEDIC SIMRS / HIS
+
+Sistem Informasi Manajemen Rumah Sakit yang sedang dikembangkan untuk mendukung pengelolaan pelayanan kesehatan, rekam medis elektronik, administrasi, operasional, dan pengelolaan informasi antarunit pelayanan rumah sakit.
+
+Status Produk: Dalam Pengembangan."
+
+9. STATUS FITUR PRODUK
+
+Implementasikan sistem status fitur yang konsisten:
+
+- Tersedia.
+- Dalam Pengembangan.
+- Direncanakan.
+
+Jangan menetapkan status hanya berdasarkan nama modul atau deskripsi marketing.
+
+Verifikasi setiap fitur berdasarkan kode, route, workflow, dan hasil implementasi aktual.
+
+Modul Rawat Inap dan UGD harus menggunakan status:
+
+"Dalam Pengembangan"
+
+Jangan membuat data palsu, simulasi transaksi, atau tombol aktif yang memberikan kesan fitur sudah operasional.
+
+Apabila fitur khusus spesialisasi belum tersedia, tampilkan hanya sebagai cakupan pelayanan yang dapat didukung setelah konfigurasi dan pengembangan sesuai kebutuhan.
+
+10. REVISI PANEL DETAIL SPESIALISASI
+
+Saat pengguna memilih bidang pelayanan, tampilkan panel detail dinamis.
+
+Setiap panel harus memuat:
+
+1. Nama bidang pelayanan.
+2. Deskripsi profesional.
+3. Cakupan pelayanan.
+4. Kapabilitas sistem yang relevan.
+5. Status implementasi fitur.
+6. CTA Minta Demo.
+
+Contoh Klinik Mata:
+
+"Klinik Mata (Oftalmologi)
+
+Solusi sistem informasi untuk mendukung pengelolaan operasional klinik mata, mulai dari pendaftaran pasien, penjadwalan konsultasi, pemeriksaan oftalmologi, dokumentasi Rekam Medis Elektronik, tindakan klinis, pelayanan kefarmasian, hingga administrasi dan pelaporan."
+
+Kelompokkan kapabilitas menjadi:
+
+- Pelayanan Pasien.
+- Pelayanan Klinis.
+- Pelayanan Penunjang.
+- Administrasi dan Manajemen.
+
+Jangan menggunakan daftar fitur generik yang sama untuk seluruh spesialisasi tanpa mempertimbangkan relevansi medis.
+
+Jangan menambahkan fitur oftalmologi, estetika, atau spesialisasi lainnya sebagai fitur tersedia apabila belum diimplementasikan.
+
+11. FITUR MULTI-SPESIALIS DAN MULTI-CABANG
+
+Multi-Spesialis:
+
+- Pindahkan dari daftar spesialisasi.
+- Tempatkan sebagai konfigurasi fasilitas.
+- Izinkan pemilihan beberapa bidang pelayanan.
+- Tampilkan ringkasan bidang yang dipilih.
+
+Multi-Cabang:
+
+- Pindahkan dari daftar jenis klinik.
+- Tempatkan pada kelompok kapabilitas sistem.
+- Jelaskan sebagai kemampuan pengelolaan beberapa lokasi fasilitas dalam satu ekosistem sistem informasi.
+- Jangan menyebutnya sebagai klasifikasi klinik.
+
+12. PERBAIKAN UI/UX
+
+Pertahankan:
+
+- Identitas warna cyan #01A5D0 dan navy.
+- Font Roboto.
+- Layout dua kolom.
+- Komponen kartu.
+- Gaya ikon yang konsisten.
+- Struktur navigasi yang sudah ada sepanjang tidak bertentangan dengan hierarki informasi baru.
+
+Perbaiki:
+
+- Spacing dan alignment.
+- Hierarki heading.
+- Kontras teks.
+- Ukuran ikon.
+- Konsistensi ukuran kartu.
+- Tampilan panel detail.
+- Status badge fitur.
+- Interaksi pemilihan kategori.
+- Responsivitas desktop, tablet, dan mobile.
+
+Jangan menggunakan ilustrasi medis yang tidak relevan dengan kategori.
+
+Jangan menggunakan ikon UGD seolah-olah UGD adalah spesialisasi.
+
+Tambahkan visual status pengembangan yang jelas, tetapi tidak berlebihan.
+
+13. INTERAKSI WEBSITE
+
+Implementasikan alur:
+
+1. Pengguna memilih kategori Klinik Utama atau Klinik Pratama.
+2. Website menampilkan pilihan bidang atau jenis pelayanan.
+3. Pengguna dapat memilih satu atau beberapa bidang.
+4. Pengguna memilih konfigurasi Rawat Jalan atau Rawat Inap.
+5. Panel detail menampilkan informasi sesuai pilihan.
+6. Sistem menampilkan status fitur berdasarkan implementasi aktual.
+7. Pengguna dapat mengajukan permintaan demo.
+
+Pastikan seluruh interaksi benar-benar berfungsi.
+
+Jangan membuat komponen visual yang tidak memiliki fungsi.
+
+14. STANDAR BAHASA
+
+Gunakan Bahasa Indonesia profesional sesuai EYD V.
+
+Standardisasi istilah:
+
+- Rekam Medis Elektronik (RME).
+- Asesmen Medis.
+- Pemesanan Kunjungan.
+- Penjadwalan Kunjungan.
+- Pelayanan Kegawatdaruratan.
+- Rawat Jalan.
+- Rawat Inap.
+- Bahan Medis Habis Pakai (BMHP).
+- Persediaan.
+- Pelayanan Estetika Medis.
+
+Hindari:
+
+- Klaim produk tanpa bukti.
+- Istilah ambigu.
+- Redaksi pemasaran berlebihan.
+- Pencampuran bahasa Indonesia dan Inggris tanpa kebutuhan.
+- Pernyataan bahwa seluruh klinik wajib memiliki semua spesialisasi.
+- Pernyataan bahwa seluruh jenis pelayanan dapat dilakukan oleh semua klinik.
+
+15. QUALITY ASSURANCE
+
+Setelah implementasi:
+
+- Periksa seluruh route halaman.
+- Pastikan tidak ada broken link.
+- Pastikan semua kartu dan tombol berfungsi.
+- Pastikan pilihan bidang dapat diubah.
+- Pastikan pilihan Rawat Jalan dan Rawat Inap berfungsi.
+- Pastikan panel detail menampilkan data yang sesuai.
+- Pastikan status fitur konsisten.
+- Pastikan tidak ada klaim fitur UGD atau Rawat Inap yang sudah tersedia.
+- Pastikan tampilan desktop dan mobile konsisten.
+- Pastikan tidak ada regresi terhadap halaman lain.
+
+Jangan mengubah workflow aplikasi klinis yang sudah berjalan.
+
+16. DELIVERABLE
+
+Setelah pekerjaan selesai, berikan laporan:
+
+1. Daftar file yang diubah.
+2. Struktur halaman sebelum dan sesudah.
+3. Daftar redaksi yang diperbaiki.
+4. Daftar kategori dan bidang pelayanan.
+5. Implementasi konfigurasi Rawat Jalan dan Rawat Inap.
+6. Penempatan UGD.
+7. Status fitur yang ditampilkan.
+8. Screenshot hasil revisi desktop dan mobile.
+9. Hasil pengujian interaksi.
+10. Daftar pekerjaan yang belum selesai.
+
+Jika ada informasi regulasi atau fitur yang belum dapat diverifikasi, tandai sebagai NEEDS REVIEW. Jangan mengarang atau mengambil keputusan sendiri.
+
+17. INSTRUKSI PENUTUP
+
+Prioritas utama adalah ketepatan informasi medis, kesesuaian regulasi, dan akurasi klaim produk.
+
+Jangan melakukan redesign total.
+Jangan menghapus fitur yang sudah berjalan.
+Jangan mengubah database tanpa kebutuhan dan persetujuan.
+Jangan membuat fitur UGD atau Rawat Inap seolah-olah sudah selesai.
+Jangan mengasumsikan seluruh bidang spesialisasi tersedia.
+Jangan menampilkan informasi regulasi tanpa dasar yang dapat diverifikasi.
+
+Lakukan audit terlebih dahulu, implementasikan perubahan secara terukur, kemudian lakukan pengujian.
+
+HASIL AKHIR YANG DIHARAPKAN:
+
+Website TARAMEDIC memiliki struktur informasi yang profesional, konsisten secara medis, sesuai regulasi kesehatan Indonesia, transparan terhadap status pengembangan produk, serta memberikan pengalaman pengguna yang jelas dan mudah dipahami.
+
+Pertahankan kualitas visual dan identitas brand TARAMEDIC yang sudah ada.

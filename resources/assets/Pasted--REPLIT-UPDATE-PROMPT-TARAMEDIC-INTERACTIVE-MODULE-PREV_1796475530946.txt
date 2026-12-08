@@ -1,0 +1,410 @@
+# REPLIT UPDATE PROMPT
+# TARAMEDIC INTERACTIVE MODULE PREVIEW
+## UPDATED SOURCE: PEMERIKSAAN PERAWAT
+## CATEGORY: PELAYANAN PASIEN
+
+### 1. IMPORTANT UPDATE
+
+The previous Pemeriksaan Perawat screenshot has been replaced by a more complete screenshot.
+
+Use the NEWLY ATTACHED SCREENSHOT as the PRIMARY VISUAL REFERENCE.
+
+The previous screenshot is only a supplementary reference for the upper application structure and sidebar.
+
+This update expands the reconstruction scope to include the additional clinical assessment sections visible in the new screenshot.
+
+Do not discard the previous visual structure.
+
+Do not create a separate preview page.
+
+Update the existing Pemeriksaan Perawat Interactive Preview.
+
+### 2. PRIMARY RECONSTRUCTION TARGET
+
+Reconstruct the complete visible Pemeriksaan Perawat workspace, including:
+
+1. Application header.
+2. Patient context header.
+3. Clinical navigation tabs.
+4. Tanda Vital & Antropometri.
+5. Keluhan Utama.
+6. Kesadaran.
+7. Skala Nyeri NRS 0–10.
+8. Anamnesis Tambahan.
+9. Status Alergi.
+10. Hasil Pemeriksaan Fisik.
+11. Temuan pada Peta Tubuh.
+12. Fixed action footer.
+
+The latest screenshot is authoritative for the expanded content and component arrangement.
+
+### 3. PATIENT PRIVACY
+
+The screenshot contains actual patient identity information.
+
+Do not reproduce:
+- Actual patient name.
+- Actual medical record number.
+- Actual patient identifiers.
+
+Replace them with generic demonstration information:
+- Patient name: Pasien Demo.
+- Medical record number: DEMO-00001.
+
+Do not include original patient identifiers in source code, hidden elements, metadata, or application state.
+
+Replace the original autosave message with:
+
+"Mode Demonstrasi — Tidak ada data yang disimpan."
+
+### 4. CLINICAL WORKSPACE RECONSTRUCTION
+
+A. APPLICATION HEADER
+
+Preserve:
+- TARAMEDIC logo.
+- Breadcrumb.
+- Date and time.
+- WIB indicator.
+- Theme control.
+- Fullscreen.
+- Notifications.
+- User profile.
+
+B. PATIENT CONTEXT
+
+Preserve:
+- Kembali ke Antrean.
+- Patient avatar.
+- Patient information.
+- Dropdown control.
+
+Use demonstration-only identity information.
+
+C. CLINICAL NAVIGATION
+
+Reproduce:
+- Ringkasan.
+- Pemeriksaan Awal.
+- Risiko / Skrining.
+- CPPT.
+- Dokumen.
+
+Preserve the active state and original tab styling.
+
+D. TANDA VITAL & ANTROPOMETRI
+
+Reconstruct:
+- Tekanan Darah.
+- Nadi.
+- Respirasi.
+- Suhu.
+- SpO₂.
+- Berat Badan.
+- Tinggi Badan.
+- IMT (Otomatis).
+
+Preserve original field dimensions, labels, units, icons, and layout.
+
+E. KELUHAN UTAMA
+
+Reconstruct:
+- Keluhan Utama field.
+- Lama Keluhan field.
+- Original section header.
+- Accordion behavior.
+
+F. KESADARAN
+
+Reconstruct the original collapsed/expanded panel appearance.
+
+Do not invent fields that are not visible in the reference.
+
+G. SKALA NYERI NRS 0–10
+
+This is an important visual component.
+
+Reproduce:
+- Numeric pain scale from 0 to 10.
+- Five visual severity categories.
+- Original category icons and color treatment.
+- Active selection styling.
+- Supporting explanatory information.
+
+Preserve the original clinical categorization:
+
+- Tidak Nyeri.
+- Nyeri Ringan.
+- Nyeri Sedang.
+- Nyeri Berat.
+- Nyeri Sangat Berat.
+
+The selected state must be interactive visually.
+
+H. ANAMNESIS TAMBAHAN
+
+Reconstruct the complete visible panel.
+
+Subtitle:
+Riwayat penyakit, obat, dan keluarga.
+
+Riwayat Penyakit selection chips:
+- Tidak ada.
+- Hipertensi.
+- Diabetes.
+- Jantung.
+- Asma.
+- Stroke.
+- Ginjal.
+- Lainnya.
+
+Additional fields:
+- Riwayat Pengobatan.
+- Riwayat Penyakit Keluarga.
+
+Preserve the original chips, spacing, borders, typography, and field dimensions.
+
+I. STATUS ALERGI
+
+Reconstruct:
+- Status Alergi heading.
+- Tidak Ada Alergi option.
+- Ada Alergi option.
+
+Preserve the original selection appearance.
+
+J. HASIL PEMERIKSAAN FISIK
+
+Reconstruct:
+- Section heading.
+- Textarea.
+- Character counter as shown.
+- Original panel dimensions.
+
+K. TEMUAN PADA PETA TUBUH
+
+This is another important visual component.
+
+Reconstruct the complete original body-map workspace.
+
+Left panel:
+- Nyeri.
+- Luka.
+- Memar.
+- Bersihkan.
+- Lokasi yang Ditandai.
+- Keterangan untuk Titik.
+- Supporting textarea.
+- Character counter.
+
+Right panel:
+- Human anatomical front-view illustration.
+- Human anatomical back-view illustration.
+
+Use the actual anatomical reference from the screenshot.
+
+Do not replace the anatomical diagram with generic icons, emoji, or unrelated illustrations.
+
+Preserve:
+- Original anatomical proportions.
+- Front/back arrangement.
+- Outline style.
+- Panel borders.
+- White background.
+- Component positioning.
+
+The body-map interaction may visually demonstrate selecting a location on the anatomical illustrations.
+
+Any selected location must remain temporary local UI state.
+
+Do not store clinical findings.
+
+### 5. INTERACTION SPECIFICATION
+
+Provide interaction-only frontend behavior.
+
+Allowed:
+
+- Clinical tab switching.
+- Accordion expand/collapse.
+- Input field typing.
+- Textarea typing.
+- Dropdown selection.
+- NRS pain selection.
+- History selection chips.
+- Allergy selection.
+- Body-map marker selection.
+- Marker type selection.
+- Clear selected marker.
+- Hover states.
+- Tooltip.
+- Visual feedback on action buttons.
+
+All interactions must remain inside the preview.
+
+No backend functionality.
+
+No clinical processing.
+
+No patient record creation.
+
+No actual medical data storage.
+
+No doctor handoff.
+
+No real autosave.
+
+### 6. BODY MAP INTERACTION
+
+Implement a limited interactive body map.
+
+Visitors may:
+- Select Nyeri, Luka, or Memar.
+- Click a position on the front anatomical illustration.
+- Click a position on the back anatomical illustration.
+- See a temporary visual marker.
+- See a demonstration location indicator.
+- Type a temporary note.
+- Clear selected markers.
+
+Use local component state only.
+
+Do not create or transmit a clinical finding.
+
+Ensure markers are positioned correctly relative to the anatomical illustrations, including after preview scaling.
+
+### 7. FIXED ACTION FOOTER
+
+Reconstruct the original bottom action bar.
+
+Buttons:
+- Simpan Draft.
+- Selesaikan & Kirim ke Dokter.
+
+IMPORTANT:
+
+The long screenshot contains repeated appearances of the action bar because it was captured across multiple scrolling positions.
+
+Do not create multiple duplicated action bars.
+
+Implement ONE persistent action footer consistent with the original application behavior.
+
+It must remain accessible while scrolling through the clinical workspace.
+
+Button actions must be demonstration-only.
+
+Never save or submit information.
+
+### 8. LONG PAGE AND SCROLLING BEHAVIOR
+
+The new reference shows a vertically extended clinical workspace.
+
+Requirements:
+- Preserve the original page section sequence.
+- Support vertical scrolling within the preview.
+- Keep the action footer accessible.
+- Avoid overlapping clinical content with the action footer.
+- Preserve card dimensions and section spacing.
+- Do not compress the entire long page into a single unreadable screen.
+- Do not arbitrarily remove whitespace.
+- Ensure the body-map section is fully accessible.
+
+The sidebar and application header must remain consistent with the actual application.
+
+For sidebar reconstruction, use the previous screenshot as supplementary reference because the new long screenshot shows a different scroll position.
+
+### 9. PREVIEW FRAME SCALING
+
+The entire workspace must remain inside the existing company profile Interactive Module Preview.
+
+Reuse the existing preview frame.
+
+Do not create another outer container.
+
+Use:
+- Proportional application viewport scaling.
+- Original desktop layout proportions.
+- Internal vertical scrolling.
+- Correct interactive click coordinates.
+- Fixed action footer inside the preview viewport.
+
+Do not stretch or distort the application.
+
+Do not flatten the interface into an image.
+
+All interactive components must remain actual HTML/CSS elements.
+
+### 10. TECHNICAL RESTRICTIONS
+
+Frontend-only implementation.
+
+No backend.
+No database.
+No API.
+No real EMR integration.
+No patient data persistence.
+No actual autosave.
+No actual doctor handoff.
+No clinical processing.
+No production application modifications.
+
+Use isolated preview components and scoped CSS.
+
+Do not modify unrelated company profile website sections.
+
+### 11. QUALITY CONTROL
+
+VISUAL FIDELITY:
+- Compare against the newest screenshot.
+- Verify topbar and patient context.
+- Verify all five clinical tabs.
+- Verify vital signs and anthropometry.
+- Verify pain scale.
+- Verify additional anamnesis.
+- Verify allergy panel.
+- Verify physical examination textarea.
+- Verify front/back body map.
+- Verify action footer.
+
+INTERACTION:
+- Test all visible controls.
+- Test NRS selection.
+- Test history chips.
+- Test allergy selection.
+- Test body-map markers.
+- Test clear marker behavior.
+- Test scrolling.
+- Test fixed footer behavior.
+
+PRIVACY:
+- Verify actual patient identity is absent.
+- Verify actual medical record number is absent.
+- Verify no clinical data is stored.
+- Verify no autosave claim remains.
+
+LAYOUT:
+- Verify proportional scaling.
+- Verify vertical scrolling.
+- Verify no overlapping components.
+- Verify the action footer is displayed only once.
+- Verify body-map interaction alignment.
+
+REGRESSION:
+- Confirm other preview modules remain unchanged.
+- Confirm other company profile website sections remain unchanged.
+- Confirm the production TARAMEDIC application is untouched.
+
+### 12. FINAL ACCEPTANCE
+
+Deliver the updated, expanded Pemeriksaan Perawat Interactive Preview.
+
+The final result must faithfully represent the actual clinical workspace, including all newly visible sections.
+
+FINAL PRINCIPLE:
+
+USE THE LATEST SCREENSHOT.
+PRESERVE THE ACTUAL TARAMEDIC INTERFACE.
+RECONSTRUCT THE COMPLETE VISIBLE WORKSPACE.
+MAKE SELECTED ELEMENTS INTERACTIVE.
+PROTECT PATIENT PRIVACY.
+DO NOT EXECUTE CLINICAL OPERATIONS.

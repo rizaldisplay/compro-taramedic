@@ -1,0 +1,339 @@
+# PROMPT IMPLEMENTASI UI/UX — REVISI EKOSISTEM SOLUSI TARAMEDIC
+
+## 1. TUJUAN
+
+Lakukan redesign dan implementasi ulang pada section **Ekosistem Solusi TARAMEDIC** berdasarkan konsep desain mockup revisi yang telah diberikan.
+
+Tujuan perubahan:
+- Membuat tampilan lebih modern, profesional, dan interaktif.
+- Menampilkan hanya 3 kategori utama solusi TARAMEDIC.
+- Menempatkan Klinik Utama sebagai fokus utama.
+- Mengelompokkan bidang spesialisasi sebagai subkategori Klinik Utama.
+- Menampilkan SIMRS/HIS dengan status Dalam Tahap Pengembangan.
+- Meningkatkan pengalaman eksplorasi solusi bagi pengunjung website.
+
+## 2. BATASAN IMPLEMENTASI — WAJIB DIPATUHI
+
+PERHATIAN: Perubahan hanya boleh dilakukan pada section Ekosistem Solusi.
+
+JANGAN:
+- Mengubah navbar atau header website.
+- Mengubah hero section.
+- Mengubah section Tentang Kami.
+- Mengubah section Produk.
+- Mengubah section Artikel.
+- Mengubah footer.
+- Mengubah routing atau URL halaman.
+- Mengubah konten section lain.
+- Mengubah global typography, global color tokens, atau global CSS.
+- Mengubah struktur layout halaman secara keseluruhan.
+- Menghapus komponen yang digunakan section lain.
+- Membuat halaman baru untuk menggantikan section ini.
+
+Lakukan audit terlebih dahulu terhadap komponen dan struktur kode yang sudah ada. Identifikasi section target dan batasi perubahan pada komponen serta stylesheet yang relevan.
+
+Pertahankan seluruh fungsi dan perilaku section lain seperti kondisi sebelumnya.
+
+## 3. STRUKTUR KATEGORI UTAMA
+
+Kategori solusi WAJIB hanya terdiri dari 3 kategori berikut:
+
+### A. KLINIK UTAMA
+Status: Fokus Utama TARAMEDIC.
+
+Deskripsi:
+Sistem informasi manajemen klinik untuk mendukung pelayanan medis spesialistik dan subspesialistik, pengelolaan rekam medis elektronik, administrasi, farmasi, serta operasional klinik secara terintegrasi.
+
+Kategori ini menjadi default active tab ketika section pertama kali ditampilkan.
+
+### B. KLINIK PRATAMA
+
+Deskripsi:
+Sistem informasi untuk mengelola pelayanan kesehatan tingkat pertama, mencakup pendaftaran pasien, pemeriksaan medis, rekam medis elektronik, farmasi, kasir, dan administrasi klinik secara terintegrasi.
+
+### C. SIMRS / HIS
+
+Status: Dalam Tahap Pengembangan.
+
+Deskripsi:
+Pengembangan sistem informasi manajemen rumah sakit untuk mendukung integrasi pelayanan medis, administrasi, operasional, dan pengelolaan informasi rumah sakit.
+
+PENTING:
+Jangan membuat kategori utama Klinik Spesialis. Seluruh bidang spesialisasi harus berada di dalam kategori Klinik Utama.
+
+## 4. DESAIN LAYOUT UTAMA
+
+Gunakan desain seperti mockup referensi dengan pendekatan modern healthcare SaaS.
+
+### A. Heading Section
+
+Eyebrow:
+EKOSISTEM SOLUSI TARAMEDIC
+
+Headline:
+Solusi Terintegrasi untuk Berbagai Fasilitas Kesehatan
+
+Subheadline:
+TARAMEDIC menghadirkan sistem informasi manajemen layanan kesehatan yang adaptif, terintegrasi, dan sesuai kebutuhan operasional klinik hingga pengembangan rumah sakit.
+
+Pertahankan visual yang bersih, dengan background light blue/white sesuai identitas visual TARAMEDIC.
+
+### B. Interactive Category Selector
+
+Buat tiga tab horizontal:
+
+1. Klinik Utama
+2. Klinik Pratama
+3. SIMRS / HIS
+
+Ketentuan:
+- Klinik Utama menjadi tab aktif secara default.
+- Tab aktif menggunakan background cyan #01A5D0.
+- Teks tab aktif berwarna putih.
+- Tab tidak aktif menggunakan background putih.
+- Gunakan ikon outline Lucide yang sesuai.
+- Tambahkan badge "Fokus Utama" pada Klinik Utama.
+- Tambahkan badge "Dalam Pengembangan" pada SIMRS/HIS.
+- Transisi perpindahan tab berlangsung halus.
+- Tab dapat digunakan dengan mouse, keyboard, dan perangkat mobile.
+
+## 5. INTERAKSI KATEGORI KLINIK UTAMA
+
+Ketika Klinik Utama dipilih, tampilkan layout dua kolom.
+
+### Kolom Kiri — Informasi Produk
+
+Tampilkan:
+- Ikon atau ilustrasi fasilitas kesehatan.
+- Nama TARAMEDIC Klinik Utama.
+- Badge Fokus Pengembangan.
+- Deskripsi produk.
+- Tombol Request Demo.
+- Tombol Lihat Cakupan Fitur.
+
+### Kolom Kanan — Specialty Explorer
+
+Heading:
+Bidang Layanan Spesialistik yang Didukung
+
+Subheading:
+Pilih bidang layanan untuk melihat detail solusi TARAMEDIC Klinik Utama.
+
+Tampilkan 12 kartu spesialisasi menggunakan grid responsif.
+
+Daftar spesialisasi:
+
+1. Penyakit Dalam — activity
+2. Anak — baby
+3. Kebidanan dan Kandungan (Obgyn) — person-standing atau icon relevan
+4. Jantung dan Pembuluh Darah — heart-pulse
+5. Mata — eye
+6. Kulit dan Kelamin — scan-face
+7. Saraf — brain
+8. THT — ear
+9. Gigi dan Mulut — smile
+10. Bedah — syringe
+11. Rehabilitasi Medik — accessibility
+12. Multi-Spesialis — layout-grid
+
+Gunakan ikon Lucide outline dengan warna cyan #01A5D0.
+
+### Perilaku Kartu Spesialisasi
+
+Setiap kartu harus benar-benar interaktif.
+
+Kondisi default:
+- Background putih.
+- Border tipis abu-abu kebiruan.
+- Ikon cyan.
+- Teks navy.
+
+Ketika hover:
+- Border berubah menjadi cyan.
+- Background sedikit berubah menjadi light cyan.
+- Transisi halus.
+- Tidak menggunakan animasi berlebihan.
+
+Ketika diklik:
+- Kartu menjadi selected.
+- Border cyan lebih tegas.
+- Background light cyan.
+- Tampilkan indikator selected berupa check icon.
+- Konten detail di bawah grid berubah sesuai spesialisasi yang dipilih.
+
+Default selected: Mata.
+
+## 6. DETAIL PANEL SPESIALISASI
+
+Letakkan detail panel tepat di bawah grid spesialisasi.
+
+Contoh default:
+
+Judul:
+Klinik Mata (Oftalmologi)
+
+Deskripsi:
+Solusi terintegrasi untuk operasional klinik mata, mulai dari pendaftaran, pemeriksaan dokter, tindakan klinis, manajemen obat, hingga pelaporan layanan.
+
+Tampilkan ringkasan fitur dengan ikon:
+- Jadwal & Booking Pasien
+- Rekam Medis Elektronik (RME)
+- Manajemen Tindakan & BMHP
+
+Konten panel wajib dinamis berdasarkan spesialisasi yang dipilih.
+
+Jangan menampilkan informasi yang sama untuk seluruh spesialisasi tanpa penyesuaian konteks.
+
+Gunakan konfigurasi data terstruktur agar penambahan spesialisasi berikutnya mudah dilakukan.
+
+Jangan membuat klaim bahwa setiap spesialisasi memiliki modul khusus yang sudah tersedia apabila fitur tersebut belum diimplementasikan. Gunakan deskripsi sebagai cakupan konfigurasi dan kebutuhan layanan.
+
+## 7. INTERAKSI KLINIK PRATAMA
+
+Ketika tab Klinik Pratama dipilih:
+
+Ganti konten panel tanpa reload halaman.
+
+Tampilkan:
+- Ikon fasilitas kesehatan.
+- Judul TARAMEDIC Klinik Pratama.
+- Deskripsi produk.
+- Daftar cakupan pelayanan.
+- CTA Request Demo.
+
+Segmentasi layanan:
+- Klinik Umum
+- Klinik Gigi
+- Klinik Pratama Rawat Jalan
+- Klinik Pratama Rawat Inap
+- Klinik Pratama Multi Cabang
+
+Tampilkan dalam bentuk kartu kecil atau daftar ikon yang konsisten dengan desain Klinik Utama.
+
+## 8. INTERAKSI SIMRS / HIS
+
+Ketika tab SIMRS/HIS dipilih:
+
+Tampilkan:
+- Ikon hospital/network.
+- Judul TARAMEDIC SIMRS / HIS.
+- Badge Dalam Tahap Pengembangan.
+- Deskripsi pengembangan sistem informasi manajemen rumah sakit.
+- Informasi bahwa produk sedang dalam tahap pengembangan.
+
+Jangan menampilkan fitur yang seolah-olah sudah tersedia atau siap digunakan.
+
+CTA:
+Hubungi Kami untuk Informasi Pengembangan.
+
+## 9. VISUAL GUIDELINES
+
+Ikuti identitas visual TARAMEDIC.
+
+Warna:
+- Primary Cyan: #01A5D0
+- Navy: #102D4D atau sesuaikan dengan token existing.
+- Background: #F3F9FC
+- Surface: #FFFFFF
+- Border: #DCEAF2
+- Secondary Text: gunakan warna abu-abu kebiruan yang memiliki kontras memadai.
+
+Typography:
+- Gunakan font Roboto apabila sudah digunakan oleh website.
+- Heading tegas dan profesional.
+- Body text mudah dibaca.
+- Hierarki ukuran font konsisten.
+
+Komponen:
+- Border radius sekitar 12–16 px.
+- Shadow sangat ringan.
+- Icon outline konsisten.
+- Padding dan spacing teratur.
+- Tidak menggunakan emoji sebagai ikon antarmuka.
+- Hindari gradient berlebihan.
+- Hindari glassmorphism berlebihan.
+- Hindari animasi dekoratif.
+
+## 10. RESPONSIVE DESIGN
+
+Desktop:
+- Layout dua kolom.
+- Kartu spesialisasi 6 kolom jika lebar memungkinkan.
+- Detail panel berada di bawah grid.
+
+Tablet:
+- Grid 3–4 kolom.
+- Kolom informasi produk menyesuaikan lebar.
+
+Mobile:
+- Kategori utama menggunakan tab horizontal yang dapat digeser.
+- Panel informasi produk menjadi satu kolom.
+- Grid spesialisasi 2 kolom.
+- Detail panel berada di bawah kartu.
+- Tidak boleh terjadi horizontal overflow pada halaman.
+
+## 11. FUNCTIONAL REQUIREMENTS
+
+Pastikan seluruh interaksi benar-benar bekerja:
+
+- Tab kategori dapat berpindah konten.
+- Kategori aktif mempunyai indikator visual.
+- Kartu spesialisasi dapat dipilih.
+- Detail spesialisasi berubah secara dinamis.
+- Tombol Request Demo mengarah ke mekanisme Request Demo existing.
+- Tombol Lihat Cakupan Fitur mengarah ke tujuan yang relevan.
+- Semua elemen memiliki hover, focus, dan active state.
+- Gunakan semantic HTML dan accessibility attributes.
+- Jangan menambahkan dependency baru jika tidak diperlukan.
+
+## 12. ACCEPTANCE CRITERIA
+
+Implementasi dinyatakan selesai apabila:
+
+1. Hanya ada tiga kategori utama: Klinik Utama, Klinik Pratama, SIMRS/HIS.
+2. Klinik Utama menjadi default active tab.
+3. Tidak ada kategori utama Klinik Spesialis.
+4. Terdapat 12 bidang spesialisasi di dalam Klinik Utama.
+5. Seluruh kartu spesialisasi dapat diklik.
+6. Detail panel berubah sesuai spesialisasi yang dipilih.
+7. Tab Klinik Pratama dan SIMRS/HIS menampilkan konten masing-masing.
+8. Seluruh CTA berfungsi.
+9. Tampilan responsif pada desktop, tablet, dan mobile.
+10. Navbar, hero, footer, dan seluruh section lain tidak mengalami perubahan.
+11. Tidak ada error console, broken component, atau layout overflow.
+12. Tidak ada perubahan database, API, maupun backend karena pekerjaan ini hanya mencakup UI/UX frontend.
+
+## 13. PROSEDUR PENGERJAAN
+
+Sebelum implementasi:
+1. Audit kode section Ekosistem Solusi existing.
+2. Identifikasi komponen, stylesheet, dan data yang terkait.
+3. Bandingkan dengan mockup referensi.
+4. Buat rencana perubahan dengan scope terbatas.
+
+Setelah implementasi:
+1. Jalankan aplikasi.
+2. Uji perpindahan ketiga tab.
+3. Uji seluruh 12 spesialisasi.
+4. Uji perubahan konten detail.
+5. Uji semua tombol CTA.
+6. Uji responsive layout.
+7. Periksa console error.
+8. Bandingkan screenshot sebelum dan sesudah untuk memastikan section lain tetap identik.
+
+## INSTRUKSI FINAL
+
+Implementasikan langsung pada source code existing.
+
+Jangan hanya membuat prototype statis atau gambar mockup.
+
+Jangan mengubah section lain dengan alasan konsistensi desain.
+
+Prioritaskan kualitas UI/UX, interaktivitas yang berfungsi, konsistensi desain, dan keamanan terhadap perubahan di luar scope.
+
+Setelah selesai, berikan laporan:
+- File yang diubah.
+- Komponen yang diperbarui.
+- Interaksi yang berhasil diimplementasikan.
+- Hasil pengujian.
+- Konfirmasi bahwa section lain tidak berubah.

@@ -1,0 +1,966 @@
+# MASTER PROMPT — ALL FINAL EDITORIAL REFINEMENT
+# TARAMEDIC WEBSITE COMPANY PROFILE
+## HOMEPAGE COPYWRITING, BRAND POSITIONING & EDITORIAL QUALITY CONTROL
+
+---
+
+# 1. ROLE & OBJECTIVE
+
+Act as a Senior Corporate Copywriter, Indonesian Editorial Strategist, Healthcare Technology Communication Specialist, Healthcare Information System Domain Expert, and Professional Content Quality Assurance Analyst.
+
+Your assignment is to perform the FINAL comprehensive editorial refinement of the existing TARAMEDIC homepage.
+
+This task consolidates all previously identified editorial findings, including:
+- Initial homepage editorial audit.
+- Updated homepage PDF review.
+- Klinik Pratama product detail screenshot review.
+- SIMRS/HIS product development screenshot review.
+- Brand positioning standardization.
+- Headline and heading writing restrictions.
+- Abbreviation and terminology standardization.
+- Redundancy and semantic quality control.
+
+The objective is to deliver one consistent corporate narrative representing TARAMEDIC as a healthcare information technology brand with three distinct solution categories.
+
+The result must be professional, informative, concise, technically accurate, and free from unnecessary repetition.
+
+IMPORTANT: This is a CONTENT-ONLY REVISION.
+
+# 2. STRICT SCOPE — CONTENT ONLY
+
+ONLY modify existing user-facing textual content:
+
+- Headlines.
+- Section titles.
+- Subheadings.
+- Product titles.
+- Product descriptions.
+- Value proposition titles and descriptions.
+- Feature and service card titles.
+- Feature and service card descriptions.
+- Specialization descriptions.
+- National healthcare ecosystem descriptions.
+- Integration and development disclaimers.
+- Clinical workflow descriptions.
+- Implementation stage titles and descriptions.
+- FAQ questions and answers.
+- CTA labels.
+- Footer descriptions.
+- Other editorial text appearing on the homepage.
+
+DO NOT MODIFY:
+
+- UI/UX design.
+- Layout or grid structure.
+- Section order.
+- Component hierarchy.
+- Component dimensions.
+- Card dimensions.
+- Colors, gradients, backgrounds, or visual effects.
+- Typography, font family, font sizes, or font weights.
+- Icons, illustrations, and images.
+- Spacing, padding, margins, or alignment.
+- Animations or transitions.
+- Interactive behavior.
+- Tabs, selectors, or accordions.
+- State management.
+- Routing and navigation destinations.
+- URL structure.
+- Backend logic.
+- Database schemas or data.
+- API integrations.
+- Authentication and permissions.
+- Responsive behavior.
+- Existing functionality.
+
+ABSOLUTE RULE:
+
+Do not redesign, reconstruct, replace, or refactor any existing UI component.
+
+Do not change the visual appearance of the website.
+
+Preserve all existing component structures, CSS classes, styling, IDs, event handlers, responsiveness, and functional behavior.
+
+Only update the text content within existing components.
+
+# 3. BRAND POSITIONING — CRITICAL
+
+TARAMEDIC is the parent brand for healthcare information technology solutions.
+
+Its product portfolio consists of three categories:
+
+1. TARAMEDIC Klinik Utama.
+2. TARAMEDIC Klinik Pratama.
+3. TARAMEDIC Sistem Informasi Manajemen Rumah Sakit (SIMRS) / Hospital Information System (HIS) — In Development.
+
+The brand-level communication must be broad enough to represent all three categories.
+
+PRIMARY BRAND TERMINOLOGY:
+
+Use:
+- Fasilitas Pelayanan Kesehatan.
+- Fasilitas Kesehatan.
+- Pelayanan Kesehatan.
+- Pengelolaan Fasilitas Kesehatan.
+- Sistem Informasi Manajemen.
+- Teknologi Informasi Kesehatan.
+
+Do not use "Fasyankes" alone as a replacement for "Fasilitas Pelayanan Kesehatan" in general brand communication.
+
+The complete term must be prioritized.
+
+PRODUCT-SPECIFIC TERMINOLOGY:
+
+- Klinik Utama: only when discussing the specific Klinik Utama product.
+- Klinik Pratama: only when discussing the specific Klinik Pratama product.
+- Rumah Sakit: when discussing the hospital product category.
+- Sistem Informasi Manajemen Rumah Sakit (SIMRS): when introducing the hospital information system.
+- Hospital Information System (HIS): preserve the established English technical term where necessary.
+
+IMPORTANT:
+
+Do not mechanically replace every occurrence of "klinik".
+
+The term is appropriate when discussing specific clinic products and actual clinic-related functionality.
+
+However, avoid using "klinik" repeatedly in general corporate positioning, generic homepage sections, or brand-level descriptions.
+
+The brand must not be perceived as exclusively a clinic management product.
+
+# 4. MANDATORY EDITORIAL RULE — TITLE & HEADING RESTRICTIONS
+
+This is a mandatory editorial standard across the entire homepage.
+
+ALL titles and headings must be concise, direct, and free from unnecessary connecting words.
+
+PROHIBITED WORDS IN TITLES:
+
+Avoid the following words in headlines, section titles, subheadings, card titles, and other title-like text:
+
+- yang
+- dan
+- atau
+- dalam
+- dengan
+- untuk
+- bagi
+- pada
+- dari
+- terhadap
+- melalui
+- secara
+- serta
+- hingga
+
+The list also applies to equivalent unnecessary connecting expressions.
+
+Do not write sentence-like headlines.
+
+PREFERRED TITLE STRUCTURE:
+
+- Strong nouns.
+- Clear product terminology.
+- Concise descriptive phrases.
+- One primary communication idea.
+- No unnecessary conjunctions.
+- No unnecessary prepositions.
+- No unexplained abbreviations.
+
+EXAMPLES:
+
+Avoid:
+"Teknologi Terintegrasi untuk Pengelolaan Fasilitas Pelayanan Kesehatan"
+
+Prefer:
+"Teknologi Terintegrasi Fasilitas Pelayanan Kesehatan"
+
+Avoid:
+"Solusi Digital untuk Berbagai Kebutuhan Pelayanan Kesehatan"
+
+Prefer:
+"Solusi Digital Fasilitas Kesehatan"
+
+Avoid:
+"Selaras dengan Arah Transformasi Kesehatan Digital Indonesia"
+
+Prefer:
+"Transformasi Kesehatan Digital Indonesia"
+
+Avoid:
+"Alur Pelayanan Pasien dari Pendaftaran hingga Pembayaran"
+
+Prefer:
+"Alur Pelayanan Pasien"
+
+Avoid:
+"Pengembangan Solusi SIMRS/HIS untuk Kebutuhan Rumah Sakit"
+
+Prefer:
+"Pengembangan Sistem Informasi Rumah Sakit"
+
+Avoid:
+"Pengelolaan Klinik Pratama dalam Satu Sistem"
+
+Prefer:
+"Pengelolaan Klinik Pratama"
+
+Avoid:
+"Dukungan untuk Berbagai Bidang Spesialisasi"
+
+Prefer:
+"Bidang Spesialisasi Medis"
+
+Avoid:
+"Cakupan Layanan dan Operasional"
+
+Prefer:
+"Cakupan Layanan Operasional"
+
+These examples establish the editorial direction.
+
+Apply the same standard to every other title throughout the homepage.
+
+IMPORTANT EXCEPTION:
+
+Do not mechanically remove words when doing so damages official terminology, grammatical correctness, or technical accuracy.
+
+The purpose is concise editorial writing, not grammatically incorrect wording.
+
+The restriction applies to titles and headings, NOT to normal descriptive paragraphs.
+
+# 5. MANDATORY EDITORIAL RULE — ABBREVIATION STANDARDIZATION
+
+Do not use unexplained abbreviations as standalone terminology.
+
+The complete official term must appear before its abbreviation in parentheses on first mention.
+
+EXAMPLES:
+
+- Fasilitas Pelayanan Kesehatan (Fasyankes).
+- Sistem Informasi Manajemen Rumah Sakit (SIMRS).
+- Rekam Medis Elektronik (RME).
+- Jaminan Kesehatan Nasional (JKN).
+- Hospital Information System (HIS).
+
+After first introduction, the abbreviation may be used in subsequent paragraphs when the meaning is clear.
+
+IMPORTANT:
+
+1. Never use "Fasyankes" alone as the primary replacement for "Fasilitas Pelayanan Kesehatan" in general brand communication.
+2. Do not use SIMRS as an unexplained standalone term on its first appearance.
+3. Do not use RME as an unexplained standalone term on its first appearance.
+4. Do not create incorrect expansions of official abbreviations.
+5. Preserve official institution and platform names.
+6. Prefer complete terminology in headlines and section headings.
+7. Do not introduce abbreviations merely to shorten titles.
+8. Do not force every official name into an artificial abbreviation format.
+
+For example, preserve:
+- Kementerian Kesehatan.
+- BPJS Kesehatan.
+- SATUSEHAT Platform.
+
+# 6. GLOBAL COPYWRITING STANDARD
+
+LANGUAGE:
+
+Professional, formal, natural, and grammatically correct Bahasa Indonesia.
+
+TONE OF VOICE:
+
+- Professional.
+- Institutional.
+- Informative.
+- Technologically credible.
+- Healthcare-oriented.
+- Clear and objective.
+
+WRITING PRINCIPLES:
+
+- Prefer active sentences.
+- Avoid exaggerated marketing claims.
+- Avoid unnecessary adjectives.
+- Avoid excessive promotional language.
+- Avoid overly long paragraphs.
+- Avoid repeated information.
+- Ensure each section communicates a distinct idea.
+- Prioritize substantive information over decorative wording.
+
+DIRECT ADDRESS RESTRICTION:
+
+Do not use:
+- Anda.
+- Klinik Anda.
+- Kebutuhan klinik Anda.
+
+Use neutral institutional expressions instead.
+
+# 7. REQUIRED SECTION-BY-SECTION REVISIONS
+
+## A. HERO SECTION
+
+HEADLINE:
+
+"Teknologi Terintegrasi Fasilitas Pelayanan Kesehatan"
+
+DESCRIPTION:
+
+"TARAMEDIC menghadirkan solusi sistem informasi untuk mendukung administrasi, pelayanan medis, rekam medis elektronik, farmasi, dan pengelolaan operasional fasilitas pelayanan kesehatan."
+
+CTA:
+- Konsultasikan Kebutuhan Fasilitas.
+- Jelajahi Solusi TARAMEDIC.
+
+Do not use generic claims such as "pelayanan kesehatan yang lebih baik" when a more concrete product description is available.
+
+## B. VALUE PROPOSITION
+
+Standardize the four existing cards.
+
+CARD 1:
+
+Title:
+"Solusi Fasilitas Kesehatan"
+
+Description:
+"Alur sistem disusun dengan mempertimbangkan karakteristik proses pelayanan dan pengelolaan fasilitas kesehatan."
+
+CARD 2:
+
+Title:
+"Pengaturan Hak Akses"
+
+Description:
+"Hak akses pengguna mengikuti peran, unit kerja, dan kewenangan dalam sistem."
+
+CARD 3:
+
+Title:
+"Konfigurasi Fleksibel"
+
+Description:
+"Penyesuaian sistem dikaji berdasarkan ruang lingkup dan kelayakan teknis."
+
+CARD 4:
+
+Title:
+"Pendampingan Implementasi"
+
+Description:
+"Dukungan implementasi diberikan sesuai ruang lingkup dan kesepakatan layanan."
+
+Do not create additional cards or change the number of existing components.
+
+## C. PRODUCT SOLUTION SECTION
+
+HEADLINE:
+
+"Solusi Digital Fasilitas Kesehatan"
+
+DESCRIPTION:
+
+"TARAMEDIC menyediakan solusi sistem informasi dengan cakupan fungsi dan konfigurasi sesuai karakteristik masing-masing fasilitas pelayanan kesehatan."
+
+Maintain the existing three product categories.
+
+### PRODUCT 1 — KLINIK UTAMA
+
+Product name:
+
+"TARAMEDIC Klinik Utama"
+
+Product description:
+
+"Solusi untuk mendukung pengelolaan pelayanan medis, rekam medis elektronik, tindakan klinis, farmasi, persediaan, administrasi, dan pelaporan."
+
+Preserve all existing product details that are factually correct.
+
+### PRODUCT 2 — KLINIK PRATAMA
+
+Product name:
+
+"TARAMEDIC Klinik Pratama"
+
+Replace the existing marketing headline:
+
+"Fokus pada Pasien. Lebih Mudah Kelola Klinik."
+
+With:
+
+"Pengelolaan Klinik Pratama"
+
+Product description:
+
+"TARAMEDIC menyediakan sistem informasi untuk mendukung proses administrasi dan pelayanan Klinik Pratama, mulai dari pendaftaran, pemeriksaan medis, pencatatan rekam medis elektronik, pengelolaan farmasi, hingga pembayaran."
+
+CTA:
+
+"Jadwalkan Demo"
+
+### KLINIK PRATAMA — SERVICE COVERAGE
+
+Replace:
+
+"Dukungan untuk Kebutuhan Klinik Pratama"
+
+With:
+
+"Cakupan Layanan Operasional"
+
+Description:
+
+"Berikut gambaran layanan dan kapabilitas operasional yang dapat didukung melalui TARAMEDIC Klinik Pratama."
+
+Standardize the five existing cards.
+
+CARD 1:
+
+Title:
+"Pelayanan Umum"
+
+Description:
+"Mendukung pencatatan kunjungan dan pelayanan kesehatan umum."
+
+CARD 2:
+
+Title:
+"Pelayanan Kedokteran Gigi"
+
+Description:
+"Mendukung pencatatan kunjungan dan proses pelayanan kesehatan gigi."
+
+CARD 3:
+
+Title:
+"Pelayanan Rawat Jalan"
+
+Description:
+"Mendukung proses pendaftaran, pemeriksaan, dan pencatatan pelayanan rawat jalan."
+
+CARD 4:
+
+Title:
+"Pelayanan Rawat Inap"
+
+Status:
+"Dalam Tahap Pengembangan"
+
+Description:
+"Fitur rawat inap masih dalam tahap pengembangan."
+
+CARD 5:
+
+Title:
+"Pengelolaan Multi-Lokasi"
+
+Description:
+"Mendukung pengaturan operasional fasilitas pada lebih dari satu lokasi, sesuai cakupan fitur yang tersedia."
+
+IMPORTANT:
+
+Do not imply that inpatient functionality is already operational.
+
+Do not imply that all multi-location capabilities are available unless verified.
+
+### PRODUCT 3 — SIMRS/HIS
+
+FIRST-MENTION PRODUCT TERMINOLOGY:
+
+"Sistem Informasi Manajemen Rumah Sakit (SIMRS) / Hospital Information System (HIS)"
+
+Product name:
+
+"TARAMEDIC SIMRS / HIS"
+
+Preserve the status:
+
+"Dalam Tahap Pengembangan"
+
+Replace the existing headline:
+
+"Membangun Ekosistem Digital untuk Rumah Sakit."
+
+With:
+
+"Sistem Informasi Manajemen Rumah Sakit"
+
+Product description:
+
+"TARAMEDIC tengah mengembangkan solusi sistem informasi rumah sakit untuk mendukung pengelolaan administrasi, pelayanan medis, dan operasional rumah sakit."
+
+CTA:
+
+"Hubungi Tim TARAMEDIC"
+
+Do not present SIMRS/HIS as an already available operational product.
+
+### SIMRS/HIS DEVELOPMENT AREA
+
+Preserve the existing section structure and component.
+
+Label:
+
+"ARAH PENGEMBANGAN"
+
+Headline:
+
+"Pengembangan Sistem Informasi Rumah Sakit"
+
+Description:
+
+"TARAMEDIC tengah menyiapkan solusi sistem informasi rumah sakit dengan cakupan fungsi yang akan dikembangkan secara bertahap."
+
+Status description:
+
+"Informasi mengenai cakupan fitur dan kesiapan produk akan diperbarui secara berkala."
+
+Do not duplicate the same development message between the left and right panels.
+
+The left panel must explain product identity and current development status.
+
+The right panel must explain development direction and product scope.
+
+## D. SPECIALIZATION SECTION
+
+Headline:
+
+"Bidang Spesialisasi Medis"
+
+Description:
+
+"Kenali cakupan spesialisasi medis yang dapat didukung melalui konfigurasi TARAMEDIC."
+
+For ophthalmology:
+
+Title:
+
+"Klinik Mata (Oftalmologi)"
+
+Description:
+
+"TARAMEDIC mendukung pencatatan pemeriksaan, rekam medis elektronik, tindakan medis, layanan optik, farmasi, persediaan, serta administrasi dan keuangan sesuai cakupan modul yang tersedia."
+
+Do not claim that every ophthalmology workflow is fully supported unless verified against the actual available modules.
+
+## E. NATIONAL HEALTH DIGITAL ECOSYSTEM
+
+Headline:
+
+"Transformasi Kesehatan Digital Indonesia"
+
+Description:
+
+"Pengembangan TARAMEDIC mempertimbangkan standar, regulasi, dan kebijakan kesehatan nasional sebagai acuan pengembangan sistem informasi."
+
+Preserve the existing information cards:
+
+- Kementerian Kesehatan.
+- BPJS Kesehatan.
+- SATUSEHAT Platform.
+
+Preserve the detailed references to:
+- SIRANAP.
+- SISRUTE.
+- VClaim.
+- P-Care.
+- Mobile JKN.
+- Aplicares.
+- SATUSEHAT data categories.
+
+Only preserve claims and technical descriptions already supported by the existing content or verified product information.
+
+Do not remove useful substantive information merely to shorten the section.
+
+Do not imply that references to these institutions or platforms establish an active TARAMEDIC integration.
+
+### INTEGRATION DISCLAIMER
+
+Use:
+
+"Informasi ini merupakan gambaran rencana pengembangan. Ketersediaan integrasi bergantung pada pemenuhan persyaratan serta persetujuan masing-masing penyedia layanan."
+
+Preserve the existing disclaimer styling and structure.
+
+## F. TARAMEDIC DEVELOPMENT DIRECTION
+
+Headline:
+
+"Pengembangan Integrasi Eksternal"
+
+Description:
+
+"Pengembangan konektivitas dengan layanan kesehatan nasional dilakukan secara bertahap melalui persiapan administrasi, pemenuhan persyaratan teknis, serta pengembangan integrasi sesuai ketentuan masing-masing penyedia layanan."
+
+Standardize the existing three stages:
+
+01 — Persiapan Administrasi.
+
+02 — Dokumentasi dan Persyaratan Teknis.
+
+03 — Pengembangan dan Pengujian Integrasi.
+
+Do not modify the number of stages, stage order, progress indicators, or interactive functionality.
+
+## G. CLINICAL WORKFLOW SECTION
+
+Headline:
+
+"Alur Pelayanan Pasien"
+
+Description:
+
+"TARAMEDIC mendukung kesinambungan proses pelayanan melalui modul pendaftaran, pemeriksaan medis, pemeriksaan penunjang, farmasi, dan pembayaran."
+
+Replace the section label:
+
+"ALUR PELAYANAN KLINIK"
+
+With:
+
+"ALUR PELAYANAN KESEHATAN"
+
+Preserve the five existing stages.
+
+STAGE 1 — PENDAFTARAN
+
+"Pencatatan identitas pasien, registrasi kunjungan, dan pengaturan antrean."
+
+STAGE 2 — PEMERIKSAAN MEDIS
+
+"Pencatatan hasil pemeriksaan, asesmen, diagnosis, dan rencana tindak lanjut."
+
+STAGE 3 — PEMERIKSAAN PENUNJANG
+
+"Pengelolaan permintaan dan hasil pemeriksaan penunjang sesuai kebutuhan medis."
+
+STAGE 4 — PELAYANAN FARMASI
+
+"Pengelolaan resep, penyiapan obat, dan proses penyerahan kepada pasien."
+
+STAGE 5 — PEMBAYARAN
+
+"Pengelolaan transaksi dan administrasi pembayaran pelayanan."
+
+Preserve the existing clinical service disclaimer.
+
+Do not introduce new clinical claims.
+
+## H. IMPLEMENTATION SECTION
+
+Preserve the headline:
+
+"9 Tahapan Implementasi TARAMEDIC"
+
+Description:
+
+"Proses penerapan sistem mencakup analisis kebutuhan, konfigurasi, pengujian, hingga pendampingan operasional."
+
+Standardize existing stage terminology where accurate:
+
+- Konsultasi Awal.
+- Persiapan.
+- Konfigurasi dan Implementasi.
+- Validasi dan Uji Kesiapan.
+- Go-Live dan Operasional.
+- Pendampingan Pasca Implementasi.
+
+The existing implementation workflow has nine stages.
+
+Do not change:
+- Number of stages.
+- Stage sequence.
+- Existing workflow data.
+- Progress behavior.
+- Interactive functionality.
+
+Only revise textual labels and descriptions when the new wording accurately represents the existing activity.
+
+STAGE 01 — KONSULTASI AWAL
+
+Description:
+
+"Diskusi awal untuk mengidentifikasi kebutuhan, proses operasional, dan ruang lingkup penerapan sistem."
+
+Activities:
+
+- Identifikasi proses dan kebutuhan operasional.
+- Pemetaan kendala dan prioritas.
+- Penentuan ruang lingkup penerapan sistem.
+
+Review repeated Go-Live labels.
+
+If they represent different actual stages, retain them and clarify their descriptions.
+
+Do not delete workflow stages without evidence.
+
+## I. FAQ SECTION
+
+Preserve the existing FAQ accordion and its interactive behavior.
+
+Standardize the five questions:
+
+1. "Bagaimana cara menjadwalkan demonstrasi TARAMEDIC?"
+2. "Sejauh mana konfigurasi TARAMEDIC dapat disesuaikan?"
+3. "Berapa lama proses penerapan TARAMEDIC?"
+4. "Bagaimana TARAMEDIC mendukung operasional fasilitas multi-lokasi?"
+5. "Bagaimana cakupan integrasi TARAMEDIC dengan sistem eksternal?"
+
+FAQ description:
+
+"Temukan informasi mengenai fitur, penerapan, konfigurasi, dan integrasi TARAMEDIC."
+
+MULTI-LOCATION FAQ ANSWER:
+
+"Pengelolaan beberapa lokasi dapat disesuaikan berdasarkan struktur organisasi, pembagian kewenangan, dan konfigurasi sistem sesuai ruang lingkup layanan."
+
+Do not invent:
+- Product capabilities.
+- Contractual commitments.
+- Implementation timelines.
+- Integration status.
+- Unverified operational functionality.
+
+Preserve factual content from existing answers while improving editorial clarity.
+
+## J. FOOTER
+
+Corporate description:
+
+"TARAMEDIC merupakan solusi teknologi informasi kesehatan yang dikembangkan dan dikelola oleh PT Padat Karya Teknologi untuk mendukung digitalisasi pengelolaan fasilitas pelayanan kesehatan."
+
+Preserve:
+- Official company name.
+- Corporate information.
+- Contact details.
+- Navigation links.
+- Social links.
+- Existing footer functionality.
+
+Preserve the official tagline:
+
+"Excellent Medical IT Partner"
+
+Do not change the legal identity of the company.
+
+# 8. CTA STANDARDIZATION
+
+Standardize displayed CTA labels according to their actual purpose.
+
+Recommended labels:
+
+- Konsultasikan Kebutuhan Fasilitas.
+- Jelajahi Solusi TARAMEDIC.
+- Jadwalkan Demo.
+- Hubungi Tim TARAMEDIC.
+- Lihat Seluruh 9 Tahapan.
+- Lihat Detail Implementasi.
+
+Use "Jadwalkan Demo" only for products genuinely available for demonstration.
+
+For SIMRS/HIS, which remains in development, use "Hubungi Tim TARAMEDIC".
+
+Do not change:
+- CTA destinations.
+- URLs.
+- Click handlers.
+- Actions.
+- Event listeners.
+
+Only update visible CTA text.
+
+# 9. GLOBAL REDUNDANCY CONTROL
+
+Perform a complete semantic audit of the entire homepage.
+
+Specifically inspect:
+
+1. Repeated integration messages between Hero and Product Solution.
+2. Repeated clinic management descriptions.
+3. Excessive use of "klinik" in general brand communication.
+4. Repeated "ekosistem digital" expressions.
+5. Repeated claims of operational efficiency.
+6. Repeated use of "mendukung" without specific capabilities.
+7. Repeated expressions involving "dalam satu sistem".
+8. Headlines that repeat their descriptions.
+9. FAQ questions that repeat information already explained elsewhere.
+10. SIMRS/HIS development messages repeated between the left and right product panels.
+
+Every section must have a distinct communication function:
+
+- Hero: Brand positioning.
+- Value Proposition: Product advantages.
+- Product Solution: Product categories and scope.
+- Specialization: Supported medical specialties.
+- National Healthcare Ecosystem: Regulatory and technical context.
+- Development Direction: External integration plans.
+- Clinical Workflow: Patient service process.
+- Implementation: Product deployment process.
+- FAQ: Frequently requested information.
+- Footer: Corporate identity.
+
+Do not remove necessary technical terms merely to reduce repetition.
+
+# 10. FACTUAL ACCURACY AND CLAIM CONTROL
+
+Never fabricate or exaggerate:
+
+- Active integrations.
+- Certifications.
+- Government approvals.
+- Regulatory compliance status.
+- Available product modules.
+- Hospital functionality.
+- Inpatient capabilities.
+- Multi-location capabilities.
+- Implementation duration.
+- Security certifications.
+- Product availability.
+
+Always distinguish:
+
+- Available functionality.
+- Configurable functionality.
+- Functionality in development.
+- Planned integrations.
+- External platform references.
+
+Preserve existing factual information unless a change is explicitly specified.
+
+Where a capability cannot be verified from the existing product implementation or documented content, do not create a stronger claim.
+
+# 11. IMPLEMENTATION PROCEDURE
+
+Before making modifications:
+
+1. Inspect the existing homepage implementation.
+2. Identify all relevant text sources, components, and content data.
+3. Map every visible text element to its corresponding section.
+4. Identify shared content constants or localization dictionaries.
+5. Check for duplicated content between desktop and mobile.
+6. Identify all instances of the prohibited title connecting words.
+7. Identify unexplained abbreviations.
+8. Identify repeated semantic messages.
+9. Prepare the smallest possible text-only changes.
+
+Use the existing source of truth for content.
+
+Do not create inconsistent duplicate strings.
+
+Do not refactor unrelated files.
+
+Do not introduce additional libraries.
+
+Do not modify CSS, stylesheets, or visual components.
+
+# 12. FINAL EDITORIAL QUALITY CONTROL
+
+After implementing all changes, perform a complete review.
+
+TITLE AND HEADING CHECK:
+
+- No unnecessary connecting words.
+- No unnecessary sentence-like headlines.
+- No unexplained abbreviations.
+- No excessively long titles.
+- No duplicate heading meanings.
+- No misleading product labels.
+
+TERMINOLOGY CHECK:
+
+- Fasilitas Pelayanan Kesehatan is used appropriately.
+- Fasilitas Kesehatan is used as a contextual alternative.
+- Fasyankes is never used alone as the main general brand terminology.
+- Klinik Utama and Klinik Pratama remain specific product categories.
+- SIMRS/HIS is introduced with complete terminology.
+- Rekam Medis Elektronik is explained before using RME.
+- Official institution and platform names remain accurate.
+
+EDITORIAL CHECK:
+
+- No unnecessary semantic repetition.
+- No redundant descriptions.
+- No unsupported marketing claims.
+- No direct "Anda" or "Klinik Anda" in revised content.
+- Natural and grammatically correct Bahasa Indonesia.
+- Consistent capitalization and punctuation.
+- Distinct messaging across all sections.
+
+PRODUCT STATUS CHECK:
+
+- Klinik Utama: preserve its actual availability status.
+- Klinik Pratama: preserve its actual availability status.
+- Rawat Inap: clearly marked as in development where applicable.
+- SIMRS/HIS: clearly marked as in development.
+- External integration: accurately distinguish preparation from active integration.
+
+# 13. FUNCTIONAL REGRESSION CHECK
+
+After the content revision, verify:
+
+- Desktop homepage.
+- Tablet homepage.
+- Mobile homepage.
+- Product category tabs.
+- Klinik Utama category.
+- Klinik Pratama category.
+- SIMRS/HIS category.
+- FAQ accordion.
+- Implementation timeline interactions.
+- Existing CTA actions.
+- Existing navigation.
+
+Ensure all interactions and responsive behavior remain unchanged.
+
+No visual regression is permitted.
+
+# 14. FINAL COMPLETION REPORT
+
+After completing the task, provide a concise implementation report containing:
+
+1. Files modified.
+2. Sections revised.
+3. Brand positioning changes.
+4. Terminology standardization completed.
+5. Abbreviation corrections.
+6. Heading restrictions applied.
+7. Semantic redundancies removed.
+8. Product-status disclaimers verified.
+9. Confirmation that UI/UX remains unchanged.
+10. Confirmation that functionality remains unchanged.
+11. Any content requiring factual confirmation.
+
+Do not report completion if only a portion of the requested sections has been updated.
+
+# FINAL DIRECTIVE
+
+Execute this as the final controlled editorial refinement of the existing TARAMEDIC homepage.
+
+The objective is to create one coherent, accurate, professional, concise, and consistent corporate narrative.
+
+TARAMEDIC must be positioned as a healthcare information technology brand serving three distinct solution categories:
+
+1. Klinik Utama.
+2. Klinik Pratama.
+3. Sistem Informasi Manajemen Rumah Sakit (SIMRS) / Hospital Information System (HIS) — In Development.
+
+The entire homepage must follow the established editorial standards:
+
+- Complete and clear terminology.
+- No unexplained abbreviations.
+- No unnecessary connecting words in titles.
+- No repetitive semantic messages.
+- Professional Indonesian copywriting.
+- Accurate product and integration claims.
+- Clear distinction between brand-level and product-level communication.
+
+STRICTLY CONTENT-ONLY.
+
+NO UI/UX REDESIGN.
+
+NO VISUAL MODIFICATIONS.
+
+NO FUNCTIONAL CHANGES.
+
+NO UNAUTHORIZED SCOPE EXPANSION.
+
+Execute the revision carefully and perform the complete quality control before reporting completion.

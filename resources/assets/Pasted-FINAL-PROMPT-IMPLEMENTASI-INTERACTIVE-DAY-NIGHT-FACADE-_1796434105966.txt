@@ -1,0 +1,429 @@
+FINAL PROMPT — IMPLEMENTASI INTERACTIVE DAY & NIGHT FACADE CAROUSEL
+
+TARAMEDIC | COMPANY PROFILE PT PADAT KARYA TEKNOLOGI
+
+1. OBJECTIVE
+
+Lakukan pembaruan UI/UX pada section visualisasi gedung PT Padat Karya Teknologi berdasarkan mockup desain yang dilampirkan.
+
+Implementasikan satu komponen Interactive Architectural Facade Carousel yang menampilkan dua visualisasi fasad gedung:
+
+- Day View — visualisasi fasad pada siang hari.
+- Night View — visualisasi fasad pada malam hari.
+
+Gunakan mockup terakhir sebagai acuan komposisi, hierarki visual, warna, spacing, dan interaksi.
+
+PENTING:
+Mockup hanya menjadi referensi desain UI/UX. Kedua gambar gedung yang digunakan wajib berasal dari dua file gambar asli yang dilampirkan sebelumnya.
+
+Jangan menggunakan gambar hasil generasi mockup sebagai aset website.
+
+---
+
+2. SOURCE IMAGE — WAJIB MENGGUNAKAN DUA GAMBAR ASLI
+
+IMAGE 01 — DAY VIEW
+
+Gunakan gambar gedung dengan:
+
+- Langit biru.
+- Pencahayaan alami siang hari.
+- Fasad putih.
+- Kaca gedung berwarna biru.
+- Signage PT Padat Karya Teknologi.
+
+Label:
+DAYTIME FACADE VIEW
+
+IMAGE 02 — NIGHT VIEW
+
+Gunakan gambar gedung dengan:
+
+- Suasana senja atau malam.
+- Langit biru gelap.
+- Pencahayaan arsitektural hangat.
+- Fasad putih.
+- Signage PT Padat Karya Teknologi.
+
+Label:
+NIGHTTIME FACADE VIEW
+
+KETENTUAN:
+
+- Gunakan kedua file gambar asli secara langsung.
+- Jangan membuat ulang gambar.
+- Jangan melakukan image generation.
+- Jangan mengubah logo perusahaan.
+- Jangan mengubah tulisan pada signage.
+- Jangan menggabungkan kedua gambar.
+- Jangan menukar urutan gambar.
+- Jangan menggunakan gambar gedung lama.
+- Pertahankan resolusi dan kualitas aset sumber.
+
+---
+
+3. SECTION HEADER
+
+Gunakan konten berikut secara persis.
+
+Eyebrow:
+PROPOSED FACADE DESIGN
+
+Heading:
+3D Architectural Facade Visualization
+
+Description:
+Visualisasi konseptual rancangan fasad eksterior gedung PT Padat Karya Teknologi yang menampilkan dua perspektif suasana pencahayaan, siang dan malam.
+
+---
+
+4. CAROUSEL DESIGN
+
+Buat satu image carousel dengan dua slide.
+
+SLIDE 01 — DAY VIEW
+
+- Gambar pertama.
+- Label DAYTIME FACADE VIEW.
+- Ikon sun.
+- Supporting text: Representasi rancangan fasad bangunan dalam kondisi pencahayaan alami pada siang hari.
+
+SLIDE 02 — NIGHT VIEW
+
+- Gambar kedua.
+- Label NIGHTTIME FACADE VIEW.
+- Ikon moon.
+- Supporting text: Representasi rancangan fasad bangunan dengan konsep pencahayaan arsitektural pada malam hari.
+
+Carousel layout
+
+Desktop:
+
+- Satu gambar utama dengan lebar penuh.
+- Aspect ratio 16:9.
+- Rounded corner 22–26 px.
+- Tombol navigasi previous dan next berada di sisi kiri dan kanan gambar.
+- Label kondisi pencahayaan berada di sudut kanan atas gambar menggunakan pill semi-transparan.
+- Indikator slide berada di bagian bawah gambar.
+- Dua tombol pilihan Day View dan Night View berada tepat di bawah gambar.
+
+Mobile:
+
+- Gambar menyesuaikan lebar viewport.
+- Pertahankan signage agar tetap terlihat.
+- Mendukung swipe horizontal.
+- Tombol navigasi tidak menutupi bagian penting gambar.
+- Selector Day View dan Night View mudah disentuh.
+- Jangan membuat carousel terlalu tinggi.
+
+---
+
+5. INTERACTION BEHAVIOR
+
+Implementasikan perilaku berikut:
+
+1. Default carousel membuka Day View.
+2. Klik tombol Night View menampilkan gambar malam.
+3. Klik tombol Day View menampilkan gambar siang.
+4. Tombol panah kanan berpindah ke slide berikutnya.
+5. Tombol panah kiri kembali ke slide sebelumnya.
+6. Indikator slide mengikuti gambar aktif.
+7. Label dan supporting text berubah sesuai slide aktif.
+8. Gunakan transisi fade yang halus.
+9. Tidak menggunakan autoplay.
+10. Tidak menggunakan infinite auto-scroll.
+11. Perpindahan slide tidak boleh menyebabkan layout shift.
+
+Selector harus memiliki visual active state yang jelas.
+
+DAY VIEW:
+
+- Background cyan #01A5D0.
+- Teks putih.
+- Ikon matahari putih.
+
+NIGHT VIEW:
+
+- Background putih atau transparan.
+- Border cyan tipis.
+- Teks navy.
+- Ikon bulan cyan.
+
+Pastikan selector tetap konsisten dengan identitas visual TARAMEDIC.
+
+---
+
+6. ARCHITECTURAL INFORMATION PANEL
+
+Tempatkan panel informasi di bawah selector carousel.
+
+Gunakan struktur:
+
+Icon:
+Building / Building 2 outline.
+
+Eyebrow:
+PROPOSED FACADE DESIGN
+
+Heading:
+3D Architectural Facade Visualization
+
+Description:
+Visualisasi konseptual rancangan fasad eksterior gedung PT Padat Karya Teknologi yang menampilkan dua perspektif suasana pencahayaan, siang dan malam.
+
+Desain panel:
+
+- Background putih atau light blue-gray.
+- Border tipis cyan dengan opacity rendah.
+- Rounded corner 18–20 px.
+- Ikon berada di sisi kiri pada desktop.
+- Teks berada di sisi kanan.
+- Pada mobile gunakan layout vertikal atau horizontal adaptif.
+- Jangan membuat panel terlalu tinggi.
+- Hindari dekorasi berlebihan.
+
+---
+
+7. DAY & NIGHT EXPLANATION
+
+Tampilkan dua informasi pendukung di bawah panel utama.
+
+ITEM 01
+
+DAYTIME FACADE VIEW
+
+Representasi rancangan fasad bangunan dalam kondisi pencahayaan alami pada siang hari.
+
+ITEM 02
+
+NIGHTTIME FACADE VIEW
+
+Representasi rancangan fasad bangunan dengan konsep pencahayaan arsitektural pada malam hari.
+
+Desktop:
+
+- Dua kolom sejajar.
+- Separator vertikal tipis.
+- Nomor menggunakan cyan.
+- Judul bold navy.
+- Deskripsi menggunakan warna secondary text.
+
+Mobile:
+
+- Susun vertikal.
+- Separator horizontal atau tanpa separator.
+- Jaga jarak antar-item.
+- Jangan memaksakan dua kolom pada layar kecil.
+
+CATATAN:
+Informasi ini berfungsi sebagai penjelasan tambahan, bukan duplikasi konten carousel. Pastikan tampil ringkas.
+
+---
+
+8. DISCLAIMER PANEL
+
+Tempatkan disclaimer setelah informasi Day dan Night.
+
+Judul:
+Disclaimer
+
+Konten:
+Seluruh gambar merupakan visualisasi 3D konseptual rancangan fasad gedung PT Padat Karya Teknologi, bukan dokumentasi bangunan aktual. Desain, material, konfigurasi, dan konsep pencahayaan dapat mengalami perubahan dalam proses perencanaan dan pengembangan selanjutnya.
+
+Desain:
+
+- Background light blue-gray.
+- Border tipis.
+- Rounded corner 16 px.
+- Ikon information outline.
+- Teks menggunakan warna abu-abu gelap.
+- Ukuran font lebih kecil daripada deskripsi utama.
+- Tidak menggunakan warna merah.
+- Tidak menyerupai alert error atau warning.
+- Tetap mudah dibaca pada mobile.
+
+---
+
+9. VISUAL DESIGN SYSTEM
+
+Pertahankan design system website TARAMEDIC.
+
+Primary color:
+#01A5D0
+
+Typography:
+Roboto.
+
+Warna pendukung:
+
+- Navy existing.
+- White.
+- Very light blue-gray.
+- Secondary gray.
+
+Gaya desain:
+
+- Premium corporate.
+- Clean editorial.
+- Modern.
+- Minimalist.
+- Architectural showcase.
+
+Hindari:
+
+- Neon glow.
+- Gradient berlebihan.
+- Shadow terlalu tebal.
+- Animasi mencolok.
+- Dekorasi yang tidak memiliki fungsi.
+- Overlay tulisan besar pada gambar.
+
+---
+
+10. RESPONSIVE REQUIREMENTS
+
+Lakukan pengujian pada viewport:
+
+- 360 px.
+- 390 px.
+- 430 px.
+- 768 px.
+- 1024 px.
+- 1440 px.
+
+Desktop:
+
+- Carousel lebar dan dominan.
+- Gambar menggunakan rasio 16:9.
+- Informasi tersusun rapi.
+- Tombol navigasi proporsional.
+
+Mobile:
+
+- Gambar tidak terpotong sembarangan.
+- Logo dan signage tetap terlihat.
+- Selector mudah disentuh.
+- Tidak ada horizontal overflow.
+- Tidak ada teks terpotong.
+- Disclaimer terbaca.
+- Spacing tidak berlebihan.
+
+Gunakan object-position yang dapat disesuaikan per gambar jika diperlukan.
+
+---
+
+11. IMPLEMENTATION & CODE AUDIT
+
+Sebelum melakukan coding:
+
+1. Identifikasi komponen Company Profile existing.
+2. Temukan lokasi file gambar lama.
+3. Temukan kedua file gambar asli yang dilampirkan.
+4. Periksa apakah komponen carousel sudah tersedia.
+5. Periksa integrasi CMS.
+6. Periksa struktur bahasa Indonesia dan Inggris.
+7. Gunakan komponen existing apabila sesuai.
+8. Jangan membuat komponen duplikat.
+9. Jangan membuat sumber data baru jika data existing dapat diperbarui.
+
+Pastikan carousel menggunakan state yang benar sehingga gambar, label, selector, dan deskripsi selalu sinkron.
+
+Gunakan aksesibilitas:
+
+- Semantic button.
+- aria-label.
+- aria-current atau aria-pressed sesuai kebutuhan.
+- Keyboard navigation.
+- Focus state yang terlihat.
+- Touch target yang memadai.
+
+---
+
+12. STRICT SCOPE RESTRICTION
+
+Perubahan hanya pada:
+
+- Gambar gedung.
+- Komponen carousel.
+- Label Day View dan Night View.
+- Panel informasi arsitektur.
+- Penjelasan Day dan Night.
+- Disclaimer.
+- Responsive styling terkait.
+
+JANGAN mengubah:
+
+- Header.
+- Logo TARAMEDIC.
+- Navigasi.
+- Our Story.
+- Brand Identity.
+- Fondasi.
+- Arah Pengembangan.
+- Footer.
+- Halaman produk.
+- CMS halaman lain.
+- Global design system tanpa kebutuhan teknis.
+
+Jangan melakukan redesign seluruh halaman.
+
+---
+
+13. FINAL QUALITY CONTROL
+
+Sebelum menyelesaikan pekerjaan, verifikasi:
+
+[ ] Gambar siang asli berhasil dipasang.
+
+[ ] Gambar malam asli berhasil dipasang.
+
+[ ] Gambar lama sudah diganti.
+
+[ ] Day View menjadi slide pertama.
+
+[ ] Night View menjadi slide kedua.
+
+[ ] Tombol panah berfungsi.
+
+[ ] Selector Day/Night berfungsi.
+
+[ ] Indikator slide sinkron.
+
+[ ] Swipe mobile berfungsi.
+
+[ ] Tidak ada autoplay.
+
+[ ] Disclaimer tampil satu kali.
+
+[ ] Signage tidak terpotong.
+
+[ ] Tidak ada horizontal overflow.
+
+[ ] Desktop dan mobile telah diuji.
+
+[ ] Section lain tidak mengalami perubahan.
+
+14. FINAL REPORT
+
+Setelah implementasi, laporkan:
+
+1. Komponen yang diperbarui.
+2. File gambar Day View yang digunakan.
+3. File gambar Night View yang digunakan.
+4. Mekanisme carousel yang diimplementasikan.
+5. Hasil pengujian desktop.
+6. Hasil pengujian mobile.
+7. Hasil regression testing.
+8. Kendala atau pekerjaan yang belum selesai.
+
+Jangan menyatakan berhasil apabila kedua gambar asli belum terpasang dan fungsi carousel belum diuji.
+
+---
+
+FINAL EXPECTATION
+
+Hasil akhir harus menyerupai mockup UI/UX referensi yang dilampirkan, dengan dua visualisasi fasad gedung dalam satu interactive carousel.
+
+Day View dan Night View harus memiliki transisi yang halus, informasi yang jelas, tampilan premium, serta disclaimer yang transparan.
+
+Pertahankan karakter visual website TARAMEDIC dan batasi perubahan hanya pada section visualisasi fasad gedung PT Padat Karya Teknologi.

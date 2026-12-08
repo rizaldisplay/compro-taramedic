@@ -1,0 +1,153 @@
+# TASK: OPTIMASI LAYOUT PANEL LIMA KARTU KEUNGGULAN TARAMEDIC
+
+## MASALAH SAAT INI
+
+Setelah section keunggulan diubah menjadi lima kartu, panel menjadi terlalu tinggi dan sempit.
+
+Dampaknya:
+- Judul terpecah menjadi terlalu banyak baris.
+- Deskripsi terlihat bertumpuk secara vertikal.
+- Panel mengambil terlalu banyak ruang.
+- Proporsi kartu tidak seimbang.
+- Section berikutnya terlalu dekat dengan panel.
+
+## 1. TUJUAN REVISI
+
+Optimalkan lebar horizontal panel lima kartu dengan memperluas area ke kiri dan kanan.
+
+Prioritaskan:
+- Lebar kartu lebih proporsional.
+- Judul lebih mudah dibaca.
+- Deskripsi tidak terlalu banyak mengalami line wrapping.
+- Tinggi panel lebih ringkas.
+- Komposisi visual seimbang.
+
+JANGAN mengecilkan font secara berlebihan untuk mengatasi masalah lebar.
+
+## 2. PERLUAS PANEL HORIZONTAL
+
+Atur panel agar menggunakan sekitar 92–96% lebar container hero.
+
+Target maksimum lebar panel desktop sekitar 1.450–1.500 px, dengan tetap memperhatikan viewport dan container website existing.
+
+Ketentuan:
+- Panel berada di tengah.
+- Margin kiri dan kanan seimbang.
+- Lima kartu memiliki lebar yang sama.
+- Gunakan grid lima kolom.
+- Pertahankan posisi panel mengambang di bagian bawah hero.
+- Jangan mengubah struktur hero.
+
+Jika container induk terlalu sempit, evaluasi pembatas max-width pada container section tersebut. Perluas hanya container panel keunggulan, bukan seluruh halaman.
+
+## 3. OPTIMASI PROPORSI KARTU
+
+Gunakan komposisi horizontal:
+- Ikon di sisi kiri.
+- Judul dan deskripsi di sisi kanan.
+- Konten disejajarkan pada bagian atas.
+- Padding internal sekitar 18–22 px.
+- Jarak ikon dengan teks konsisten.
+
+Ukuran acuan desktop:
+- Ikon: 28–32 px.
+- Judul: 14–15 px, Roboto Semibold.
+- Deskripsi: 12,5–13 px, Roboto Regular.
+- Line-height deskripsi: sekitar 1.45–1.55.
+- Divider vertikal tipis di antara kartu.
+
+Judul diusahakan maksimal dua baris. Hindari pemenggalan kata yang tidak natural.
+
+## 4. KONTEN WAJIB DIPERTAHANKAN
+
+Jangan mengubah satu kata pun dari konten berikut.
+
+### KARTU 1
+Judul: Kendali Berbasis Data
+
+Deskripsi:
+Laporan kunjungan, pendapatan, keuangan, dan kinerja layanan untuk mendukung keputusan pimpinan.
+
+### KARTU 2
+Judul: Efisiensi Operasional
+
+Deskripsi:
+Alur administrasi dan pelayanan dalam satu sistem dengan konfigurasi modul sesuai karakteristik fasilitas.
+
+### KARTU 3
+Judul: Hak Akses dan Audit Trail
+
+Deskripsi:
+Pengaturan kewenangan serta pencatatan tindakan dan perubahan data untuk menelusuri aktivitas pengguna.
+
+### KARTU 4
+Judul: Inovasi Berkelanjutan
+
+Deskripsi:
+Pengembangan mengikuti regulasi kesehatan, kebutuhan fasilitas, dan kemajuan teknologi termasuk kecerdasan buatan (AI).
+
+### KARTU 5
+Judul: Dukungan Layanan Purnajual
+
+Deskripsi:
+Dukungan teknis dengan standar waktu respons, prioritas penanganan, dan target penyelesaian kendala berdasarkan Perjanjian Tingkat Layanan (Service Level Agreement).
+
+## 5. TINGGI DAN SPACING PANEL
+
+- Gunakan tinggi panel otomatis mengikuti konten.
+- Hindari fixed height berlebihan.
+- Pastikan seluruh kartu memiliki tinggi seragam.
+- Pertahankan padding vertikal secukupnya.
+- Berikan jarak yang cukup antara panel dan section berikutnya.
+- Jangan sampai panel menutupi judul section berikutnya.
+
+## 6. RESPONSIVE
+
+Desktop:
+- Lima kolom horizontal.
+- Panel diperlebar secara proporsional.
+
+Tablet:
+- Gunakan tiga kolom pada baris pertama dan dua kolom pada baris berikutnya jika ruang tidak mencukupi.
+
+Mobile:
+- Gunakan satu kolom atau dua kolom sesuai lebar layar.
+- Jangan memaksakan lima kartu horizontal.
+- Hindari horizontal overflow.
+- Pertahankan keterbacaan deskripsi.
+
+## 7. BATASAN SCOPE
+
+ONLY LAYOUT OPTIMIZATION PADA PANEL LIMA KARTU.
+
+Dilarang mengubah:
+- Navbar.
+- Hero headline dan deskripsi.
+- Ilustrasi hero.
+- Tombol CTA hero.
+- Background section.
+- Copywriting lima kartu.
+- Ikon lima kartu.
+- Section lainnya.
+- Footer.
+- Komponen global website.
+
+Jangan melakukan redesign keseluruhan halaman.
+
+## 8. QUALITY CONTROL
+
+Uji pada viewport desktop 1440 px, 1600 px, dan 1920 px serta tablet dan mobile.
+
+Pastikan:
+1. Panel lebih lebar ke kiri dan kanan.
+2. Lima kartu memiliki proporsi seimbang.
+3. Judul tidak terpotong.
+4. Deskripsi tidak mengalami pemenggalan berlebihan.
+5. Tinggi panel lebih ringkas.
+6. Tidak ada teks bertumpuk.
+7. Section berikutnya tidak tertutup.
+8. Tidak ada perubahan di luar scope.
+
+**INSTRUKSI FINAL:**
+
+Perbaiki proporsi panel dengan memanfaatkan ruang horizontal secara maksimal. Jangan mengatasi masalah dengan sekadar mengecilkan font. Pertahankan seluruh copywriting dan desain identitas TARAMEDIC.

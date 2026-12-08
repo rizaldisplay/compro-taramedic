@@ -1,0 +1,211 @@
+# TASK: REVISI SECTION KEUNGGULAN TARAMEDIC — FINAL
+
+## 1. TUJUAN
+
+Revisi section kartu keunggulan TARAMEDIC pada halaman Beranda berdasarkan screenshot referensi.
+
+Ubah komposisi sebelumnya yang terdiri dari 4 kartu menjadi 5 kartu horizontal dalam satu panel.
+
+Tujuan revisi:
+- Menonjolkan manfaat TARAMEDIC bagi owner dan pimpinan fasilitas kesehatan.
+- Menampilkan lima keunggulan utama secara ringkas dan mudah dipahami.
+- Memperjelas nilai laporan manajemen, efisiensi operasional, audit trail, inovasi teknologi, dan layanan purnajual.
+- Mempertahankan desain minimalis dan profesional.
+
+## 2. BATASAN SCOPE — WAJIB DIPATUHI
+
+HANYA ubah section kartu keunggulan yang berada di bawah hero Beranda dan ditandai merah pada screenshot.
+
+DILARANG mengubah:
+- Navbar dan seluruh menu navigasi.
+- Logo TARAMEDIC.
+- Hero headline dan deskripsi.
+- Ilustrasi atau gambar hero.
+- Tombol Konsultasikan Kebutuhan Fasilitas.
+- Tombol Jelajahi Solusi TARAMEDIC.
+- Background hero.
+- Section setelah kartu keunggulan.
+- Footer.
+- Halaman lain.
+- CMS dan struktur konten lain di luar kebutuhan section ini.
+
+Jangan melakukan redesign seluruh halaman.
+
+## 3. FINAL COPYWRITING — GUNAKAN PERSIS
+
+Ganti seluruh konten empat kartu lama dengan lima kartu berikut.
+
+### KARTU 1
+
+Judul:
+Kendali Berbasis Data
+
+Deskripsi:
+Laporan kunjungan, pendapatan, keuangan, dan kinerja layanan untuk mendukung keputusan pimpinan.
+
+Ikon:
+chart-no-axes-combined
+
+### KARTU 2
+
+Judul:
+Efisiensi Operasional
+
+Deskripsi:
+Alur administrasi dan pelayanan dalam satu sistem dengan konfigurasi modul sesuai karakteristik fasilitas.
+
+Ikon:
+workflow
+
+### KARTU 3
+
+Judul:
+Hak Akses dan Audit Trail
+
+Deskripsi:
+Pengaturan kewenangan serta pencatatan tindakan dan perubahan data untuk menelusuri aktivitas pengguna.
+
+Ikon:
+shield-check
+
+### KARTU 4
+
+Judul:
+Inovasi Berkelanjutan
+
+Deskripsi:
+Pengembangan mengikuti regulasi kesehatan, kebutuhan fasilitas, dan kemajuan teknologi termasuk kecerdasan buatan (AI).
+
+Ikon:
+brain-circuit
+
+### KARTU 5
+
+Judul:
+Dukungan Layanan Purnajual
+
+Deskripsi:
+Dukungan teknis dengan standar waktu respons, prioritas penanganan, dan target penyelesaian kendala berdasarkan Perjanjian Tingkat Layanan (Service Level Agreement).
+
+Ikon:
+headset
+
+PENTING:
+- Jangan menyingkat judul kartu kelima menjadi SLA.
+- Jangan mengubah redaksi tanpa persetujuan.
+- Jangan menambahkan klaim baru.
+- Jangan menghilangkan informasi penting dari kelima deskripsi.
+- Istilah Audit Trail tetap dipertahankan.
+
+## 4. SPESIFIKASI LAYOUT DESKTOP
+
+Ubah susunan empat kartu menjadi lima kartu horizontal dalam satu baris.
+
+Ketentuan:
+- Satu panel putih sebagai container utama.
+- Lima kartu memiliki lebar yang proporsional dan konsisten.
+- Seluruh kartu sejajar secara horizontal.
+- Setiap kartu menggunakan komposisi ikon di sebelah kiri dan teks di sebelah kanan.
+- Gunakan garis pemisah vertikal tipis di antara kartu.
+- Pertahankan posisi panel mengambang pada batas bawah hero seperti desain existing.
+- Pertahankan radius sudut panel yang sudah ada.
+- Gunakan bayangan lembut dan border yang minimalis.
+
+Jangan mengubah posisi panel secara drastis.
+
+## 5. TIPOGRAFI DAN IKON
+
+Warna ikon:
+#01A5D0
+
+Font:
+Roboto, mengikuti sistem desain website existing.
+
+Judul:
+- Roboto Medium atau Semibold.
+- Warna navy.
+- Ukuran konsisten.
+- Maksimal dua baris apabila diperlukan.
+
+Deskripsi:
+- Roboto Regular.
+- Warna abu-abu kebiruan.
+- Ukuran nyaman dibaca.
+- Line-height proporsional.
+- Hindari teks terlalu kecil.
+
+Ikon:
+- Gunakan Lucide sesuai nama ikon yang ditentukan.
+- Ukuran dan ketebalan visual konsisten.
+- Posisi ikon harus sejajar dengan bagian atas judul.
+- Jangan menggunakan emoji atau ilustrasi tambahan.
+
+## 6. RESPONSIVE DESIGN
+
+Desktop:
+- Lima kartu dalam satu baris.
+- Masing-masing kartu mendapatkan lebar yang proporsional.
+- Tidak boleh ada kartu yang terpotong.
+
+Tablet:
+- Gunakan grid responsif dua atau tiga kolom sesuai lebar viewport.
+- Pastikan urutan kartu tetap konsisten.
+
+Mobile:
+- Gunakan susunan vertikal satu kolom atau dua kolom jika lebar dan keterbacaan memungkinkan.
+- Jangan memaksakan lima kartu dalam satu baris.
+- Jangan mengecilkan font secara berlebihan.
+- Hindari horizontal overflow.
+- Pastikan seluruh deskripsi dapat dibaca.
+
+## 7. KONSISTENSI DESAIN
+
+Pertahankan karakter visual website TARAMEDIC:
+- Cyan #01A5D0.
+- Navy sebagai warna teks utama.
+- Background putih.
+- Desain minimalis dan profesional.
+- Tidak menambahkan warna dekoratif baru.
+- Tidak menggunakan gradient berlebihan.
+- Tidak menambahkan animasi yang tidak diperlukan.
+- Hindari hover effect berlebihan.
+
+## 8. VALIDASI KONTEN DAN KLAIM
+
+Pastikan konten sesuai kemampuan aktual sistem.
+
+- Laporan kunjungan, pendapatan, dan keuangan hanya ditampilkan sebagai klaim jika memang tersedia.
+- Audit Trail harus sesuai kemampuan pencatatan aktivitas aktual.
+- Inovasi AI tidak boleh memberi kesan seluruh fitur AI telah tersedia jika masih dalam pengembangan.
+- Klaim Perjanjian Tingkat Layanan harus sesuai dokumen SLA resmi dan parameter layanan yang telah ditetapkan.
+
+Jangan membuat angka waktu respons atau penyelesaian sendiri.
+
+## 9. QUALITY CONTROL
+
+Setelah implementasi:
+
+1. Pastikan terdapat tepat lima kartu.
+2. Pastikan seluruh judul dan deskripsi sama persis dengan naskah final.
+3. Pastikan urutan kartu tidak berubah.
+4. Pastikan tidak ada teks terpotong atau bertumpuk.
+5. Pastikan panel tetap proporsional terhadap hero.
+6. Pastikan lima kartu terbaca jelas pada desktop.
+7. Uji responsivitas tablet dan mobile.
+8. Pastikan tidak ada horizontal overflow.
+9. Pastikan navbar, hero, tombol, gambar, dan seluruh section lain tidak berubah.
+10. Pastikan tidak ada perubahan pada CMS atau data konten di luar section yang ditugaskan.
+
+## 10. LAPORAN PENYELESAIAN
+
+Setelah selesai, berikan laporan singkat berisi:
+- Komponen yang diubah.
+- Konfirmasi lima kartu sudah diterapkan.
+- Konfirmasi responsive desktop, tablet, dan mobile.
+- Hasil pemeriksaan teks dan ikon.
+- Konfirmasi area di luar scope tidak diubah.
+- Kendala atau klaim yang membutuhkan verifikasi.
+
+**INSTRUKSI FINAL:**
+
+Kerjakan hanya revisi section kartu keunggulan TARAMEDIC. Gunakan screenshot sebagai acuan posisi dan desain existing. Jangan melakukan improvisasi pada bagian website lainnya. Prioritaskan kesetiaan terhadap naskah final, konsistensi visual, keterbacaan, dan responsivitas.

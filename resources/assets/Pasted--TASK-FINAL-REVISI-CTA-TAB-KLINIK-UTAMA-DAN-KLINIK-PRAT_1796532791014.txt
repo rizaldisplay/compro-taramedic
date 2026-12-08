@@ -1,0 +1,136 @@
+# TASK: FINAL REVISI CTA TAB KLINIK UTAMA DAN KLINIK PRATAMA
+
+## 1. TUJUAN
+
+Lakukan revisi tombol Call to Action (CTA) pada panel informasi produk di halaman Produk TARAMEDIC.
+
+Terapkan pada:
+- Tab Klinik Utama.
+- Tab Klinik Pratama.
+
+Tujuan revisi adalah menjadikan tombol **Jelajahi Produk** sebagai CTA utama yang mengarahkan pengunjung ke halaman menu Produk, sedangkan **Jadwalkan Demo** menjadi CTA sekunder.
+
+## 2. URUTAN CTA FINAL
+
+Susunan tombol wajib sebagai berikut:
+
+**TOMBOL 1 — JELAJAHI PRODUK**
+- Label: Jelajahi Produk
+- Posisi: Paling atas.
+- Status: CTA utama.
+- Background: Cyan TARAMEDIC `#01A5D0`.
+- Teks: Putih.
+- Ikon: `arrow-right`.
+- Aksi: Mengarah langsung ke halaman menu Produk menggunakan route internal existing.
+
+**TOMBOL 2 — JADWALKAN DEMO**
+- Label: Jadwalkan Demo.
+- Posisi: Tepat di bawah Jelajahi Produk.
+- Status: CTA sekunder.
+- Background: Putih.
+- Border: Cyan TARAMEDIC `#01A5D0`.
+- Teks: Navy.
+- Ikon: `calendar-days`.
+- Aksi: Pertahankan fungsi, URL, dan mekanisme navigasi existing tanpa perubahan.
+
+## 3. PENEMPATAN DAN LAYOUT
+
+Pada panel informasi sebelah kiri:
+
+1. Judul produk.
+2. Subjudul produk.
+3. Deskripsi produk.
+4. Tombol Jelajahi Produk.
+5. Tombol Jadwalkan Demo.
+
+Ketentuan:
+- Kedua tombol disusun vertikal.
+- Lebar kedua tombol sama.
+- Tinggi tombol konsisten.
+- Jarak antartombol proporsional.
+- Pertahankan alignment mengikuti layout existing.
+- Jangan sampai tombol menutupi atau memotong deskripsi produk.
+
+## 4. PENERAPAN PADA TAB
+
+### Klinik Utama
+Tambahkan kedua CTA sesuai urutan final.
+
+### Klinik Pratama
+Tambahkan kedua CTA dengan desain, ukuran, urutan, dan perilaku navigasi identik.
+
+### SIMRS / HIS
+Jangan melakukan perubahan apa pun. Pertahankan status Dalam Tahap Pengembangan beserta seluruh konten existing.
+
+## 5. NAVIGASI JELAJAHI PRODUK
+
+Ketika tombol Jelajahi Produk diklik:
+
+- Arahkan ke halaman menu Produk.
+- Gunakan route internal yang sama dengan menu Produk pada navbar.
+- Periksa konfigurasi routing existing sebelum implementasi.
+- Jangan membuat halaman baru.
+- Jangan menggunakan URL perkiraan.
+- Pastikan navigasi berfungsi pada kedua tab.
+- Hindari duplikasi route atau perubahan struktur navigasi.
+
+## 6. BATASAN SCOPE — WAJIB DIPATUHI
+
+ONLY CTA REVISION.
+
+DILARANG mengubah:
+- Navbar dan menu navigasi.
+- Hero section.
+- Judul serta deskripsi section.
+- Deskripsi produk Klinik Utama.
+- Deskripsi produk Klinik Pratama.
+- Daftar spesialisasi medis.
+- Ikon spesialisasi.
+- Konten SIMRS/HIS.
+- Layout utama panel produk.
+- Background dan warna section.
+- Tombol atau CTA di section lain.
+- Halaman menu Produk.
+- CMS di luar field yang diperlukan.
+
+Jangan melakukan redesign halaman.
+
+## 7. RESPONSIVE DESIGN
+
+Desktop:
+- Kedua tombol tersusun vertikal.
+- Lebar tombol konsisten.
+- Posisi mengikuti panel informasi produk.
+
+Tablet dan mobile:
+- Tombol menyesuaikan lebar panel.
+- Tidak terpotong atau bertumpuk.
+- Jarak tombol tetap nyaman.
+- Pastikan label dan ikon terlihat jelas.
+
+## 8. QUALITY CONTROL
+
+Lakukan pemeriksaan berikut:
+
+1. Tab Klinik Utama menampilkan Jelajahi Produk di atas Jadwalkan Demo.
+2. Tab Klinik Pratama menampilkan urutan yang sama.
+3. Kedua tombol Jelajahi Produk mengarah ke halaman Produk.
+4. Kedua tombol Jadwalkan Demo tetap berfungsi.
+5. Desain CTA konsisten pada kedua tab.
+6. Tab SIMRS/HIS tidak berubah.
+7. Tidak ada kerusakan layout desktop, tablet, dan mobile.
+8. Tidak ada perubahan di luar scope.
+
+## 9. LAPORAN PENYELESAIAN
+
+Berikan laporan:
+- Komponen yang diperbarui.
+- Konfirmasi penerapan pada dua tab.
+- Route tujuan Jelajahi Produk.
+- Hasil pengujian tombol Jadwalkan Demo.
+- Hasil pengujian responsive.
+- Konfirmasi tidak ada perubahan di luar scope.
+
+**INSTRUKSI FINAL:**
+
+Implementasikan hanya revisi CTA sesuai spesifikasi di atas. Pertahankan seluruh desain, konten, dan fungsi existing di luar perubahan yang secara eksplisit diminta.

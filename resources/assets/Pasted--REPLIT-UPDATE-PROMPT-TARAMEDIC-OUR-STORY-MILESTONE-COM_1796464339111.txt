@@ -1,0 +1,312 @@
+# REPLIT UPDATE PROMPT
+## TARAMEDIC — OUR STORY MILESTONE COMPACT STORY CARD REDESIGN
+
+### 1. ROLE
+
+Act as a Senior UI/UX Designer and Senior Frontend Engineer.
+
+Perform a focused refinement of the existing Our Story milestone section based on the latest approved UI/UX mockup.
+
+The previous implementation has a storytelling card that is too tall, visually oversized, and contains an unnecessary illustration placeholder.
+
+The objective is to transform it into a compact, horizontal, three-column storytelling card.
+
+**The latest supplied mockup is the mandatory visual reference.**
+
+### 2. STRICT SCOPE — ONLY MILESTONE SECTION
+
+ONLY update:
+1. Horizontal milestone timeline.
+2. Circular icon nodes and connector.
+3. Milestone active state.
+4. Expanded story card.
+5. Previous / Next navigation.
+6. Closing summary banner beneath the story card.
+
+DO NOT MODIFY:
+- Website header and navbar.
+- Secondary navigation.
+- Hero section.
+- Brand Identity.
+- Fondasi.
+- Arah Pengembangan.
+- Profil Perusahaan.
+- Footer.
+- Other pages or components.
+- Global CSS or global design tokens.
+
+Do not rebuild the entire Our Story page.
+
+### 3. MAIN DESIGN CHANGE — COMPACT FULL-WIDTH STORY CARD
+
+Replace the previous oversized two-column card with a compact horizontal card.
+
+IMPORTANT:
+- Remove the illustration placeholder completely.
+- Do not replace it with another placeholder.
+- Do not generate decorative images.
+- Do not reserve an empty image container.
+- Do not leave unused blank space on the right.
+
+Use a three-column composition:
+
+**COLUMN 1 — MILESTONE IDENTIFICATION**
+Width: approximately 23%.
+
+Display:
+- Milestone number badge.
+- Calendar icon.
+- Year or period.
+
+Example:
+MILESTONE 05
+
+[Calendar icon] Agustus 2026
+
+Use compact vertical spacing.
+
+**COLUMN 2 — STORY CONTENT**
+Width: approximately 47%.
+
+Display:
+- Full milestone title.
+- Short introductory summary.
+- Historical narrative.
+
+Typography:
+- Heading: 25–28px desktop.
+- Summary: 15–16px.
+- Narrative: 14–15px.
+- Line height: 1.5–1.65.
+- Text color: Navy #123653.
+
+The heading must remain visually dominant.
+
+Preserve the existing complete historical narrative. Do not remove paragraphs simply to make the card shorter.
+
+**COLUMN 3 — NAVIGATION**
+Width: approximately 30%.
+
+Display:
+- Current position indicator, e.g. 05 / 06.
+- Previous button.
+- Next button.
+
+Arrange them horizontally and vertically centered.
+
+Use:
+- Previous: white background, cyan border, navy text.
+- Next: solid cyan background #01A5D0, white text.
+- Rounded pill buttons.
+- Lucide chevron icons.
+
+Add subtle vertical separators between the columns where appropriate.
+
+### 4. CARD DIMENSIONS AND STYLING
+
+Desktop reference:
+
+- Width: 100% of the existing milestone container.
+- Target height: approximately 170–190px for content that fits.
+- Height: auto when the historical narrative requires additional space.
+- Border radius: 18–20px.
+- Background: #FFFFFF.
+- Border: 1px solid rgba(1,165,208,0.20).
+- Shadow: very subtle.
+- Padding: 24–28px.
+- Column alignment: center vertically.
+
+Do not force fixed height if it causes text clipping.
+
+Do not use excessive padding.
+
+The card must feel compact, premium, and balanced.
+
+### 5. HORIZONTAL TIMELINE — PRESERVE EXISTING DESIGN
+
+Keep the approved horizontal timeline structure.
+
+Requirements:
+- Exactly six milestones.
+- Six unique Lucide outline icons.
+- Circular icon nodes.
+- Horizontal connector passing through the center of each node.
+- Soft cyan radial glow.
+- Consistent node dimensions.
+- Active milestone uses solid cyan background and white icon.
+- Other milestones use white background and cyan outline.
+
+Icon mapping:
+
+| Milestone | Icon |
+|---|---|
+| 01 | lightbulb |
+| 02 | monitor-smartphone |
+| 03 | pause-circle |
+| 04 | refresh-cw |
+| 05 | handshake |
+| 06 | rocket |
+
+Preserve existing milestone dates, periods, titles, and ordering.
+
+Do not redesign the timeline from scratch if the existing implementation already matches the approved mockup.
+
+### 6. INTERACTION AND DATA SYNCHRONIZATION
+
+The timeline and story card must use the same selected milestone state.
+
+When a milestone is selected:
+- Update active circular icon.
+- Update active milestone number.
+- Update year or period.
+- Update title.
+- Update summary.
+- Update full narrative.
+- Update current position indicator.
+- Update Previous / Next availability.
+
+Previous and Next buttons must navigate between the six milestones without reloading the page.
+
+Boundary conditions:
+- Milestone 01: Previous disabled.
+- Milestone 06: Next disabled.
+
+Milestone 01 is selected by default.
+
+Keep the expanded story card visible on initial page load.
+
+### 7. SUMMARY BANNER
+
+Preserve the existing closing summary banner below the story card.
+
+Text:
+"Sebuah gagasan telah berkembang menjadi karya. Dan perjalanan untuk terus bertumbuh masih berlanjut."
+
+Design:
+- Full width.
+- Light cyan background.
+- Thin cyan border.
+- Rounded corners.
+- Compact height.
+- Navy bold typography.
+- Optional flag icon on the left.
+
+Do not redesign the banner unnecessarily.
+
+### 8. RESPONSIVE DESIGN
+
+DESKTOP:
+- Keep all six milestones horizontal.
+- Keep the story card in three columns.
+- Maintain balanced column proportions.
+
+TABLET:
+- Preserve horizontal timeline with horizontal scrolling if necessary.
+- Adjust column widths and typography.
+- Keep the card readable.
+
+MOBILE:
+- Timeline remains horizontally scrollable.
+- Use scroll-snap.
+- Ensure active milestone can scroll into view.
+- Story card becomes vertically stacked:
+  1. Milestone identification.
+  2. Story heading and narrative.
+  3. Previous / Next navigation.
+- Navigation buttons remain accessible.
+- No horizontal overflow on the page.
+
+### 9. CONTENT PRESERVATION
+
+Do not rewrite or invent company history.
+
+Preserve all existing approved milestone content, including:
+- Dates.
+- Titles.
+- Summaries.
+- Full historical narratives.
+
+Do not change the future status of milestone 06 dated 1 Januari 2027.
+
+If content is longer than the target card height, allow the card to expand naturally.
+
+Never truncate historical narrative to force the card into a fixed height.
+
+### 10. IMPLEMENTATION WORKFLOW
+
+Before editing:
+1. Inspect the currently implemented milestone component.
+2. Identify existing milestone data and selected state.
+3. Inspect the current expanded story card.
+4. Identify the CSS responsible for oversized dimensions.
+5. Identify and remove only the unnecessary illustration placeholder.
+
+Then:
+1. Refine the card into three columns.
+2. Adjust spacing and typography.
+3. Preserve the horizontal timeline.
+4. Verify all interactions.
+5. Test desktop, tablet, and mobile.
+
+Reuse existing components and project conventions.
+
+Do not introduce unnecessary dependencies.
+
+### 11. FINAL QUALITY CONTROL
+
+Verify the following:
+
+[ ] Six milestones remain intact.
+
+[ ] All six icons display correctly.
+
+[ ] Timeline connector alignment is correct.
+
+[ ] Active milestone state works.
+
+[ ] Story card is compact and horizontal.
+
+[ ] Three-column composition is implemented.
+
+[ ] Illustration placeholder is completely removed.
+
+[ ] No empty visual container remains.
+
+[ ] Full historical narrative remains readable.
+
+[ ] Previous / Next navigation works.
+
+[ ] Position indicator updates correctly.
+
+[ ] Summary banner remains intact.
+
+[ ] Mobile layout is responsive.
+
+[ ] No horizontal overflow.
+
+[ ] No console errors.
+
+[ ] No unrelated website sections have been modified.
+
+### 12. FINAL DIRECTIVE
+
+Follow the latest approved mockup precisely.
+
+The key design correction is:
+
+OLD:
+Oversized storytelling card with two-column image and text layout.
+
+NEW:
+Compact horizontal storytelling card with three columns:
+- Milestone identification.
+- Story content.
+- Navigation controls.
+
+Remove the unnecessary illustration placeholder entirely.
+
+Do not redesign the other components.
+
+**ONLY UPDATE THE MILESTONE SECTION.**
+
+After implementation, provide a concise report of the modified components and confirm that all unrelated sections remain unchanged.

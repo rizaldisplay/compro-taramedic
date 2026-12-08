@@ -1,0 +1,165 @@
+# FINAL PROMPT — HERO BACKGROUND & SECTION GRADIENT HARMONIZATION
+## TARAMEDIC CORPORATE WEBSITE
+
+### OBJECTIVE
+
+Lakukan perbaikan visual pada background Hero Section agar ilustrasi hero, area teks, dan section berikutnya memiliki kesatuan warna (visual continuity).
+
+Masalah pada tampilan existing:
+1. Background area teks hero menggunakan biru sangat muda.
+2. Background di belakang ilustrasi terlihat putih/abu-abu dan tidak menyatu dengan area teks.
+3. Section di bawah hero menggunakan warna biru yang berbeda dan lebih pekat.
+4. Terdapat batas horizontal yang membuat perpindahan antar-section terlihat seperti potongan background terpisah.
+
+**Solusi: implementasikan konsep Seamless Healthcare Gradient dengan identitas visual TARAMEDIC.**
+
+### 1. COLOR SYSTEM — WAJIB DIPERTAHANKAN
+
+Gunakan palet warna berikut:
+
+- Primary Cyan: `#01A5D0`
+- Deep Navy: `#12304D`
+- Background Base: `#F4FAFE`
+- Background Mid: `#EAF6FD`
+- Background Bottom: `#D9F0FC`
+- Soft Cyan Accent: `#BDEAFF`
+- White: `#FFFFFF`
+
+Gunakan gradasi dalam keluarga warna cyan-blue yang konsisten.
+
+DILARANG:
+- Mengubah aksen menjadi hijau.
+- Menambahkan gradasi ungu atau warna yang tidak sesuai identitas TARAMEDIC.
+- Menggunakan cyan terlalu pekat sebagai background utama.
+- Mengubah warna logo dan identitas brand.
+
+### 2. HERO BACKGROUND — UNIFIED GRADIENT
+
+Perbaiki background keseluruhan Hero Section.
+
+Implementasikan:
+- Satu sistem background gradient yang menyelimuti seluruh lebar hero.
+- Area kiri dan kanan harus memiliki hubungan warna yang harmonis.
+- Jangan membuat background ilustrasi memiliki warna putih/abu-abu yang kontras dengan area teks.
+- Tambahkan soft radial cyan glow di belakang ilustrasi untuk memberikan kedalaman visual.
+- Gunakan transisi warna yang gradual, bukan batas vertikal yang terlihat.
+
+Contoh pendekatan CSS:
+
+```css
+.hero-section {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      ellipse at 78% 42%,
+      rgba(1, 165, 208, 0.10) 0%,
+      rgba(1, 165, 208, 0.04) 35%,
+      transparent 68%
+    ),
+    linear-gradient(
+      115deg,
+      #F4FAFE 0%,
+      #EDF8FD 48%,
+      #E3F4FC 100%
+    );
+}
+```
+
+Sesuaikan posisi dan intensitas gradient dengan komposisi ilustrasi existing.
+
+### 3. HERO ILLUSTRATION — BACKGROUND BLENDING
+
+Pertahankan ilustrasi hero yang sudah digunakan.
+
+Fokus perbaikan:
+- Background ilustrasi harus menyatu secara visual dengan background hero.
+- Hilangkan kesan adanya kotak atau bidang putih yang mengelilingi gambar.
+- Jika ilustrasi menggunakan image dengan background putih, gunakan teknik masking, gradient overlay atau feathered blending pada bagian tepi gambar apabila memungkinkan.
+- Jangan memberikan overlay yang mengubah warna wajah, pakaian, monitor, tablet, atau objek utama dalam foto.
+- Jangan membuat ilustrasi menjadi transparan secara keseluruhan.
+- Jangan mengurangi ketajaman atau kualitas gambar.
+
+Penting: jangan mengganti foto dengan ilustrasi atau gambar baru.
+
+### 4. SECTION TRANSITION — SEAMLESS CONNECTION
+
+Perbaiki transisi antara Hero Section dan section berikutnya.
+
+Target:
+- Tidak terlihat garis pemisah horizontal yang kontras.
+- Tidak ada perubahan warna background secara tiba-tiba.
+- Gradasi hero mengalir secara natural menuju section berikutnya.
+- Gunakan transisi warna yang gradual melalui background gradient, bukan menambahkan border atau garis dekoratif.
+
+Section berikutnya tetap memiliki struktur, konten, dan komponen existing.
+
+Jika section berikutnya membutuhkan background tersendiri, gunakan warna yang masih berada dalam satu color family dengan hero.
+
+### 5. VISUAL DEPTH & ACCENT
+
+Tambahkan kedalaman visual secara minimalis:
+
+- Soft radial glow di sekitar ilustrasi.
+- Subtle cyan light accent.
+- Transisi gradasi diagonal yang lembut.
+- Gunakan opacity rendah agar tidak mengganggu keterbacaan.
+- Hindari dekorasi berlebihan, pola geometris yang ramai, dan efek neon.
+
+Hasil akhir harus terlihat clean, premium, modern, dan profesional sebagai website teknologi kesehatan.
+
+### 6. PRESERVE EXISTING DESIGN — STRICT RULES
+
+WAJIB mempertahankan:
+
+1. Foto ilustrasi hero existing.
+2. Logo TARAMEDIC.
+3. Headline dan seluruh copywriting.
+4. Posisi dan ukuran teks.
+5. Posisi tombol CTA.
+6. Floating information card di bawah hero.
+7. Navbar dan seluruh menu.
+8. Layout dan proporsi komposisi hero.
+9. Ukuran dan dimensi section existing.
+10. Responsive behavior yang sudah berjalan.
+
+JANGAN:
+- Mendesain ulang hero.
+- Mengganti ilustrasi.
+- Mengubah ukuran frame atau tinggi hero.
+- Mengubah layout dua kolom.
+- Memindahkan elemen konten.
+- Menghapus elemen existing.
+- Mengubah section lain di luar kebutuhan harmonisasi background.
+
+### 7. IMPLEMENTATION REQUIREMENTS
+
+Sebelum melakukan perubahan:
+1. Identifikasi komponen Hero Section yang digunakan.
+2. Periksa CSS background pada hero, wrapper ilustrasi, dan section setelahnya.
+3. Periksa apakah terdapat background image atau pseudo-element yang menyebabkan perbedaan warna.
+4. Identifikasi style yang saling bertabrakan.
+5. Terapkan perbaikan pada komponen dan stylesheet yang benar.
+
+Hindari menambahkan CSS override berulang tanpa membersihkan aturan yang bertentangan.
+
+Pastikan perubahan tidak memengaruhi komponen lain yang menggunakan shared styling.
+
+### 8. FINAL VISUAL ACCEPTANCE CRITERIA
+
+Hasil implementasi harus memenuhi seluruh kriteria berikut:
+
+- Background kiri dan kanan hero terlihat harmonis.
+- Area belakang ilustrasi tidak terlihat seperti kotak putih terpisah.
+- Warna ilustrasi dan background menyatu secara natural.
+- Transisi menuju section berikutnya tidak terlihat terpotong.
+- Palet cyan-blue TARAMEDIC konsisten.
+- Tidak ada aksen hijau.
+- Foto tetap tajam dan warna objek tetap natural.
+- Keseluruhan hero terlihat sebagai satu komposisi visual utuh.
+
+**FINAL DIRECTION:**
+
+Buat tampilan seperti premium healthcare technology website dengan seamless icy-blue gradient, subtle cyan radial glow, clean white space, dan transisi background yang halus.
+
+Fokus hanya pada harmonisasi background dan gradasi. Jangan melakukan redesign terhadap layout maupun elemen existing.

@@ -1,0 +1,326 @@
+# TASK: REFINEMENT & OPTIMIZATION FOOTER WEBSITE TARAMEDIC
+
+Lakukan redesign dan penyempurnaan UI/UX pada **area FOOTER ONLY** berdasarkan screenshot website TARAMEDIC yang dilampirkan.
+
+Tujuan utama adalah meningkatkan kualitas footer menjadi Corporate Footer yang profesional, modern, informatif, dan merepresentasikan TARAMEDIC sebagai brand teknologi informasi kesehatan.
+
+## 1. STRICT SCOPE — BATASAN IMPLEMENTASI
+
+WAJIB mengikuti ketentuan berikut:
+
+1. Fokus hanya pada komponen Footer.
+2. Jangan mengubah Navbar, Header, Hero Section, konten halaman, maupun section lainnya.
+3. Jangan mengubah warna utama footer. Pertahankan warna cyan/toska existing secara identik dengan implementasi saat ini.
+4. Pertahankan identitas visual, logo, dan branding TARAMEDIC.
+5. Jangan mengganti font global, typography global, atau design system website.
+6. Jangan mengubah URL, routing, dan tujuan navigasi yang sudah tersedia.
+7. Jangan menghapus menu existing.
+8. Jangan mengubah redaksi konten di luar area footer.
+9. Jangan membuat komponen footer duplikat.
+10. Jangan mengubah struktur backend, database, API, atau konfigurasi proyek.
+
+Sebelum implementasi, periksa komponen Footer existing, stylesheet, konfigurasi warna, aset logo, dan struktur navigasi. Lakukan modifikasi pada komponen yang sudah tersedia, bukan membangun ulang website.
+
+## 2. STRUKTUR FOOTER YANG DIINGINKAN
+
+Pertahankan konsep lima kolom horizontal pada desktop dengan pembagian:
+
+- Kolom 1: BRAND & COMPANY
+- Kolom 2: SOLUSI
+- Kolom 3: PRODUK & FITUR
+- Kolom 4: PERUSAHAAN
+- Kolom 5: HUBUNGI KAMI
+
+Gunakan CSS Grid atau Flexbox yang responsif. Pastikan proporsi kolom seimbang dan informasi kontak pada kolom pertama tidak membuat layout terlalu padat.
+
+### KOLOM 1 — BRAND & COMPANY
+
+Pertahankan logo resmi TARAMEDIC existing pada bagian paling atas.
+
+Urutan konten:
+
+1. Logo TARAMEDIC.
+2. Deskripsi brand existing, pertahankan redaksi persis seperti saat ini:
+
+"TARAMEDIC menghadirkan teknologi informasi terintegrasi untuk membantu klinik menyeimbangkan pelayanan pasien dan operasional."
+
+3. Tagline existing:
+
+"TRUSTED TECHNOLOGY. BETTER HEALTHCARE."
+
+4. Divider tipis dengan opacity rendah.
+5. Informasi badan usaha dan kontak.
+
+Informasi perusahaan:
+
+**PT Padat Karya Teknologi**
+
+Tambahkan keterangan:
+
+"Penyedia dan pengelola solusi teknologi informasi kesehatan TARAMEDIC."
+
+Informasi kontak:
+
+- Email: info@taramedic.id
+- Alamat: Jl. Serbaguna, Adidharma, Gunung Jati, Kab. Cirebon
+- Website: www.taramedic.id
+
+Setiap informasi wajib memiliki ikon:
+- Email menggunakan Mail.
+- Alamat menggunakan MapPin.
+- Website menggunakan Globe.
+
+Gunakan ikon Lucide yang konsisten dengan desain website.
+
+Ketentuan:
+- Nama PT menggunakan font semibold.
+- Ukuran ikon sekitar 15–16px.
+- Teks kontak 13–14px.
+- Ikon dan teks sejajar secara vertikal.
+- Alamat boleh menggunakan multiline.
+- Jarak antar-informasi konsisten.
+- Pastikan email dan website dapat diklik menggunakan mailto dan URL website yang sesuai.
+- Alamat tidak perlu dijadikan link apabila belum ada URL peta yang terverifikasi.
+
+### KOLOM 2 — SOLUSI
+
+Pertahankan seluruh menu existing:
+
+- Klinik Utama
+- Klinik Pratama
+- Rumah Sakit – SIMRS / HIS
+- Lainnya
+
+Tambahkan ikon di sebelah kiri setiap menu:
+
+- Klinik Utama: Hospital
+- Klinik Pratama: Building2
+- Rumah Sakit – SIMRS / HIS: Hospital
+- Lainnya: PlusCircle
+
+Jangan mengubah tujuan navigasi setiap menu.
+
+### KOLOM 3 — PRODUK & FITUR
+
+Pertahankan seluruh menu existing:
+
+- Katalog Produk
+- Fitur Utama
+- Kustomisasi
+- Implementasi
+- Harga
+- FAQ
+
+Tambahkan ikon:
+
+- Katalog Produk: Package
+- Fitur Utama: LayoutGrid
+- Kustomisasi: SlidersHorizontal
+- Implementasi: Settings
+- Harga: Tag
+- FAQ: CircleHelp
+
+Pastikan seluruh link existing tetap berfungsi.
+
+### KOLOM 4 — PERUSAHAAN
+
+Pertahankan seluruh menu existing:
+
+- Tentang Kami
+- Artikel
+- Kebijakan Privasi
+- Syarat & Ketentuan
+- Disclaimer
+
+Tambahkan ikon:
+
+- Tentang Kami: Building2
+- Artikel: Newspaper
+- Kebijakan Privasi: ShieldCheck
+- Syarat & Ketentuan: FileText
+- Disclaimer: Info
+
+Jangan mengubah routing atau destination link.
+
+### KOLOM 5 — HUBUNGI KAMI
+
+Ganti redaksi existing:
+
+"Permintaan melalui formulir tercatat untuk ditinjau administrator CMS."
+
+Menjadi:
+
+"Butuh informasi lebih lanjut mengenai solusi TARAMEDIC, konsultasi implementasi, atau peluang kerja sama?"
+
+Tambahkan CTA:
+
+"Hubungi Tim TARAMEDIC"
+
+Gunakan ikon ArrowRight di samping CTA.
+
+Ketentuan:
+- CTA menggunakan font semibold.
+- Memiliki hover effect.
+- Tetap menggunakan warna putih.
+- Arahkan ke halaman formulir kontak existing.
+- Jangan membuat formulir atau halaman baru.
+- Jangan mengubah mekanisme pengiriman formulir existing.
+
+## 3. STANDAR DESAIN IKON NAVIGASI
+
+Gunakan Lucide Icons yang sudah tersedia di proyek.
+
+Jika proyek menggunakan library ikon lain, gunakan library existing dan jangan menginstal dependency baru tanpa kebutuhan.
+
+Standar ikon:
+
+- Ukuran 14–16px.
+- Stroke width sekitar 1.8.
+- Warna putih dengan opacity 85–90%.
+- Jarak ikon dengan label 8–10px.
+- Posisi ikon konsisten.
+- Seluruh ikon menggunakan gaya outline.
+- Hindari ikon berukuran besar dan dekoratif.
+
+Ikon berfungsi sebagai visual navigation cue, bukan elemen dekorasi.
+
+## 4. INTERACTION & HOVER EFFECT
+
+Tambahkan interaksi ringan pada seluruh navigasi footer.
+
+Kondisi default:
+- Teks putih dengan opacity sekitar 85%.
+- Ikon putih dengan opacity sekitar 85%.
+
+Kondisi hover:
+- Teks menjadi putih penuh.
+- Ikon menjadi putih penuh.
+- Translasi horizontal ringan sekitar 3px.
+- Transition 150–200ms ease.
+- Cursor pointer.
+
+Ketentuan:
+- Jangan memberikan background kotak pada setiap menu.
+- Jangan menggunakan animasi berlebihan.
+- Jangan membuat efek glow.
+- Jangan mengubah background footer ketika menu di-hover.
+- CTA memiliki hover yang sedikit lebih menonjol tetapi tetap minimalis.
+
+Pastikan interaksi juga dapat diakses melalui keyboard menggunakan focus-visible.
+
+## 5. BOTTOM FOOTER / COPYRIGHT
+
+Pertahankan area copyright existing dan divider horizontal.
+
+Gunakan redaksi:
+
+"© 2026 TARAMEDIC. Hak cipta dilindungi."
+
+Pada sisi kanan tetap tampilkan:
+
+- Kebijakan Privasi
+- Syarat & Ketentuan
+
+Pertahankan link existing.
+
+Pastikan alignment kiri dan kanan tetap proporsional.
+
+## 6. VISUAL DESIGN GUIDELINES
+
+WAJIB mempertahankan warna footer existing.
+
+Jangan mengganti warna cyan/toska dengan warna lain.
+
+Gunakan prinsip:
+
+- Clean Corporate Design.
+- Healthcare Technology Branding.
+- Clear Information Hierarchy.
+- Consistent Iconography.
+- Balanced Spacing.
+- Minimalist Navigation.
+- Professional Typography.
+
+Rekomendasi ukuran:
+
+- Heading kolom: 15–16px, bold, uppercase.
+- Body text: 14–15px.
+- Link navigasi: 14–15px.
+- Informasi kontak: 13–14px.
+- Line-height body: 1.5–1.7.
+- Ikon navigasi: 14–16px.
+
+Jangan memperkecil typography secara berlebihan hanya untuk mengejar kesamaan tinggi setiap kolom.
+
+Prioritaskan keterbacaan dan keseimbangan komposisi.
+
+## 7. RESPONSIVE DESIGN
+
+Desktop:
+- Pertahankan lima kolom horizontal.
+- Proporsi kolom pertama sekitar 26–28%.
+- Empat kolom berikutnya dibagi secara proporsional.
+- Informasi kontak harus tetap terbaca.
+
+Tablet:
+- Gunakan grid dua atau tiga kolom sesuai lebar viewport.
+- Pastikan tidak terjadi tabrakan antar-kolom.
+
+Mobile:
+- Gunakan layout satu kolom atau dua kolom jika ruang mencukupi.
+- Brand & Company menjadi bagian pertama.
+- Informasi kontak ditampilkan secara vertikal.
+- Daftar navigasi dapat menggunakan accordion/collapse jika diperlukan untuk menghemat ruang.
+- Jangan memaksakan lima kolom desktop ke tampilan mobile.
+- Jaga padding horizontal dan vertical.
+- Hindari horizontal overflow.
+
+Pastikan copyright dan tautan legal tetap tampil dengan alignment yang baik pada layar kecil.
+
+## 8. QUALITY CONTROL
+
+Setelah implementasi:
+
+1. Jalankan aplikasi dan periksa hasil footer secara visual.
+2. Bandingkan dengan screenshot existing.
+3. Pastikan warna background footer tidak berubah.
+4. Pastikan logo tidak berubah ukuran secara tidak proporsional.
+5. Pastikan seluruh informasi kontak tampil.
+6. Pastikan semua ikon menggunakan ukuran dan style yang konsisten.
+7. Pastikan seluruh menu tetap memiliki destination yang benar.
+8. Pastikan email menggunakan mailto.
+9. Pastikan website menggunakan URL yang benar.
+10. Pastikan CTA Hubungi Tim TARAMEDIC mengarah ke formulir kontak existing.
+11. Uji tampilan desktop, tablet, dan mobile.
+12. Periksa console error dan build error.
+
+## 9. ACCEPTANCE CRITERIA
+
+Implementasi dianggap selesai apabila:
+
+- Footer memiliki lima kelompok informasi yang jelas pada desktop.
+- Informasi PT Padat Karya Teknologi ditampilkan.
+- Email, alamat, dan website ditampilkan dengan ikon.
+- Semua daftar navigasi memiliki ikon yang konsisten.
+- Redaksi Hubungi Kami sudah diperbarui.
+- Hover effect berjalan dengan baik.
+- Warna cyan/toska existing tetap identik.
+- Logo dan branding TARAMEDIC tidak berubah.
+- Navigasi existing tidak rusak.
+- Responsive layout berjalan baik.
+- Tidak ada perubahan pada section website selain footer.
+
+**FINAL INSTRUCTION:**
+
+Implementasikan langsung pada source code proyek existing.
+
+Jangan hanya memberikan rekomendasi atau mockup. Lakukan perubahan pada komponen Footer dan stylesheet terkait.
+
+Jangan melakukan refactoring pada komponen lain yang tidak berkaitan dengan footer.
+
+Setelah selesai, berikan ringkasan:
+1. File yang dimodifikasi.
+2. Perubahan UI/UX yang dilakukan.
+3. Interaksi yang ditambahkan.
+4. Hasil pengujian responsive.
+5. Konfirmasi bahwa warna dan section lain tidak mengalami perubahan.

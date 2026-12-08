@@ -1,0 +1,82 @@
+# REVISI UI/UX — POSISI FLOATING FEATURE CARDS PADA HERO SECTION TARAMEDIC
+
+Lakukan penyesuaian khusus pada posisi kartu fitur (feature cards) yang saat ini berada di bawah Hero Section halaman Beranda.
+
+## 1. TUJUAN PERUBAHAN
+
+Posisikan satu container kartu fitur agar berada tepat di tengah (center) pada perpotongan antara Hero Section dan section berikutnya, sesuai area yang ditandai garis merah pada screenshot referensi.
+
+Kartu harus terlihat seolah-olah mengambang (floating) dan menjembatani kedua section.
+
+## 2. POSISI YANG DIINGINKAN
+
+- Kartu berada tepat di tengah secara horizontal terhadap viewport atau container utama halaman.
+- Secara vertikal, posisikan kartu sehingga separuh bagian atas berada di area bawah Hero Section dan separuh bagian bawah berada di area awal section berikutnya.
+- Gunakan titik perpotongan kedua section sebagai acuan posisi tengah kartu.
+- Pastikan kartu tidak terlalu naik atau turun dari garis perpotongan.
+- Pertahankan jarak kiri dan kanan yang seimbang.
+
+## 3. TEKNIS IMPLEMENTASI
+
+Periksa struktur DOM dan CSS Hero Section serta section berikutnya.
+
+Gunakan pendekatan positioning yang stabil, misalnya:
+
+- Parent section menggunakan `position: relative`.
+- Container kartu menggunakan `position: absolute` dengan `left: 50%` dan `transform: translateX(-50%)`.
+- Atur posisi vertikal menggunakan `bottom` negatif atau `translateY(50%)` sesuai struktur layout existing.
+- Berikan `z-index` yang cukup agar kartu tampil di atas kedua section.
+- Pastikan section berikutnya menyediakan ruang atas yang cukup agar kontennya tidak tertutup kartu.
+
+Jangan menggunakan margin negatif secara sembarangan jika menyebabkan layout bergeser atau section mengalami overlap yang tidak terkendali.
+
+## 4. PERTAHANKAN DESAIN KARTU EXISTING
+
+Jangan mengubah:
+- Jumlah kartu.
+- Isi teks dan copywriting.
+- Ikon.
+- Warna.
+- Border dan radius.
+- Shadow.
+- Tipografi.
+- Pembagian kolom.
+- Ukuran kartu, kecuali penyesuaian kecil memang diperlukan agar proporsional.
+
+Fokus hanya pada posisi dan alignment container kartu.
+
+## 5. RESPONSIVE DESIGN
+
+**Desktop:**
+- Kartu berada tepat di tengah perpotongan kedua section.
+- Lebar container proporsional terhadap layout halaman.
+- Tidak ada horizontal overflow.
+
+**Tablet:**
+- Posisi tetap center.
+- Ukuran kartu menyesuaikan lebar layar.
+
+**Mobile:**
+- Jangan memaksakan layout horizontal jika kartu menjadi terlalu sempit.
+- Sesuaikan susunan kartu dengan layout mobile existing.
+- Pastikan kartu tidak menutupi konten section berikutnya.
+
+## 6. VALIDASI
+
+Setelah implementasi:
+1. Periksa posisi kartu terhadap garis perpotongan kedua section.
+2. Pastikan kartu benar-benar berada di tengah secara horizontal.
+3. Pastikan tidak ada ruang kosong berlebihan akibat positioning.
+4. Pastikan Hero Section dan section berikutnya tidak berubah ukuran secara tidak sengaja.
+5. Periksa tampilan desktop, tablet, dan mobile.
+
+## BATASAN
+
+Jangan melakukan redesign Hero Section.
+Jangan mengubah gambar hero.
+Jangan mengubah copywriting.
+Jangan mengubah isi section berikutnya.
+Jangan mengubah navbar atau footer.
+Jangan mengubah komponen lain di luar container kartu.
+
+**Hasil yang diharapkan:** satu container kartu fitur berada tepat di tengah perpotongan Hero Section dan section berikutnya, seperti floating feature panel pada desain website SaaS profesional.

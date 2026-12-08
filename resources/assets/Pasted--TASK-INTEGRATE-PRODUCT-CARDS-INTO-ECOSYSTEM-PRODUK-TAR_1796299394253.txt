@@ -1,0 +1,106 @@
+# TASK: INTEGRATE PRODUCT CARDS INTO ECOSYSTEM PRODUK TARAMEDIC
+
+Lakukan revisi layout pada halaman Produk TARAMEDIC berdasarkan screenshot referensi.
+
+## 1. TUJUAN PERUBAHAN
+
+Pindahkan kedua kartu produk berikut beserta seluruh elemen di dalamnya:
+
+- TARAMEDIC Clinic
+- TARAMEDIC Kios Q
+
+Ke dalam section **EKOSISTEM PRODUK TARAMEDIC**.
+
+Kedua kartu harus menjadi bagian dari section tersebut, bukan section terpisah.
+
+## 2. STRUKTUR LAYOUT BARU
+
+Susunan halaman menjadi:
+
+**SECTION 1 – HERO EKOSISTEM PRODUK**
+- Eyebrow: EKOSISTEM PRODUK TARAMEDIC.
+- Heading: Ekosistem Teknologi untuk Operasional Klinik.
+- Deskripsi existing.
+- Pertahankan seluruh redaksi dan styling hero.
+
+**SECTION 2 – KARTU PRODUK**
+Tempatkan kedua kartu tepat di bawah heading dan deskripsi hero, tetapi masih di dalam satu section Ekosistem Produk TARAMEDIC.
+
+Gunakan layout dua kolom sejajar pada desktop.
+
+### KARTU 01 – SOFTWARE
+
+Pertahankan seluruh elemen existing:
+- Badge: Software.
+- Ikon software.
+- Kategori: Clinic Management Information System.
+- Judul: TARAMEDIC Clinic.
+- Deskripsi:
+  Sistem Informasi Manajemen Klinik terintegrasi untuk mendukung pengelolaan administrasi, pelayanan klinis, farmasi, persediaan, dan operasional klinik.
+- Tombol: Pelajari Produk.
+
+### KARTU 02 – HARDWARE
+
+Pertahankan seluruh elemen existing:
+- Badge: Hardware.
+- Ikon monitor.
+- Kategori: Anjungan Antrean Mandiri.
+- Judul: TARAMEDIC Kios Q.
+- Deskripsi:
+  Perangkat kios mandiri yang dirancang untuk mendukung proses pendaftaran, pengambilan nomor antrean, dan pencetakan tiket antrean secara terintegrasi dengan sistem TARAMEDIC.
+- Tombol: Pelajari Produk.
+
+## 3. VISUAL DAN LAYOUT
+
+- Hero dan kedua kartu berada dalam satu section wrapper.
+- Hilangkan batas section terpisah antara hero dan kartu.
+- Gunakan background section yang menyatu.
+- Hilangkan ruang kosong berlebihan di antara deskripsi hero dan kartu produk.
+- Tempatkan kartu dengan jarak vertikal yang proporsional.
+- Gunakan grid dua kolom dengan lebar seimbang.
+- Pertahankan border, radius, ikon, warna, typography, dan shadow existing.
+- Pastikan kedua kartu mempunyai tinggi visual yang seimbang.
+- Pertahankan alignment tombol di bagian bawah kartu.
+
+## 4. RESPONSIVE
+
+Desktop:
+- Dua kartu sejajar dalam satu baris.
+- Lebar kartu seimbang.
+- Menggunakan container dengan max-width existing.
+
+Tablet:
+- Tetap dua kolom apabila ruang mencukupi.
+- Turunkan menjadi satu kolom apabila diperlukan.
+
+Mobile:
+- Kartu disusun vertikal.
+- TARAMEDIC Clinic tampil terlebih dahulu.
+- TARAMEDIC Kios Q tampil setelahnya.
+- Tidak ada horizontal overflow.
+
+## 5. BATASAN
+
+- Jangan mengubah copywriting existing.
+- Jangan mengubah nama produk.
+- Jangan mengganti ikon.
+- Jangan menghapus tombol Pelajari Produk.
+- Jangan mengubah URL atau fungsi navigasi tombol.
+- Jangan mengubah hero heading dan deskripsinya.
+- Jangan mengubah header, navbar, footer, maupun section lain.
+- Jangan membuat duplikasi kartu produk.
+
+Pastikan implementasi menggunakan komponen kartu existing dengan memindahkan posisi render-nya ke dalam section Ekosistem Produk.
+
+## 6. VALIDASI
+
+Periksa desktop, tablet, dan mobile.
+
+Pastikan:
+1. Hero dan dua kartu menjadi satu kesatuan section.
+2. Tidak ada section kartu produk terpisah yang tersisa.
+3. Kedua kartu tetap berfungsi.
+4. Tidak ada konten yang hilang atau terduplikasi.
+5. Tidak ada ruang kosong berlebihan.
+
+**TARGET AKHIR:** Satu section Ekosistem Produk TARAMEDIC yang terdiri dari hero introduction di bagian atas dan dua kartu produk di bawahnya dalam satu kesatuan visual yang clean, compact, dan profesional.

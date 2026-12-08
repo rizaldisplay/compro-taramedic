@@ -1,0 +1,245 @@
+MASTER PROMPT REPLIT — FINAL REVISION
+
+SECTION SPESIFIKASI TEKNIS TARAMEDIC KIOS Q
+
+1. TUJUAN PEKERJAAN
+
+Lakukan revisi pada section Spesifikasi Teknis untuk produk TARAMEDIC Kios Q pada website company profile TARAMEDIC.
+
+Implementasikan seluruh spesifikasi teknis menjadi 8 kategori terpisah. Setiap kategori memiliki card atau accordion sendiri sehingga informasi lebih terstruktur, mudah dipindai, dan tidak memenuhi halaman secara berlebihan.
+
+PENTING:
+
+- Fokus hanya pada section Spesifikasi Teknis TARAMEDIC Kios Q.
+- Jangan mengubah section lain.
+- Jangan mengubah halaman produk lain.
+- Jangan mengubah navigasi, header, footer, atau struktur global website.
+- Jangan membuat halaman baru.
+- Pertahankan identitas visual, komponen, dan design system website yang sudah berjalan.
+
+2. KONSEP UI/UX
+
+Gunakan pendekatan desain:
+
+- Clean Healthcare Technology.
+- Modern Enterprise Product Specification.
+- Minimalist Information Architecture.
+- Professional Technical Datasheet.
+
+Pertahankan karakter visual TARAMEDIC:
+
+- Primary Cyan: #01A5D0.
+- Navy sebagai warna pendukung.
+- Typography: Roboto.
+- Background bersih dan konsisten dengan section website.
+- Border tipis dan radius card konsisten.
+- Spacing proporsional.
+- Hindari dekorasi berlebihan.
+
+3. STRUKTUR SECTION
+
+Heading:
+Spesifikasi Teknis
+
+Supporting text:
+Informasi teknis perangkat TARAMEDIC Kios Q mencakup komponen hardware, sistem komputasi, konektivitas, serta karakteristik fisik perangkat.
+
+Buat 8 kategori terpisah berikut:
+
+KATEGORI 01 — INFORMASI PERANGKAT
+
+Parameter| Spesifikasi
+Nama Produk| TARAMEDIC Kios Q
+Kategori| Self-Service Medical Kiosk
+Tipe Perangkat| Floor Standing
+Penggunaan| Pendaftaran Mandiri Pasien
+
+KATEGORI 02 — DISPLAY
+
+Parameter| Spesifikasi
+Ukuran Layar| 21,5 inci
+Resolusi| 1920 × 1080 (Full HD)
+Teknologi Panel| TFT-LCD / IPS
+Teknologi Sentuh| Projected Capacitive Touchscreen
+Multi-Touch| 10-Point Touch
+Kecerahan| 250 nits
+Rasio Layar| 16:9
+
+KATEGORI 03 — COMPUTING HARDWARE
+
+Parameter| Spesifikasi
+Prosesor| Intel Processor N100
+Memori (RAM)| 8 GB DDR4
+Penyimpanan| 256 GB SSD
+Sistem Operasi| Windows 11 Pro
+
+KATEGORI 04 — INPUT DEVICES
+
+Parameter| Spesifikasi
+Pemindai| 2D Barcode / QR Code Scanner
+Fingerprint Scanner| Solution U.are.U 4500
+Teknologi Sensor| Optical Fingerprint
+Resolusi Pemindaian| 500 DPI
+Antarmuka Fingerprint| USB
+Kamera| 2 MP Full HD
+NFC / RFID Reader| Opsional
+
+Fingerprint Scanner merupakan komponen standar (WAJIB), bukan opsional.
+
+Tambahkan visual produk fingerprint Solution U.are.U 4500 jika aset produk tersedia. Jangan menggunakan gambar perangkat fingerprint generik yang tidak sesuai dengan model tersebut.
+
+KATEGORI 05 — OUTPUT DEVICES
+
+Parameter| Spesifikasi
+Printer| Integrated Thermal Printer
+Lebar Media Cetak| 80 mm
+Resolusi Cetak| 203 DPI
+Pemotong Kertas| Automatic Cutter
+Audio| Built-in Speaker
+
+KATEGORI 06 — CONNECTIVITY
+
+Parameter| Spesifikasi
+Ethernet| Gigabit LAN (10/100/1000 Mbps)
+Wireless| Wi-Fi 5 (802.11ac)
+Bluetooth| Bluetooth 5.0
+Antarmuka USB| USB 3.0 / USB 2.0
+
+KATEGORI 07 — PHYSICAL SPECIFICATION
+
+Parameter| Spesifikasi
+Tipe Pemasangan| Floor Standing
+Material Casing| Cold-Rolled Steel
+Finishing| Powder Coating
+Tinggi Perangkat| 1.600 mm (160 cm)
+Lebar Perangkat| 500 mm (50 cm)
+Kedalaman Perangkat| 450 mm (45 cm)
+Dimensi Keseluruhan| 500 × 1.600 × 450 mm (L × T × D)
+
+KATEGORI 08 — POWER & COOLING
+
+Parameter| Spesifikasi
+Tegangan Input| AC 100–240 V
+Frekuensi| 50/60 Hz
+Konsumsi Daya| Estimasi maksimal 200 W
+Sistem Pendingin| Active Cooling / Ventilation
+
+4. DESAIN ACCORDION
+
+Setiap kategori dibuat menjadi card accordion yang terpisah.
+
+Ketentuan:
+
+1. Setiap kategori memiliki heading yang jelas.
+2. Gunakan chevron sebagai indikator collapse dan expand.
+3. Ketika accordion dibuka, tampilkan seluruh parameter beserta spesifikasinya.
+4. Ketika accordion ditutup, sembunyikan tabel spesifikasi.
+5. Animasi buka-tutup harus halus dan tidak berlebihan.
+6. Gunakan ikon kategori yang konsisten dan relevan.
+7. Pastikan seluruh kategori dapat dibuka secara independen.
+8. Default seluruh accordion dalam keadaan tertutup agar halaman lebih ringkas.
+9. Jangan menyembunyikan informasi penting di luar kategori accordion.
+10. Pastikan aksesibilitas keyboard dan atribut ARIA tetap diterapkan.
+
+5. LAYOUT DESKTOP
+
+Gunakan layout grid dua kolom untuk delapan kategori.
+
+Susunan:
+
+- Baris pertama: Informasi Perangkat | Display
+- Baris kedua: Computing Hardware | Input Devices
+- Baris ketiga: Output Devices | Connectivity
+- Baris keempat: Physical Specification | Power & Cooling
+
+Seluruh card harus memiliki konsistensi:
+
+- Tinggi dan padding proporsional.
+- Heading sejajar.
+- Chevron pada posisi yang sama.
+- Tabel memiliki lebar kolom konsisten.
+- Jarak antarkartu seragam.
+
+Apabila accordion dibuka, tinggi card mengikuti konten tanpa merusak alignment maupun menimpa card lain.
+
+6. LAYOUT TABLET DAN MOBILE
+
+Tablet:
+
+- Gunakan grid dua kolom jika ruang mencukupi.
+- Turunkan menjadi satu kolom apabila lebar tidak memadai.
+
+Mobile:
+
+- Gunakan satu kolom.
+- Accordion memenuhi lebar container.
+- Parameter dan spesifikasi tetap mudah dibaca.
+- Teks panjang boleh membungkus secara natural.
+- Hindari horizontal overflow.
+- Pastikan chevron tetap terlihat dan mudah disentuh.
+
+7. TABEL SPESIFIKASI
+
+Gunakan format tabel dua kolom:
+
+Kolom kiri: Parameter.
+Kolom kanan: Spesifikasi.
+
+Ketentuan:
+
+- Parameter menggunakan warna teks sekunder.
+- Spesifikasi menggunakan warna teks utama.
+- Gunakan pemisah baris tipis.
+- Tidak perlu menggunakan border pada setiap sel.
+- Jaga alignment dan keterbacaan.
+- Hindari penggunaan badge untuk setiap spesifikasi.
+- Hindari ukuran font terlalu kecil.
+
+8. DISCLAIMER
+
+Tambahkan disclaimer di bagian bawah seluruh kategori:
+
+"Spesifikasi teknis merupakan rancangan konfigurasi produk. Detail komponen, dimensi, dan kemampuan perangkat mengikuti hasil verifikasi unit produksi. Fitur tambahan dapat disesuaikan berdasarkan kebutuhan implementasi."
+
+Tampilkan disclaimer dengan ukuran teks lebih kecil, warna sekunder, dan ikon informasi sederhana.
+
+9. RESPONSIVE & TECHNICAL REQUIREMENTS
+
+- Gunakan komponen yang sudah tersedia pada project.
+- Reuse komponen accordion apabila sudah tersedia.
+- Hindari duplikasi komponen.
+- Jangan menambahkan dependency baru jika tidak diperlukan.
+- Pertahankan struktur data yang mudah dipelihara.
+- Pastikan state accordion berjalan dengan benar.
+- Pastikan tidak ada error TypeScript.
+- Pastikan tidak ada console error.
+- Pastikan tidak terjadi layout shift yang mengganggu.
+- Pertahankan performa halaman.
+- Jangan mengubah routing maupun konfigurasi deployment.
+
+10. ACCEPTANCE CRITERIA
+
+Pekerjaan dinyatakan selesai apabila:
+
+1. Terdapat tepat 8 kategori spesifikasi teknis.
+2. Setiap kategori memiliki accordion independen.
+3. Seluruh parameter dan nilai spesifikasi sesuai data yang diberikan.
+4. Fingerprint Solution U.are.U 4500 ditampilkan sebagai komponen wajib.
+5. Dimensi tinggi, lebar, dan kedalaman ditampilkan secara terpisah.
+6. Dimensi keseluruhan juga ditampilkan.
+7. Disclaimer berada di bagian paling bawah.
+8. Tampilan desktop, tablet, dan mobile berjalan baik.
+9. Tidak ada perubahan pada section lain.
+10. Tidak ada error setelah implementasi.
+
+11. FINAL INSTRUCTION
+
+Lakukan inspeksi kode terlebih dahulu untuk menemukan section Spesifikasi Teknis TARAMEDIC Kios Q yang sedang digunakan.
+
+Kemudian implementasikan revisi langsung pada komponen tersebut.
+
+Jangan melakukan redesign seluruh halaman produk. Jangan mengganti design system yang sudah ada. Jangan membuat konten tambahan di luar ruang lingkup.
+
+Setelah selesai, lakukan pemeriksaan visual dan teknis untuk memastikan hasil sesuai seluruh acceptance criteria di atas.
+
+SCOPE LOCK: HANYA SECTION SPESIFIKASI TEKNIS TARAMEDIC KIOS Q.

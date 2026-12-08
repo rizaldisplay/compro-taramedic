@@ -1,0 +1,105 @@
+# UI/UX ENHANCEMENT — COLLAPSIBLE SPECIALTY DETAIL PANEL
+
+Implementasikan fitur Collapse / Expand (Accordion) pada panel detail spesialisasi klinik yang berada tepat di bawah grid 12 kartu spesialisasi.
+
+Fokus perubahan adalah panel detail yang berisi:
+- Ikon spesialisasi.
+- Nama spesialisasi.
+- Judul atau tagline spesialisasi.
+- Deskripsi.
+- Cakupan Menu TARAMEDIC.
+- Daftar kategori modul dan submenu.
+
+## 1. OBJECTIVE
+
+Panel detail tidak harus selalu terbuka.
+
+Pengguna harus dapat membuka dan menutup panel melalui interaksi accordion agar tampilan lebih ringkas dan tidak memakan ruang vertikal terlalu besar.
+
+## 2. COLLAPSED STATE
+
+Ketika panel ditutup:
+- Sembunyikan seluruh deskripsi.
+- Sembunyikan bagian Cakupan Menu TARAMEDIC.
+- Sembunyikan seluruh kartu kategori modul dan submenu.
+- Pertahankan header panel yang menampilkan ikon, nama spesialisasi, dan tagline.
+- Tampilkan chevron-down di sisi kanan header.
+- Pertahankan border dan background panel.
+- Pastikan tinggi panel menjadi lebih ringkas.
+
+## 3. EXPANDED STATE
+
+Ketika panel dibuka:
+- Tampilkan kembali deskripsi spesialisasi.
+- Tampilkan heading Cakupan Menu TARAMEDIC.
+- Tampilkan seluruh kategori modul dan submenu.
+- Chevron berubah menjadi chevron-up.
+- Gunakan animasi expand/collapse yang halus sekitar 200–250ms.
+
+## 4. INTERACTION
+
+- Seluruh area header panel dapat diklik untuk toggle.
+- Klik chevron juga menjalankan fungsi yang sama.
+- Jangan mengharuskan pengguna mengklik ikon kecil saja.
+- Jangan mengubah spesialisasi aktif ketika pengguna hanya melakukan collapse.
+- Ketika pengguna memilih kartu spesialisasi lain, update konten panel berdasarkan spesialisasi yang dipilih.
+- Jika panel sedang terbuka, pertahankan kondisi terbuka ketika spesialisasi diganti.
+- Jika panel sedang tertutup, pertahankan kondisi tertutup ketika spesialisasi diganti.
+- Pastikan state selected pada kartu spesialisasi tetap terjaga.
+
+## 5. VISUAL DESIGN
+
+Gunakan design system existing TARAMEDIC:
+
+Primary: #01A5D0
+Navy: #123B5D
+Border: #DCEAF0
+Background: #FFFFFF
+Light Cyan: #EAF8FC
+
+Ketentuan:
+- Chevron menggunakan warna cyan.
+- Header memiliki cursor pointer.
+- Hover header menggunakan background cyan sangat muda.
+- Tambahkan focus state untuk keyboard.
+- Jangan menggunakan shadow berlebihan.
+- Jangan mengubah ukuran dan susunan grid 12 kartu spesialisasi.
+- Jangan menambahkan dekorasi yang tidak diperlukan.
+
+## 6. RESPONSIVE
+
+Desktop:
+- Panel detail tetap berada di bawah grid spesialisasi.
+- Header detail memiliki chevron di sisi kanan.
+- Expand dan collapse tidak mengganggu layout.
+
+Mobile:
+- Panel tetap dapat dibuka dan ditutup dengan tap.
+- Header memiliki area sentuh yang cukup.
+- Tidak terjadi horizontal overflow.
+
+## 7. TECHNICAL CONSTRAINTS
+
+- Audit implementasi panel existing terlebih dahulu.
+- Reuse data dan state spesialisasi yang sudah ada.
+- Jangan membuat duplikasi panel untuk setiap spesialisasi.
+- Jangan mengubah data master spesialisasi.
+- Jangan mengubah backend, API, atau database.
+- Jangan menghilangkan konten submenu yang sudah tersedia.
+- Pertahankan seluruh fungsi pemilihan spesialisasi.
+
+## 8. ACCEPTANCE CRITERIA
+
+1. Panel dapat dibuka dan ditutup.
+2. Chevron berubah sesuai kondisi.
+3. Header tetap terlihat ketika collapsed.
+4. Deskripsi dan cakupan menu tersembunyi ketika collapsed.
+5. Seluruh konten kembali muncul ketika expanded.
+6. Pergantian spesialisasi memperbarui isi panel.
+7. State collapse tidak mengganggu selected state.
+8. Animasi berjalan halus.
+9. Responsif pada desktop dan mobile.
+10. Tidak ada regresi pada fungsi spesialisasi existing.
+
+PENTING:
+Implementasikan accordion pada panel detail yang sudah ada. Jangan mengubahnya menjadi modal, drawer, atau halaman baru.

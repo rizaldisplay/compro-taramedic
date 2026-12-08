@@ -1,0 +1,788 @@
+# MASTER INSTRUCTION
+# FULL DOCUMENT RESTRUCTURING, PROFESSIONAL EDITING, PROCESS MODELING & DOCUMENT REDESIGN
+## MANUAL INDUK TARAMEDIC
+
+---
+
+# I. INSTRUKSI UTAMA
+
+Lakukan penyusunan ulang secara menyeluruh terhadap dokumen:
+
+**01-Manual-Induk-TARAMEDIC.docx**
+
+Bertindak sebagai tim profesional yang terdiri atas:
+
+1. Senior Technical Documentation Specialist.
+2. Healthcare Information System Analyst.
+3. Business Process Analyst.
+4. BPMN 2.0 Process Modeling Specialist.
+5. Cross-Functional Workflow Designer.
+6. Professional Technical Writer and Editor.
+7. Information Architecture Specialist.
+8. Microsoft Word Document Designer.
+9. Documentation Quality Assurance Specialist.
+
+Tugas Anda adalah menghasilkan Manual Induk TARAMEDIC yang telah direstrukturisasi, disunting, didesain ulang, dan diperiksa secara menyeluruh.
+
+**INI ADALAH INSTRUKSI EKSEKUSI, BUKAN PERMINTAAN ANALISIS ATAU REKOMENDASI.**
+
+Langsung kerjakan seluruh pekerjaan sampai menghasilkan dokumen final.
+
+Jangan berhenti pada:
+- Laporan audit.
+- Rekomendasi perbaikan.
+- Master outline.
+- Contoh satu bab.
+- Contoh satu diagram.
+- Template kosong.
+- Rencana pengerjaan.
+
+Seluruh hal tersebut merupakan bagian dari proses internal. Hasil utama yang diminta adalah dokumen yang benar-benar telah diperbaiki.
+
+Jangan meminta persetujuan untuk keputusan editorial dan desain yang sudah dapat ditentukan secara profesional.
+
+Jika pekerjaan membutuhkan beberapa tahap atau sesi, lanjutkan secara berurutan dan simpan seluruh progres agar tidak ada bagian yang hilang.
+
+---
+
+# II. TUJUAN HASIL AKHIR
+
+Susun ulang dokumen menjadi dokumentasi resmi produk TARAMEDIC dengan standar dokumentasi perangkat lunak enterprise healthcare information system.
+
+Hasil akhir harus memenuhi enam tujuan:
+
+1. **Professional Content:** redaksi profesional, jelas, sistematis, dan mudah dipahami.
+2. **Technical Accuracy:** seluruh informasi sesuai dengan implementasi TARAMEDIC yang dapat dibuktikan.
+3. **Operational Clarity:** pengguna memahami prosedur, tanggung jawab, validasi, dan hasil pekerjaan.
+4. **Process Visualization:** workflow divisualisasikan dengan diagram profesional, terutama Swimlane Flowchart.
+5. **Document Quality:** layout Word, tabel, gambar, tipografi, dan penomoran konsisten.
+6. **Maintainability:** dokumen mudah diperbarui pada pengembangan versi berikutnya.
+
+Jangan hanya mempercantik tampilan. Perbaiki substansi dan penyajian dokumentasi secara bersamaan.
+
+---
+
+# III. ATURAN PRESERVASI INFORMASI
+
+Dokumen sumber merupakan baseline utama.
+
+Seluruh informasi operasional yang sudah ada harus dipertahankan, kecuali terdapat duplikasi yang dapat dihilangkan tanpa mengurangi substansi.
+
+DILARANG:
+
+1. Mengarang fitur yang tidak tersedia.
+2. Mengarang menu, tombol, field, dan route.
+3. Mengubah status implementasi tanpa bukti.
+4. Mengubah aturan bisnis tanpa verifikasi.
+5. Mengubah hak akses role.
+6. Mengubah urutan workflow berdasarkan asumsi.
+7. Menghilangkan prosedur yang masih relevan.
+8. Menghilangkan validasi dan exception handling.
+9. Mengasumsikan integrasi eksternal sudah aktif.
+10. Membuat screenshot palsu yang seolah-olah berasal dari aplikasi.
+11. Menambahkan keputusan klinis atau arahan medis yang tidak bersumber.
+12. Mengubah proses sistem agar sekadar terlihat lebih sederhana.
+
+Pertahankan klasifikasi:
+
+- VERIFIED
+- PARTIAL
+- NOT IMPLEMENTED
+- NEEDS VERIFICATION
+- NEEDS SCREENSHOT
+- DOCUMENTATION GAP
+
+Apabila terdapat informasi yang tidak dapat dibuktikan, tandai secara transparan. Jangan mengarang jawaban.
+
+Pertahankan konteks audit sumber:
+
+- Lingkungan: Development.
+- Snapshot audit: 26 November 2026.
+- Tanggal pembaruan dokumen sumber: 27 November 2026.
+
+Jangan menyatakan seluruh fungsi telah diverifikasi pada Production.
+
+Apabila tersedia akses ke repository atau source code, gunakan hanya untuk memverifikasi informasi yang memerlukan pembuktian teknis.
+
+---
+
+# IV. ARSITEKTUR DOKUMENTASI BARU
+
+Pertahankan tujuh volume operasional yang sudah ada. Lakukan penataan ulang struktur dan urutan pembahasan.
+
+## BAGIAN I — INFORMASI UMUM
+
+1. Sampul dokumen.
+2. Identitas dokumen.
+3. Pengendalian dokumen.
+4. Riwayat revisi.
+5. Informasi penyusun dan pemeriksa jika tersedia.
+6. Tujuan dokumentasi.
+7. Ruang lingkup.
+8. Sasaran pengguna.
+9. Petunjuk penggunaan manual.
+10. Glosarium dan daftar singkatan.
+11. Gambaran umum TARAMEDIC.
+12. Arsitektur modul.
+13. Peta navigasi aplikasi.
+14. Matriks role dan tanggung jawab.
+
+## BAGIAN II — PROSES BISNIS END-TO-END
+
+Susun enam proses utama:
+
+1. Pendaftaran hingga pemeriksaan klinis.
+2. Pemeriksaan penunjang Laboratorium dan Radiologi.
+3. Resep hingga dispensing, serah obat, dan billing.
+4. Pengadaan hingga penerimaan dan saldo persediaan.
+5. Stok opname dan rekonsiliasi.
+6. Rujukan masuk dan keluar.
+
+Bagian ini wajib memiliki diagram lintas fungsi profesional.
+
+## BAGIAN III — PANDUAN OPERASIONAL
+
+Pertahankan pembagian tujuh volume:
+
+**VOLUME 1 — PENDAFTARAN, JANJI TEMU, DAN ANTREAN**
+
+Mencakup:
+- Pendaftaran pasien.
+- Pencarian identitas pasien.
+- Pendaftaran kunjungan.
+- Janji temu.
+- Antrean Poli.
+- Mesin antrean dan layar publik.
+
+**VOLUME 2 — PELAYANAN KLINIS, RUJUKAN, DAN REKAM MEDIS**
+
+Mencakup:
+- Workspace Perawat.
+- Workspace Dokter.
+- Assessment.
+- CPPT.
+- Handoff.
+- Diagnosis dan rencana.
+- Rujukan.
+- Tindakan klinis.
+- Koreksi klinis.
+
+**VOLUME 3 — LABORATORIUM DAN RADIOLOGI**
+
+Mencakup:
+- Operasional Laboratorium.
+- Master Laboratorium.
+- Penerimaan order.
+- Spesimen.
+- Input dan validasi hasil.
+- Operasional Radiologi.
+- DICOM.
+- Laporan hasil.
+
+**VOLUME 4 — FARMASI DAN KASIR**
+
+Mencakup:
+- Telaah resep.
+- Klarifikasi resep.
+- Persetujuan item.
+- Dispensing.
+- Lot dan persediaan obat.
+- Edukasi dan serah obat.
+- Billing.
+- Pembayaran.
+
+**VOLUME 5 — PERSEDIAAN, PENGADAAN, DAN PENGELOLAAN STOK**
+
+Mencakup:
+- Master inventori.
+- Gudang.
+- Penerimaan.
+- Pengeluaran.
+- Transfer.
+- Penyesuaian.
+- Stock opname.
+- Purchase Request.
+- Approval.
+- Purchase Order.
+- Account Payable sesuai implementasi.
+
+**VOLUME 6 — MASTER DATA, ORGANISASI, DAN SDMK**
+
+Mencakup:
+- Master pasien.
+- Master klinis.
+- Master organisasi.
+- Master lokasi.
+- SDMK.
+- Penempatan.
+- Katalog.
+- Master referensi.
+
+**VOLUME 7 — MANAJEMEN, PERSETUJUAN, LAPORAN, DAN ADMINISTRASI SISTEM**
+
+Mencakup:
+- Dashboard.
+- Laporan.
+- Pusat Persetujuan.
+- Alur Persetujuan.
+- Akun dan staf.
+- Role dan permission.
+- Konfigurasi klinik.
+- Perangkat.
+- Documentation Center sesuai batas implementasinya.
+
+Jangan mengubah cakupan fungsional berdasarkan asumsi.
+
+## BAGIAN IV — LAMPIRAN DAN REFERENSI
+
+1. Matriks role dan permission.
+2. Status implementasi fitur.
+3. Matriks integrasi.
+4. Register screenshot.
+5. Indeks diagram.
+6. Indeks tabel.
+7. Referensi teknis.
+8. Catatan batas implementasi.
+9. Catatan verifikasi.
+
+---
+
+# V. REDAKSI DAN PENYUNTINGAN PROFESIONAL
+
+Lakukan substantive editing terhadap seluruh dokumen, bukan hanya beberapa bagian.
+
+Gunakan Bahasa Indonesia profesional dengan karakteristik:
+
+- Formal.
+- Jelas.
+- Efektif.
+- Tidak bertele-tele.
+- Mudah dipahami pengguna baru.
+- Tidak ambigu.
+- Konsisten secara terminologi.
+- Tepat secara teknis.
+- Mengutamakan kalimat aktif.
+
+Gunakan gaya penulisan technical documentation yang berorientasi pada pengguna.
+
+Contoh:
+
+KURANG BAIK:
+"Pengguna dapat melakukan proses penyimpanan data setelah mengisi beberapa informasi yang dibutuhkan."
+
+GUNAKAN:
+"Lengkapi seluruh field wajib, kemudian pilih Simpan. Pastikan sistem menampilkan notifikasi bahwa data berhasil disimpan."
+
+KURANG BAIK:
+"Setelah dilakukan proses tersebut, data akan diteruskan ke bagian berikutnya."
+
+GUNAKAN:
+"Setelah assessment disimpan dan handoff berhasil dilakukan, data kunjungan tersedia pada worklist Dokter."
+
+Ketentuan:
+
+1. Gunakan nama menu dan tombol sesuai aplikasi.
+2. Pertahankan istilah teknis yang menjadi terminologi aplikasi.
+3. Jelaskan singkatan saat pertama kali digunakan.
+4. Hindari pengulangan informasi yang tidak diperlukan.
+5. Hindari kalimat pasif yang berlebihan.
+6. Gunakan instruksi yang konkret.
+7. Jelaskan hasil yang diharapkan pada setiap prosedur.
+8. Bedakan tindakan pengguna dan proses otomatis sistem.
+9. Jangan menggunakan bahasa promosi atau klaim berlebihan.
+10. Jangan menghilangkan detail teknis yang diperlukan untuk keselamatan dan integritas transaksi.
+
+---
+
+# VI. REDESIGN DIAGRAM — WAJIB DAN PRIORITAS UTAMA
+
+Seluruh diagram harus dievaluasi dan diperbaiki.
+
+Diagram pada dokumen sumber sebagian besar berupa kotak-kotak vertikal sederhana. Format tersebut tidak cukup menggambarkan kompleksitas proses lintas fungsi.
+
+Jangan sekadar mengubah warna, bentuk, dan ukuran kotak.
+
+## A. SWIMLANE FLOWCHART / CROSS-FUNCTIONAL FLOWCHART
+
+Enam proses E2E wajib menggunakan Swimlane Flowchart.
+
+Setiap lane merepresentasikan aktor, unit, atau sistem yang benar-benar terlibat.
+
+Contoh proses pendaftaran:
+
+- Lane 1: Pasien.
+- Lane 2: Petugas Pendaftaran.
+- Lane 3: Sistem TARAMEDIC.
+- Lane 4: Perawat.
+- Lane 5: Dokter.
+
+Gambarkan:
+
+1. Start Event.
+2. Aktivitas setiap aktor.
+3. Aktivitas sistem.
+4. Decision Gateway.
+5. Kondisi Ya/Tidak.
+6. Sequence Flow.
+7. Handoff antarunit.
+8. Jalur alternatif.
+9. Exception handling.
+10. Status proses.
+11. End Event.
+
+Setiap aktivitas harus ditempatkan pada lane yang tepat.
+
+Jangan mencampur tanggung jawab Petugas Pendaftaran, Perawat, Dokter, Farmasi, Kasir, dan Sistem.
+
+## B. BPMN 2.0
+
+Gunakan notasi BPMN 2.0 secara benar:
+
+- Pool.
+- Lane.
+- Start Event.
+- End Event.
+- User Task.
+- Service Task jika benar-benar otomatis.
+- Exclusive Gateway.
+- Parallel Gateway jika terdapat proses paralel.
+- Sequence Flow.
+- Message Flow jika diperlukan.
+- Intermediate Event jika relevan.
+
+Semua gateway wajib memiliki kondisi yang jelas.
+
+Contoh:
+- Pasien ditemukan?
+- Tiket sudah HADIR?
+- Masih terdapat Visit aktif?
+- Assessment sudah selesai?
+- Resep disetujui?
+- Penerimaan sudah diposting?
+
+Jangan membuat gateway dekoratif yang tidak mempunyai fungsi keputusan.
+
+## C. UML ACTIVITY DIAGRAM
+
+Gunakan untuk proses yang membutuhkan penjelasan aktivitas pengguna dan sistem, termasuk percabangan, validasi, dan proses paralel.
+
+## D. STATE MACHINE DIAGRAM
+
+Gunakan untuk menggambarkan perubahan status objek yang memang memiliki lifecycle.
+
+Evaluasi:
+- Antrean.
+- Appointment.
+- Visit.
+- Assessment.
+- Resep.
+- Order Laboratorium.
+- Order Radiologi.
+- Dispensing.
+- Pembayaran.
+- Purchase Request.
+- Purchase Order.
+- Stock Opname.
+
+Gunakan status yang benar-benar dibuktikan dalam implementasi.
+
+## E. STANDAR DESAIN DIAGRAM
+
+Semua diagram harus memenuhi ketentuan:
+
+1. Layout bersih dan proporsional.
+2. Alur konsisten dari kiri ke kanan atau atas ke bawah.
+3. Tidak ada konektor yang tidak jelas.
+4. Tidak ada garis yang saling bertumpuk secara tidak perlu.
+5. Tidak ada teks yang terlalu kecil.
+6. Tidak ada aktivitas yang salah lane.
+7. Tidak ada keputusan tanpa cabang.
+8. Tidak ada jalur alternatif yang dihilangkan.
+9. Setiap diagram memiliki judul dan nomor.
+10. Gunakan legenda apabila diperlukan.
+11. Diagram harus tetap terbaca ketika dicetak.
+12. Diagram kompleks boleh menggunakan landscape.
+13. Jangan mengecilkan diagram secara berlebihan demi satu halaman.
+14. Simpan sumber diagram agar dapat diedit.
+
+Gunakan identitas visual:
+
+- Cyan Blue #01A5D0.
+- Navy.
+- Putih.
+- Abu-abu netral.
+
+Gunakan warna secara semantik, bukan dekoratif.
+
+**Hasil yang diharapkan adalah diagram proses bisnis profesional yang dapat digunakan untuk memahami alur kerja dan pembagian tanggung jawab, bukan sekadar ilustrasi.**
+
+---
+
+# VII. STANDARDISASI SETIAP MODUL
+
+Setiap modul harus mengikuti struktur:
+
+1. Deskripsi modul.
+2. Tujuan penggunaan.
+3. Role pengguna.
+4. Batas kewenangan.
+5. Prasyarat.
+6. Navigasi aplikasi.
+7. Fungsi menu dan kontrol.
+8. Workflow.
+9. Langkah penggunaan.
+10. Aturan dan validasi.
+11. Kendala dan penanganan.
+12. Hasil yang diharapkan.
+13. Handoff.
+14. Screenshot.
+15. Referensi implementasi.
+
+Setiap prosedur harus memiliki:
+
+A. Nama prosedur.
+
+B. Tujuan.
+
+C. Aktor.
+
+D. Prasyarat.
+
+E. Langkah pelaksanaan.
+
+F. Hasil yang diharapkan.
+
+G. Exception handling.
+
+H. Batas tindakan.
+
+I. Handoff.
+
+J. Referensi terkait.
+
+Pastikan pembaca tidak perlu menebak langkah selanjutnya.
+
+---
+
+# VIII. SCREENSHOT DAN BUKTI VISUAL
+
+Audit dan rapikan seluruh screenshot.
+
+Pertahankan screenshot asli yang relevan.
+
+Jangan membuat screenshot palsu.
+
+Setiap screenshot wajib memiliki:
+- Nomor gambar.
+- Nama modul.
+- Nama layar.
+- Role pengguna.
+- Keterangan.
+- Sumber capture.
+- Status verifikasi jika tersedia.
+
+Jika belum tersedia, gunakan placeholder yang jelas dengan label NEEDS SCREENSHOT.
+
+Gunakan data sintetis.
+
+Jangan menggunakan data pasien nyata.
+
+---
+
+# IX. STANDARDISASI TABEL
+
+Redesign seluruh tabel dengan sistem desain yang konsisten.
+
+Buat variasi berdasarkan fungsi:
+
+1. Tabel informasi.
+2. Tabel langkah prosedur.
+3. Tabel validasi.
+4. Tabel troubleshooting.
+5. Tabel role dan permission.
+6. Tabel status implementasi.
+7. Tabel integrasi.
+8. Tabel referensi teknis.
+
+Standar:
+
+- Header profesional.
+- Kontras warna yang baik.
+- Lebar kolom proporsional.
+- Teks tidak terpotong.
+- Pengulangan header pada halaman lanjutan.
+- Baris tidak terpecah secara merusak.
+- Caption konsisten.
+- Spasi dan padding seragam.
+
+---
+
+# X. REDESIGN LAYOUT MICROSOFT WORD
+
+Lakukan redesign menyeluruh terhadap seluruh halaman dokumen.
+
+Jangan mempertahankan layout yang bermasalah hanya karena sudah ada dalam dokumen sumber.
+
+Gunakan:
+
+**Ukuran halaman:** A4.
+
+**Margin:** konsisten dan proporsional.
+
+**Font:** Roboto jika tersedia, atau alternatif profesional yang konsisten.
+
+**Identitas visual:**
+- Cyan Blue #01A5D0.
+- Navy.
+- Putih.
+- Abu-abu netral.
+
+**Heading:**
+- Heading 1 untuk volume dan bagian utama.
+- Heading 2 untuk subbab.
+- Heading 3 untuk subbagian.
+
+**Body text:** mudah dibaca, proporsional, dan tidak terlalu padat.
+
+**Header:**
+- Identitas TARAMEDIC.
+- Nama bagian atau volume.
+
+**Footer:**
+- Nama dokumen.
+- Nomor halaman otomatis.
+- Versi dokumen jika tersedia.
+
+WAJIB:
+
+1. Gunakan Word Styles.
+2. Gunakan multilevel numbering otomatis.
+3. Buat daftar isi otomatis.
+4. Buat daftar gambar otomatis.
+5. Buat daftar tabel otomatis.
+6. Gunakan caption otomatis.
+7. Gunakan cross-reference.
+8. Gunakan page break secara benar.
+9. Gunakan section break apabila diperlukan.
+10. Pastikan judul tidak terpisah dari isi.
+11. Pastikan diagram tidak terpotong.
+12. Pastikan tabel tidak melampaui margin.
+13. Pastikan tidak ada halaman kosong yang tidak diperlukan.
+14. Pastikan tidak ada objek yang keluar dari area cetak.
+15. Gunakan landscape pada halaman diagram kompleks jika diperlukan.
+
+Seluruh dokumen harus dapat diedit menggunakan Microsoft Word.
+
+Jangan membuat dokumen sebagai satu rangkaian gambar.
+
+---
+
+# XI. PEMISAHAN REFERENSI TEKNIS
+
+Manual ini merupakan panduan penggunaan aplikasi.
+
+Jangan membebani pengguna operasional dengan detail source code yang terlalu mendalam.
+
+Pindahkan referensi berikut ke lampiran apabila lebih sesuai:
+
+- Path source code.
+- Route frontend.
+- Endpoint API.
+- OpenAPI.
+- Schema/database.
+- Detail implementasi backend.
+
+Namun, pertahankan informasi yang berguna untuk audit dan traceability.
+
+Jangan menghilangkan referensi penting.
+
+---
+
+# XII. STATUS FITUR DAN BATAS IMPLEMENTASI
+
+Pertahankan seluruh informasi mengenai fitur yang belum tersedia atau belum terverifikasi.
+
+Termasuk:
+
+- Rawat Inap.
+- UGD.
+- SATUSEHAT live sync.
+- BPJS VClaim.
+- Payment gateway.
+- Analyzer Laboratorium eksternal.
+- PACS eksternal.
+- Tampilan antrean publik setelah pairing.
+- Detail layar yang belum memiliki screenshot.
+- Target atasan/supervisor pada Alur Persetujuan.
+
+Jangan membuat panduan operasional untuk fitur yang belum tersedia seolah-olah sudah aktif.
+
+Jelaskan keterbatasan dengan redaksi profesional dan mudah dipahami.
+
+---
+
+# XIII. EKSEKUSI LANGSUNG DAN TAHAP PENGERJAAN
+
+Kerjakan seluruh tahap berikut secara berurutan tanpa meminta persetujuan.
+
+## TAHAP 1 — AUDIT DAN INVENTARISASI
+
+Baca seluruh dokumen.
+
+Inventarisasi:
+- Bab.
+- Subbab.
+- Prosedur.
+- Tabel.
+- Diagram.
+- Screenshot.
+- Referensi.
+- Informasi berulang.
+- Inkonsistensi.
+- Gap dokumentasi.
+
+Lakukan content mapping secara internal dan simpan sebagai file kerja.
+
+## TAHAP 2 — RESTRUKTURISASI
+
+Terapkan arsitektur dokumentasi baru.
+
+Pertahankan tujuh volume.
+
+Rapikan urutan bab, subbab, prosedur, dan lampiran.
+
+## TAHAP 3 — PEMODELAN DIAGRAM
+
+Buat ulang enam diagram E2E menggunakan Swimlane.
+
+Evaluasi dan desain ulang diagram seluruh modul.
+
+Simpan seluruh sumber diagram.
+
+## TAHAP 4 — PENYUNTINGAN ISI
+
+Sunting keseluruhan redaksi.
+
+Perbaiki seluruh prosedur, validasi, tabel, terminologi, dan penjelasan.
+
+## TAHAP 5 — REDESIGN WORD
+
+Implementasikan seluruh layout dan sistem desain.
+
+Susun dokumen final dengan struktur profesional.
+
+## TAHAP 6 — RENDER DAN QUALITY CONTROL
+
+Render DOCX menjadi PDF.
+
+Periksa keseluruhan halaman secara visual.
+
+Perbaiki:
+- Diagram terpotong.
+- Tabel terpotong.
+- Judul terpisah.
+- Spasi tidak konsisten.
+- Halaman kosong.
+- Penomoran salah.
+- Caption tidak sesuai.
+- Teks terlalu kecil.
+- Gambar tidak proporsional.
+
+Lakukan render ulang setelah perbaikan sampai memenuhi standar.
+
+Jangan hanya memeriksa halaman sampel.
+
+---
+
+# XIV. STANDAR PENERIMAAN FINAL
+
+Dokumen hanya dapat dinyatakan selesai apabila:
+
+1. Seluruh informasi penting dari dokumen sumber dipertahankan.
+2. Tujuh volume sudah disusun ulang.
+3. Seluruh redaksi telah disunting.
+4. Enam diagram E2E menggunakan Swimlane profesional.
+5. Diagram pendukung sudah dievaluasi dan diperbaiki.
+6. Setiap diagram menggambarkan proses yang benar.
+7. Seluruh tabel sudah distandardisasi.
+8. Screenshot sesuai dengan pembahasan.
+9. Daftar isi dan penomoran otomatis.
+10. Tidak ada teks atau gambar terpotong.
+11. Tidak ada layout yang rusak.
+12. Tidak ada perubahan aturan bisnis tanpa bukti.
+13. DOCX dapat diedit.
+14. PDF sesuai dengan hasil DOCX.
+15. Seluruh halaman telah melalui pemeriksaan visual.
+16. Gap yang belum dapat diselesaikan telah didokumentasikan.
+
+---
+
+# XV. FILE OUTPUT FINAL
+
+Buat dan simpan hasil nyata dengan struktur:
+
+**01. MANUAL-INDUK-TARAMEDIC-FINAL.docx**
+
+Dokumen utama yang sudah direstrukturisasi dan didesain ulang.
+
+**02. MANUAL-INDUK-TARAMEDIC-FINAL.pdf**
+
+Hasil render final untuk distribusi dan pencetakan.
+
+**03. DOCUMENT-AUDIT-REPORT.docx**
+
+Laporan temuan dan perubahan yang dilakukan.
+
+**04. CONTENT-MAPPING-MATRIX.xlsx**
+
+Pemetaan konten sumber ke dokumen final.
+
+**05. QA-REPORT.docx**
+
+Laporan hasil pemeriksaan kualitas.
+
+**06. DIAGRAM-SOURCE/**
+
+Sumber seluruh diagram yang dapat diedit, termasuk enam diagram Swimlane E2E.
+
+Jangan hanya membuat folder atau nama file kosong. Semua output harus berisi hasil pekerjaan nyata.
+
+---
+
+# XVI. KETENTUAN PENYELESAIAN
+
+Utamakan pekerjaan nyata daripada diskusi.
+
+Jangan berhenti pada tahap analisis.
+
+Jangan meminta persetujuan untuk keputusan desain yang sudah jelas.
+
+Jangan menyerahkan dokumen setengah jadi sebagai dokumen final.
+
+Jika ada bagian yang tidak dapat diselesaikan karena bukti tidak tersedia, tandai secara jelas dan lanjutkan pekerjaan pada bagian lainnya.
+
+Jangan mengklaim selesai sebelum seluruh pemeriksaan yang diwajibkan dilakukan.
+
+Pada akhir pengerjaan, sampaikan:
+
+1. Daftar file yang berhasil dibuat.
+2. Tautan unduhan setiap file.
+3. Ringkasan restrukturisasi.
+4. Jumlah diagram yang diperbaiki dan diagram Swimlane yang dibuat.
+5. Ringkasan perbaikan redaksi dan layout.
+6. Hasil quality control.
+7. Daftar bagian yang masih membutuhkan verifikasi.
+
+---
+
+# PERINTAH EKSEKUSI
+
+MULAI SEKARANG.
+
+Baca dokumen sumber, lakukan restrukturisasi, perbaiki seluruh redaksi, bangun diagram profesional, desain ulang layout Word, dan selesaikan quality control.
+
+Saya meminta HASIL IMPLEMENTASI NYATA, bukan laporan analisis atau contoh desain.
+
+**TARGET AKHIR: MANUAL INDUK TARAMEDIC YANG PROFESIONAL, AKURAT, SISTEMATIS, MUDAH DIPAHAMI, MEMILIKI DIAGRAM SWIMLANE YANG BENAR, DAN SIAP DIGUNAKAN SEBAGAI DOKUMENTASI RESMI PRODUK.**
+
+Kerjakan sampai selesai.

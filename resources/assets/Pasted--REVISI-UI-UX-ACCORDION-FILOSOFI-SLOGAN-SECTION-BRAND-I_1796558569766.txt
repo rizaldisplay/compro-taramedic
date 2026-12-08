@@ -1,0 +1,156 @@
+# REVISI UI/UX — ACCORDION FILOSOFI SLOGAN
+## SECTION BRAND IDENTITY TARAMEDIC
+
+Gunakan screenshot full section Brand Identity terlampir sebagai acuan implementasi.
+
+### 1. ANALISIS STRUKTUR EXISTING
+
+Section saat ini terdiri dari dua card utama:
+
+**CARD KIRI**
+- Logo TARAMEDIC.
+- Filosofi nama TARA + MEDIC.
+- Penjelasan filosofi TARA.
+- Penjelasan filosofi MEDIC.
+
+**CARD KANAN**
+- Filosofi Ekosistem.
+- Empat card pemangku kepentingan.
+- Makna Slogan.
+- Terjemahan slogan.
+- Deskripsi slogan.
+- Empat elemen filosofi Excellent, Medical, IT, Partner.
+- Komitmen Layanan Purnajual.
+
+Pertahankan seluruh konten dan struktur existing, kecuali perubahan pada bagian yang ditentukan berikut.
+
+### 2. PERUBAHAN UTAMA
+
+Ubah bagian setelah deskripsi slogan menjadi satu komponen Accordion.
+
+**POSISI ACCORDION:**
+
+Tempatkan tepat setelah paragraf:
+
+"Komitmen menghadirkan teknologi yang relevan, layanan berkualitas, serta kemitraan berkelanjutan dalam mendukung transformasi digital pelayanan kesehatan."
+
+Posisi tersebut merupakan garis merah pada screenshot.
+
+**JANGAN MEMINDAHKAN:**
+- Judul MAKNA SLOGAN.
+- Headline Excellent Medical IT Partner.
+- Terjemahan slogan.
+- Deskripsi slogan.
+
+Keempat elemen tersebut harus tetap terlihat meskipun accordion tertutup.
+
+### 3. DESAIN HEADER ACCORDION
+
+Gunakan satu baris accordion dengan redaksi:
+
+**Judul:**
+Filosofi Slogan TARAMEDIC
+
+**Subjudul:**
+Makna Excellent, Medical, Information Technology, dan Partner.
+
+**Ikon:**
+Chevron Down ketika tertutup dan Chevron Up ketika terbuka.
+
+Spesifikasi visual:
+- Lebar 100% mengikuti kontainer card kanan.
+- Background putih atau cyan sangat muda.
+- Border tipis cyan.
+- Border radius mengikuti desain existing.
+- Judul menggunakan Roboto Medium.
+- Subjudul menggunakan Roboto Regular.
+- Ikon menggunakan warna cyan #01A5D0.
+- Seluruh area header dapat diklik.
+
+### 4. KONTEN ACCORDION
+
+Ketika accordion dibuka, tampilkan seluruh konten berikut:
+
+**FILOSOFI SLOGAN**
+
+Gunakan grid 2 × 2 seperti layout existing.
+
+1. EXCELLENT
+   Kualitas solusi, inovasi, dan layanan unggul.
+
+2. MEDICAL
+   Fokus pada kebutuhan teknologi dunia medis.
+
+3. IT (INFORMATION TECHNOLOGY)
+   Pemanfaatan teknologi informasi sebagai solusi.
+
+4. PARTNER
+   Kemitraan teknologi jangka panjang.
+
+Setelah grid, tampilkan card:
+
+**Komitmen Layanan Purnajual**
+
+Dukungan teknis berkelanjutan dengan standar waktu respons dan penyelesaian kendala sesuai Service Level Agreement (SLA).
+
+Pertahankan ikon, warna, dan gaya visual existing pada seluruh konten tersebut.
+
+### 5. KONDISI DEFAULT
+
+- Accordion tertutup secara default.
+- Header accordion tetap terlihat.
+- Konten filosofi dan layanan purnajual tersembunyi sampai accordion dibuka.
+- Saat dibuka, konten muncul dengan animasi expand yang halus.
+- Saat ditutup, konten kembali tersembunyi.
+
+### 6. TARGET VISUAL DESKTOP
+
+Dalam kondisi accordion tertutup:
+- Card kiri tetap seperti desain existing.
+- Card kanan hanya menampilkan Filosofi Ekosistem, empat card pemangku kepentingan, Makna Slogan, dan header accordion.
+- Tinggi visual kedua card dibuat lebih seimbang.
+- Usahakan batas bawah card kanan mendekati batas bawah card kiri.
+- Jangan menambahkan ruang kosong buatan hanya untuk menyamakan tinggi.
+
+Dalam kondisi accordion terbuka:
+- Seluruh informasi filosofi slogan dan layanan purnajual tetap dapat diakses.
+- Layout tetap rapi dan tidak merusak struktur dua kolom.
+
+### 7. RESPONSIVE DESIGN
+
+Desktop:
+- Pertahankan layout dua kolom.
+- Accordion mengikuti lebar card kanan.
+
+Tablet:
+- Sesuaikan jarak dan lebar konten.
+
+Mobile:
+- Card ditampilkan satu kolom.
+- Accordion mengikuti lebar layar.
+- Grid filosofi dapat menyesuaikan menjadi satu atau dua kolom.
+- Tidak boleh terjadi horizontal scrolling.
+
+### 8. BATASAN IMPLEMENTASI
+
+DILARANG:
+- Mengubah card kiri.
+- Mengubah Filosofi Ekosistem.
+- Mengubah empat card pemangku kepentingan.
+- Mengubah redaksi Makna Slogan.
+- Menghapus konten filosofi.
+- Menghapus Komitmen Layanan Purnajual.
+- Mengubah section lain.
+- Melakukan redesign global.
+
+Gunakan komponen accordion existing apabila tersedia. Jika belum tersedia, implementasikan komponen baru menggunakan pola komponen dan styling project.
+
+### FINAL DIRECTIVE
+
+Implementasikan accordion tepat setelah deskripsi Makna Slogan, sesuai posisi garis merah pada screenshot.
+
+Fokus utama adalah membuat tampilan default lebih ringkas dan seimbang tanpa menghilangkan informasi penting.
+
+Jangan meng-collapse seluruh bagian Makna Slogan. Hanya empat filosofi slogan dan Komitmen Layanan Purnajual yang masuk ke dalam accordion.
+
+Implementasikan langsung tanpa meminta konfirmasi tambahan.

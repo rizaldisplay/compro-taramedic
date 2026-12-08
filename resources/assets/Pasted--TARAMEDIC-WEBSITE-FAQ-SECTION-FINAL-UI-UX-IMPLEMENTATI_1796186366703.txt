@@ -1,0 +1,476 @@
+# TARAMEDIC WEBSITE — FAQ SECTION FINAL UI/UX IMPLEMENTATION
+## STRICT MOCKUP-DRIVEN DEVELOPMENT
+### PIXEL-ACCURATE DESIGN | FAQ SECTION ONLY | NO GLOBAL MODIFICATION
+
+---
+
+# 1. PRIMARY OBJECTIVE
+
+Lakukan implementasi final UI/UX pada section FAQ website publik TARAMEDIC berdasarkan mockup desain FAQ yang telah diberikan.
+
+Mockup merupakan **PRIMARY SOURCE OF TRUTH** untuk seluruh aspek visual dan layout.
+
+Tugas bukan membuat desain alternatif, bukan melakukan redesign seluruh halaman, dan bukan mengembangkan section baru.
+
+Tugas hanya merealisasikan desain FAQ sesuai mockup dengan mempertahankan identitas visual website TARAMEDIC.
+
+WAJIB mengikuti:
+- Komposisi dua kolom.
+- Posisi heading dan deskripsi.
+- Posisi tombol CTA.
+- Posisi ilustrasi staf TARAMEDIC.
+- Background ilustrasi.
+- Posisi dan ukuran accordion.
+- Border, radius, spacing, typography, dan warna.
+- Perilaku hover, active, expanded, dan collapsed.
+
+Jangan melakukan improvisasi desain yang mengubah struktur visual mockup.
+
+# 2. STRICT SCOPE — FAQ SECTION ONLY
+
+BATASAN PEKERJAAN SANGAT KETAT.
+
+Hanya boleh mengubah komponen dan styling yang secara langsung berkaitan dengan section FAQ.
+
+DILARANG mengubah:
+
+1. Navbar dan header.
+2. Logo pada navbar.
+3. Hero section.
+4. Section Solusi.
+5. Section Produk.
+6. Section Tentang Kami.
+7. Section Tahapan Implementasi.
+8. Section lainnya.
+9. Footer.
+10. Routing dan navigasi global.
+11. Database dan API.
+12. Business logic.
+13. Global typography.
+14. Global CSS atau design token yang berdampak pada section lain.
+
+Jangan melakukan refactoring global.
+
+Jangan mengubah komponen yang digunakan bersama oleh section lain jika perubahan tersebut dapat mengubah tampilan section lainnya.
+
+Jika membutuhkan styling khusus, gunakan scoped CSS atau class khusus FAQ.
+
+**ACCEPTANCE RULE:**
+Screenshot seluruh halaman sebelum dan sesudah implementasi harus menunjukkan bahwa semua area di luar FAQ tetap tidak berubah.
+
+# 3. DESIGN REFERENCE — MOCKUP IS THE SOURCE OF TRUTH
+
+Gunakan dua referensi utama:
+
+A. Mockup screenshot FAQ:
+- Sebagai acuan layout.
+- Sebagai acuan posisi elemen.
+- Sebagai acuan ukuran dan proporsi.
+- Sebagai acuan spacing.
+- Sebagai acuan desain accordion.
+- Sebagai acuan background.
+
+B. Aset ilustrasi mandiri TARAMEDIC:
+- Sebagai ilustrasi utama di kolom kiri.
+- Gunakan gambar yang sudah diberikan.
+- Jangan membuat ulang karakter.
+- Jangan mengganti desain seragam.
+- Jangan mengubah komposisi karakter.
+- Jangan mengganti background ilustrasi.
+
+Jangan menggunakan ilustrasi dokter atau perawat.
+
+# 4. LAYOUT — TWO COLUMN COMPOSITION
+
+Pertahankan struktur dua kolom seperti mockup.
+
+## LEFT COLUMN — CONTENT & ILLUSTRATION
+
+Urutan elemen wajib:
+
+1. Eyebrow FAQ.
+2. Main heading.
+3. Description.
+4. CTA button.
+5. Hero illustration.
+
+Gunakan konten berikut.
+
+Eyebrow:
+FAQ
+
+Heading:
+Pertanyaan yang Sering Diajukan
+
+Description:
+Temukan informasi mengenai fitur, implementasi, integrasi, dan penggunaan sistem TARAMEDIC.
+
+CTA:
+Lihat Semua FAQ
+
+Arrow icon:
+arrow-right
+
+### Layout requirements
+
+- Heading berada di bagian atas kolom kiri.
+- Heading menggunakan navy dan font weight bold.
+- Eyebrow menggunakan cyan TARAMEDIC.
+- Description menggunakan warna secondary text.
+- CTA berada tepat di bawah deskripsi.
+- Ilustrasi berada di bawah CTA.
+- Ilustrasi menjadi elemen visual utama kolom kiri.
+- Jangan menempatkan ilustrasi di atas heading.
+- Jangan menempatkan ilustrasi di tengah accordion.
+- Jangan menghilangkan whitespace yang terdapat pada mockup.
+
+Pertahankan proporsi kolom kiri dan kanan seperti referensi.
+
+## 5. OFFICIAL TARAMEDIC ILLUSTRATION
+
+Gunakan aset ilustrasi TARAMEDIC yang sudah diberikan sebagai image asset.
+
+WAJIB mempertahankan ilustrasi berikut:
+
+- Karakter staf TARAMEDIC bergaya flat vector.
+- Rambut hitam dan kacamata.
+- Ekspresi ramah dan profesional.
+- Kemeja PDL Emerald Blue / Teal.
+- Shoulder straps.
+- Dua kantong dada.
+- Logo resmi TARAMEDIC putih pada dada kiri.
+- Bendera Merah Putih pada dada kanan.
+- Laptop silver tanpa logo.
+- Gelas putih tanpa logo.
+- Buku catatan dan pena.
+- Tanaman dekoratif.
+- Kursi kerja navy.
+- Background light blue/cyan.
+
+### Logo compliance
+
+Logo pada seragam harus menggunakan aset logo resmi TARAMEDIC versi putih.
+
+DILARANG:
+- Menggambar ulang logo.
+- Menggunakan icon medis pengganti.
+- Mengubah simbol ECG.
+- Mengubah tipografi.
+- Mengubah tagline.
+- Mengubah proporsi logo.
+- Mengganti warna logo.
+
+Jangan menambahkan logo pada laptop atau gelas.
+
+### Image rendering
+
+- Gunakan file ilustrasi yang dilampirkan.
+- Pertahankan aspect ratio asli.
+- Gunakan object-fit: contain.
+- Jangan melakukan stretching.
+- Jangan memotong kepala, badan, laptop, gelas, atau tanaman.
+- Jangan menambahkan border card pada ilustrasi.
+- Jangan menambahkan shadow card yang membuat ilustrasi terlihat seperti gambar terpisah.
+- Pertahankan background ilustrasi sesuai aset aslinya.
+
+Jangan membuat ulang ilustrasi menggunakan CSS, icon, emoji, atau gambar stok.
+
+# 6. RIGHT COLUMN — FAQ ACCORDION
+
+Kolom kanan menampilkan lima pertanyaan FAQ.
+
+Pertahankan desain accordion berdasarkan mockup.
+
+Gunakan konten berikut:
+
+### FAQ 01
+Pertanyaan:
+Bagaimana cara mengajukan demonstrasi TARAMEDIC?
+
+Jawaban:
+Permintaan demonstrasi dapat diajukan melalui formulir Request Demo pada website TARAMEDIC. Informasi fasilitas kesehatan dan kebutuhan sistem akan digunakan sebagai dasar koordinasi jadwal demonstrasi.
+
+### FAQ 02
+Pertanyaan:
+Apakah konfigurasi TARAMEDIC dapat disesuaikan dengan kebutuhan klinik?
+
+Jawaban:
+Konfigurasi sistem dapat dibahas berdasarkan kebutuhan operasional, alur pelayanan, dan ruang lingkup penggunaan yang telah disepakati dalam proses analisis kebutuhan.
+
+### FAQ 03
+Pertanyaan:
+Berapa lama waktu yang dibutuhkan untuk implementasi TARAMEDIC?
+
+Jawaban:
+Durasi implementasi bergantung pada ruang lingkup sistem, kesiapan data, kebutuhan konfigurasi, serta kesiapan pengguna. Estimasi waktu akan dibahas berdasarkan hasil analisis kebutuhan.
+
+### FAQ 04
+Pertanyaan:
+Apakah TARAMEDIC mendukung pengelolaan klinik dengan banyak cabang?
+
+Jawaban:
+Kebutuhan pengelolaan beberapa lokasi dapat dievaluasi berdasarkan struktur operasional, kebutuhan akses, dan konfigurasi sistem yang diperlukan.
+
+### FAQ 05
+Pertanyaan:
+Apakah TARAMEDIC mendukung integrasi dengan sistem eksternal?
+
+Jawaban:
+Kebutuhan integrasi dapat dievaluasi berdasarkan sistem yang digunakan, ketersediaan API, dan persyaratan teknis dari masing-masing pihak.
+
+Jangan menambahkan klaim fitur, integrasi, atau kemampuan sistem yang belum terverifikasi.
+
+# 7. ACCORDION INTERACTION — STRICT BEHAVIOR
+
+Implementasikan accordion dengan interaksi yang jelas dan konsisten.
+
+### Default state
+
+- Semua pertanyaan dalam keadaan collapsed.
+- Background putih.
+- Border light blue.
+- Pertanyaan berwarna navy.
+- Chevron berwarna cyan.
+- Semua card memiliki ukuran dan alignment konsisten.
+
+### Hover state
+
+Ketika pointer diarahkan ke accordion:
+
+- Border berubah menjadi cyan #01A5D0.
+- Background dapat berubah menjadi light cyan.
+- Pertanyaan tetap terbaca jelas.
+- Chevron tetap cyan.
+- Transition halus 200–300 ms.
+
+Jangan menggunakan hover biru solid yang membuat teks sulit dibaca.
+
+### Active / Expanded state
+
+Ketika accordion diklik:
+
+- Card aktif memiliki border cyan #01A5D0.
+- Background menggunakan putih atau light cyan.
+- Pertanyaan tetap berwarna navy.
+- Chevron berotasi 180 derajat.
+- Jawaban muncul di bawah pertanyaan.
+- Padding jawaban konsisten.
+- Jarak antarbaris nyaman dibaca.
+- Expanded card memiliki hierarki visual yang jelas.
+
+### Accordion behavior
+
+- Hanya satu pertanyaan dapat terbuka dalam satu waktu.
+- Klik pertanyaan aktif untuk menutupnya.
+- Klik pertanyaan lain untuk membuka pertanyaan tersebut.
+- Jangan membuat seluruh jawaban terbuka secara bersamaan.
+- Jangan menyebabkan layout bergeser secara tidak terkendali.
+
+Gunakan semantic button, aria-expanded, dan keyboard accessibility.
+
+# 8. DESIGN SYSTEM
+
+Pertahankan visual identity TARAMEDIC.
+
+Warna utama:
+- Cyan: #01A5D0.
+- Navy: gunakan navy eksisting.
+- Light Blue: gunakan warna background mockup.
+- White: #FFFFFF.
+- Border: #DCEAF2.
+
+Typography:
+- Gunakan font existing website.
+- Jangan mengganti font global.
+- Heading bold.
+- Pertanyaan medium/semibold.
+- Jawaban regular.
+- Description regular.
+
+Card:
+- Rounded corner sesuai mockup.
+- Border tipis.
+- Shadow subtle.
+- Padding konsisten.
+- Tidak menggunakan efek 3D.
+- Tidak menggunakan glassmorphism.
+- Tidak menggunakan gradient berlebihan.
+
+# 9. CTA BEHAVIOR
+
+Tombol:
+"Lihat Semua FAQ"
+
+Pertahankan tampilan outline cyan seperti mockup.
+
+Ketentuan:
+- Border cyan.
+- Teks cyan.
+- Arrow-right icon.
+- Rounded pill.
+- Hover background cyan.
+- Hover text putih.
+- Transition 200–300 ms.
+
+Pastikan CTA mengarah ke halaman FAQ lengkap jika memang tersedia.
+
+Jika halaman FAQ lengkap belum tersedia, jangan membuat URL atau routing palsu. Gunakan tujuan yang memang sudah tersedia atau pertahankan perilaku existing.
+
+# 10. RESPONSIVE DESIGN
+
+Desktop:
+- Dua kolom.
+- Heading dan ilustrasi pada kiri.
+- Accordion pada kanan.
+- Proporsi mengikuti mockup.
+- Ilustrasi tidak boleh mengganggu area accordion.
+
+Tablet:
+- Pertahankan dua kolom apabila ruang mencukupi.
+- Adaptasikan lebar kolom.
+- Ilustrasi tetap proporsional.
+- Accordion tetap mudah dibaca.
+
+Mobile:
+- Gunakan satu kolom.
+- Urutan:
+  1. Eyebrow.
+  2. Heading.
+  3. Description.
+  4. CTA.
+  5. Ilustrasi.
+  6. FAQ accordion.
+- Ilustrasi harus menyesuaikan lebar layar.
+- Tidak boleh terpotong.
+- Accordion harus memenuhi lebar kontainer.
+- Tidak boleh ada horizontal overflow.
+- Pertahankan ukuran teks yang nyaman dibaca.
+
+Jangan menghilangkan ilustrasi pada mobile tanpa alasan teknis yang kuat.
+
+# 11. TECHNICAL IMPLEMENTATION
+
+Sebelum melakukan perubahan:
+
+1. Identifikasi komponen FAQ existing.
+2. Identifikasi file stylesheet yang digunakan FAQ.
+3. Identifikasi data pertanyaan dan jawaban.
+4. Identifikasi lokasi aset ilustrasi.
+5. Identifikasi icon library existing.
+6. Periksa breakpoint responsive existing.
+
+Implementasi:
+
+- Gunakan kembali komponen existing apabila memungkinkan.
+- Jangan membuat duplikasi FAQ.
+- Jangan membuat halaman baru.
+- Jangan mengubah routing global.
+- Jangan mengubah API.
+- Jangan mengubah database.
+- Jangan mengubah footer.
+- Jangan mengubah komponen global.
+- Gunakan scoped styling.
+- Optimalkan ukuran gambar tanpa mengubah rasio.
+- Pastikan tidak ada console error.
+
+# 12. VISUAL VERIFICATION — MANDATORY
+
+Jangan menganggap implementasi selesai hanya karena aplikasi berhasil build.
+
+WAJIB lakukan visual verification menggunakan browser.
+
+Bandingkan hasil implementasi dengan mockup referensi.
+
+Periksa:
+
+- Posisi heading.
+- Ukuran heading.
+- Jarak heading dan description.
+- Posisi CTA.
+- Ukuran ilustrasi.
+- Proporsi ilustrasi.
+- Background ilustrasi.
+- Posisi kolom kiri dan kanan.
+- Ukuran accordion.
+- Jarak antaraccordion.
+- Active state.
+- Expanded state.
+- Chevron behavior.
+- Responsive desktop.
+- Responsive mobile.
+
+Jika hasil berbeda dari mockup, lakukan iterasi CSS sampai mendekati referensi.
+
+# 13. REGRESSION TEST — NON-FAQ SECTION
+
+Ini merupakan persyaratan wajib.
+
+Setelah selesai:
+
+1. Ambil screenshot halaman sebelum perubahan.
+2. Ambil screenshot halaman setelah perubahan.
+3. Bandingkan navbar.
+4. Bandingkan hero section.
+5. Bandingkan section Solusi.
+6. Bandingkan section Produk.
+7. Bandingkan section Tahapan Implementasi.
+8. Bandingkan footer.
+
+Seluruh bagian di luar FAQ wajib tetap sama.
+
+Jika terdapat perubahan yang tidak disengaja pada section lain, segera rollback perubahan tersebut.
+
+# 14. FINAL ACCEPTANCE CRITERIA
+
+Implementasi hanya dianggap selesai apabila:
+
+[ ] Layout FAQ mengikuti mockup.
+[ ] Dua kolom tampil dengan proporsi benar.
+[ ] Heading dan description sesuai.
+[ ] CTA tampil dan berfungsi.
+[ ] Ilustrasi staf TARAMEDIC tampil menggunakan aset yang diberikan.
+[ ] Seragam sesuai desain PDL resmi.
+[ ] Logo pada seragam menggunakan logo master putih.
+[ ] Laptop dan gelas tanpa logo.
+[ ] Background ilustrasi tetap dipertahankan.
+[ ] Lima pertanyaan FAQ tampil lengkap.
+[ ] Accordion dapat dibuka dan ditutup.
+[ ] Hanya satu accordion terbuka pada satu waktu.
+[ ] Hover dan active state berfungsi.
+[ ] Chevron berotasi dengan benar.
+[ ] Desktop sesuai mockup.
+[ ] Mobile responsif.
+[ ] Tidak ada horizontal overflow.
+[ ] Tidak ada console error.
+[ ] Tidak ada perubahan pada section lain.
+
+# FINAL DIRECTIVE
+
+**MOCKUP IS THE SOURCE OF TRUTH.**
+
+**SCOPE IS FAQ SECTION ONLY.**
+
+Jangan mendesain ulang halaman website secara keseluruhan.
+
+Jangan mengubah section lain.
+
+Jangan mengganti ilustrasi yang telah disediakan.
+
+Jangan membuat logo TARAMEDIC versi baru.
+
+Jangan mengganti layout dua kolom.
+
+Jangan menghilangkan ilustrasi.
+
+Jangan menyederhanakan accordion.
+
+Implementasikan desain sesuai mockup secara presisi.
+
+Prioritaskan visual fidelity, konsistensi identitas TARAMEDIC, responsive behavior, dan zero regression pada seluruh section di luar FAQ.
+
+Setelah selesai, laporkan:
+1. File yang dimodifikasi.
+2. Perubahan yang dilakukan.
+3. Hasil pengujian desktop dan mobile.
+4. Hasil regression test.
+5. Screenshot final section FAQ.

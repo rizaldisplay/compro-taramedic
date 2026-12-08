@@ -1,0 +1,108 @@
+# REPLIT PROMPT — IMPLEMENTASI HERO SECTION TENTANG KAMI TARAMEDIC
+
+Lakukan revisi khusus pada **Hero Section halaman Tentang Kami**, dengan menggunakan gambar ilustrasi yang akan saya lampirkan sebagai asset utama.
+
+## 1. TUJUAN
+
+Mengimplementasikan desain Hero Section berdasarkan asset ilustrasi terlampir.
+
+Desain harus mempertahankan identitas visual TARAMEDIC dan menghasilkan tampilan yang bersih, modern, profesional, serta konsisten dengan website yang sudah berjalan.
+
+## 2. ATURAN UTAMA — WAJIB DIPATUHI
+
+- Gunakan asset gambar yang saya lampirkan sebagai ilustrasi utama.
+- Jangan membuat ulang, menggambar ulang, atau mengganti ilustrasi dengan gambar lain.
+- Jangan mengurangi atau menambahkan elemen di dalam asset.
+- Jangan mengubah warna, proporsi, komposisi, maupun detail ilustrasi.
+- Jangan menambahkan teks ke dalam gambar.
+- Jangan menggunakan asset ilustrasi sebagai background yang menyebabkan gambar terpotong.
+- Gunakan gambar dengan `object-fit: contain`.
+- Pertahankan rasio aspek asli gambar.
+
+## 3. KOMPOSISI HERO SECTION
+
+Buat layout desktop dengan pendekatan visual split composition:
+
+**Area kiri — Ilustrasi**
+- Tempatkan asset ilustrasi pada area kiri.
+- Gunakan ukuran yang proporsional dan cukup dominan.
+- Pastikan keseluruhan ilustrasi terlihat.
+- Pertahankan area kosong yang memang tersedia pada asset.
+- Jangan menambahkan card, border, shadow berlebihan, atau dekorasi baru di atas ilustrasi.
+
+**Area kanan — Konten Hero**
+
+Pertahankan konten hero yang sudah ada pada halaman Tentang Kami.
+
+Jangan mengubah:
+- Headline.
+- Subheadline.
+- Deskripsi.
+- CTA.
+- Urutan konten.
+- Redaksi copywriting.
+
+Tempatkan konten pada area kanan dengan alignment dan jarak yang seimbang terhadap ilustrasi.
+
+## 4. BACKGROUND DAN IDENTITAS VISUAL
+
+Ikuti design system TARAMEDIC yang sudah digunakan:
+
+- Primary Cyan: `#01A5D0`
+- Navy: `#102D4D`
+- Light Cyan: `#EAF8FC`
+- White: `#FFFFFF`
+- Font: Roboto.
+
+Pertahankan background putih atau light cyan yang lembut. Jangan menggunakan background navy gelap.
+
+## 5. RESPONSIVE DESIGN
+
+**Desktop (1440px):**
+- Layout dua kolom.
+- Ilustrasi di kiri dan konten di kanan.
+- Jaga keseimbangan visual dan whitespace.
+
+**Tablet:**
+- Sesuaikan proporsi kedua kolom.
+- Pastikan teks tidak bertabrakan dengan ilustrasi.
+
+**Mobile:**
+- Susun secara vertikal.
+- Konten hero dan ilustrasi mengikuti urutan yang paling sesuai dengan struktur halaman existing.
+- Ilustrasi harus tetap utuh dan tidak terpotong.
+- CTA tetap mudah diakses.
+- Hindari horizontal scrolling.
+
+## 6. BATASAN IMPLEMENTASI
+
+Sebelum melakukan perubahan:
+1. Periksa struktur halaman Tentang Kami yang sudah ada.
+2. Identifikasi komponen Hero Section dan lokasi asset.
+3. Periksa CSS, layout, serta responsive breakpoint yang digunakan.
+4. Gunakan komponen dan design token yang sudah tersedia jika memungkinkan.
+
+Jangan:
+- Mengubah navbar atau header utama.
+- Mengubah secondary navigation Tentang Kami.
+- Mengubah section Our Story.
+- Mengubah section Visi & Misi, Filosofi, Nilai, Perjalanan, Komitmen, atau Perusahaan.
+- Mengubah routing.
+- Mengubah API, database, atau backend.
+- Mengubah footer.
+- Melakukan redesign terhadap keseluruhan halaman.
+
+## 7. VALIDASI HASIL
+
+Setelah implementasi:
+- Pastikan asset yang digunakan adalah gambar lampiran asli.
+- Pastikan tidak ada bagian ilustrasi yang hilang atau terpotong.
+- Pastikan seluruh copywriting hero tetap identik dengan versi existing.
+- Pastikan tampilan desktop, tablet, dan mobile berjalan baik.
+- Pastikan tidak ada perubahan pada section lain.
+
+**PRINSIP IMPLEMENTASI:**
+
+Ini adalah pekerjaan penyesuaian layout Hero Section, bukan redesign halaman Tentang Kami. Pertahankan seluruh elemen existing yang tidak termasuk dalam ruang lingkup perubahan.
+
+Implementasikan, kemudian tampilkan hasil revisi untuk diperiksa.

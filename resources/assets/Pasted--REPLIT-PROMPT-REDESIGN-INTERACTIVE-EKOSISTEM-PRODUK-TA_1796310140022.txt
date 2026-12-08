@@ -1,0 +1,382 @@
+# REPLIT PROMPT — REDESIGN INTERACTIVE EKOSISTEM PRODUK TARAMEDIC
+
+## OBJECTIVE
+
+Lakukan redesign UI/UX pada halaman Produk, khususnya section **Ekosistem Produk TARAMEDIC**, mengikuti konsep visual mockup referensi yang diberikan.
+
+Transformasi tampilan existing menjadi modern Healthcare Technology Product Showcase dengan pendekatan:
+- Premium Healthcare Technology.
+- Interactive Product Showcase.
+- Visual Product Storytelling.
+- Interactive Application Preview.
+- Modern SaaS Website Experience.
+
+Hasil akhir harus memiliki tampilan profesional seperti website perusahaan teknologi kesehatan modern.
+
+**PENTING: Fokus pada redesign visual, layouting, komposisi, dan interaksi. Jangan mengubah redaksi copywriting existing.**
+
+---
+
+## 1. HEADER WEBSITE
+
+Pertahankan struktur navigasi existing:
+- Logo TARAMEDIC.
+- Beranda.
+- Modul.
+- Produk.
+- Harga.
+- Tentang Kami.
+- Kontak.
+- Masuk CMS.
+- Request Demo.
+
+Penyempurnaan:
+- Pertahankan navbar clean dan minimalis.
+- Active menu Produk menggunakan underline cyan.
+- Gunakan sticky header apabila sudah diterapkan pada existing.
+- Perbaiki alignment seluruh elemen.
+- Pastikan tombol Request Demo terlihat proporsional.
+- Jangan mengubah routing dan navigasi existing.
+
+## 2. HERO SECTION — EKOSISTEM PRODUK TARAMEDIC
+
+Redesign hero menjadi dua area utama.
+
+### Area kiri
+Pertahankan seluruh copywriting existing:
+- Eyebrow EKOSISTEM PRODUK TARAMEDIC.
+- Headline Ekosistem Teknologi untuk Operasional Klinik.
+- Deskripsi existing.
+
+Tambahkan visual pendukung berupa tiga value indicators:
+- Terintegrasi.
+- Modular.
+- Efisien & Andal.
+
+Gunakan icon Lucide yang relevan:
+- Check-circle.
+- Layers.
+- Zap.
+
+### Area kanan
+Tambahkan visual komposisi produk:
+- Monitor desktop yang menampilkan screenshot aplikasi TARAMEDIC Clinic.
+- Perangkat TARAMEDIC Kios Q.
+- Gunakan gambar aset asli yang tersedia di project.
+- Susun keduanya dalam komposisi visual yang menarik.
+- Gunakan soft glow cyan dan dekorasi abstrak yang subtle.
+
+JANGAN membuat screenshot dashboard palsu menggunakan CSS atau AI apabila screenshot asli tersedia.
+
+### Background
+- Gunakan soft cyan gradient.
+- Tambahkan dekorasi abstract wave.
+- Gunakan dot pattern dengan opacity rendah.
+- Hindari background yang terlalu ramai.
+- Pastikan hero tetap clean dan elegan.
+
+## 3. PRODUCT SHOWCASE — DUA KARTU PRODUK
+
+Redesign dua product card existing.
+
+### CARD 1 — TARAMEDIC Clinic
+
+Informasi yang harus dipertahankan:
+- Label Software.
+- Clinic Management Information System.
+- TARAMEDIC Clinic.
+- Seluruh deskripsi existing.
+- Tombol Pelajari Produk.
+
+Desain:
+- White card dengan soft cyan background accent.
+- Gambar monitor menampilkan screenshot aplikasi asli.
+- Gunakan komposisi gambar dan teks yang seimbang.
+- Icon monitor atau layout-dashboard.
+- Rounded corner 14–18px.
+- Subtle shadow.
+- Border cyan tipis.
+
+### CARD 2 — TARAMEDIC Kios Q
+
+Informasi yang harus dipertahankan:
+- Label Hardware.
+- Anjungan Antrean Mandiri.
+- TARAMEDIC Kios Q.
+- Seluruh deskripsi existing.
+- Tombol Pelajari Produk.
+
+Desain:
+- Gunakan foto perangkat Kios Q yang sudah tersedia.
+- Perangkat menjadi visual utama.
+- Tampilkan gambar perangkat dengan proporsi realistis.
+- Gunakan komposisi teks yang seimbang.
+- Icon monitor atau printer.
+
+### INTERACTION PRODUCT CARD
+
+Implementasikan:
+- Hover elevation ringan.
+- Border berubah menjadi cyan #01A5D0.
+- Image scale maksimal 1.02.
+- CTA arrow bergerak sedikit ketika hover.
+- Transition 200–300ms.
+- Active/focus state yang jelas.
+
+Ketika CTA diklik, arahkan ke detail produk atau section yang sudah tersedia. Jangan membuat routing baru tanpa kebutuhan.
+
+## 4. REDESIGN SECTION FITUR & MODUL TARAMEDIC
+
+Pertahankan headline dan seluruh copywriting existing:
+
+"Fitur & Modul TARAMEDIC"
+
+"Satu Sistem untuk Pelayanan dan Operasional Klinik."
+
+Jangan mengubah redaksi deskripsi di bawahnya.
+
+### A. Category Navigation
+
+Pertahankan enam kategori existing:
+1. Pelayanan Pasien.
+2. Persetujuan & Alur Kerja.
+3. Pengadaan & Persediaan.
+4. Laporan & Informasi Klinik.
+5. Data & Organisasi Klinik.
+6. Pengaturan & Hak Akses.
+
+Redesign menjadi horizontal interactive navigation.
+
+Ketentuan:
+- Gunakan icon Lucide.
+- Setiap kategori berupa tab card.
+- Active tab menggunakan cyan background soft.
+- Active border menggunakan #01A5D0.
+- Hover memberikan perubahan background halus.
+- Ukuran dan alignment icon konsisten.
+- Jangan menghilangkan kategori existing.
+
+### B. Interactive Module Explorer
+
+Redesign panel existing menjadi dua kolom.
+
+KOLOM KIRI:
+- Judul "Modul dalam [kategori aktif]".
+- Daftar modul sesuai kategori yang dipilih.
+- Setiap modul menggunakan icon yang relevan.
+- Active module menggunakan background cyan soft.
+- Hover menggunakan perubahan warna ringan.
+- Spacing antar-menu konsisten.
+
+KOLOM KANAN:
+- Tampilkan screenshot aplikasi TARAMEDIC sesuai modul yang dipilih.
+- Gunakan screenshot asli dari project assets.
+- Tampilkan screenshot dalam frame browser atau application window.
+- Gunakan aspect ratio sesuai screenshot sumber.
+- Hindari stretching dan cropping.
+- Tambahkan tombol "Perbesar Tampilan".
+- Ketika tombol diklik, buka modal/lightbox ukuran besar.
+- Sediakan tombol close.
+- Gunakan transisi fade ringan.
+
+### C. Interactive Behavior
+
+Ketika kategori berubah:
+- Daftar modul di sebelah kiri berubah sesuai kategori.
+- Modul pertama pada kategori tersebut menjadi active secara default.
+- Preview di sebelah kanan ikut berubah sesuai modul aktif.
+
+Ketika modul berubah:
+- Screenshot preview berubah.
+- Judul modul berubah mengikuti nama modul.
+- Deskripsi modul menggunakan konten existing apabila tersedia.
+- Jangan reload halaman.
+- Jangan mengubah URL secara tidak perlu.
+
+PENTING:
+Jangan menggunakan satu screenshot yang sama untuk semua modul apabila screenshot masing-masing tersedia.
+
+Jangan membuat screenshot dashboard palsu.
+
+Jika aset screenshot belum tersedia:
+- Gunakan placeholder visual yang profesional.
+- Tampilkan keterangan bahwa preview belum tersedia.
+- Jangan mengarang tampilan aplikasi.
+
+## 5. REDESIGN DETAIL TARAMEDIC KIOS Q
+
+Pertahankan section detail Kios Q yang sudah ada beserta seluruh copywriting.
+
+Perbaiki layout menjadi dua kolom:
+
+KOLOM KIRI:
+- Eyebrow Perangkat Layanan Mandiri.
+- Heading TARAMEDIC Kios Q.
+- Deskripsi existing.
+- Fitur utama.
+- Topik integrasi sistem.
+- Seluruh informasi teknis existing.
+
+KOLOM KANAN:
+- Foto perangkat Kios Q berukuran besar.
+- Gunakan aset gambar produk asli.
+- White image container.
+- Border subtle.
+- Soft shadow.
+- Radius 14–16px.
+- Tambahkan caption existing apabila tersedia.
+
+Tambahkan hover zoom ringan pada gambar apabila sesuai.
+
+## 6. SPECIFIKASI TEKNIS DAN CTA
+
+Pertahankan section spesifikasi teknis existing.
+
+Redesign menjadi horizontal information card:
+- Informasi spesifikasi di sebelah kiri.
+- Tombol Request Demo dan Konsultasikan Produk di sebelah kanan.
+- Gunakan alignment vertikal yang konsisten.
+- Pastikan responsif di mobile.
+
+Jangan mengubah isi spesifikasi maupun teks CTA.
+
+## 7. CTA SECTION DAN FOOTER
+
+Pertahankan CTA section dan footer existing.
+
+Pastikan:
+- Warna cyan konsisten.
+- Typography jelas.
+- Tombol memiliki hover state.
+- Alignment konten rapi.
+- Tidak ada perubahan redaksi.
+- Tidak ada section duplikat.
+
+---
+
+## 8. TARAMEDIC DESIGN SYSTEM
+
+Gunakan identitas visual berikut secara konsisten.
+
+### Color palette
+
+Primary Cyan: #01A5D0
+
+Dark Navy: #123B5D
+
+Secondary Navy: #17476B
+
+Light Cyan: #EAF8FC
+
+Background: #FFFFFF
+
+Soft Background: #F3F9FC
+
+Border: #DCEAF1
+
+Text Primary: #173B59
+
+Text Secondary: #71879A
+
+### Typography
+- Font: Roboto.
+- Heading: Bold.
+- Body: Regular.
+- Gunakan ukuran typography yang konsisten.
+- Pastikan keterbacaan pada desktop dan mobile.
+
+### Component styling
+- Card radius: 14–18px.
+- Button radius: 8–10px.
+- Border: 1px subtle.
+- Shadow: soft elevation.
+- Icon: Lucide outline.
+- Transition: 200–300ms.
+- Hindari efek glassmorphism berlebihan.
+- Hindari gradient yang terlalu dominan.
+
+## 9. RESPONSIVE DESIGN
+
+### Desktop 1440px
+- Hero dua kolom.
+- Dua product card berdampingan.
+- Category navigation horizontal.
+- Module explorer dua kolom.
+- Detail Kios Q dua kolom.
+
+### Tablet
+- Komposisi hero menyesuaikan lebar.
+- Product card tetap proporsional.
+- Category tab dapat horizontal scroll.
+- Preview tetap terlihat jelas.
+
+### Mobile 390px
+- Hero menjadi satu kolom.
+- Gambar produk tidak terpotong.
+- Dua product card menjadi satu kolom.
+- Category navigation horizontal scroll.
+- Module selector menjadi horizontal atau accordion.
+- Preview menggunakan full available width.
+- Tombol Perbesar Tampilan mudah diakses.
+- Tidak boleh ada horizontal overflow pada seluruh halaman.
+
+## 10. TECHNICAL IMPLEMENTATION
+
+Sebelum mengubah kode:
+
+1. Audit halaman Produk existing.
+2. Identifikasi komponen section Ekosistem Produk.
+3. Identifikasi seluruh aset gambar produk.
+4. Identifikasi screenshot aplikasi TARAMEDIC yang tersedia.
+5. Periksa implementasi tab kategori dan module explorer.
+6. Periksa seluruh CTA dan routing.
+
+Implementasi:
+- Reuse komponen existing yang masih relevan.
+- Hindari duplikasi section.
+- Gunakan state management sesuai arsitektur project.
+- Jangan menghapus fungsi existing.
+- Jangan mengubah backend, database, CMS, atau API.
+- Jangan mengubah data produk.
+- Pastikan seluruh gambar menggunakan asset path yang benar.
+- Optimalkan image loading.
+
+## 11. FINAL QA
+
+Lakukan pengujian:
+
+- Tampilan desktop 1440px.
+- Tablet.
+- Mobile 390px.
+- Product card hover.
+- Product card selection.
+- Category switching.
+- Module switching.
+- Screenshot preview.
+- Modal Perbesar Tampilan.
+- Seluruh CTA dan navigasi.
+- Image aspect ratio.
+- Horizontal overflow.
+- Build dan runtime errors.
+
+Pastikan tidak ada copywriting existing yang berubah atau hilang.
+
+---
+
+# FINAL DESIGN DIRECTION
+
+Hasil akhir harus mendekati mockup referensi yang diberikan:
+
+- Hero dengan visual software dan hardware.
+- Product cards yang lebih besar dan visual.
+- Interactive Product Showcase.
+- Interactive Module Explorer.
+- Screenshot aplikasi asli sebagai product preview.
+- Detail hardware yang lebih menarik.
+- Clean, modern, premium Healthcare Technology Website.
+
+**JANGAN HANYA MENGUBAH WARNA ATAU MEMBERIKAN SHADOW PADA KARTU EXISTING. LAKUKAN REDESIGN LAYOUT DAN INTERAKSI SECARA MENYELURUH SESUAI ARAH MOCKUP.**
+
+**PRESERVE 100% EXISTING COPYWRITING, PRODUCT INFORMATION, ROUTING, AND FUNCTIONALITY.**
+
+Fokus pada UI/UX, visual presentation, layouting, dan interactive experience.

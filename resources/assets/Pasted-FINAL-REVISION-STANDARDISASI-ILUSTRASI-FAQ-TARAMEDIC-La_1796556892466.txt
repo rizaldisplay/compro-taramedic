@@ -1,0 +1,104 @@
+FINAL REVISION — STANDARDISASI ILUSTRASI FAQ TARAMEDIC
+
+Lakukan audit dan implementasi standardisasi ilustrasi pada seluruh section FAQ (Frequently Asked Questions), Pertanyaan Umum, dan Pusat Bantuan di website TARAMEDIC.
+
+1. SUMBER MASTER ILUSTRASI
+
+Gunakan ilustrasi petugas TARAMEDIC yang sudah tersedia pada:
+
+Halaman Beranda → Section Pertanyaan Umum (FAQ).
+
+Ilustrasi tersebut menjadi MASTER VISUAL untuk seluruh section FAQ di website.
+
+Instruksi:
+
+- Identifikasi file aset gambar yang digunakan pada FAQ Beranda.
+- Gunakan kembali file aset yang sama pada halaman FAQ lainnya.
+- Jangan membuat ilustrasi baru.
+- Jangan melakukan regenerasi karakter.
+- Jangan mengganti ilustrasi dengan gambar alternatif.
+- Jangan menduplikasi file gambar dengan variasi karakter.
+
+2. CAKUPAN IMPLEMENTASI
+
+Identifikasi seluruh halaman dan section yang menampilkan:
+
+- Pertanyaan Umum.
+- FAQ Produk.
+- Bantuan Produk.
+- Pusat Bantuan.
+- Pertanyaan terkait fitur dan penggunaan TARAMEDIC.
+- Informasi konfigurasi dan integrasi produk.
+
+Terapkan master ilustrasi pada section yang relevan, bukan pada seluruh section website secara sembarangan.
+
+3. KONSISTENSI VISUAL
+
+Pertahankan identitas ilustrasi secara identik 100%:
+
+- Karakter petugas TARAMEDIC.
+- Bentuk wajah dan ekspresi.
+- Kacamata dan rambut.
+- Seragam teal TARAMEDIC.
+- Logo pada seragam.
+- Atribut laptop.
+- Gaya ilustrasi dan proporsi karakter.
+- Seluruh detail visual asli.
+
+Tidak diperbolehkan mengubah karakter, menggambar ulang, atau mengganti atribut.
+
+4. PENYESUAIAN RESPONSIVE
+
+Penyesuaian hanya diperbolehkan pada:
+
+- Ukuran ilustrasi.
+- Lebar dan tinggi container.
+- Posisi ilustrasi.
+- Alignment.
+- Cropping seperlunya tanpa memotong bagian penting karakter.
+
+Mobile:
+
+- Ilustrasi ditempatkan setelah heading dan sebelum deskripsi atau daftar FAQ.
+- Ukuran proporsional.
+- Tidak mendominasi tinggi section.
+
+Desktop:
+
+- Sesuaikan posisi ilustrasi dengan komposisi hero.
+- Pertahankan keseimbangan antara teks dan visual.
+
+5. STANDARDISASI IDENTITAS WEBSITE
+
+Pertahankan pedoman visual TARAMEDIC:
+
+- Primary Cyan: #01A5D0.
+- Navy sebagai warna teks utama.
+- Background light blue.
+- Tipografi Roboto.
+- Gaya visual bersih, modern, dan profesional.
+- Spacing konsisten antarhalaman.
+
+6. BATASAN IMPLEMENTASI
+
+- Jangan mengubah isi atau redaksi FAQ.
+- Jangan mengubah fungsi accordion.
+- Jangan mengubah pencarian FAQ.
+- Jangan mengubah navigasi.
+- Jangan mengubah struktur halaman yang tidak berkaitan.
+- Jangan membuat aset gambar baru.
+- Jangan mengganti master ilustrasi existing.
+
+7. VERIFIKASI AKHIR
+
+Setelah implementasi:
+
+1. Pastikan seluruh section FAQ menggunakan file ilustrasi master yang sama.
+2. Pastikan tidak ada karakter alternatif atau variasi ilustrasi.
+3. Periksa tampilan mobile dan desktop.
+4. Pastikan gambar tidak terdistorsi.
+5. Pastikan tidak ada perubahan pada fungsi FAQ maupun section lain.
+
+TARGET AKHIR:
+
+Mewujudkan satu identitas ilustrasi FAQ TARAMEDIC yang konsisten di seluruh halaman website dengan menggunakan kembali master asset dari FAQ Beranda. Seluruh penyesuaian hanya menyangkut layout dan responsivitas, bukan perubahan ilustrasi.

@@ -1,0 +1,152 @@
+{
+  "product": "Mesin Kios Q – Anjungan Antrean Mandiri",
+  "phase": "01 — Asset Extraction & Product Visual Reference",
+  "sourceOfRecord": {
+    "path": "attached_assets/03_Taramedic_-_Design_Mesin_Kios_Q_-_Anjungan_Antrean_Mandiri__1796233478457.jpg",
+    "format": "JPEG",
+    "resolution": "6000x4242",
+    "fileSizeBytes": 5049519,
+    "sourceLabel": "DESIGN MOCKUP",
+    "assessment": "High-resolution design mockup; not a photograph of a physical production unit."
+  },
+  "existingProjectComposite": {
+    "path": "artifacts/taramedic/public/img/kios-q-views.webp",
+    "format": "WebP",
+    "resolution": "2400x1697",
+    "fileSizeBytes": 155338,
+    "use": "Cross-check only; the higher-resolution JPEG above was used for extraction."
+  },
+  "processing": {
+    "orientation": "EXIF auto-orientation applied before cropping; source layout otherwise unchanged.",
+    "sourceCrops": "Native-resolution crops exported to PNG. No resizing, retouching, reconstruction, generative fill, or lossy re-encoding was applied to the crop pixels.",
+    "masterImages": "Each crop was scaled down proportionally to 720px high and centered on an 800x1000px (4:5) pure-white canvas. Source shadows and perspective are retained.",
+    "colorNote": "The cyan in the source samples approximately as #02A2D4; this is a visual sample, not a manufacturing color specification."
+  },
+  "views": [
+    {
+      "id": "front",
+      "label": "Front View",
+      "sourcePath": "artifacts/taramedic/public/images/products/mesin-kios-q/source/kios-q-front-source.png",
+      "sourceResolution": "1395x2950",
+      "masterPath": "artifacts/taramedic/public/images/products/mesin-kios-q/master/kios-q-front-master.png",
+      "masterResolution": "800x1000",
+      "cropRectAfterAutoOrientation": {
+        "x": 245,
+        "y": 895,
+        "width": 1395,
+        "height": 2950
+      },
+      "visibleDetails": [
+        "Tall freestanding cyan-and-white body and floor base",
+        "Touchscreen and small round element above the screen",
+        "Front labels for queue pickup, barcode scanning, sticker pickup, and fingerprint scanning",
+        "TARAMEDIC marks and front-panel graphic"
+      ],
+      "unknownDetails": [
+        "Function/specification of the small round element above the screen",
+        "Actual screen behavior and final production artwork"
+      ],
+      "qualityStatus": "CONDITIONAL",
+      "qualityNote": "The silhouette, controls, labels, and base are fully present and legible in the crop. The source is explicitly a design mockup, not verified product photography."
+    },
+    {
+      "id": "rear-closed",
+      "label": "Rear Closed View",
+      "sourcePath": "artifacts/taramedic/public/images/products/mesin-kios-q/source/kios-q-rear-source.png",
+      "sourceResolution": "1420x2950",
+      "masterPath": "artifacts/taramedic/public/images/products/mesin-kios-q/master/kios-q-rear-master.png",
+      "masterResolution": "800x1000",
+      "cropRectAfterAutoOrientation": {
+        "x": 1670,
+        "y": 895,
+        "width": 1420,
+        "height": 2950
+      },
+      "visibleDetails": [
+        "Upper cyan panel with fasteners and paired perforation patterns",
+        "White access door with latch and perforation patterns",
+        "Lower cyan panel and white floor base"
+      ],
+      "unknownDetails": [
+        "Purpose of the perforations and lower-panel openings",
+        "Panel materials, dimensions, and locking specification"
+      ],
+      "qualityStatus": "CONDITIONAL",
+      "qualityNote": "The full rear silhouette and closed access panel are preserved. The mockup cannot confirm physical construction or component function."
+    },
+    {
+      "id": "rear-open",
+      "label": "Rear Open View",
+      "sourcePath": "artifacts/taramedic/public/images/products/mesin-kios-q/source/kios-q-open-source.png",
+      "sourceResolution": "1725x2950",
+      "masterPath": "artifacts/taramedic/public/images/products/mesin-kios-q/master/kios-q-open-master.png",
+      "masterResolution": "800x1000",
+      "cropRectAfterAutoOrientation": {
+        "x": 3100,
+        "y": 895,
+        "width": 1725,
+        "height": 2950
+      },
+      "visibleDetails": [
+        "Rear access door shown open to the right",
+        "Visible roll-like white component, dark rectangular modules, wiring, and mounting surfaces",
+        "Upper black rectangular assembly and lower service cavity"
+      ],
+      "unknownDetails": [
+        "Function, specification, and wiring of every internal component",
+        "Whether the depicted internal arrangement matches a production unit"
+      ],
+      "qualityStatus": "CONDITIONAL",
+      "qualityNote": "The open rear layout is clear and complete as a concept image. Internal parts must not be treated as verified engineering information."
+    },
+    {
+      "id": "side",
+      "label": "Side View",
+      "sourcePath": "artifacts/taramedic/public/images/products/mesin-kios-q/source/kios-q-side-source.png",
+      "sourceResolution": "890x2950",
+      "masterPath": "artifacts/taramedic/public/images/products/mesin-kios-q/master/kios-q-side-master.png",
+      "masterResolution": "800x1000",
+      "cropRectAfterAutoOrientation": {
+        "x": 4860,
+        "y": 895,
+        "width": 890,
+        "height": 2950
+      },
+      "visibleDetails": [
+        "Narrow side profile, rear body depth, and floor base",
+        "Angled view of the touchscreen, front controls, and TARAMEDIC mark"
+      ],
+      "unknownDetails": [
+        "Opposite-side profile and exact body depth",
+        "Whether the shown angle is orthographic or a product-render perspective"
+      ],
+      "qualityStatus": "CONDITIONAL",
+      "qualityNote": "The visible side silhouette and base are intact. This is one angled side view and cannot establish the opposite side or intermediate rotation."
+    }
+  ],
+  "productVisualIdentityLock": [
+    "Preserve the tall freestanding silhouette, body proportions, front/rear division, and floor-base outline shown in the source.",
+    "Preserve the source cyan-and-white color arrangement. Do not recolor; the cyan sample is approximate and not a manufacturing color specification.",
+    "Keep the touchscreen in the upper front area and retain the visible TARAMEDIC logos and artwork without redrawing them.",
+    "Keep the queue display, barcode opening, sticker outlet, and fingerprint opening in their shown relative positions.",
+    "Preserve the rear closed panel, latch, visible perforation patterns, lower cyan panel, and base as shown.",
+    "For the rear-open view, retain only components visible in that reference; do not infer technical functions or add unseen parts.",
+    "Preserve each view's original perspective. Do not stretch, rotate, or reshape the machine to force views to match.",
+    "Treat the four supplied views as the only verified visual directions. Do not invent left/right surfaces or unseen angles."
+  ],
+  "unknowns": [
+    "No physical unit, CAD, GLB/GLTF, or Blender model was provided.",
+    "Actual dimensions, tolerances, materials, weight, internal specifications, and manufacturing status are not provided.",
+    "The opposite side, rear oblique angles, and complete 360-degree surface are not shown.",
+    "The source is JPEG, so PNG crops preserve its decoded pixels but cannot restore detail lost in the original JPEG compression."
+  ],
+  "phase02Readiness": {
+    "status": "CONDITIONAL — NOT READY FOR ACCURATE 360-DEGREE INTERPOLATION",
+    "recommendation": "Do not generate 8 keyframes yet if they would require inventing unseen geometry. Request approved all-around product photographs/renders or CAD/3D source first. A concept-only keyframe exercise requires explicit approval and must label unknown surfaces as unverified.",
+    "notStarted": [
+      "No 8-keyframe AI generation",
+      "No 36-frame sequence",
+      "No 3D model or interactive viewer"
+    ]
+  }
+}

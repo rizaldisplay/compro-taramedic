@@ -1,0 +1,354 @@
+# REPLIT IMPLEMENTATION PROMPT
+# TARAMEDIC INTERACTIVE MODULE PREVIEW
+## CATEGORY: PELAYANAN PASIEN
+## MODULE: PELAYANAN KLINIS
+## PAGE: PEMERIKSAAN PERAWAT
+
+### 1. PROJECT OBJECTIVE
+
+Reconstruct the existing TARAMEDIC Pemeriksaan Perawat workspace as an interactive frontend demonstration inside the existing Interactive Module Preview section of the company profile website.
+
+The actual TARAMEDIC clinical application already exists.
+
+The objective is to reproduce the actual interface and provide limited frontend interactions so visitors can explore the clinical workspace.
+
+This is NOT a redesign.
+This is NOT a new EMR application.
+This is NOT a functional clinical assessment system.
+
+### 2. MANDATORY SOURCE SCREENSHOT
+
+Use the attached screenshot:
+
+TARAMEDIC — PEMERIKSAAN PERAWAT.
+
+The screenshot is the authoritative visual reference.
+
+Reconstruct the visible interface accurately.
+
+Do not invent unseen components or additional workflows.
+
+IMPORTANT:
+The screenshot only exposes the upper portion of the clinical workspace. Implement the visible content faithfully. Do not fabricate the unseen lower portion of the page.
+
+### 3. APPLICATION STRUCTURE
+
+A. APPLICATION TOPBAR
+
+Reconstruct:
+- TARAMEDIC logo.
+- Sidebar collapse button.
+- Breadcrumb: Pelayanan Klinis > Pemeriksaan Perawat.
+- Date and time.
+- WIB indicator.
+- Appearance toggle.
+- Fullscreen.
+- Notification.
+- User profile.
+
+B. LEFT SIDEBAR
+
+Reproduce the existing TARAMEDIC administrative sidebar.
+
+Preserve:
+- Original menu groups.
+- Original menu hierarchy.
+- Original icons.
+- Original spacing.
+- Pelayanan Klinis expanded.
+- Pemeriksaan Perawat highlighted as active.
+
+Do not redesign the sidebar.
+
+C. CLINICAL WORKSPACE HEADER
+
+Reconstruct:
+- Kembali ke Antrean button.
+- Patient context card.
+- Patient avatar.
+- Patient information.
+- Dropdown control.
+
+PRIVACY REQUIREMENT:
+
+Do not expose the real patient identity visible in the source screenshot.
+
+Replace the actual patient name with a generic demonstration label such as "Pasien Demo".
+
+Do not reproduce the original medical record number.
+
+Use non-identifying demonstration information only.
+
+Do not use real patient data in HTML, CSS, JavaScript, metadata, or hidden elements.
+
+D. CLINICAL NAVIGATION TABS
+
+Reconstruct all five tabs:
+
+1. Ringkasan
+2. Pemeriksaan Awal
+3. Risiko / Skrining
+4. CPPT
+5. Dokumen
+
+Set Pemeriksaan Awal as the initially active tab.
+
+Maintain:
+- Original tab arrangement.
+- Original icons.
+- Active tab underline.
+- Original spacing.
+- Original typography.
+- Original colors.
+
+### 4. PEMERIKSAAN AWAL WORKSPACE
+
+A. TANDA VITAL & ANTROPOMETRI
+
+Reconstruct the original panel and its accordion behavior.
+
+Visible components:
+
+- Tekanan Darah.
+  - Systolic input.
+  - Diastolic input.
+  - mmHg unit.
+
+- Nadi.
+  - Numeric input.
+  - x/menit unit.
+
+- Respirasi.
+  - Numeric input.
+  - x/menit unit.
+
+- Suhu.
+  - Numeric input.
+  - °C unit.
+
+- SpO₂.
+  - Numeric input.
+  - % unit.
+
+- Berat Badan.
+  - Numeric input.
+  - kg unit.
+  - Original example placeholder.
+
+- Tinggi Badan.
+  - Numeric input.
+  - cm unit.
+  - Original example placeholder.
+
+- IMT (Otomatis).
+  - Original calculation information panel.
+  - Preserve its visual treatment.
+
+Inputs may accept temporary local typing, but must not submit or persist any clinical information.
+
+B. KELUHAN UTAMA
+
+Reconstruct:
+- Panel heading.
+- Icon.
+- Accordion control.
+- Keluhan Utama label.
+- Textarea/input field.
+- Lama Keluhan field.
+- Skala Nyeri (NRS 0–10) section as visible in the screenshot.
+
+Preserve the original layout and component dimensions.
+
+C. KESADARAN
+
+Reconstruct:
+- Panel heading.
+- Original icon.
+- Accordion control.
+- Original positioning and styling.
+
+Do not invent unseen fields inside the collapsed panel.
+
+### 5. INTERACTION SPECIFICATION
+
+Provide limited frontend-only interactions.
+
+PERMITTED:
+
+- Switch between visible clinical tabs.
+- Open and close accordion panels.
+- Type into visible input fields.
+- Change dropdown selections.
+- Interact with pain scale if visible.
+- Open and close patient context dropdown.
+- Hover over relevant controls.
+- Provide visual focus and selected states.
+- Show subtle feedback on buttons.
+
+TAB BEHAVIOR:
+
+The active tab must visibly change when clicked.
+
+For tabs without an additional screenshot reference, do not fabricate a complete clinical page. Show only a restrained demonstration state indicating that the corresponding interface is available in the full application.
+
+FORM BEHAVIOR:
+
+- Input fields can accept temporary values.
+- Values exist only in local preview state.
+- No clinical records are created.
+- No values are submitted.
+- No data is stored.
+- No real calculations or clinical decisions are performed.
+
+ACTION BUTTONS:
+
+Simpan Draft:
+- Only provide visual interaction feedback.
+- Never save anything.
+
+Selesaikan & Kirim ke Dokter:
+- Never execute an actual handoff.
+- Provide a demonstration-only visual response.
+
+Kembali ke Antrean:
+- Do not navigate to an invented queue screen unless the actual preview page has been implemented.
+
+### 6. DEMONSTRATION MODE AND PRIVACY
+
+The source screenshot contains the status:
+
+"Autosave draft server aktif".
+
+Do not reproduce this as an operational claim.
+
+Replace it with a subtle demonstration indicator:
+
+"Mode Demonstrasi"
+
+Optional supporting text:
+
+"Tidak ada data yang disimpan."
+
+The preview must not imply that clinical information is being stored or transmitted.
+
+No real patient identities or medical record numbers may be exposed.
+
+### 7. VISUAL FIDELITY
+
+Preserve the actual TARAMEDIC design:
+
+- Existing application sidebar.
+- Existing topbar.
+- Patient context card.
+- Clinical tabs.
+- Vital signs panel.
+- Clinical assessment cards.
+- Original icons.
+- Cyan and navy visual identity.
+- Border treatments.
+- Typography.
+- Spacing.
+- Panel dimensions.
+- Original component hierarchy.
+
+Do not modernize or reinterpret the design.
+
+Do not introduce additional clinical cards or decorative components.
+
+### 8. PREVIEW FRAME SCALING
+
+CRITICAL:
+
+The entire reconstructed workspace must fit inside the existing Interactive Module Preview frame.
+
+Reuse the existing website preview container.
+
+Do not create another outer frame.
+
+Requirements:
+- Preserve the application's original desktop layout.
+- Apply proportional scaling to the available preview dimensions.
+- Do not distort component proportions.
+- Keep sidebar width consistent.
+- Maintain correct input and button click positions after scaling.
+- Preserve the topbar and patient header.
+- Allow internal scrolling for content extending below the visible viewport.
+- Do not crop essential controls.
+- Support fullscreen exploration where appropriate.
+
+Use actual HTML/CSS components, not a flattened screenshot.
+
+### 9. TECHNICAL ISOLATION
+
+Frontend-only implementation.
+
+No:
+- Backend.
+- Database.
+- API.
+- Real EMR integration.
+- Patient registration.
+- Clinical record persistence.
+- Actual autosave.
+- Actual doctor handoff.
+- Actual clinical processing.
+- Authentication.
+
+Use isolated preview components and scoped CSS.
+
+Do not modify the actual TARAMEDIC production application.
+
+Do not modify unrelated website sections.
+
+### 10. QUALITY CONTROL
+
+VISUAL:
+- Compare against the attached screenshot.
+- Verify sidebar.
+- Verify topbar.
+- Verify patient header.
+- Verify all five clinical tabs.
+- Verify vital signs layout.
+- Verify anthropometry fields.
+- Verify Keluhan Utama panel.
+- Verify Kesadaran panel.
+- Verify fixed action footer.
+
+INTERACTION:
+- Test tab selection.
+- Test accordions.
+- Test input fields.
+- Test dropdowns.
+- Test pain scale.
+- Test visual button feedback.
+- Confirm no data submission occurs.
+
+PRIVACY:
+- Confirm actual patient identity is absent.
+- Confirm original medical record number is absent.
+- Confirm no real clinical data is stored or exposed.
+- Confirm the autosave indicator is replaced with demonstration mode.
+
+FRAME:
+- Verify proportional scaling.
+- Verify internal scrolling.
+- Verify all interactive elements remain clickable.
+- Verify no layout distortion.
+
+REGRESSION:
+- Confirm unrelated website sections remain unchanged.
+- Confirm production TARAMEDIC functionality remains untouched.
+
+### 11. FINAL ACCEPTANCE
+
+Deliver one faithful reconstruction of the existing TARAMEDIC Pemeriksaan Perawat workspace.
+
+The result must resemble the actual clinical interface while allowing website visitors to explore its visible components interactively.
+
+FINAL PRINCIPLE:
+
+REPLICATE THE EXISTING CLINICAL WORKSPACE.
+PRESERVE VISUAL FIDELITY.
+PROTECT PATIENT PRIVACY.
+ALLOW LIMITED FRONTEND INTERACTION.
+DO NOT EXECUTE CLINICAL OPERATIONS.

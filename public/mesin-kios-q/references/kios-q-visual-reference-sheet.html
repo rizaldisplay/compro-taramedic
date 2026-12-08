@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TARAMEDIC Kios Q — Product Visual Reference Sheet</title>
+  <style>
+    @page { size: A3 landscape; margin: 7mm; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; color: #17354F; font-family: Arial, Helvetica, sans-serif; }
+    body { background: #fff; }
+    .sheet { width: 100%; height: 283mm; display: grid; grid-template-rows: 27mm 150mm 96mm; gap: 5mm; }
+    .header { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 8mm; border-bottom: 1px solid #D8E8EF; padding-bottom: 3mm; }
+    .eyebrow { color: #0789AE; font-size: 8pt; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
+    h1 { margin: 1mm 0 1mm; color: #102D49; font-size: 21pt; line-height: 1.05; }
+    .subtitle { margin: 0; color: #526A83; font-size: 8pt; }
+    .source-note { border-left: 2px solid #01A5D0; padding-left: 4mm; color: #526A83; font-size: 7.3pt; line-height: 1.35; }
+    .source-note strong { color: #17354F; }
+    .mockup-warning { display: inline-block; margin-top: 1.5mm; border-radius: 2mm; background: #FFF4E4; color: #875D12; padding: 1mm 2mm; font-size: 6.7pt; font-weight: 700; letter-spacing: .04em; }
+    .views { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3mm; min-height: 0; }
+    .view-card { display: grid; grid-template-rows: 16mm 86mm 1fr; min-width: 0; min-height: 0; overflow: hidden; border: 1px solid #D7E4EB; border-radius: 2.5mm; padding: 2.5mm; background: #fff; }
+    .view-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 2mm; }
+    .view-head h2 { margin: 0; color: #102D49; font-size: 10pt; line-height: 1.15; }
+    .status { white-space: nowrap; border-radius: 2mm; background: #FFF3DD; color: #77530B; padding: 1mm 1.5mm; font-size: 6pt; font-weight: 700; letter-spacing: .03em; }
+    .image-frame { display: flex; align-items: center; justify-content: center; overflow: hidden; background: #fff; }
+    .image-frame img { display: block; width: 100%; height: 100%; object-fit: contain; }
+    .view-meta { border-top: 1px solid #EDF2F5; padding-top: 2mm; color: #536B7F; font-size: 6.65pt; line-height: 1.28; }
+    .view-meta p { margin: 0 0 1.2mm; }
+    .view-meta strong { color: #17354F; }
+    .file-info { color: #0789AE; font-size: 6pt; }
+    .bottom { display: grid; grid-template-columns: 1.45fr 1fr; gap: 4mm; min-height: 0; }
+    .panel { min-height: 0; border: 1px solid #D7E4EB; border-radius: 2.5mm; padding: 3mm; }
+    .panel h2 { margin: 0 0 2mm; color: #102D49; font-size: 9.5pt; }
+    .lock-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 4mm; row-gap: 1.2mm; margin: 0; padding-left: 4mm; color: #40596E; font-size: 7pt; line-height: 1.22; }
+    .right-panel { display: grid; grid-template-rows: 1fr auto; gap: 2mm; }
+    .right-panel p { margin: 0 0 1.2mm; color: #40596E; font-size: 7pt; line-height: 1.26; }
+    .readiness { border-radius: 2mm; background: #EAF8FB; padding: 2mm; color: #18485E; font-size: 7pt; line-height: 1.28; }
+    .readiness strong { color: #075978; }
+    .footer { display: flex; justify-content: space-between; gap: 4mm; margin-top: 1.4mm; border-top: 1px solid #EDF2F5; padding-top: 1.3mm; color: #728697; font-size: 5.8pt; }
+    @media screen {
+      body { background: #EAF0F4; padding: 16px; }
+      .sheet { width: 1600px; height: 1131px; margin: auto; padding: 26px; background: #fff; box-shadow: 0 12px 40px rgba(16,45,73,.12); }
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <header class="header">
+      <div>
+        <div class="eyebrow">Asset Preparation · Phase 01</div>
+        <h1>Mesin Kios Q — Anjungan Antrean Mandiri</h1>
+        <p class="subtitle">Product Visual Reference Sheet · TARAMEDIC</p>
+      </div>
+      <div class="source-note">
+        <strong>Sumber utama:</strong> <code>attached_assets/03_Taramedic_-_Design_Mesin_Kios_Q_-_Anjungan_Antrean_Mandiri__1796233478457.jpg</code><br>
+        JPEG 6000×4242 · Komposit proyek pembanding: <code>public/img/kios-q-views.webp</code> (2400×1697). Crop diekspor tanpa resize atau retouch; master PNG 800×1000 (4:5).
+        <div class="mockup-warning">DESIGN MOCKUP · BUKAN FOTO UNIT FISIK</div>
+      </div>
+    </header>
+
+    <section class="views" aria-label="Empat tampilan produk">
+      <article class="view-card">
+        <div class="view-head"><h2>01 · Front View</h2><span class="status">CONDITIONAL</span></div>
+        <div class="image-frame"><img src="../master/kios-q-front-master.png" alt="Tampilan depan kios Q"></div>
+        <div class="view-meta">
+          <p class="file-info">Source 1395×2950 PNG · Master 800×1000 PNG</p>
+          <p><strong>Terlihat:</strong> touchscreen, elemen bulat di atas layar, panel depan cyan/putih, label antrean, barcode, stiker, sidik jari, logo, dan alas.</p>
+          <p><strong>Belum diketahui:</strong> fungsi elemen bulat dan perilaku layar produksi.</p>
+        </div>
+      </article>
+
+      <article class="view-card">
+        <div class="view-head"><h2>02 · Rear Closed View</h2><span class="status">CONDITIONAL</span></div>
+        <div class="image-frame"><img src="../master/kios-q-rear-master.png" alt="Tampilan belakang kios Q dengan pintu tertutup"></div>
+        <div class="view-meta">
+          <p class="file-info">Source 1420×2950 PNG · Master 800×1000 PNG</p>
+          <p><strong>Terlihat:</strong> panel cyan berpengikat, pola perforasi, pintu akses putih dengan latch, panel bawah cyan, dan alas.</p>
+          <p><strong>Belum diketahui:</strong> fungsi perforasi, spesifikasi pengunci, bahan, dan dimensi.</p>
+        </div>
+      </article>
+
+      <article class="view-card">
+        <div class="view-head"><h2>03 · Rear Open View</h2><span class="status">CONDITIONAL</span></div>
+        <div class="image-frame"><img src="../master/kios-q-open-master.png" alt="Tampilan belakang kios Q dengan pintu terbuka"></div>
+        <div class="view-meta">
+          <p class="file-info">Source 1725×2950 PNG · Master 800×1000 PNG</p>
+          <p><strong>Terlihat:</strong> pintu terbuka ke kanan, gulungan putih, modul gelap, kabel, permukaan pemasangan, dan rakitan atas.</p>
+          <p><strong>Belum diketahui:</strong> fungsi komponen, spesifikasi kabel, dan kesesuaian dengan unit produksi.</p>
+        </div>
+      </article>
+
+      <article class="view-card">
+        <div class="view-head"><h2>04 · Side View</h2><span class="status">CONDITIONAL</span></div>
+        <div class="image-frame"><img src="../master/kios-q-side-master.png" alt="Tampilan samping kios Q"></div>
+        <div class="view-meta">
+          <p class="file-info">Source 890×2950 PNG · Master 800×1000 PNG</p>
+          <p><strong>Terlihat:</strong> profil samping, kedalaman bodi, alas, serta sudut layar, kontrol depan, dan logo.</p>
+          <p><strong>Belum diketahui:</strong> sisi berlawanan, kedalaman terukur, dan sudut ortografis yang tepat.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="bottom">
+      <div class="panel">
+        <h2>PRODUCT VISUAL IDENTITY LOCK</h2>
+        <ul class="lock-list">
+          <li>Pertahankan siluet tinggi, proporsi, pembagian panel, dan bentuk alas.</li>
+          <li>Pertahankan susunan cyan dan putih; sampel cyan sekitar <strong>#02A2D4</strong> (perkiraan visual, bukan spesifikasi warna produksi).</li>
+          <li>Jaga posisi touchscreen di bagian atas depan dan logo TARAMEDIC apa adanya.</li>
+          <li>Jaga posisi relatif display antrean, barcode, keluaran stiker, dan pembaca sidik jari.</li>
+          <li>Pertahankan panel belakang, latch, perforasi, panel bawah, dan alas seperti sumber.</li>
+          <li>Untuk tampilan terbuka, gunakan hanya komponen yang terlihat; jangan menebak fungsi atau menambah bagian.</li>
+          <li>Pertahankan perspektif tiap tampilan; jangan meregangkan, memutar, atau membentuk ulang mesin.</li>
+          <li>Empat tampilan ini saja yang tersedia. Jangan mengarang sisi atau sudut di antaranya.</li>
+        </ul>
+      </div>
+      <div class="panel right-panel">
+        <div>
+          <h2>Catatan Kualitas & Batasan</h2>
+          <p>Keempat crop utuh dan tajam sebagai referensi visual. Status <strong>CONDITIONAL</strong> karena sumber berlabel design mockup, bukan foto produk fisik.</p>
+          <p>Belum ada unit fisik, CAD, GLB/GLTF, atau model Blender. Dimensi, material, toleransi, berat, konstruksi internal, dan sisi berlawanan belum disediakan.</p>
+          <p>JPEG sumber sudah lossy; crop PNG menjaga piksel hasil dekode tanpa kompresi lossy tambahan. Detail sumber yang hilang tidak dapat dipulihkan.</p>
+        </div>
+        <div>
+          <div class="readiness"><strong>Phase 02 — CONDITIONAL, belum siap untuk interpolasi 360° yang akurat.</strong> Minta foto/render seluruh sisi atau CAD/3D yang disetujui. Jangan membuat keyframe untuk permukaan yang tidak diketahui tanpa persetujuan eksplisit.</div>
+          <div class="footer"><span>Asset set: <code>public/images/products/mesin-kios-q/{source,master,references}</code></span><span>Tidak ada 8 keyframe, 36 frame, model 3D, atau perubahan UI pada Phase 01.</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,58 @@
+# PROMPT REPLIT — REVISI COPYWRITING
+## DUKUNGAN PURNAJUAL TARAMEDIC
+
+Lakukan revisi teks pada elemen informasi layanan purnajual TARAMEDIC.
+
+### 1. PERBANDINGAN REDAKSI
+
+**SEBELUM**
+
+Judul:
+Pendampingan Implementasi
+
+Deskripsi:
+Dukungan implementasi diberikan sesuai ruang lingkup dan kesepakatan layanan.
+
+**SESUDAH**
+
+Judul:
+Jaminan Layanan Purnajual
+
+Deskripsi:
+Dukungan teknis berkelanjutan dengan standar waktu respons, prioritas penanganan, dan mekanisme penyelesaian kendala berdasarkan Service Level Agreement (SLA).
+
+### 2. ARAH KOMUNIKASI
+
+- Alihkan penekanan dari pendampingan implementasi menuju dukungan setelah sistem digunakan.
+- Tonjolkan SLA sebagai dasar standar layanan purnajual TARAMEDIC.
+- Gunakan bahasa profesional, jelas, dan berorientasi pada kepastian layanan.
+- Jangan mengarang angka waktu respons, waktu penyelesaian, jam operasional, atau jaminan ketersediaan dukungan.
+- Jangan menyatakan seluruh parameter SLA telah tersedia apabila belum ditetapkan secara resmi.
+
+### 3. BATASAN PENGERJAAN
+
+**ONLY COPYWRITING REVISION.**
+
+Dilarang mengubah:
+- Elemen konten lain di luar bagian target.
+- Struktur section dan komponen.
+- UI/UX, layout, dan desain visual.
+- Font, ukuran teks, warna, ikon, dan ilustrasi.
+- Spacing, margin, padding, dan dimensi elemen.
+- Animasi, transisi, serta interaksi.
+- Responsivitas desktop, tablet, dan mobile.
+- Backend, database, routing, dan fungsi aplikasi.
+
+Jika konten bersumber dari CMS, perbarui hanya field pada record aktif yang menjadi target.
+
+### 4. QUALITY CONTROL
+
+Setelah revisi:
+1. Tampilkan redaksi sebelum dan sesudah.
+2. Pastikan judul dan deskripsi telah diperbarui.
+3. Pastikan tidak ada klaim SLA atau angka layanan tambahan yang dikarang.
+4. Pastikan seluruh elemen visual tetap identik.
+5. Pastikan bagian lain tidak mengalami perubahan.
+6. Laporkan file atau record CMS yang diperbarui.
+
+**TARGET AKHIR:** Mengubah pesan dari pendampingan implementasi menjadi keunggulan layanan purnajual berbasis SLA, tanpa mengubah elemen lain.

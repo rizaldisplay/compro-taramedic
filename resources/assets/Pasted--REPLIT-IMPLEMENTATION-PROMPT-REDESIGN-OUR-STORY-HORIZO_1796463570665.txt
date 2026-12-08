@@ -1,0 +1,434 @@
+# REPLIT IMPLEMENTATION PROMPT
+## REDESIGN OUR STORY — HORIZONTAL MILESTONE & FULL-WIDTH STORY CARD
+
+### 1. ROLE
+
+Act as a Senior Frontend Engineer, UI/UX Designer, and Design System Specialist.
+
+Implement a focused UI/UX redesign of the **Our Story – Milestone section** on the existing TARAMEDIC corporate website.
+
+Use the supplied approved visual mockup as the primary design reference.
+
+The objective is to transform the existing milestone presentation into a refined horizontal connected timeline with icon nodes and a full-width expanded storytelling card beneath it.
+
+**This is a strictly scoped UI/UX task. Do not modify any other website section.**
+
+---
+
+### 2. STRICT IMPLEMENTATION SCOPE
+
+ONLY modify the following components within the Our Story / Perjalanan Kami milestone section:
+
+1. Horizontal milestone navigation.
+2. Circular milestone icon nodes.
+3. Horizontal connector line.
+4. Milestone selection and active states.
+5. Full-width expanded story card.
+6. Previous / Next milestone navigation.
+7. Responsive behavior of these components.
+
+DO NOT modify:
+- Website header and navbar.
+- Secondary navigation tabs.
+- Hero section.
+- Brand Identity section.
+- Fondasi section.
+- Arah Pengembangan section.
+- Profil Perusahaan section.
+- Footer.
+- Other website pages.
+- Global typography or global CSS.
+- Existing website color tokens outside this component.
+
+Do not redesign the entire About Us page.
+
+---
+
+### 3. DESIGN DIRECTION
+
+Use the visual concept:
+
+**REFINED HORIZONTAL CONNECTED TIMELINE + FULL-WIDTH STORYTELLING CARD**
+
+Design characteristics:
+- Modern corporate.
+- Clean and minimal.
+- Premium healthcare technology aesthetic.
+- Soft cyan radial glow.
+- Consistent circular icon system.
+- Elegant connected horizontal timeline.
+- Spacious editorial storytelling card.
+
+Use the existing TARAMEDIC brand identity.
+
+### 4. BRAND DESIGN TOKENS
+
+Use these values:
+
+| Element | Specification |
+|---|---|
+| Primary cyan | #01A5D0 |
+| Navy | #123653 |
+| Section background | Preserve existing background |
+| Card background | #FFFFFF |
+| Connector | #A9DCEB |
+| Soft glow | rgba(1,165,208,0.12) |
+| Border | rgba(1,165,208,0.20) |
+| Border radius | 16–20px |
+| Typography | Existing Roboto |
+
+Do not introduce a new color palette.
+
+---
+
+### 5. HORIZONTAL MILESTONE NAVIGATION
+
+Create a horizontal timeline containing exactly SIX existing milestones.
+
+Each milestone must contain:
+
+A. Circular icon node
+- Diameter: 48–52px.
+- White background.
+- 1.5px cyan border.
+- Lucide outline icon.
+- Icon size: 21–23px.
+- Centered vertically and horizontally.
+- Add a subtle outer radial glow.
+- Use consistent dimensions for all six nodes.
+
+B. Connector line
+- Horizontal line connecting all six nodes.
+- Position the line through the center of each circular node.
+- Thickness: 2px.
+- Default color: #A9DCEB.
+- Active progress color: #01A5D0.
+- The line must visually connect all nodes without interruption.
+
+C. Milestone labels
+
+Under each icon display:
+- Milestone number.
+- Existing year or period.
+- Existing milestone title.
+
+Keep titles compact and consistent.
+
+Do not place long descriptions inside the timeline navigation.
+
+D. Icon mapping
+
+Use the following Lucide icons:
+
+| Milestone | Icon |
+|---|---|
+| 01 | lightbulb |
+| 02 | monitor-smartphone |
+| 03 | pause-circle |
+| 04 | refresh-cw |
+| 05 | handshake |
+| 06 | rocket |
+
+Do not use emoji icons.
+
+---
+
+### 6. MILESTONE INTERACTION STATES
+
+Implement three states.
+
+DEFAULT:
+- White circular node.
+- Cyan outline icon.
+- Soft radial halo.
+- Light cyan connector.
+
+HOVER:
+- Slight scale transformation, maximum 1.05.
+- Increased soft radial glow.
+- Smooth transition around 200–250ms.
+- Cursor pointer.
+
+ACTIVE:
+- Cyan solid background.
+- White icon.
+- Stronger but subtle radial glow.
+- Active milestone number highlighted.
+- Connector progress updated accordingly.
+
+Avoid:
+- Neon effects.
+- Excessive shadows.
+- Continuous pulsing animations.
+- Large bouncing animations.
+
+---
+
+### 7. FULL-WIDTH EXPANDED STORY CARD
+
+THIS IS THE MOST IMPORTANT PART OF THE REDESIGN.
+
+Create ONE large storytelling card directly underneath the horizontal timeline.
+
+Do not create six separate expanded cards.
+
+Do not use narrow accordion panels.
+
+Do not create a small floating detail box.
+
+The selected milestone must populate the same full-width storytelling card.
+
+#### Card layout
+
+Desktop:
+- Width: 100% of the milestone container.
+- Two-column composition.
+- Left column: approximately 55%.
+- Right column: approximately 45%.
+- Border radius: 20px.
+- White background.
+- Thin cyan-tinted border.
+- Subtle shadow.
+- Comfortable internal padding: 32–40px.
+
+#### LEFT COLUMN — STORY CONTENT
+
+Display these elements in order:
+
+1. Milestone identifier badge.
+   Example: MILESTONE 01
+
+2. Year / period badge.
+   Example: 2019
+
+3. Full milestone title.
+   Example: Sebuah Gagasan Dimulai
+
+4. Short introduction / summary.
+
+5. Full historical narrative.
+
+Use clear typography hierarchy:
+- Milestone badge: small, bold, cyan.
+- Year: medium emphasis.
+- Main heading: 30–36px desktop, navy.
+- Summary: 17–18px.
+- Narrative: 15–16px with comfortable line-height.
+
+Preserve all existing approved historical narratives.
+
+Do not shorten, rewrite, invent, or replace the existing historical content without authorization.
+
+#### RIGHT COLUMN — VISUAL CONTENT
+
+Provide an illustration or image area that complements the selected milestone.
+
+Requirements:
+- Use existing approved image assets if available.
+- Preserve image aspect ratio.
+- Use object-fit: contain where appropriate.
+- Apply subtle cyan gradient background or soft radial decoration.
+- Rounded image presentation.
+- Avoid excessive decorative elements.
+
+Do not invent actual company office photos, facilities, achievements, or historical documentation.
+
+If no suitable visual asset exists, use a tasteful CSS-based visual placeholder rather than generating misleading company documentation.
+
+---
+
+### 8. CARD FOOTER NAVIGATION
+
+Add a separate footer area inside the same full-width card.
+
+LEFT:
+- Current milestone indicator.
+- Format: 01 / 06.
+
+RIGHT:
+- Previous button.
+- Next button.
+
+Button styling:
+- Previous: light neutral/cyan background.
+- Next: primary cyan background.
+- Rounded pill buttons.
+- Include Lucide chevron icons.
+- Consistent button heights.
+
+Interaction:
+- Clicking Next selects the following milestone.
+- Clicking Previous selects the preceding milestone.
+- Update icon active state, connector progress, number, year, heading, narrative, and illustration together.
+- Disable Previous on milestone 01.
+- Disable Next on milestone 06.
+- Do not reload the page.
+- Do not navigate to another route.
+
+---
+
+### 9. INITIAL STATE
+
+When the Our Story section loads:
+
+- Milestone 01 is selected by default.
+- Its icon is active.
+- Its storytelling card is visible.
+- Counter displays 01 / 06.
+
+The expanded story card must remain visible.
+
+Do not require the visitor to click a milestone before any story content appears.
+
+---
+
+### 10. RESPONSIVE BEHAVIOR
+
+DESKTOP:
+- Display all six milestones in one horizontal row.
+- Keep all six cards/nodes aligned.
+- Display the expanded storytelling card beneath the timeline.
+- Maintain 55:45 text/image proportions.
+
+TABLET:
+- Preserve horizontal milestone navigation where space permits.
+- Allow horizontal scrolling when necessary.
+- Keep storytelling card readable.
+- Reduce card padding and typography proportionally.
+
+MOBILE:
+- Keep milestone navigation horizontal.
+- Implement horizontal scrolling with scroll-snap.
+- Ensure selected milestone can be scrolled into view.
+- Do not compress six milestones into tiny unreadable columns.
+- Keep the full-width storytelling card beneath the navigation.
+- Change the story card into a vertical layout:
+  1. Milestone badge and period.
+  2. Heading.
+  3. Summary.
+  4. Narrative.
+  5. Supporting visual.
+  6. Navigation footer.
+
+Ensure no horizontal overflow on the overall page.
+
+---
+
+### 11. FUNCTIONAL REQUIREMENTS
+
+Use the existing project framework and coding conventions.
+
+Before implementation:
+1. Inspect the existing Our Story component.
+2. Identify the existing six milestone data objects.
+3. Identify current icon mapping and timeline interaction.
+4. Identify the existing expand/collapse mechanism.
+5. Identify existing historical narrative and image assets.
+6. Identify component-specific CSS or styling.
+
+Implementation:
+- Reuse existing milestone data.
+- Use a single source of truth for the selected milestone.
+- Avoid duplicating historical content.
+- Separate navigation UI from story detail UI.
+- Use reusable components where appropriate.
+- Preserve existing routes and application behavior.
+- Avoid unnecessary dependencies.
+
+Suggested component architecture:
+
+OurStoryMilestoneSection
+├── MilestoneTimeline
+│   ├── TimelineConnector
+│   └── MilestoneNode × 6
+└── ExpandedStoryCard
+    ├── StoryHeader
+    ├── StoryContent
+    ├── StoryVisual
+    └── StoryNavigation
+
+This architecture is a guide. Adapt it to the existing codebase instead of unnecessarily restructuring the application.
+
+---
+
+### 12. STRICT CONTENT PRESERVATION
+
+Do not modify:
+- Existing milestone dates.
+- Existing milestone titles.
+- Historical sequence.
+- Approved narrative paragraphs.
+- Existing company history.
+- Existing milestone descriptions.
+
+The redesign is primarily a presentation and interaction improvement.
+
+Important:
+Milestone 06 dated 1 Januari 2027 must retain its existing status and wording. Do not represent a future target as an event that has already happened.
+
+---
+
+### 13. QUALITY CONTROL
+
+After implementation, verify:
+
+[ ] Exactly six milestones remain.
+
+[ ] Six unique Lucide icons are displayed.
+
+[ ] Circular nodes are aligned with the connector line.
+
+[ ] Radial glow is subtle and consistent.
+
+[ ] Active state works correctly.
+
+[ ] Milestone 01 is selected by default.
+
+[ ] Full-width story card appears beneath the timeline.
+
+[ ] Card uses a 55:45 text/image desktop composition.
+
+[ ] All historical narratives are preserved.
+
+[ ] Previous and Next navigation works.
+
+[ ] Counter updates correctly from 01 / 06 through 06 / 06.
+
+[ ] No card height expansion occurs inside the timeline navigation.
+
+[ ] Mobile horizontal scrolling works.
+
+[ ] Mobile story card becomes vertically stacked.
+
+[ ] No unintended changes to other website sections.
+
+[ ] No console errors.
+
+[ ] No broken images or layout overflow.
+
+---
+
+### 14. FINAL IMPLEMENTATION RULE
+
+The supplied approved mockup is the primary visual reference.
+
+Do not interpret this task as an opportunity to redesign other sections or introduce additional features.
+
+Do not replace the existing website structure.
+
+Only implement the milestone timeline and its full-width expanded storytelling card.
+
+**Priority order:**
+1. Visual fidelity to the approved mockup.
+2. Consistent horizontal timeline alignment.
+3. Full-width storytelling card composition.
+4. Functional milestone navigation.
+5. Responsive behavior.
+6. Preservation of all existing content.
+
+After completion, provide a concise implementation report describing:
+- Components modified.
+- Styling changes.
+- Interaction changes.
+- Responsive adjustments.
+- Confirmation that unrelated sections were not modified.

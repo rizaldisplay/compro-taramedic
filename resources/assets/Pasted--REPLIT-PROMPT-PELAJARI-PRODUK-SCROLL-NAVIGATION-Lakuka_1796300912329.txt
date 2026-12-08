@@ -1,0 +1,58 @@
+# REPLIT PROMPT — PELAJARI PRODUK SCROLL NAVIGATION
+
+Lakukan revisi fungsi tombol **Pelajari Produk** pada seluruh kartu produk di halaman `/produk`.
+
+## 1. TUJUAN
+
+Ketika pengunjung mengklik tombol **Pelajari Produk**, halaman harus langsung mengarahkan viewport ke section:
+
+**FITUR & MODUL TARAMEDIC**
+
+Section tersebut merupakan section katalog fitur dan modul yang memiliki enam kategori:
+- Pelayanan Pasien
+- Persetujuan & Alur Kerja
+- Pengadaan & Persediaan
+- Laporan & Informasi Klinik
+- Data & Organisasi Klinik
+- Pengaturan & Hak Akses
+
+## 2. PERILAKU TOMBOL
+
+Terapkan pada seluruh tombol Pelajari Produk yang relevan.
+
+Ketika diklik:
+1. Browser melakukan scroll otomatis menuju section FITUR & MODUL TARAMEDIC.
+2. Posisi berhenti harus tepat di bagian awal section, sehingga eyebrow, heading, dan deskripsi terlihat.
+3. Gunakan smooth scrolling.
+4. Jangan melakukan reload halaman.
+5. Jangan membuka halaman baru.
+6. Jangan mengubah URL routing utama.
+
+## 3. IMPLEMENTASI TEKNIS
+
+- Berikan ID unik pada container section, misalnya `fitur-modul-taramedic`.
+- Hubungkan seluruh tombol Pelajari Produk dengan target ID tersebut.
+- Gunakan `scrollIntoView({ behavior: "smooth", block: "start" })` atau mekanisme navigasi anchor yang sesuai dengan framework existing.
+- Perhatikan tinggi fixed/sticky navbar.
+- Gunakan `scroll-margin-top` agar heading tidak tertutup navbar.
+- Pastikan fungsi berjalan pada desktop, tablet, dan mobile.
+
+## 4. MULTIPLE PRODUCT CARDS
+
+Jika terdapat beberapa kartu produk dengan tombol Pelajari Produk:
+- Semua tombol mengarah ke section yang sama.
+- Jangan membuat target scroll berbeda-beda.
+- Pertahankan styling tombol existing.
+- Jangan mengubah teks, warna, ikon panah, maupun ukuran tombol.
+
+## 5. ACCEPTANCE CRITERIA
+
+1. Klik Pelajari Produk pada kartu pertama langsung menuju FITUR & MODUL TARAMEDIC.
+2. Klik Pelajari Produk pada kartu produk lainnya menuju section yang sama.
+3. Heading dan deskripsi section terlihat setelah scroll selesai.
+4. Navbar tidak menutupi heading.
+5. Smooth scrolling berfungsi.
+6. Tidak ada reload halaman.
+7. Tidak mengubah desain section maupun konten existing.
+
+**INSTRUKSI FINAL:** Fokus hanya memperbaiki fungsi navigasi tombol Pelajari Produk. Jangan melakukan redesign atau perubahan pada komponen lain.

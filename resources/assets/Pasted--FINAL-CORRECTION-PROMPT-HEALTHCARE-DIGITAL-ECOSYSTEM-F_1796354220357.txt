@@ -1,0 +1,160 @@
+# FINAL CORRECTION PROMPT — HEALTHCARE DIGITAL ECOSYSTEM
+## FIX ACCORDION ALIGNMENT & MOVE DEVELOPMENT ROADMAP OUTSIDE PROVIDER CARDS
+
+Lakukan koreksi pada section **Healthcare Digital Ecosystem / Ekosistem Integrasi Kesehatan Nasional** berdasarkan screenshot implementasi terakhir.
+
+**PENTING: Implementasi sebelumnya salah karena panel “Arah Pengembangan TARAMEDIC” dimasukkan ke dalam masing-masing kartu provider. Hapus implementasi yang salah tersebut dan kembalikan struktur sesuai desain yang telah disepakati.**
+
+## 1. STRUKTUR SECTION YANG WAJIB DITERAPKAN
+
+Susunan DOM dan layout harus sebagai berikut:
+
+Healthcare Digital Ecosystem Section
+- Section Header
+- Provider Cards Container
+  - Card Kementerian Kesehatan RI
+    - Provider information
+    - Accordion trigger
+    - Accordion content
+  - Card BPJS Kesehatan
+    - Provider information
+    - Accordion trigger
+    - Accordion content
+  - Card SATUSEHAT Platform
+    - Provider information
+    - Accordion trigger
+    - Accordion content
+- Shared Development Roadmap Panel (SATU KALI, DI LUAR KETIGA KARTU)
+
+**ATURAN MUTLAK:**
+- Panel Arah Pengembangan TARAMEDIC bukan bagian dari kartu Kemenkes.
+- Panel Arah Pengembangan TARAMEDIC bukan bagian dari kartu BPJS.
+- Panel Arah Pengembangan TARAMEDIC bukan bagian dari kartu SATUSEHAT.
+- Jangan membuat salinan panel di dalam accordion.
+- Jangan membuat tiga panel dengan isi yang sama.
+- Jangan menjadikan panel roadmap sebagai kartu provider keempat.
+- Panel harus menjadi sibling dari Provider Cards Container dan ditempatkan setelahnya.
+
+## 2. PERBAIKAN ALIGNMENT KETIGA KARTU
+
+Saat ini posisi garis divider dan tombol accordion berbeda-beda. Perbaiki agar ketiga kartu memiliki alignment horizontal yang konsisten.
+
+Ketentuan:
+- Ketiga kartu memiliki lebar dan tinggi visual yang konsisten.
+- Posisi logo dan nama provider sejajar.
+- Area deskripsi provider memiliki tinggi minimum yang seragam.
+- Gunakan layout flex column pada setiap kartu.
+- Accordion trigger ditempatkan pada posisi yang sama di ketiga kartu.
+- Garis divider berada pada baseline horizontal yang sama.
+- Tombol “Lihat Cakupan Integrasi” sejajar secara horizontal.
+- Chevron berada pada posisi kanan yang konsisten.
+- Jangan menggunakan margin atau transform individual untuk menggeser tombol secara manual.
+
+Gunakan struktur layout yang konsisten, misalnya:
+- Provider header.
+- Provider description dengan min-height yang sama.
+- Accordion trigger dengan border-top.
+- Accordion content.
+
+Perhatikan bahwa panjang teks deskripsi setiap provider berbeda. Karena itu, jangan membiarkan tinggi deskripsi menentukan posisi accordion secara bebas.
+
+## 3. PERBAIKAN ACCORDION
+
+Pertahankan accordion yang sudah ada.
+
+Ketentuan:
+- Ketiga accordion dapat dibuka dan ditutup secara independen.
+- Detail tetap berada di dalam kartu provider masing-masing.
+- Accordion tidak menampilkan panel Arah Pengembangan TARAMEDIC.
+- Animasi buka/tutup smooth sekitar 250–300 ms.
+- Chevron berputar sesuai status.
+- Gunakan aria-expanded dan aria-controls.
+- Jangan mengubah isi informasi masing-masing provider.
+- Jangan membuat modal atau navigasi baru.
+
+## 4. SHARED PANEL — ARAH PENGEMBANGAN TARAMEDIC
+
+Panel ini hanya boleh muncul satu kali setelah ketiga kartu provider.
+
+Gunakan kembali konsep desain sebelumnya:
+- Full width mengikuti lebar container ketiga kartu.
+- Terpisah secara visual dari kartu provider.
+- Background soft blue atau putih dengan aksen cyan.
+- Border tipis dan radius konsisten dengan desain website.
+- Tidak terlalu tinggi dan tidak berlebihan.
+- Judul, badge, deskripsi, tiga tahapan, dan disclaimer berada dalam satu panel.
+- Jangan menambahkan accordion pada panel ini.
+
+Konten wajib dipertahankan:
+
+**Judul:** Arah Pengembangan TARAMEDIC
+
+**Badge:** Tahap Persiapan
+
+**Deskripsi:**
+
+TARAMEDIC sedang mempersiapkan pengembangan interoperabilitas dengan ekosistem layanan kesehatan nasional melalui tahapan pemenuhan persyaratan administrasi, perizinan, dokumentasi, serta kesiapan teknis sesuai ketentuan masing-masing penyedia layanan.
+
+**Tahapan:**
+
+01 — Persiapan administrasi dan perizinan.
+
+02 — Penyiapan dokumentasi dan persyaratan teknis.
+
+03 — Pengembangan dan pengujian interoperabilitas.
+
+**Disclaimer:**
+
+Informasi ini menjelaskan arah pengembangan dan bukan pernyataan bahwa integrasi telah aktif atau disetujui oleh provider terkait.
+
+## 5. VISUAL DAN SPACING
+
+Pertahankan identitas visual TARAMEDIC:
+- Cyan #01A5D0.
+- Navy sebagai warna teks utama.
+- Soft blue sebagai warna latar pendukung.
+- Font Roboto.
+- Border tipis.
+- Radius konsisten.
+- Tampilan clean, profesional, dan minimalis.
+
+Spacing:
+- Jarak antar ketiga kartu konsisten.
+- Accordion trigger memiliki padding yang sama.
+- Jarak antara provider cards dan shared roadmap panel proporsional.
+- Hindari ruang kosong berlebihan.
+- Jangan membuat roadmap panel terlalu tinggi.
+- Ketiga kartu harus tetap memiliki proporsi visual seimbang.
+
+## 6. BATASAN IMPLEMENTASI
+
+Jangan:
+- Mengubah copywriting yang sudah ada.
+- Mengubah nama provider.
+- Menghapus detail cakupan integrasi.
+- Mengubah fungsi accordion.
+- Membuat ulang section dari awal jika komponen existing masih dapat digunakan.
+- Mengubah section website lainnya.
+- Mengubah header, navbar, footer, atau layout halaman lain.
+- Membuat roadmap panel di dalam masing-masing kartu.
+
+Lakukan koreksi pada komponen dan struktur DOM yang relevan saja.
+
+## 7. VALIDASI SEBELUM SELESAI
+
+Pastikan seluruh kondisi berikut terpenuhi:
+
+1. Hanya ada tiga kartu provider.
+2. Ketiga kartu memiliki alignment accordion yang sama.
+3. Garis divider sejajar secara horizontal.
+4. Tombol accordion sejajar secara horizontal.
+5. Detail accordion tetap berada di kartu masing-masing.
+6. Tidak ada panel Arah Pengembangan di dalam kartu provider.
+7. Hanya ada satu panel Arah Pengembangan TARAMEDIC.
+8. Panel berada setelah keseluruhan container ketiga kartu.
+9. Panel mengikuti lebar container kartu.
+10. Tidak ada duplikasi teks roadmap maupun disclaimer.
+
+Lakukan pemeriksaan pada desktop viewport 1440px.
+
+**DEFINITION OF DONE:** Screenshot akhir harus memperlihatkan tiga kartu provider dengan accordion sejajar, kemudian satu panel Arah Pengembangan TARAMEDIC di bawah ketiga kartu, di luar seluruh kartu provider. Bukan tiga panel roadmap di dalam kartu seperti implementasi sebelumnya.

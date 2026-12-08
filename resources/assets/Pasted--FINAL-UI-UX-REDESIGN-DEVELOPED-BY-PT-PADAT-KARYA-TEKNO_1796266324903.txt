@@ -1,0 +1,149 @@
+# FINAL UI/UX REDESIGN — DEVELOPED BY
+## PT PADAT KARYA TEKNOLOGI | TAR​AMEDIC
+
+Lakukan redesign khusus pada section **Developed By** di halaman Tentang Kami berdasarkan mockup visual yang dilampirkan.
+
+### 1. TUJUAN REDESIGN
+
+Mengganti foto tim existing dengan logo resmi PT Padat Karya Teknologi (PKT) dan mengubah area kiri menjadi Corporate Identity Showcase yang minimalis, elegan, dan profesional.
+
+Pertahankan struktur dua kolom existing:
+- Kolom kiri: Corporate Identity Showcase.
+- Kolom kanan: Company Profile dan Informasi Perusahaan.
+
+### 2. KOLOM KIRI — CORPORATE IDENTITY SHOWCASE
+
+Ganti foto tim dengan asset logo resmi PT Padat Karya Teknologi yang dilampirkan.
+
+Ketentuan logo:
+- Gunakan asset logo asli, bukan membuat ulang menggunakan CSS atau teks.
+- Pertahankan warna, bentuk, tipografi, dan proporsi asli.
+- Gunakan object-fit: contain.
+- Jangan memotong, meregangkan, atau mengubah rasio logo.
+- Ukuran logo sekitar 55–65% dari lebar panel.
+- Posisikan logo tepat di tengah panel secara horizontal dan vertikal.
+- Berikan whitespace yang cukup di sekeliling logo.
+
+Desain panel:
+- Background soft cyan #EFF8FC.
+- Border tipis light cyan.
+- Border radius 20px.
+- Shadow sangat subtle.
+- Label kecil CORPORATE IDENTITY di bagian atas.
+- Tambahkan aksen geometris wave cyan muda secara minimalis di bagian bawah.
+- Hindari dekorasi yang terlalu ramai.
+
+PENTING: Logo tidak boleh mendominasi seluruh panel. Prioritaskan keseimbangan visual dan proporsi.
+
+### 3. KOLOM KANAN — COMPANY PROFILE
+
+Pertahankan struktur existing:
+
+Eyebrow:
+DEVELOPED BY
+
+Heading:
+PT Padat Karya Teknologi
+
+Deskripsi perusahaan:
+Pertahankan seluruh redaksi existing tanpa perubahan.
+
+Tambahkan aksen garis pendek cyan di bawah heading jika sesuai dengan mockup.
+
+Gunakan:
+- Roboto Bold untuk heading.
+- Roboto Regular untuk deskripsi.
+- Warna navy existing.
+- Line-height nyaman dan spacing proporsional.
+
+### 4. INFORMASI PERUSAHAAN
+
+Pertahankan informasi perusahaan existing dalam satu card terstruktur.
+
+Informasi:
+1. Nama Badan Usaha
+2. Nomor Induk Berusaha (NIB)
+3. Alamat Perusahaan
+4. Kontak Resmi
+
+Desain:
+- Background putih atau soft cyan sangat muda.
+- Border light cyan.
+- Rounded corner 16px.
+- Heading Informasi Perusahaan dengan ikon Building.
+- Setiap baris menggunakan ikon Lucide yang relevan.
+- Separator horizontal tipis.
+- Label dan value tersusun dalam dua kolom.
+- Alignment konsisten.
+- Hindari ukuran teks terlalu kecil.
+
+Jangan mengganti informasi legal dengan data asumsi atau informasi buatan.
+
+### 5. DESIGN GUIDELINES TAR​AMEDIC
+
+Wajib mempertahankan:
+- Primary Cyan: #01A5D0.
+- Navy: gunakan token existing.
+- Background: gunakan light blue existing.
+- Font: Roboto existing.
+- Ikon: Lucide outline.
+- Border radius konsisten.
+- Shadow ringan.
+- Spacing compact dan proporsional.
+
+Hindari:
+- Gradient berlebihan.
+- Logo berukuran terlalu besar.
+- Ornamen dekoratif berlebihan.
+- Typography baru.
+- Penggunaan foto pengganti.
+- Perubahan identitas visual logo PKT.
+
+### 6. RESPONSIVE DESIGN
+
+Desktop 1440px:
+- Gunakan layout dua kolom.
+- Proporsi sekitar 40% kiri dan 60% kanan.
+- Kedua kolom memiliki alignment vertikal yang seimbang.
+- Panel logo tidak lebih dominan daripada informasi perusahaan.
+
+Tablet:
+- Sesuaikan gap dan ukuran panel.
+- Pastikan logo tetap proporsional.
+
+Mobile:
+- Panel logo berada di atas.
+- Informasi perusahaan berada di bawah.
+- Ukuran logo menyesuaikan lebar layar.
+- Tabel informasi berubah menjadi layout vertikal jika diperlukan.
+- Tidak boleh terjadi horizontal overflow.
+
+### 7. SCOPE IMPLEMENTASI
+
+- Hanya modifikasi section Developed By.
+- Jangan mengubah navbar utama.
+- Jangan mengubah submenu Tentang Kami.
+- Jangan mengubah section lain.
+- Jangan mengubah redaksi existing.
+- Jangan mengubah routing, API, database, atau business logic.
+- Reuse komponen dan design token existing.
+
+### 8. ACCEPTANCE CRITERIA
+
+1. Foto tim existing sudah diganti logo resmi PKT.
+2. Logo menggunakan asset asli.
+3. Ukuran logo proporsional sekitar 55–65% lebar panel.
+4. Logo tidak terpotong atau terdistorsi.
+5. Panel kiri terlihat bersih dan elegan.
+6. Area kanan tetap mempertahankan konten existing.
+7. Informasi perusahaan tetap lengkap.
+8. Layout seimbang pada desktop dan mobile.
+9. Tidak ada perubahan pada section lainnya.
+
+**INSTRUKSI FINAL:**
+
+Gunakan mockup terlampir sebagai acuan visual utama, terutama ukuran logo, whitespace, komposisi panel kiri, dan keseimbangan antara kedua kolom.
+
+Lakukan implementasi langsung pada komponen existing. Jangan hanya mengganti gambar, tetapi sesuaikan layout panel agar hasil akhirnya mengikuti mockup.
+
+Setelah selesai, lakukan pengecekan visual pada viewport desktop 1440px dan mobile.

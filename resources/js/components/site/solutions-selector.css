@@ -1,0 +1,30 @@
+.tm-solution-description {
+  text-align: justify;
+  text-align-last: left;
+  text-justify: inter-word;
+}
+
+.tm-solutions-brand-background.tm-solutions-faq-background {
+  background-color: #eef6fa;
+  background-image: linear-gradient(
+    180deg,
+    #F2F8FB 0%,
+    #EEF6FA 52%,
+    #E8F2F6 100%
+  );
+}
+
+@media (max-width: 767px) {
+  .tm-solutions-mobile-redesign .tm-solution-description {
+    text-align: left;
+    text-align-last: auto;
+    text-justify: auto;
+  }
+}
+
+@media (max-width: 360px) {
+  .tm-solution-description {
+    text-align: left;
+    text-justify: auto;
+  }
+}

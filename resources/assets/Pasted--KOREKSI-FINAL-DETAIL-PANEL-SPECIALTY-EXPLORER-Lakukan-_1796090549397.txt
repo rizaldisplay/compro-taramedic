@@ -1,0 +1,72 @@
+## KOREKSI FINAL — DETAIL PANEL SPECIALTY EXPLORER
+
+Lakukan penyesuaian pada detail panel spesialisasi di section Ekosistem Solusi TARAMEDIC.
+
+### 1. Klinik Mata (Oftalmologi)
+
+Klinik Mata menjadi satu-satunya spesialisasi yang menampilkan informasi detail lengkap.
+
+Pertahankan:
+- Ikon spesialisasi.
+- Nama Klinik Mata (Oftalmologi).
+- Headline: "Satu Sistem untuk Mengelola Seluruh Aktivitas Klinik Mata."
+- Deskripsi produk yang sudah ditentukan.
+- Cakupan Menu TARAMEDIC.
+- Tujuh kelompok kategori dan 17 menu existing.
+- Tombol Request Demo.
+
+### 2. Sebelas spesialisasi lainnya
+
+Untuk spesialisasi berikut:
+- Penyakit Dalam
+- Kesehatan Anak
+- Kebidanan dan Kandungan
+- Jantung dan Pembuluh Darah
+- Kulit dan Kelamin
+- Saraf
+- THT
+- Gigi dan Mulut
+- Bedah
+- Rehabilitasi Medik
+- Multi-Spesialis
+
+JANGAN menampilkan:
+- Headline tambahan.
+- Deskripsi spesialisasi.
+- Paragraf penjelasan.
+- Cakupan menu.
+- Daftar fitur.
+- Kartu kategori tambahan.
+- CTA tambahan.
+
+Ketika salah satu spesialisasi tersebut dipilih, tampilkan hanya ikon dan nama bidang yang dipilih dalam panel sederhana, atau cukup pertahankan indikator selected pada kartu spesialisasi.
+
+### 3. Perilaku interaksi
+
+- Klinik Mata menjadi default selected.
+- Ketika Klinik Mata dipilih, tampilkan detail lengkap seperti kondisi existing.
+- Ketika spesialisasi lainnya dipilih, sembunyikan seluruh konten detail Klinik Mata.
+- Jangan menampilkan konten Klinik Mata pada spesialisasi lain.
+- Jangan membuat deskripsi generik otomatis untuk spesialisasi lain.
+
+### 4. Batasan
+
+Jangan mengubah:
+- Tiga kategori utama.
+- Layout Specialty Explorer.
+- Dua belas kartu spesialisasi.
+- Struktur menu Klinik Mata.
+- Fungsi Request Demo.
+- Navbar, hero, footer, dan section lainnya.
+
+Pertahankan desain existing dan lakukan perubahan hanya pada conditional rendering detail spesialisasi.
+
+### ACCEPTANCE CRITERIA
+
+1. Klinik Mata menampilkan detail lengkap.
+2. Sebelas spesialisasi lainnya tidak menampilkan deskripsi maupun daftar menu.
+3. Tidak ada konten Klinik Mata yang tertinggal ketika berpindah spesialisasi.
+4. Pemilihan kartu tetap interaktif.
+5. Request Demo tetap berfungsi.
+
+Implementasikan langsung pada source code existing.

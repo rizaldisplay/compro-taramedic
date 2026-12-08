@@ -1,0 +1,371 @@
+# REPLIT MASTER PROMPT
+# TARAMEDIC INTERACTIVE MODULE PREVIEW
+## CATEGORY: PENGADAAN & PERSEDIAAN
+## MODULE: PEMBELIAN & PENGADAAN → PESANAN PEMBELIAN (PO)
+
+---
+
+## 1. OBJECTIVE
+
+Implementasikan halaman Interactive Module Preview untuk modul Pesanan Pembelian (PO) TARAMEDIC berdasarkan screenshot existing yang dilampirkan.
+
+Sistem operasional TARAMEDIC sudah tersedia.
+
+Pekerjaan ini hanya untuk merekonstruksi tampilan existing menjadi pengalaman interaktif terbatas pada website company profile TARAMEDIC.
+
+Pengunjung harus dapat memahami bagaimana tampilan pengelolaan pesanan pembelian, pencarian PO, daftar pesanan, panel rincian, dan form pembuatan PO bekerja.
+
+Bukan membangun ulang sistem Purchasing.
+
+## 2. REFERENCE SCREENSHOT
+
+Gunakan screenshot terlampir sebagai referensi visual utama.
+
+Pertahankan struktur berikut:
+
+1. Application header.
+2. Sidebar navigation.
+3. Breadcrumb Pembelian > Pesanan Pembelian.
+4. Page heading Pesanan Pembelian.
+5. Panel Permintaan Pengadaan.
+6. Tombol Muat ulang.
+7. Tombol Buat PO.
+8. Search PO.
+9. Tabel daftar pesanan pembelian.
+10. Panel rincian pesanan pembelian di sebelah kanan.
+11. Tombol Lihat Detail PO.
+12. Tombol Lihat Riwayat Penerimaan.
+
+Jangan mengubah layout menjadi dashboard baru.
+
+## 3. SIDEBAR NAVIGATION
+
+Tampilkan kategori:
+
+LOGISTIK & PENGADAAN
+
+Pembelian & Pengadaan:
+- Pemasok & Mapping
+- Permintaan Pengadaan (PR)
+- Pesanan Pembelian (PO) — ACTIVE
+- Penerimaan
+- Retur Pemasok
+- Faktur Pemasok
+- Pembayaran
+- Umur Utang Pemasok
+
+Pertahankan struktur sidebar existing.
+
+Hanya Pesanan Pembelian (PO) yang aktif.
+
+Jangan mengubah submenu lainnya.
+
+## 4. PAGE HEADER
+
+Judul:
+Pesanan Pembelian
+
+Deskripsi:
+Kelola pemasok, pesanan pembelian, dan penerimaan barang. Stok bertambah setelah penerimaan diposting.
+
+Pertahankan:
+- Posisi judul.
+- Ukuran typography.
+- Breadcrumb.
+- Background.
+- Spacing.
+
+## 5. PANEL PERMINTAAN PENGADAAN
+
+Rekonstruksi panel utama sesuai screenshot.
+
+Label:
+PERMINTAAN PENGADAAN
+
+Judul:
+Pesanan Pembelian
+
+Deskripsi:
+Draft → diajukan → disetujui → diterima sebagian / penuh.
+
+Tombol kanan:
+- Muat ulang.
+- + Buat PO.
+
+Kedua tombol harus memiliki interaksi frontend terbatas.
+
+## 6. SEARCH PESANAN
+
+Buat input pencarian dengan placeholder:
+
+Cari nomor PO atau pemasok
+
+Interaksi:
+- Pengguna dapat mengetik.
+- Pengguna dapat menghapus pencarian.
+- Tampilkan focus state.
+- Tampilkan clear state.
+
+Tidak perlu koneksi ke backend.
+
+## 7. TABEL DAFTAR PESANAN PEMBELIAN
+
+Rekonstruksi struktur tabel sesuai screenshot.
+
+Kolom:
+
+1. NOMOR PO
+2. PEMASOK
+3. TANGGAL
+4. GUDANG
+5. TOTAL
+6. STATUS
+
+Pertahankan:
+- Ukuran kolom.
+- Typography.
+- Border.
+- Horizontal scrolling.
+- Pagination.
+- Status badge.
+
+PENTING:
+
+Jangan membuat transaksi pembelian fiktif.
+
+Jangan menyalin nomor PO, identitas pemasok, email, atau informasi akun operasional dari screenshot ke website publik.
+
+Jangan menambahkan data transaksi palsu untuk mengisi tabel.
+
+Jika tidak ada data yang disetujui untuk ditampilkan secara publik, tampilkan empty state yang sesuai dengan desain existing.
+
+## 8. PANEL RINCIAN PESANAN PEMBELIAN
+
+Pertahankan panel detail di sebelah kanan sebagaimana screenshot.
+
+Panel memiliki:
+- Judul RINCIAN PESANAN PEMBELIAN.
+- Tombol tutup.
+- Identitas PO.
+- Status.
+- Informasi tanggal PO.
+- Informasi gudang.
+- Total PO.
+- Jumlah item.
+- Informasi pesanan.
+- Ringkasan nilai.
+- Daftar barang.
+- Tombol Lihat Detail PO.
+- Tombol Lihat Riwayat Penerimaan.
+
+Jangan membuat nilai transaksi atau rincian barang fiktif.
+
+Kondisi awal:
+Tampilkan empty state yang informatif jika tidak ada dokumen yang dipilih.
+
+Jika pengguna membuka form Buat PO, panel detail tidak boleh menampilkan data transaksi yang tidak tersedia.
+
+## 9. INTERAKSI TOMBOL BUAT PO
+
+Tombol + Buat PO harus dapat diklik.
+
+Saat diklik, tampilkan form pembuatan pesanan pembelian dalam modal besar atau panel yang mengikuti desain TARAMEDIC existing.
+
+Form harus dapat dieksplorasi secara visual.
+
+Komponen yang disediakan:
+
+A. Informasi Pesanan
+- Pemasok.
+- Tanggal PO.
+- Gudang.
+- Tanggal estimasi penerimaan.
+- Catatan pesanan.
+
+B. Daftar Barang
+- Pemilihan produk.
+- Jumlah.
+- Satuan.
+- Harga satuan.
+- Subtotal.
+
+C. Ringkasan Nilai
+- Subtotal.
+- Diskon.
+- Pajak (PPN).
+- Total PO.
+
+D. Action
+- Tambah barang.
+- Hapus baris.
+- Tutup form.
+
+Field dapat diisi secara lokal untuk menunjukkan cara kerja antarmuka.
+
+Jika field memerlukan master pemasok atau produk dari backend, jangan membuat identitas pemasok atau produk fiktif. Tampilkan opsi kosong dengan keterangan bahwa pemilihan data operasional tidak tersedia dalam mode demonstrasi.
+
+Tombol Simpan Draft, Ajukan, atau Buat PO tidak boleh mengeksekusi transaksi.
+
+Tampilkan pemberitahuan:
+
+Mode Demonstrasi — Data tidak dikirim atau disimpan.
+
+## 10. INTERAKSI PANEL DETAIL
+
+Tombol Lihat Detail PO:
+- Dapat diklik.
+- Menampilkan struktur detail pesanan.
+- Tidak mengambil transaksi sungguhan.
+
+Tombol Lihat Riwayat Penerimaan:
+- Dapat diklik.
+- Menampilkan struktur panel riwayat penerimaan.
+- Tidak menciptakan histori penerimaan palsu.
+
+Tombol tutup:
+- Menutup panel detail.
+
+## 11. INTERAKSI MUAT ULANG
+
+Tombol Muat ulang:
+- Menampilkan visual feedback.
+- Dapat memberikan animasi loading singkat.
+- Tidak melakukan request API.
+- Tidak mengubah data operasional.
+
+## 12. FRONTEND-ONLY POLICY
+
+Diizinkan:
+- Input teks.
+- Dropdown.
+- Checkbox.
+- Modal.
+- Tab.
+- Search.
+- Expand/collapse.
+- Tambah dan hapus baris form sementara.
+- Perhitungan subtotal lokal jika ada input harga dan jumlah.
+- Preview total.
+- Pagination visual.
+- Panel detail.
+- Hover dan focus.
+
+Dilarang:
+- Menyimpan PO.
+- Membuat transaksi pembelian.
+- Mengajukan pesanan.
+- Menyetujui pesanan.
+- Posting penerimaan barang.
+- Menambah stok.
+- Mengubah master pemasok.
+- Mengubah master produk.
+- Mengubah database.
+- API request.
+- Backend integration.
+- Persistent storage.
+
+Semua state hanya berlaku sementara pada frontend.
+
+## 13. VISUAL DESIGN
+
+Gunakan screenshot existing sebagai acuan utama.
+
+Pertahankan identitas TARAMEDIC:
+- Cyan #01A5D0.
+- Navy.
+- Light blue-gray.
+- White.
+- Roboto atau font existing.
+
+Jaga:
+- Sidebar width.
+- Header height.
+- Table density.
+- Panel detail width.
+- Button dimensions.
+- Border.
+- Radius.
+- Icon.
+- Typography.
+- Spacing.
+
+Jangan:
+- Mengubah desain menjadi dashboard generik.
+- Memperbesar card.
+- Menghilangkan panel detail.
+- Mengganti tabel menjadi card.
+- Menambahkan ilustrasi dekoratif.
+- Mengubah warna utama.
+
+## 14. PREVIEW FRAME
+
+WAJIB menggunakan frame preview existing pada website company profile.
+
+- Jangan membuat frame baru.
+- Jangan mengubah dimensi induk.
+- Seluruh UI harus mengikuti ukuran frame.
+- Gunakan proporsi layout aplikasi existing.
+- Pertahankan interaksi klik setelah scaling.
+- Gunakan internal scrolling jika dibutuhkan.
+- Hindari horizontal overflow pada frame.
+- Panel detail harus tetap terbaca.
+- Form pembuatan PO harus dapat diakses seluruhnya.
+
+## 15. TECHNICAL ISOLATION
+
+Buat komponen terisolasi:
+
+- PurchaseOrderPreview
+- PurchaseOrderHeader
+- PurchaseOrderTable
+- PurchaseOrderSearch
+- PurchaseOrderDetailPanel
+- PurchaseOrderForm
+- PurchaseOrderItemEditor
+- PurchaseOrderSummary
+- PurchaseOrderHistoryPreview
+
+Gunakan komponen dan design token existing jika tersedia.
+
+Jangan membuat ulang parent Interactive Module Preview.
+
+Jangan mengubah modul lain.
+
+## 16. FINAL QUALITY CONTROL
+
+Pastikan:
+
+[ ] Tampilan mengikuti screenshot existing.
+[ ] Sidebar submenu PO aktif.
+[ ] Header dan breadcrumb sesuai.
+[ ] Search dapat digunakan.
+[ ] Struktur tabel sesuai.
+[ ] Empty state tidak menggunakan transaksi fiktif.
+[ ] Panel detail dapat dibuka dan ditutup.
+[ ] Tombol Buat PO membuka form.
+[ ] Form dapat diisi.
+[ ] Baris barang dapat ditambah dan dihapus sementara.
+[ ] Ringkasan nilai dapat berubah berdasarkan input.
+[ ] Tidak ada transaksi yang tersimpan.
+[ ] Tidak ada data operasional yang terekspos.
+[ ] Tidak ada backend request.
+[ ] Frame preview tidak berubah.
+[ ] Modul lainnya tidak terpengaruh.
+
+## FINAL DIRECTIVE
+
+RECONSTRUCT THE EXISTING TARAMEDIC PURCHASE ORDER INTERFACE.
+
+PROVIDE A REALISTIC FRONTEND INTERACTIVE EXPERIENCE.
+
+DO NOT CREATE FAKE PURCHASE TRANSACTIONS.
+
+DO NOT EXPOSE OPERATIONAL DATA.
+
+DO NOT EXECUTE ACTUAL PURCHASE ORDER ACTIONS.
+
+DO NOT MODIFY THE EXISTING PURCHASING SYSTEM.
+
+SCOPE IS STRICTLY LIMITED TO:
+
+WEBSITE COMPANY PROFILE → INTERACTIVE MODULE PREVIEW → PENGADAAN & PERSEDIAAN → PESANAN PEMBELIAN (PO).

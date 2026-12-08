@@ -1,0 +1,734 @@
+FINAL MASTER PROMPT — TARAMEDIC LEGAL CENTER
+
+COMPLETE CONTENT + CMS IMPLEMENTATION + UI/UX + PUBLICATION
+
+Project: TARAMEDIC Company Profile Website
+Company: PT Padat Karya Teknologi
+Scope: Kebijakan Privasi, Syarat & Ketentuan, Disclaimer
+Execution: Direct Implementation on Existing Replit Project
+
+---
+
+A. INSTRUKSI UTAMA
+
+Laksanakan implementasi tiga halaman legal TARAMEDIC menggunakan seluruh konten lengkap yang tersedia dalam prompt ini.
+
+Ketiga dokumen telah dinyatakan final dan disetujui oleh pemilik proyek untuk dipublikasikan.
+
+Tidak diperlukan:
+
+- Permintaan unggahan ulang.
+- Penyusunan ulang naskah dari awal.
+- Pencarian naskah melalui riwayat percakapan.
+- Penggunaan placeholder.
+- Pembuatan halaman legal baru dengan route berbeda.
+
+Gunakan konten yang disediakan di bagian C sebagai sumber utama.
+
+Lakukan implementasi langsung pada route dan CMS existing.
+
+Target akhir:
+
+1. Seluruh konten lengkap tersimpan di CMS.
+2. Ketiga halaman memiliki desain Legal Center yang profesional.
+3. Status dokumen menjadi APPROVED.
+4. Status publikasi menjadi PUBLISHED.
+5. Banner Draft dihapus dari halaman publik.
+6. Ketiga endpoint dapat diakses tanpa autentikasi.
+7. Konten Indonesia dan Inggris berfungsi.
+8. Tidak ada konten atau bagian dokumen yang hilang.
+
+Jangan hanya mengubah label status. Pastikan konten lengkap benar-benar tersimpan dan dapat ditampilkan oleh endpoint publik.
+
+B. AUDIT DAN STRUKTUR EXISTING
+
+Sebelum implementasi:
+
+1. Periksa route ketiga halaman.
+2. Periksa tabel dan struktur CMS.
+3. Periksa field status, approval, publication, locale, dan last updated.
+4. Periksa endpoint publik.
+5. Periksa mekanisme multilingual.
+6. Periksa komponen header dan footer.
+7. Periksa komponen layout halaman legal.
+
+Pertahankan struktur existing dan lakukan perubahan sekecil mungkin.
+
+Jangan membuat tabel baru jika struktur CMS existing dapat digunakan.
+
+Jangan menghapus data yang tidak berkaitan dengan ketiga halaman.
+
+Jika struktur CMS memiliki field khusus untuk persetujuan dan publikasi, gunakan field tersebut.
+
+C. KONTEN FINAL KETIGA HALAMAN
+
+HALAMAN 1 — KEBIJAKAN PRIVASI
+
+Judul: Kebijakan Privasi
+
+Deskripsi:
+
+Ketentuan mengenai pengumpulan, penggunaan, penyimpanan, dan pelindungan data pribadi pengunjung website TARAMEDIC.
+
+Pendahuluan
+
+PT Padat Karya Teknologi berkomitmen untuk menghormati privasi dan melindungi data pribadi pengunjung website TARAMEDIC. Kebijakan Privasi ini menjelaskan bagaimana informasi dikumpulkan, digunakan, disimpan, dan dikelola ketika pengunjung mengakses website atau menggunakan formulir komunikasi yang tersedia.
+
+Dengan mengakses website TARAMEDIC atau menyampaikan informasi melalui formulir yang tersedia, pengunjung diharapkan membaca dan memahami ketentuan dalam Kebijakan Privasi ini.
+
+01. Tentang Pengelola Website
+
+Website TARAMEDIC dikelola oleh:
+
+PT Padat Karya Teknologi
+
+Website: www.taramedic.id
+Email: info@taramedic.id
+
+Dalam Kebijakan Privasi ini, PT Padat Karya Teknologi selanjutnya disebut sebagai "Perusahaan".
+
+02. Ruang Lingkup Kebijakan
+
+Kebijakan ini berlaku terhadap pengumpulan dan pemrosesan data pribadi melalui website resmi TARAMEDIC, termasuk:
+
+- Aktivitas pengunjung ketika mengakses halaman website.
+- Pengiriman formulir konsultasi.
+- Permintaan demonstrasi produk.
+- Permintaan informasi mengenai fitur dan layanan TARAMEDIC.
+- Komunikasi bisnis yang dilakukan melalui kanal website.
+
+Kebijakan ini tidak secara otomatis mengatur pemrosesan data pasien yang dilakukan oleh fasilitas kesehatan melalui aplikasi TARAMEDIC. Pemrosesan data dalam aplikasi tersebut memiliki konteks, peran, dan ketentuan tersendiri sesuai hubungan antara para pihak.
+
+03. Informasi yang Dikumpulkan
+
+Perusahaan dapat mengumpulkan informasi yang diberikan secara langsung melalui formulir website, meliputi:
+
+Informasi identitas dan kontak
+
+- Nama.
+- Nama organisasi atau klinik.
+- Jabatan, apabila diisi.
+- Alamat email.
+- Nomor WhatsApp.
+
+Informasi kebutuhan layanan
+
+- Jenis klinik.
+- Jumlah cabang, apabila diisi.
+- Pilihan kebutuhan atau layanan yang diminati.
+- Pesan atau keterangan tambahan.
+
+Informasi teknis kunjungan website
+
+Website dapat mencatat informasi aktivitas pengunjung, seperti halaman yang diakses, waktu kunjungan, dan slug halaman untuk kebutuhan statistik serta evaluasi penggunaan website.
+
+Pengunjung diharapkan tidak memasukkan rekam medis, hasil pemeriksaan, diagnosis, atau informasi kesehatan pasien ke dalam formulir konsultasi website.
+
+04. Tujuan Penggunaan Data
+
+Informasi yang diterima digunakan untuk tujuan yang relevan dengan aktivitas website dan komunikasi Perusahaan, antara lain:
+
+1. Menindaklanjuti permintaan konsultasi dan demonstrasi TARAMEDIC.
+2. Memberikan informasi mengenai produk, fitur, dan layanan.
+3. Memahami kebutuhan operasional fasilitas kesehatan.
+4. Menjalin komunikasi dengan calon pelanggan atau mitra.
+5. Mengelola permintaan informasi yang masuk.
+6. Melakukan evaluasi dan pengembangan website.
+7. Mendukung keamanan, pemeliharaan, dan fungsi website.
+
+Informasi tidak digunakan untuk tujuan yang tidak relevan dengan konteks pengumpulan tanpa dasar pemrosesan yang sah.
+
+05. Dasar Pemrosesan Data Pribadi
+
+Perusahaan memproses data pribadi berdasarkan dasar pemrosesan yang sah sesuai peraturan perundang-undangan, termasuk persetujuan yang sah apabila diperlukan, pemenuhan permintaan sebelum hubungan kontraktual, kewajiban hukum, dan kepentingan sah yang telah dipertimbangkan secara proporsional.
+
+Apabila pemrosesan didasarkan pada persetujuan, informasi mengenai tujuan dan jenis data yang diproses disampaikan agar persetujuan dapat diberikan secara jelas dan sesuai tujuan.
+
+06. Penyimpanan dan Masa Retensi Data
+
+Data formulir disimpan dalam sistem pengelolaan website untuk mendukung tindak lanjut komunikasi dan administrasi permintaan.
+
+Data hanya dipertahankan selama diperlukan untuk tujuan pengumpulan, pemenuhan kewajiban hukum, atau penyelesaian kebutuhan administrasi yang relevan.
+
+Penghapusan data dapat dilakukan melalui pengelolaan CMS oleh administrator yang memiliki kewenangan. Permintaan penghapusan juga dapat disampaikan melalui kanal kontak resmi Perusahaan.
+
+Masa retensi operasional mengikuti kebijakan retensi data yang ditetapkan Perusahaan dan ketentuan hukum yang berlaku.
+
+07. Pembagian dan Pengungkapan Data
+
+Perusahaan tidak memperjualbelikan data pribadi yang diperoleh melalui formulir website.
+
+Akses terhadap data dibatasi untuk pihak internal yang memiliki kepentingan dan kewenangan sesuai tugasnya.
+
+Dalam hal diperlukan, data dapat diproses oleh penyedia infrastruktur atau layanan teknologi yang mendukung operasional website. Pemrosesan tersebut harus sesuai kebutuhan layanan dan pengaturan pelindungan data yang berlaku.
+
+Data dapat diungkapkan apabila diwajibkan berdasarkan peraturan perundang-undangan atau permintaan sah dari pihak berwenang.
+
+08. Keamanan Data Pribadi
+
+Perusahaan berupaya menerapkan langkah teknis dan organisatoris yang sesuai untuk melindungi data pribadi dari akses, penggunaan, perubahan, pengungkapan, atau penghapusan yang tidak sah.
+
+Akses terhadap data dikelola berdasarkan kewenangan yang diberikan kepada pengguna sistem.
+
+Meskipun demikian, transmisi dan penyimpanan informasi melalui sistem elektronik tetap memiliki risiko. Perusahaan berupaya melakukan pengamanan dan penanganan yang diperlukan sesuai ketentuan yang berlaku.
+
+09. Hak Pemilik Data Pribadi
+
+Setiap pemilik data pribadi dapat mengajukan permintaan terkait haknya sesuai peraturan perundang-undangan, termasuk:
+
+- Memperoleh informasi mengenai pemrosesan data pribadi.
+- Mengakses dan memperoleh salinan data pribadi.
+- Memperbaiki atau memperbarui data yang tidak akurat.
+- Menarik kembali persetujuan pemrosesan apabila pemrosesan didasarkan pada persetujuan.
+- Meminta penghentian pemrosesan atau penghapusan data sesuai ketentuan yang berlaku.
+- Mengajukan permintaan pembatasan pemrosesan sesuai ketentuan hukum.
+
+Perusahaan dapat melakukan verifikasi identitas sebelum memproses permintaan untuk memastikan keamanan dan mencegah akses oleh pihak yang tidak berwenang.
+
+10. Cookie dan Pencatatan Aktivitas Website
+
+Website TARAMEDIC dapat menggunakan mekanisme teknis untuk mendukung fungsi dasar, keamanan, dan pencatatan aktivitas website.
+
+Pada konfigurasi website yang dijelaskan dalam kebijakan ini, pencatatan kunjungan digunakan untuk menghasilkan statistik ringkas berdasarkan halaman dan waktu kunjungan. Layanan analytics pihak ketiga tidak dinyatakan terpasang pada versi tersebut.
+
+Apabila penggunaan cookie atau teknologi analitik berubah, informasi mengenai perubahan tersebut akan diperbarui dalam kebijakan ini.
+
+11. Pelindungan Informasi Kesehatan
+
+Website TARAMEDIC merupakan media informasi dan komunikasi produk, bukan sarana pengiriman data kesehatan pasien.
+
+Pengunjung tidak diperkenankan mengirimkan rekam medis, diagnosis, hasil laboratorium, foto kondisi pasien, atau informasi kesehatan pribadi lainnya melalui formulir konsultasi website.
+
+Informasi kesehatan pasien merupakan data pribadi yang memerlukan pelindungan khusus berdasarkan peraturan perundang-undangan.
+
+12. Perubahan Kebijakan Privasi
+
+Perusahaan dapat memperbarui Kebijakan Privasi ini apabila terdapat perubahan pada teknologi, aktivitas pengumpulan data, layanan website, atau ketentuan peraturan perundang-undangan.
+
+Versi terbaru akan dipublikasikan pada halaman ini beserta tanggal pembaruan.
+
+13. Kontak dan Permintaan Terkait Data Pribadi
+
+Pertanyaan, koreksi, atau permintaan terkait pemrosesan data pribadi dapat disampaikan melalui:
+
+PT Padat Karya Teknologi
+Email: info@taramedic.id
+Website: www.taramedic.id
+
+Permintaan akan ditangani melalui proses verifikasi dan sesuai ketentuan peraturan perundang-undangan yang berlaku.
+
+---
+
+Dengan mengakses website TARAMEDIC dan menggunakan formulir yang tersedia, pengunjung diharapkan memahami Kebijakan Privasi ini serta tujuan pemrosesan informasi yang disampaikan.
+
+---
+
+HALAMAN 2 — SYARAT & KETENTUAN
+
+Judul: Syarat & Ketentuan
+
+Deskripsi:
+
+Ketentuan penggunaan website, informasi produk, layanan, dan fasilitas komunikasi TARAMEDIC.
+
+Pendahuluan
+
+Selamat datang di website TARAMEDIC, platform informasi resmi mengenai produk dan solusi teknologi informasi kesehatan yang dikembangkan oleh PT Padat Karya Teknologi.
+
+Syarat & Ketentuan ini mengatur akses dan penggunaan website TARAMEDIC, termasuk informasi perusahaan, produk, fitur, layanan, konten, serta fasilitas komunikasi yang tersedia.
+
+Dengan mengakses dan menggunakan website ini, pengunjung dianggap telah membaca dan memahami ketentuan yang berlaku.
+
+01. Definisi
+
+Dalam Syarat & Ketentuan ini:
+
+- Perusahaan adalah PT Padat Karya Teknologi sebagai pengelola website TARAMEDIC.
+- TARAMEDIC adalah produk sistem informasi manajemen klinik yang dikembangkan oleh PT Padat Karya Teknologi.
+- Website adalah situs resmi TARAMEDIC yang dapat diakses melalui www.taramedic.id.
+- Pengunjung adalah setiap individu atau pihak yang mengakses dan menggunakan website.
+- Konten adalah seluruh informasi, tulisan, gambar, ilustrasi, desain, logo, dokumentasi, dan materi digital yang ditampilkan pada website.
+
+02. Ruang Lingkup Penggunaan
+
+Website TARAMEDIC disediakan sebagai media informasi mengenai:
+
+1. Profil dan identitas Perusahaan.
+2. Produk dan solusi TARAMEDIC.
+3. Fitur dan kemampuan sistem.
+4. Informasi layanan dan implementasi.
+5. Informasi konsultasi dan demonstrasi produk.
+6. Artikel dan materi edukasi.
+7. Informasi komunikasi dan hubungan bisnis.
+
+Syarat & Ketentuan ini berlaku untuk penggunaan website dan tidak menggantikan perjanjian tersendiri terkait penggunaan aplikasi TARAMEDIC.
+
+03. Ketentuan Akses Website
+
+Pengunjung dapat mengakses informasi yang tersedia pada website untuk memperoleh informasi, memahami produk, mengajukan konsultasi, dan mengevaluasi kebutuhan teknologi fasilitas kesehatan.
+
+Dalam menggunakan website, pengunjung wajib:
+
+- Memberikan informasi yang benar ketika mengisi formulir.
+- Menggunakan fasilitas website sesuai tujuan yang disediakan.
+- Menghormati hak dan kepentingan pihak lain.
+- Mematuhi peraturan perundang-undangan yang berlaku.
+- Tidak melakukan tindakan yang dapat mengganggu keamanan atau kinerja website.
+
+04. Informasi Produk dan Layanan
+
+Informasi mengenai TARAMEDIC pada website mencakup gambaran umum produk, modul, fitur, alur kerja, dan kemampuan teknologi.
+
+Informasi tersebut ditujukan untuk membantu pengunjung memahami solusi yang ditawarkan.
+
+Ketersediaan fitur, konfigurasi sistem, kebutuhan implementasi, spesifikasi teknis, integrasi, dan dukungan layanan dapat berbeda berdasarkan versi produk, paket, kebutuhan fasilitas kesehatan, serta hasil kesepakatan dengan Perusahaan.
+
+Informasi pada website tidak secara otomatis menjadi jaminan ketersediaan seluruh fitur dalam setiap implementasi.
+
+05. Konsultasi dan Permintaan Demonstrasi
+
+Pengunjung dapat menggunakan formulir website untuk mengajukan konsultasi, meminta demonstrasi, atau memperoleh informasi mengenai TARAMEDIC.
+
+Pengiriman formulir merupakan permintaan komunikasi dan tidak secara otomatis membentuk perjanjian kerja sama, kontrak berlangganan, atau kewajiban pengadaan layanan.
+
+Perusahaan akan menindaklanjuti permintaan berdasarkan informasi yang diberikan dan ketersediaan layanan komunikasi.
+
+Jadwal demonstrasi, ruang lingkup pembahasan, kebutuhan teknis, dan tindak lanjut komersial akan dikonfirmasi melalui komunikasi tersendiri.
+
+06. Harga, Paket, dan Penawaran Komersial
+
+Informasi harga, paket, promosi, dan layanan yang ditampilkan pada website merupakan informasi penawaran awal.
+
+Ketentuan final mengenai biaya, cakupan fitur, implementasi, pelatihan, pemeliharaan, dukungan teknis, serta layanan tambahan akan mengikuti dokumen penawaran atau perjanjian tertulis yang disepakati oleh para pihak.
+
+Perusahaan dapat memperbarui informasi komersial sesuai kebijakan dan perkembangan layanan.
+
+07. Hak Kekayaan Intelektual
+
+Seluruh elemen website, termasuk namun tidak terbatas pada:
+
+- Nama dan merek TARAMEDIC.
+- Logo dan identitas visual.
+- Desain antarmuka website.
+- Tulisan dan dokumentasi.
+- Ilustrasi dan materi grafis.
+- Gambar produk dan materi promosi.
+- Susunan serta penyajian konten.
+
+merupakan kekayaan intelektual Perusahaan atau pihak lain yang memberikan hak penggunaan secara sah.
+
+Pengunjung tidak diperkenankan menyalin, memperbanyak, memodifikasi, mendistribusikan, memublikasikan, atau menggunakan materi tersebut untuk kepentingan komersial tanpa izin dari pemegang hak yang sah, kecuali diperbolehkan oleh peraturan perundang-undangan.
+
+08. Larangan Penggunaan
+
+Pengunjung dilarang menggunakan website untuk:
+
+1. Melakukan tindakan yang melanggar hukum.
+2. Mengakses sistem atau data tanpa kewenangan.
+3. Mengganggu keamanan dan ketersediaan website.
+4. Menyebarkan malware, kode berbahaya, atau aktivitas yang merusak sistem.
+5. Melakukan pengambilan konten secara tidak sah.
+6. Mengirimkan informasi palsu, menyesatkan, atau melanggar hak pihak lain.
+7. Menyalahgunakan formulir konsultasi untuk tujuan yang tidak relevan.
+8. Mengirimkan data kesehatan pasien melalui formulir website.
+
+Perusahaan dapat mengambil tindakan yang diperlukan untuk menangani penyalahgunaan website sesuai ketentuan hukum yang berlaku.
+
+09. Tautan ke Layanan Pihak Ketiga
+
+Website dapat memuat tautan menuju situs, platform, atau layanan milik pihak ketiga.
+
+Tautan tersebut disediakan untuk kemudahan akses informasi. Perusahaan tidak secara otomatis memiliki kendali atas konten, kebijakan privasi, keamanan, maupun praktik operasional layanan pihak ketiga.
+
+Pengunjung disarankan membaca ketentuan penggunaan dan kebijakan privasi masing-masing layanan sebelum menggunakannya.
+
+10. Ketersediaan dan Perubahan Website
+
+Perusahaan berupaya menjaga agar website dapat diakses dan berfungsi dengan baik.
+
+Namun, akses website dapat mengalami gangguan sementara karena pemeliharaan, pembaruan sistem, kendala infrastruktur, atau faktor lain di luar kendali wajar Perusahaan.
+
+Perusahaan berhak memperbarui, mengubah, menambah, atau menghentikan bagian tertentu dari website sesuai kebutuhan pengelolaan dan pengembangan.
+
+11. Hubungan dengan Perjanjian Penggunaan TARAMEDIC
+
+Penggunaan aplikasi TARAMEDIC oleh fasilitas kesehatan, termasuk pengaturan hak akses, layanan, biaya, implementasi, dukungan teknis, dan pemrosesan data, dapat diatur dalam dokumen perjanjian tersendiri.
+
+Syarat & Ketentuan website ini tidak menggantikan atau mengubah perjanjian tersebut.
+
+Apabila terdapat ketentuan yang secara khusus diatur dalam perjanjian tertulis antara para pihak, pelaksanaannya mengikuti dokumen perjanjian yang berlaku sesuai ruang lingkupnya.
+
+12. Batas Tanggung Jawab
+
+Informasi pada website disediakan untuk tujuan pengenalan dan informasi umum.
+
+Pengunjung bertanggung jawab melakukan konfirmasi terhadap informasi produk, kebutuhan teknis, dan kesesuaian layanan sebelum mengambil keputusan implementasi atau komersial.
+
+Ketentuan ini tidak dimaksudkan untuk mengesampingkan tanggung jawab yang tidak dapat dikecualikan berdasarkan hukum yang berlaku.
+
+13. Hukum yang Berlaku
+
+Syarat & Ketentuan ini ditafsirkan dan dilaksanakan berdasarkan hukum Republik Indonesia.
+
+Apabila terdapat perselisihan terkait penggunaan website, penyelesaian diupayakan terlebih dahulu melalui komunikasi dan musyawarah sesuai ketentuan hukum yang berlaku.
+
+14. Perubahan Syarat & Ketentuan
+
+Perusahaan dapat memperbarui Syarat & Ketentuan ini untuk menyesuaikan perubahan layanan, teknologi, operasional, atau peraturan perundang-undangan.
+
+Versi terbaru akan dipublikasikan pada halaman ini beserta tanggal pembaruan.
+
+15. Kontak
+
+Pertanyaan mengenai Syarat & Ketentuan dapat disampaikan melalui:
+
+PT Padat Karya Teknologi
+Email: info@taramedic.id
+Website: www.taramedic.id
+
+---
+
+Dengan menggunakan website TARAMEDIC, pengunjung diharapkan mematuhi ketentuan penggunaan yang telah dijelaskan dalam dokumen ini.
+
+---
+
+HALAMAN 3 — DISCLAIMER
+
+Judul: Disclaimer
+
+Deskripsi:
+
+Penjelasan mengenai ruang lingkup informasi, materi visual, produk, dan batas tanggung jawab pada website TARAMEDIC.
+
+Pendahuluan
+
+Informasi yang ditampilkan pada website TARAMEDIC disediakan oleh PT Padat Karya Teknologi untuk memberikan gambaran mengenai perusahaan, produk, fitur, dan solusi teknologi informasi yang dikembangkan.
+
+Seluruh informasi perlu dipahami sesuai ruang lingkup dan batasan yang dijelaskan dalam Disclaimer ini.
+
+01. Informasi Umum
+
+Konten website disusun untuk tujuan informasi, pengenalan perusahaan, dan komunikasi produk.
+
+Informasi dapat mengalami perubahan seiring perkembangan produk, teknologi, kebutuhan pengguna, dan kebijakan Perusahaan.
+
+Informasi yang ditampilkan tidak selalu mencakup seluruh detail teknis, persyaratan implementasi, atau kondisi operasional setiap fasilitas kesehatan.
+
+Untuk memperoleh informasi yang lebih spesifik, pengunjung dapat menghubungi Perusahaan melalui kanal komunikasi resmi.
+
+02. Informasi Produk dan Fitur TARAMEDIC
+
+Deskripsi produk, modul, fitur, ilustrasi alur kerja, dan tampilan antarmuka TARAMEDIC merupakan gambaran mengenai solusi teknologi yang dikembangkan.
+
+Ketersediaan dan ruang lingkup fitur dapat bergantung pada versi aplikasi, konfigurasi, paket layanan, kebutuhan fasilitas kesehatan, serta tahapan implementasi.
+
+Tidak seluruh fitur atau kemampuan yang ditampilkan pada materi informasi harus dianggap tersedia secara otomatis pada setiap konfigurasi sistem.
+
+Informasi teknis dan cakupan layanan perlu dikonfirmasi melalui proses konsultasi, demonstrasi, atau evaluasi kebutuhan.
+
+03. Ilustrasi, Mockup, dan Visualisasi
+
+Gambar, ilustrasi, mockup, screenshot, diagram, dan materi visual pada website dapat digunakan untuk menjelaskan konsep, rancangan, atau representasi suatu produk dan fasilitas.
+
+Materi visual tersebut tidak selalu menggambarkan kondisi aktual atau hasil implementasi pada setiap lokasi.
+
+Secara khusus, visualisasi gedung PT Padat Karya Teknologi merupakan ilustrasi 3D konseptual rancangan fasad bangunan yang direncanakan dan bukan dokumentasi bangunan aktual yang telah terealisasi.
+
+Desain, material, konfigurasi, pencahayaan, dan spesifikasi visual dapat berubah dalam proses perencanaan dan pengembangan.
+
+04. Integrasi dan Layanan Pihak Ketiga
+
+Informasi mengenai integrasi TARAMEDIC dengan sistem, platform, atau layanan eksternal merupakan gambaran mengenai kemampuan atau ruang lingkup integrasi yang relevan.
+
+Ketersediaan integrasi, termasuk dengan ekosistem layanan kesehatan digital dan sistem pihak ketiga, dapat bergantung pada persyaratan teknis, kebijakan penyedia layanan, akses resmi, serta proses implementasi.
+
+Penyebutan suatu platform atau layanan pihak ketiga tidak dengan sendirinya menyatakan adanya dukungan, persetujuan, kemitraan, atau pengesahan resmi dari pihak tersebut.
+
+Status dan cakupan integrasi harus dikonfirmasi melalui informasi resmi dan evaluasi teknis.
+
+05. Batas Penggunaan dalam Pelayanan Kesehatan
+
+TARAMEDIC merupakan solusi teknologi informasi untuk mendukung pengelolaan administrasi, dokumentasi, dan operasional fasilitas pelayanan kesehatan.
+
+TARAMEDIC tidak dimaksudkan untuk menggantikan kewenangan, pertimbangan klinis, atau keputusan profesional tenaga kesehatan.
+
+Keputusan diagnosis, terapi, tindakan medis, dan pelayanan kepada pasien tetap menjadi tanggung jawab tenaga kesehatan sesuai kompetensi, kewenangan, dan ketentuan peraturan perundang-undangan.
+
+Informasi pada website bukan merupakan nasihat medis, diagnosis, atau rekomendasi terapi.
+
+06. Informasi dan Materi dari Pihak Ketiga
+
+Website dapat memuat informasi, tautan, atau referensi yang berasal dari pihak ketiga.
+
+Perusahaan tidak secara otomatis menjamin kelengkapan, ketepatan, ketersediaan, atau keberlanjutan informasi yang dikelola oleh pihak ketiga.
+
+Penggunaan layanan eksternal mengikuti ketentuan dan kebijakan masing-masing penyedia layanan.
+
+07. Ketersediaan Website
+
+Perusahaan berupaya menjaga ketersediaan website agar dapat diakses dengan baik.
+
+Namun, website dapat mengalami gangguan, pemeliharaan, keterlambatan, atau ketidaktersediaan sementara akibat faktor teknis maupun kondisi di luar kendali wajar Perusahaan.
+
+08. Batas Tanggung Jawab
+
+Pengunjung bertanggung jawab melakukan verifikasi terhadap informasi yang diperoleh dari website sebelum menggunakannya sebagai dasar keputusan bisnis, teknis, atau operasional.
+
+Sejauh diperbolehkan oleh hukum yang berlaku, Perusahaan tidak bertanggung jawab atas kerugian yang timbul semata-mata karena penggunaan informasi umum tanpa melakukan konfirmasi terhadap kebutuhan, kondisi, dan kesepakatan yang relevan.
+
+Ketentuan ini tidak menghapus tanggung jawab Perusahaan yang tidak dapat dikecualikan berdasarkan peraturan perundang-undangan.
+
+09. Pembaruan Disclaimer
+
+Perusahaan dapat memperbarui Disclaimer ini untuk menyesuaikan perubahan produk, layanan, informasi, teknologi, atau ketentuan hukum.
+
+Versi terbaru akan ditampilkan pada halaman ini beserta tanggal pembaruannya.
+
+10. Kontak dan Konfirmasi Informasi
+
+Untuk memperoleh konfirmasi mengenai produk, fitur, spesifikasi, integrasi, atau implementasi TARAMEDIC, pengunjung dapat menghubungi:
+
+PT Padat Karya Teknologi
+Email: info@taramedic.id
+Website: www.taramedic.id
+
+---
+
+Informasi pada website TARAMEDIC dimaksudkan sebagai sarana pengenalan dan komunikasi. Konfirmasi lebih lanjut diperlukan untuk memastikan kesesuaian informasi dengan kebutuhan dan kondisi implementasi.
+
+---
+
+D. UI/UX DESIGN — TARAMEDIC LEGAL CENTER
+
+Gunakan satu sistem desain terpadu untuk ketiga halaman.
+
+1. Brand Identity
+
+- Cyan: #01A5D0.
+- Navy: gunakan warna navy existing.
+- Font: Roboto.
+- Background: putih dan light blue-gray.
+- Border: cyan-gray lembut.
+- Heading: bold dan jelas.
+- Body: nyaman dibaca.
+
+Karakter desain:
+
+Modern Healthcare Corporate Legal Documentation.
+
+Hindari desain yang terlalu kaku, dekoratif, atau menyerupai halaman administrasi internal.
+
+2. Hero Section
+
+Setiap halaman memiliki hero dengan:
+
+- Label kecil LEGAL.
+- Judul halaman.
+- Deskripsi singkat.
+- Tanggal pembaruan.
+- Ilustrasi tematik di sisi kanan pada desktop.
+- Background gradasi cyan sangat lembut.
+
+Tema ilustrasi:
+
+- Privacy Policy: data protection, shield, secure document.
+- Terms & Conditions: legal document, checklist, agreement.
+- Disclaimer: information, document, transparency.
+
+Gunakan gaya ilustrasi vector yang konsisten dengan identitas TARAMEDIC.
+
+3. Main Content Layout
+
+Desktop:
+
+- Container maksimal sekitar 1200 px.
+- Sidebar daftar isi sekitar 260–280 px.
+- Konten dokumen pada kolom utama.
+- Gap 24–32 px.
+- Sidebar sticky.
+- Smooth scroll ke section.
+
+Mobile:
+
+- Satu kolom.
+- Daftar isi menggunakan accordion.
+- Konten tidak dibungkus card per paragraf.
+- Tidak ada horizontal overflow.
+- Heading tidak tertutup header ketika navigasi dilakukan.
+
+4. Typography
+
+- Judul utama desktop: 32–36 px.
+- Judul utama mobile: 24–28 px.
+- Heading section: 20–24 px desktop, 18–21 px mobile.
+- Body: 15–16 px desktop dan 14–16 px mobile.
+- Line height: 1.7–1.85.
+- Alignment: left.
+
+Gunakan nomor section dan divider halus.
+
+Jangan membuat paragraf terlalu rapat.
+
+Jangan menggunakan card berlebihan untuk setiap paragraf.
+
+5. Related Legal Navigation
+
+Pada bagian bawah masing-masing halaman tampilkan:
+
+Dokumen Legal Terkait
+
+- Kebijakan Privasi
+- Syarat & Ketentuan
+- Disclaimer
+
+Halaman aktif harus memiliki active state.
+
+Gunakan compact navigation, bukan CTA besar.
+
+6. Footer
+
+Pertahankan footer TARAMEDIC existing.
+
+Pastikan tiga tautan legal berfungsi dan mengarah ke route yang benar.
+
+E. CMS IMPLEMENTATION
+
+Masukkan seluruh naskah di bagian C ke dalam CMS existing.
+
+Pastikan:
+
+- Konten lengkap, bukan ringkasan.
+- Seluruh 13 bagian Kebijakan Privasi tersimpan.
+- Seluruh 15 bagian Syarat & Ketentuan tersimpan.
+- Seluruh 10 bagian Disclaimer tersimpan.
+- Heading, paragraf, dan list tidak hilang.
+- Konten tidak terduplikasi.
+- Tidak ada placeholder.
+- Tanggal pembaruan menggunakan field CMS.
+- Route existing dipertahankan.
+
+Gunakan mekanisme penyimpanan CMS yang sudah tersedia.
+
+Jangan membuat database atau sistem CMS baru jika tidak diperlukan.
+
+F. PUBLICATION STATUS
+
+Berdasarkan keputusan pemilik proyek, ketiga dokumen dinyatakan final dan disetujui untuk publikasi.
+
+Tetapkan status:
+
+Dokumen| Approval| Publication
+Kebijakan Privasi| APPROVED| PUBLISHED
+Syarat & Ketentuan| APPROVED| PUBLISHED
+Disclaimer| APPROVED| PUBLISHED
+
+Gunakan nilai dan mekanisme status yang sesuai dengan schema CMS existing.
+
+Jika sistem menggunakan boolean, enum, atau workflow berbeda, petakan dengan benar.
+
+Jangan hanya mengubah label pada frontend.
+
+Pastikan perubahan tersimpan pada database dan terbaca oleh endpoint publik.
+
+Hapus banner:
+
+"Draf — belum menjadi kebijakan resmi."
+
+Jangan tampilkan kembali banner draft pada ketiga halaman publik.
+
+G. MULTILINGUAL INDONESIA–ENGLISH
+
+Ketiga halaman harus mendukung bahasa Indonesia dan Inggris.
+
+Bahasa Indonesia pada bagian C merupakan sumber utama.
+
+Untuk bahasa Inggris:
+
+- Gunakan terjemahan profesional.
+- Pertahankan seluruh struktur dan jumlah bagian.
+- Jangan menghilangkan ketentuan.
+- Jangan menerjemahkan secara literal jika menghasilkan kalimat tidak natural.
+- Gunakan terminology legal yang tepat.
+- Integrasikan dengan mekanisme multilingual existing.
+
+Pastikan tombol ID/EN menampilkan halaman yang sesuai tanpa mengubah route secara tidak perlu.
+
+Jangan mencampur dua bahasa pada satu tampilan.
+
+H. QUALITY ASSURANCE
+
+Lakukan pemeriksaan:
+
+Content
+
+- [ ] 13 bagian Kebijakan Privasi lengkap.
+- [ ] 15 bagian Syarat & Ketentuan lengkap.
+- [ ] 10 bagian Disclaimer lengkap.
+- [ ] Seluruh paragraf tersimpan.
+- [ ] Tidak ada placeholder.
+- [ ] Tidak ada konten yang terpotong.
+
+CMS
+
+- [ ] Approval ketiga dokumen APPROVED.
+- [ ] Publication ketiga dokumen PUBLISHED.
+- [ ] Perubahan tersimpan di database.
+- [ ] Endpoint publik membaca konten lengkap.
+
+UI/UX
+
+- [ ] Hero konsisten.
+- [ ] Daftar isi interaktif.
+- [ ] Smooth scroll berfungsi.
+- [ ] Active section berfungsi.
+- [ ] Navigasi antardokumen berfungsi.
+- [ ] Footer links benar.
+
+Responsive
+
+- [ ] Desktop 1440 px.
+- [ ] Desktop 1280 px.
+- [ ] Tablet 768 px.
+- [ ] Mobile 430 px.
+- [ ] Mobile 390 px.
+- [ ] Mobile 360 px.
+- [ ] Tidak ada horizontal overflow.
+
+Multilingual
+
+- [ ] Indonesia lengkap.
+- [ ] English lengkap.
+- [ ] Pergantian bahasa berfungsi.
+- [ ] Struktur section konsisten.
+
+Regression
+
+- [ ] Header global tidak rusak.
+- [ ] Footer global tidak rusak.
+- [ ] Route lain tidak berubah.
+- [ ] CMS halaman lain tetap berfungsi.
+
+I. FINAL EXECUTION
+
+Laksanakan pekerjaan langsung pada project existing dengan urutan:
+
+1. Audit route dan CMS.
+2. Simpan seluruh naskah lengkap.
+3. Implementasikan shared Legal Center layout.
+4. Terapkan desain pada ketiga halaman.
+5. Implementasikan multilingual.
+6. Tetapkan APPROVED dan PUBLISHED.
+7. Hapus banner Draft dari halaman publik.
+8. Verifikasi endpoint publik.
+9. Uji desktop dan mobile.
+10. Berikan laporan implementasi.
+
+Jangan berhenti hanya pada audit atau rekomendasi.
+
+Jangan meminta naskah ulang.
+
+Jangan mengganti konten dengan ringkasan.
+
+Jangan membuat halaman legal duplikat.
+
+TARGET AKHIR: KETIGA HALAMAN LEGAL TARAMEDIC SUDAH TERISI LENGKAP, MEMILIKI DESAIN PROFESIONAL, TERINTEGRASI DENGAN CMS, DAN BERHASIL DIPUBLIKASIKAN PADA ROUTE EXISTING.

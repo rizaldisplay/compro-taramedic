@@ -1,0 +1,215 @@
+# FINAL PROMPT REPLIT
+## INTERACTIVE UX ENHANCEMENT – HALAMAN HARGA TARAMEDIC
+
+### 1. OBJECTIVE
+
+Tingkatkan interaktivitas halaman Harga TARAMEDIC tanpa mengubah desain UI/UX existing.
+
+Gunakan implementasi halaman yang sekarang sebagai acuan utama.
+
+**PRINSIP UTAMA: PRESERVE EXISTING DESIGN, ENHANCE INTERACTION.**
+
+Jangan melakukan redesign, perubahan layout, perubahan warna, perubahan typography, atau perubahan struktur section.
+
+Seluruh pekerjaan difokuskan pada penambahan fungsi interaktif pada komponen yang sudah tersedia.
+
+### 2. PACKAGE CARD INTERACTION
+
+Terapkan interaksi pada tiga kartu paket existing:
+- Clinic
+- Clinic Pro
+- Enterprise
+
+Fungsionalitas:
+1. Setiap kartu dapat dipilih.
+2. Saat dipilih, tampilkan selected state menggunakan border dan highlight cyan existing.
+3. Tambahkan indikator visual kecil "Paket Dipilih".
+4. Kartu yang tidak dipilih kembali ke kondisi normal.
+5. Pertahankan Clinic Pro sebagai paket rekomendasi.
+6. Sinkronkan pilihan paket dengan tabel perbandingan fitur.
+7. Pertahankan posisi, ukuran, dimensi, dan desain kartu existing.
+
+Jangan mengubah struktur visual kartu.
+
+### 3. SYNCHRONIZED FEATURE COMPARISON
+
+Tingkatkan interaktivitas tabel perbandingan existing.
+
+Ketika pengguna memilih paket:
+- Kolom paket yang sesuai otomatis mendapatkan highlight.
+- Highlight mengikuti pilihan Clinic, Clinic Pro, atau Enterprise.
+- Transisi perubahan highlight berlangsung halus.
+- Seluruh data fitur dan status ketersediaan tetap menggunakan data existing.
+
+Tambahkan interaksi pada label "Sesuai asesmen":
+- Tambahkan tooltip atau popover ketika ikon informasi diklik atau difokuskan.
+- Berikan penjelasan singkat berdasarkan kebijakan Enterprise existing.
+- Jangan mengubah isi matriks.
+
+Desktop:
+- Pertahankan bentuk tabel existing.
+
+Mobile:
+- Pertahankan mekanisme responsive existing jika sudah berjalan baik.
+- Jika tabel menggunakan scroll horizontal, berikan petunjuk scroll yang jelas.
+- Jangan membuat desain tabel baru.
+
+### 4. FEATURE EXPAND / COLLAPSE
+
+Pada daftar fitur kartu paket yang panjang:
+
+- Tambahkan fungsi "Lihat Semua Fitur".
+- Pengguna dapat memperluas daftar fitur.
+- Sediakan "Tampilkan Lebih Sedikit".
+- Transisi expand/collapse berlangsung halus.
+- Jangan menghapus atau mengubah satu pun daftar fitur existing.
+- Pertahankan tampilan awal kartu semirip mungkin dengan kondisi sekarang.
+
+### 5. HERO CTA INTERACTION
+
+Pertahankan seluruh desain hero existing.
+
+Tambahkan fungsi:
+- CTA menuju pilihan paket melakukan smooth scroll ke section paket.
+- CTA menuju perbandingan melakukan smooth scroll ke tabel perbandingan.
+- Gunakan anchor dan section ID yang konsisten.
+- Hindari perubahan posisi atau ukuran tombol.
+
+### 6. CONSULTATION CTA INTEGRATION
+
+Pertahankan desain tombol konsultasi pada setiap kartu dan banner CTA existing.
+
+Terapkan fungsi:
+- Tombol konsultasi pada Clinic meneruskan paket Clinic.
+- Tombol konsultasi pada Clinic Pro meneruskan paket Clinic Pro.
+- Tombol konsultasi pada Enterprise meneruskan paket Enterprise.
+
+Jika pengunjung memilih paket melalui kartu:
+- Simpan pilihan paket dalam state.
+- Teruskan pilihan tersebut ke halaman Kontak atau formulir konsultasi existing.
+- Tampilkan nama paket yang dipilih pada konteks konsultasi.
+- Jangan meminta pengunjung memilih ulang paket.
+
+Jika belum ada paket dipilih:
+- CTA tetap menjalankan perilaku konsultasi umum existing.
+
+Jangan membuat formulir baru jika formulir konsultasi existing sudah tersedia.
+
+### 7. FAQ INTERACTION
+
+Pertahankan seluruh tampilan FAQ existing.
+
+Tingkatkan perilaku:
+- Accordion dapat dibuka dan ditutup.
+- Ikon chevron mengikuti kondisi terbuka/tertutup.
+- Gunakan transisi tinggi dan opacity yang halus.
+- Pertahankan seluruh pertanyaan dan jawaban.
+- Hormati pengaturan prefers-reduced-motion.
+
+### 8. MICRO INTERACTION
+
+Tambahkan interaksi ringan tanpa mengubah visual dasar:
+
+- Hover pada kartu paket.
+- Hover pada tombol.
+- Selected state pada kartu.
+- Highlight pada kolom tabel.
+- Tooltip informasi.
+- Expand/collapse daftar fitur.
+- Smooth scroll.
+- FAQ accordion.
+
+Gunakan transisi sekitar 180–250 ms.
+
+Hindari animasi berlebihan, parallax, infinite pulse, atau efek yang mengganggu.
+
+### 9. STRICT DESIGN PRESERVATION
+
+INI ADALAH BATASAN WAJIB.
+
+DILARANG:
+- Mengubah layout existing.
+- Mengubah ukuran kartu.
+- Mengubah posisi section.
+- Mengubah warna background.
+- Mengubah warna brand.
+- Mengubah font dan typography.
+- Mengubah ukuran heading.
+- Mengubah spacing dan padding existing.
+- Mengganti ilustrasi hero.
+- Mengubah desain tabel.
+- Mengubah desain FAQ.
+- Mengubah desain CTA.
+- Mengubah desain footer.
+- Mengubah copywriting existing.
+- Menghapus fitur atau informasi paket.
+- Menambahkan section baru.
+- Melakukan redesign berdasarkan mockup baru.
+
+Semua komponen harus tetap terlihat seperti website existing saat ini.
+
+Perubahan hanya terjadi pada perilaku interaksi komponen.
+
+### 10. TECHNICAL REQUIREMENTS
+
+Sebelum implementasi:
+1. Audit komponen halaman Harga.
+2. Identifikasi state dan event handler existing.
+3. Periksa routing halaman Kontak.
+4. Periksa mekanisme formulir konsultasi.
+5. Identifikasi sumber data paket dan tabel perbandingan.
+
+Ketentuan:
+- Gunakan state management yang konsisten.
+- Hindari duplikasi data paket.
+- Gunakan single source of truth untuk pilihan paket.
+- Pertahankan integrasi CMS.
+- Jangan mengubah database schema jika tidak diperlukan.
+- Jangan mengganggu halaman lain.
+- Pastikan seluruh interaksi dapat digunakan dengan keyboard.
+
+### 11. FINAL VALIDATION
+
+Uji pada desktop 1440px dan mobile 390px.
+
+Acceptance criteria:
+
+[ ] Desain existing tidak berubah.
+
+[ ] Tiga kartu paket dapat dipilih.
+
+[ ] Selected state berfungsi.
+
+[ ] Clinic Pro tetap memiliki label rekomendasi.
+
+[ ] Highlight tabel mengikuti paket terpilih.
+
+[ ] Tooltip Enterprise berfungsi.
+
+[ ] Expand/collapse fitur berfungsi.
+
+[ ] CTA hero melakukan smooth scroll.
+
+[ ] CTA konsultasi meneruskan nama paket.
+
+[ ] FAQ accordion berfungsi.
+
+[ ] Tidak ada horizontal overflow.
+
+[ ] Tidak ada console error.
+
+[ ] Seluruh link dan routing existing tetap berfungsi.
+
+### FINAL INSTRUCTION
+
+Jangan melakukan perubahan desain visual.
+
+Jangan membuat ulang halaman Harga.
+
+Jangan mengikuti mockup redesign sebagai pengganti desain existing.
+
+Gunakan screenshot dan implementasi halaman Harga saat ini sebagai baseline.
+
+Tingkatkan hanya interaktivitas, state management, event handling, dan integrasi antar-komponen.
+
+Hasil akhir harus memiliki tampilan visual yang sama dengan halaman existing, tetapi pengalaman pengguna jauh lebih interaktif dan responsif.

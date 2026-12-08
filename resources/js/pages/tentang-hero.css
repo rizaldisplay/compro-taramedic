@@ -1,0 +1,11 @@
+.tm-about-hero {
+  /* Match the illustration's baked-in backdrop so letterbox areas blend cleanly. */
+  background-color: #e1f1fe;
+}
+
+@media (max-width: 639px) {
+  .tm-about-hero-mobile-illustration {
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 10%);
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 10%);
+  }
+}

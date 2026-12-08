@@ -1,0 +1,200 @@
+# FINAL REVISION — BRAND IDENTITY TARAMEDIC
+## MAKNА SLOGAN & KOMITMEN LAYANAN PURNAJUAL
+
+Bertindak sebagai Senior UI/UX Designer dan Senior Frontend Engineer.
+
+Lakukan penyempurnaan konten pada area Makna Slogan di kolom kanan section Brand Identity website TARAMEDIC.
+
+Gunakan konsep desain yang sudah disepakati. Jangan melakukan redesign keseluruhan section.
+
+---
+
+## 1. REDAKSI FINAL SLOGAN
+
+Gunakan redaksi berikut secara persis.
+
+**EYEBROW:**
+MAKNA SLOGAN
+
+**HEADLINE:**
+Excellent Medical IT Partner
+
+**TERJEMAHAN:**
+Mitra Unggul Teknologi Informasi di Bidang Fasilitas Pelayanan Kesehatan
+
+**DESKRIPSI:**
+Komitmen menghadirkan teknologi yang relevan, layanan berkualitas, serta kemitraan berkelanjutan dalam mendukung transformasi digital pelayanan kesehatan.
+
+Jangan mengubah atau membuat alternatif redaksi baru.
+
+---
+
+## 2. FILOSOFI SLOGAN
+
+Tampilkan empat elemen filosofi dalam grid 2 × 2.
+
+**EXCELLENT**
+
+Kualitas solusi, inovasi, dan layanan unggul.
+
+**MEDICAL**
+
+Fokus pada kebutuhan teknologi dunia medis.
+
+**IT (INFORMATION TECHNOLOGY)**
+
+Pemanfaatan teknologi informasi sebagai solusi.
+
+**PARTNER**
+
+Kemitraan teknologi jangka panjang.
+
+Ketentuan desain:
+- Setiap elemen memiliki ikon outline yang relevan.
+- Gunakan heading singkat dan deskripsi ringkas.
+- Pertahankan konsistensi ukuran ikon, tipografi, dan spacing.
+- Jangan menggunakan card berlebihan.
+- Pastikan keempat elemen mudah dipindai.
+
+---
+
+## 3. KOMITMEN LAYANAN PURNAJUAL
+
+Tambahkan satu card horizontal di bawah grid filosofi.
+
+**JUDUL:**
+Komitmen Layanan Purnajual
+
+**DESKRIPSI:**
+Dukungan teknis berkelanjutan dengan standar waktu respons dan penyelesaian kendala sesuai Service Level Agreement (SLA).
+
+Ketentuan:
+- Gunakan ikon headset atau customer support.
+- Background cyan sangat muda.
+- Aksen cyan TARAMEDIC #01A5D0.
+- Heading berwarna navy.
+- Deskripsi menggunakan ukuran font lebih kecil.
+- Border radius konsisten dengan card lainnya.
+- Gunakan lebar penuh mengikuti kolom kanan.
+
+Bagian ini harus memperjelas komitmen TARAMEDIC terhadap dukungan teknis setelah implementasi.
+
+Jangan menjanjikan waktu respons atau penyelesaian tertentu yang belum ditetapkan dalam SLA.
+
+---
+
+## 4. STRUKTUR LAYOUT FINAL
+
+Pertahankan struktur dua kolom pada section Brand Identity.
+
+**KOLOM KIRI:**
+- Logo TARAMEDIC.
+- Filosofi nama TARA.
+- Filosofi nama MEDIC.
+
+**KOLOM KANAN:**
+1. Headline ekosistem pelayanan kesehatan.
+2. Deskripsi ekosistem.
+3. Empat card pemangku kepentingan.
+4. Makna Slogan.
+5. Terjemahan slogan.
+6. Deskripsi makna slogan.
+7. Grid filosofi Excellent, Medical, IT, Partner.
+8. Card Komitmen Layanan Purnajual.
+
+Susun seluruh elemen secara hierarkis dan proporsional.
+
+Jangan memaksakan tinggi card atau menambahkan ruang kosong buatan.
+
+---
+
+## 5. STANDAR VISUAL DESIGN
+
+Ikuti design system TARAMEDIC:
+
+- Primary Cyan: #01A5D0.
+- Navy sebagai warna heading.
+- Font Roboto.
+- Background putih dan cyan muda.
+- Border tipis.
+- Rounded corners konsisten.
+- Ikon outline.
+- Shadow lembut.
+
+Hindari:
+- Gradient berlebihan.
+- Ilustrasi dekoratif yang tidak diperlukan.
+- Card bertumpuk tanpa hierarki.
+- Paragraf terlalu panjang.
+- Ukuran font terlalu kecil.
+- Redundansi informasi.
+- Penggunaan elemen visual yang tidak memiliki fungsi.
+
+---
+
+## 6. RESPONSIVE DESIGN
+
+DESKTOP:
+- Pertahankan dua kolom.
+- Filosofi nama berada di kiri.
+- Ekosistem dan makna slogan berada di kanan.
+- Card layanan purnajual memenuhi lebar kolom kanan.
+
+TABLET:
+- Sesuaikan lebar kolom dan jarak antarelemen.
+- Pastikan seluruh teks tetap terbaca.
+
+MOBILE:
+- Gunakan satu kolom.
+- Pastikan urutan konten tetap logis.
+- Grid filosofi dapat berubah menjadi satu atau dua kolom sesuai lebar layar.
+- Card layanan purnajual berada setelah grid filosofi.
+- Hindari horizontal scrolling.
+
+---
+
+## 7. BATASAN IMPLEMENTASI
+
+Perubahan hanya berlaku pada area Makna Slogan dan penambahan card Komitmen Layanan Purnajual di kolom kanan Brand Identity.
+
+DILARANG:
+- Mengubah section Our Story.
+- Mengubah section Fondasi.
+- Mengubah section Arah Pengembangan.
+- Mengubah section Profil Perusahaan.
+- Mengubah navbar.
+- Mengubah footer.
+- Mengubah routing.
+- Mengubah data atau business logic.
+- Melakukan redesign global.
+- Menghapus konten existing yang tidak termasuk ruang lingkup.
+
+Gunakan kembali komponen dan design system existing apabila memungkinkan.
+
+---
+
+## 8. FINAL QUALITY CONTROL
+
+Setelah implementasi:
+
+1. Verifikasi seluruh redaksi sesuai versi final.
+2. Pastikan terjemahan slogan tampil lengkap.
+3. Pastikan empat filosofi slogan tampil.
+4. Pastikan card layanan purnajual tampil.
+5. Pastikan tidak ada redudansi informasi.
+6. Pastikan hierarki visual seimbang.
+7. Uji tampilan desktop, tablet, dan mobile.
+8. Pastikan section lainnya tidak mengalami perubahan.
+
+## FINAL DIRECTIVE
+
+Implementasikan desain berdasarkan arahan dan mockup yang telah disetujui.
+
+Jangan membuat alternatif copywriting.
+Jangan mengubah redaksi final.
+Jangan memperluas ruang lingkup.
+Jangan meminta konfirmasi tambahan.
+
+Prioritaskan konsistensi brand identity, keterbacaan, hierarki visual, serta penyampaian positioning TARAMEDIC sebagai mitra teknologi informasi di bidang fasilitas pelayanan kesehatan.
+
+**TARGET AKHIR: BRAND IDENTITY YANG PROFESIONAL, INFORMATIF, RINGKAS, DAN MEMPERKUAT KEPERCAYAAN TERHADAP TARAMEDIC SEBAGAI MITRA TEKNOLOGI JANGKA PANJANG.**

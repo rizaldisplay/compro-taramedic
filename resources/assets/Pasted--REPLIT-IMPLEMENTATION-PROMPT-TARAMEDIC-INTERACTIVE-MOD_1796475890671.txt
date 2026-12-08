@@ -1,0 +1,511 @@
+# REPLIT IMPLEMENTATION PROMPT
+# TARAMEDIC INTERACTIVE MODULE PREVIEW
+## CATEGORY: PELAYANAN PASIEN
+## MODULE: PELAYANAN KLINIS
+## PAGE: PEMERIKSAAN DOKTER
+
+---
+
+### PART A — UPDATE WEBSITE MODULE NAVIGATION
+
+#### 1. OBJECTIVE
+
+Update the existing Pelayanan Klinis navigation in the Interactive Module Preview section of the TARAMEDIC company profile website.
+
+The current website already contains:
+- Dasbor
+- Administrasi
+- Antrean Publik
+- Pelayanan Klinis
+- Farmasi
+- Laboratorium
+- Radiologi
+- Kasir
+
+The Pelayanan Klinis category must now contain additional submenus.
+
+#### 2. REQUIRED SUBMENU STRUCTURE
+
+Under Pelayanan Klinis, display:
+
+1. Pemeriksaan Perawat
+2. Pemeriksaan Dokter
+3. Tindakan Klinis
+
+Pemeriksaan Dokter must be added as a NEW submenu.
+
+Do not create Pemeriksaan Dokter as a new primary category.
+
+Do not remove or rename the existing Pemeriksaan Perawat submenu.
+
+Do not change the position of Pelayanan Klinis among the main categories.
+
+#### 3. NAVIGATION BEHAVIOR
+
+- Pelayanan Klinis remains expandable/collapsible.
+- Pemeriksaan Perawat remains available.
+- Pemeriksaan Dokter becomes independently selectable.
+- Tindakan Klinis remains available.
+- Selecting Pemeriksaan Dokter activates its submenu state.
+- The preview area displays the corresponding Pemeriksaan Dokter interface.
+- Maintain the same active-state styling and interaction conventions as other module submenus.
+
+Preserve the website's existing navigation design.
+
+---
+
+### PART B — BUILD PEMERIKSAAN DOKTER INTERACTIVE PREVIEW
+
+#### 4. PROJECT OBJECTIVE
+
+Reconstruct the actual TARAMEDIC Pemeriksaan Dokter workspace based on the attached existing application screenshot.
+
+The actual TARAMEDIC application already exists.
+
+This is an interactive frontend reconstruction for product demonstration purposes.
+
+It is NOT a redesign.
+It is NOT a new EMR system.
+It is NOT a functional clinical application.
+
+The primary goal is visual fidelity to the existing application combined with limited frontend interactions.
+
+#### 5. MANDATORY SOURCE SCREENSHOT
+
+Use the attached screenshot:
+
+TARAMEDIC — PEMERIKSAAN DOKTER.
+
+This screenshot is the primary and authoritative visual reference.
+
+The screenshot is a long-page capture containing several vertical scroll positions.
+
+Reconstruct all visible sections in their original order.
+
+Do not flatten the entire screenshot into one image.
+
+Do not omit visible components.
+
+Do not invent unseen sections.
+
+---
+
+### PART C — APPLICATION INTERFACE RECONSTRUCTION
+
+#### 6. APPLICATION HEADER
+
+Reconstruct:
+- TARAMEDIC logo.
+- Breadcrumb: Pelayanan Klinis > Pemeriksaan Dokter.
+- Date and time.
+- WIB indicator.
+- Theme control.
+- Fullscreen control.
+- Notification.
+- User profile.
+
+Preserve the original application header.
+
+#### 7. PATIENT CONTEXT HEADER
+
+Reconstruct:
+- Kembali ke Antrean.
+- Patient avatar.
+- Patient information.
+- Patient context dropdown.
+- Data synchronization status indicator.
+
+PRIVACY REQUIREMENT:
+
+The screenshot contains actual patient identity information.
+
+Replace the patient name with:
+Pasien Demo.
+
+Replace the medical record number with:
+DEMO-00001.
+
+Do not reproduce original patient identifiers anywhere in the preview source code or hidden elements.
+
+#### 8. CLINICAL NAVIGATION TABS
+
+Reproduce the nine navigation tabs:
+
+1. Ringkasan
+2. Anamnesis
+3. Pemeriksaan
+4. Asesmen & Diagnosis
+5. Tindakan & Rencana
+6. Resep
+7. CPPT
+8. Penunjang
+9. Dokumen
+
+Preserve:
+- Original labels.
+- Original icons.
+- Tab order.
+- Active state.
+- Underline treatment.
+- Typography.
+- Spacing.
+
+Use the initial active state shown in the screenshot.
+
+For tabs without supplied detailed screenshots, provide only a restrained demonstration state. Do not invent complete clinical interfaces.
+
+#### 9. PEMERIKSAAN DOKTER HEADER
+
+Reconstruct:
+- Pemeriksaan Dokter title.
+- Doctor recording information area.
+- Date and time information.
+- Input Dokter indicator.
+
+Use generic demonstration identity information. Do not expose actual account identifiers from the screenshot.
+
+#### 10. PEMERIKSAAN AWAL PERAWAT — READ ONLY
+
+Reconstruct the read-only summary panel.
+
+Visible measurements:
+- Tekanan darah.
+- Nadi.
+- Respirasi.
+- Suhu.
+- SpO₂.
+- Kesadaran.
+
+Preserve the original value-card arrangement and READ ONLY indicator.
+
+Important:
+This is a summary of the previous nurse assessment.
+
+Do not make the nurse measurement fields editable in the doctor preview.
+
+Display the demonstration values only as static illustrative content.
+
+Preserve the supporting explanatory text.
+
+#### 11. STATUS AREA PEMERIKSAAN
+
+Reconstruct:
+- STATUS AREA.
+- 9/9 area memiliki status.
+- Status summary indicators:
+  - Belum.
+  - Normal.
+  - Temuan.
+  - Tidak dilakukan.
+
+Preserve the original status colors and layout.
+
+#### 12. BAGIAN PEMERIKSAAN
+
+Reconstruct the left-side clinical examination navigation.
+
+Visible sections:
+- Keadaan Umum.
+- Kepala.
+- Mata.
+- THT.
+- Hidung.
+- Jantung.
+- Abdomen.
+- Ekstremitas.
+- Neurologi.
+
+Preserve:
+- Original icons.
+- Section order.
+- Status indicators.
+- Active section styling.
+- Navigation hierarchy.
+
+The visible active section in the screenshot is Kepala.
+
+#### 13. HEAD EXAMINATION WORKSPACE
+
+Reconstruct the selected examination panel.
+
+Visible components:
+- Kepala heading.
+- Status indicator.
+- Instructional message.
+- Status Area.
+- Temuan kepala textarea.
+- Lokasi Temuan.
+- Peta Tubuh.
+
+Preserve the original arrangement and dimensions.
+
+The examination area must remain visually consistent with the actual application.
+
+#### 14. BODY MAP
+
+Reconstruct the anatomical location interface.
+
+Requirements:
+- Front-view anatomical illustration.
+- Back-view anatomical illustration.
+- Visible location markers.
+- Right-side anatomical region selector.
+- Existing region names visible in the screenshot.
+- Selected anatomical region styling.
+- Marker labels.
+- Selected location summary.
+
+Preserve the original body map appearance.
+
+The anatomical illustration must not be replaced with generic icons or unrelated illustrations.
+
+Allow limited visual interaction:
+- Select an anatomical region.
+- Select a position on the body map.
+- Display a temporary visual marker.
+- Remove a selected marker.
+
+All marker interactions must remain local and temporary.
+
+#### 15. KESIMPULAN PEMERIKSAAN
+
+Reconstruct:
+- Kesimpulan Pemeriksaan heading.
+- Textarea.
+- Original panel positioning.
+- Original dimensions.
+
+Use generic demonstration content, not actual patient findings from the source screenshot.
+
+#### 16. CATATAN INTERNAL & RIWAYAT
+
+Reconstruct:
+- Section title.
+- Ada catatan indicator.
+- Expand/collapse control.
+- Demonstration-only note area.
+- Buka Anamnesis Dokter navigation link.
+
+Do not expose actual clinical notes from the screenshot.
+
+#### 17. GUARDRAIL KLINIS
+
+Reconstruct the Guardrail Klinis information panel.
+
+Preserve its original icon, heading, supporting information, and Panduan control.
+
+The panel communicates that the nurse's assessment remains an initial reference and that the doctor's diagnosis, treatment, prescription, and CPPT are recorded within the same visit.
+
+Preserve the original wording and visual treatment where visible.
+
+---
+
+### PART D — INTERACTION SPECIFICATION
+
+#### 18. ALLOWED INTERACTIONS
+
+Provide limited frontend-only interaction.
+
+Allowed:
+- Switch between clinical tabs.
+- Select examination areas.
+- Expand/collapse panels.
+- Open dropdowns.
+- Hover over cards and controls.
+- Select visual examination statuses.
+- Interact with the body map.
+- Select anatomical regions.
+- Add and clear temporary visual markers.
+- Type into visible demonstration textareas.
+- Open help or guideline panels.
+- Display button interaction feedback.
+
+All interaction states must remain local to the preview.
+
+#### 19. ACTION FOOTER
+
+Reconstruct one persistent action footer.
+
+Buttons:
+- Simpan Draft.
+- Selesaikan Pemeriksaan.
+
+The long screenshot contains repeated appearances of the footer because of multiple scroll positions.
+
+Implement ONE sticky action footer only.
+
+Do not duplicate it throughout the page.
+
+Actions must be visual only.
+
+No actual saving.
+No actual examination completion.
+No database writes.
+No doctor workflow processing.
+
+---
+
+### PART E — PRIVACY AND FUNCTIONAL RESTRICTIONS
+
+#### 20. PRIVACY
+
+Use generic patient demonstration identity.
+
+Remove:
+- Actual patient name.
+- Actual medical record number.
+- Actual doctor account identifiers.
+- Actual clinical notes.
+- Any other identifiable patient information.
+
+Do not include sensitive original data in hidden elements or source code.
+
+#### 21. FUNCTIONAL RESTRICTIONS
+
+Frontend-only implementation.
+
+No:
+- Backend.
+- Database.
+- API.
+- Authentication.
+- Actual patient record access.
+- Clinical data persistence.
+- Actual examination submission.
+- Actual doctor workflow.
+- Real-time synchronization.
+- Prescription processing.
+- Actual treatment ordering.
+- Real CPPT recording.
+
+Replace operational synchronization claims with:
+
+Mode Demonstrasi — Tidak ada data yang disimpan.
+
+---
+
+### PART F — PREVIEW FRAME AND TECHNICAL REQUIREMENTS
+
+#### 22. PREVIEW SCALING
+
+The reconstructed application must fit inside the existing Interactive Module Preview frame.
+
+Requirements:
+- Reuse the existing preview container.
+- Do not create another outer frame.
+- Preserve the desktop application layout.
+- Apply proportional scaling.
+- Do not stretch the interface.
+- Preserve original component proportions.
+- Support long-page vertical scrolling.
+- Keep the sidebar and header consistent.
+- Maintain correct click coordinates after scaling.
+- Keep the action footer fixed within the preview viewport.
+- Prevent overlapping controls.
+- Ensure the body map remains usable.
+
+Use real HTML/CSS components.
+
+Do not use a flattened screenshot.
+
+#### 23. IMPLEMENTATION ISOLATION
+
+Only modify:
+1. Pelayanan Klinis submenu navigation.
+2. Pemeriksaan Dokter preview implementation.
+
+Do not modify:
+- Other category tabs.
+- Existing Pemeriksaan Perawat preview.
+- Existing Dasbor preview.
+- Administrasi preview.
+- Mesin Antrean preview.
+- Layar Antrean preview.
+- Other website sections.
+- Website header.
+- Pricing section.
+- Footer.
+- Actual TARAMEDIC production application.
+
+Use isolated components and scoped styles.
+
+---
+
+### PART G — QUALITY CONTROL
+
+#### 24. NAVIGATION QC
+
+Verify:
+- Pelayanan Klinis remains a primary category.
+- Pemeriksaan Perawat remains available.
+- Pemeriksaan Dokter is added.
+- Tindakan Klinis remains available.
+- All three are sibling submenus.
+- Selecting Pemeriksaan Dokter opens the correct preview.
+- Existing navigation behavior remains intact.
+
+#### 25. VISUAL QC
+
+Compare against the attached screenshot.
+
+Verify:
+- Application header.
+- Patient context.
+- Nine clinical tabs.
+- Doctor examination header.
+- Nurse assessment summary.
+- Status area.
+- Nine examination sections.
+- Head examination panel.
+- Body map.
+- Conclusion panel.
+- Internal notes.
+- Clinical guardrail.
+- Single action footer.
+
+#### 26. INTERACTION QC
+
+Verify:
+- Tab switching.
+- Examination area selection.
+- Accordion interactions.
+- Status selection.
+- Body-map interactions.
+- Temporary marker behavior.
+- Dropdown interactions.
+- Scrolling.
+- Fixed action footer.
+
+#### 27. REGRESSION QC
+
+Verify:
+- Existing Pemeriksaan Perawat preview remains unchanged.
+- Existing module previews remain functional.
+- Website category layout remains unchanged except for the requested submenu.
+- No production TARAMEDIC functionality is modified.
+- No actual patient information is exposed.
+
+---
+
+### FINAL ACCEPTANCE CRITERIA
+
+The implementation is complete only when:
+
+1. Pemeriksaan Dokter exists as a submenu under Pelayanan Klinis.
+2. Pemeriksaan Perawat remains available as its sibling.
+3. The new doctor workspace visually matches the attached screenshot.
+4. The visible clinical sections are reconstructed.
+5. Limited interactions work.
+6. The preview fits the existing frame.
+7. Patient privacy is protected.
+8. No operational clinical processing is implemented.
+9. Unrelated website components remain unchanged.
+
+FINAL PRINCIPLE:
+
+REPLICATE THE ACTUAL DOCTOR WORKSPACE.
+PRESERVE TARAMEDIC VISUAL FIDELITY.
+ADD THE MISSING WEBSITE SUBMENU.
+PROVIDE INTERACTION-ONLY EXPLORATION.
+PROTECT PATIENT PRIVACY.
+DO NOT REBUILD THE CLINICAL BUSINESS LOGIC.

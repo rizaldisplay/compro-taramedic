@@ -1,0 +1,134 @@
+# PROMPT REPLIT — REDESIGN SECTION OUR VISION & MISSION TARamedic
+
+Lakukan redesign UI/UX pada section **Our Vision & Mission** di halaman Tentang Kami berdasarkan gambar referensi desain yang dilampirkan.
+
+### 1. TUJUAN REDESIGN
+Mengubah tampilan visi dan misi yang saat ini menggunakan layout tiga kolom menyerupai tabel menjadi tampilan corporate healthcare technology yang lebih modern, profesional, proporsional, dan mudah dibaca.
+
+### 2. KONSEP LAYOUT
+
+**A. Heading Section**
+- Pertahankan eyebrow text "OUR VISION & MISSION".
+- Pertahankan heading existing: "Membangun Masa Depan Pengelolaan Klinik yang Lebih Cerdas."
+- Pertahankan posisi dan karakteristik tipografi existing.
+- Tambahkan aksen garis pendek cyan di bawah heading.
+
+**B. Vision Card**
+Ubah penyajian visi menjadi satu horizontal feature card.
+
+Struktur:
+- Ikon Eye dalam container background cyan muda di sebelah kiri.
+- Label "Visi" menggunakan Roboto Bold.
+- Divider vertikal tipis.
+- Redaksi visi pada area kanan dengan ruang yang proporsional.
+
+Gunakan background putih, border tipis, rounded corner 16px, dan shadow subtle.
+
+**C. Mission Cards**
+Ubah layout misi menjadi grid 2 kolom × 2 baris.
+
+Setiap kartu memiliki struktur:
+- Ikon Lucide di dalam icon container cyan muda.
+- Nomor misi 01–04.
+- Judul misi.
+- Deskripsi misi.
+
+Gunakan mapping ikon:
+01. Menghadirkan Solusi Digital — monitor.
+02. Mendorong Inovasi Teknologi — lightbulb.
+03. Mendukung Efisiensi Operasional — workflow.
+04. Membangun Kemitraan Berkelanjutan — handshake.
+
+Desain kartu:
+- Background putih.
+- Border cyan-gray tipis.
+- Accent border kiri cyan.
+- Border radius 14–16px.
+- Shadow sangat subtle.
+- Spacing internal konsisten.
+- Hover effect berupa perubahan border dan shadow yang halus.
+
+**D. Mission Section Label**
+Tempatkan ikon Target dan label "Misi" pada panel vertikal di sebelah kiri grid misi, mengikuti komposisi gambar referensi.
+
+Pastikan panel memiliki tinggi yang mengikuti keseluruhan grid dan konten berada di tengah secara vertikal dan horizontal.
+
+### 3. DESIGN GUIDELINES TARamedic
+
+Wajib mengikuti identitas visual existing:
+- Primary Cyan: #01A5D0.
+- Navy: gunakan warna navy existing.
+- Background: pertahankan light blue existing.
+- Font: gunakan Roboto existing, jangan mengganti font.
+- Heading: Bold.
+- Body: Regular.
+- Icon: Lucide outline.
+- Card radius: 14–16px.
+- Gunakan spacing yang konsisten dan tidak berlebihan.
+
+Hindari gradient berlebihan, ornamen dekoratif yang tidak diperlukan, dan animasi yang mengganggu.
+
+### 4. RESPONSIVE DESIGN
+
+Desktop:
+- Vision card horizontal.
+- Mission grid 2 × 2.
+- Panel Misi berada di sebelah kiri grid.
+
+Tablet:
+- Sesuaikan lebar kartu dan spacing.
+- Pertahankan keterbacaan.
+
+Mobile:
+- Vision card menjadi layout vertikal atau horizontal yang menyesuaikan lebar.
+- Panel Misi menjadi header section.
+- Empat kartu misi ditampilkan satu kolom.
+- Pastikan tidak ada horizontal overflow.
+
+### 5. KETENTUAN KONTEN
+
+WAJIB mempertahankan seluruh redaksi existing secara verbatim.
+
+Visi:
+"Menjadi platform manajemen klinik berbasis teknologi cerdas yang terpercaya, terintegrasi, dan memberikan kontribusi nyata bagi perkembangan pelayanan kesehatan di Indonesia."
+
+Misi 01:
+"Menghadirkan Solusi Digital"
+"Mengembangkan sistem informasi manajemen klinik yang komprehensif untuk mendukung kebutuhan administrasi, pelayanan medis, dan operasional."
+
+Misi 02:
+"Mendorong Inovasi Teknologi"
+"Mengembangkan teknologi yang adaptif dan inovatif, termasuk pemanfaatan Artificial Intelligence, untuk mendukung pengelolaan informasi dan proses kerja yang lebih cerdas."
+
+Misi 03:
+"Mendukung Efisiensi Operasional"
+"Menghadirkan sistem yang membantu menghubungkan alur kerja dan meningkatkan keteraturan pengelolaan klinik."
+
+Misi 04:
+"Membangun Kemitraan Berkelanjutan"
+"Menjalin kolaborasi melalui dukungan teknologi, pengembangan sistem, dan pendampingan yang berorientasi pada kebutuhan fasilitas kesehatan."
+
+Jangan melakukan parafrase, pemotongan, penambahan, atau perubahan redaksi.
+
+### 6. SCOPE IMPLEMENTASI
+
+- Hanya modifikasi section Our Vision & Mission.
+- Jangan mengubah navbar utama.
+- Jangan mengubah submenu Tentang Kami.
+- Jangan mengubah section lain seperti Cerita, Filosofi, Nilai, Perjalanan, Komitmen, dan Perusahaan.
+- Jangan mengubah routing, API, database, atau business logic.
+- Reuse komponen dan design token existing jika tersedia.
+
+### 7. ACCEPTANCE CRITERIA
+
+1. Layout tidak lagi menyerupai tabel administrasi tiga kolom.
+2. Vision card tampil horizontal dan proporsional.
+3. Empat mission cards tampil dalam grid 2 × 2 pada desktop.
+4. Setiap misi memiliki ikon yang relevan.
+5. Seluruh redaksi existing tetap utuh.
+6. Typography dan warna konsisten dengan TARamedic.
+7. Responsive pada desktop, tablet, dan mobile.
+8. Tidak menyebabkan layout shift atau horizontal overflow.
+9. Tidak memengaruhi section lain pada halaman Tentang Kami.
+
+**INSTRUKSI AKHIR:** Gunakan screenshot desain revisi sebagai acuan visual utama. Lakukan implementasi langsung pada komponen existing, bukan membuat halaman baru. Setelah selesai, periksa hasil implementasi pada desktop 1440px dan mobile. Prioritaskan kesesuaian layout, proporsi, alignment, spacing, serta keterbacaan dengan mockup referensi.

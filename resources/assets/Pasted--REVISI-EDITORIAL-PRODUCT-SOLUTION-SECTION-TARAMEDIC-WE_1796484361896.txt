@@ -1,0 +1,66 @@
+# REVISI EDITORIAL — PRODUCT SOLUTION SECTION
+## TARAMEDIC WEBSITE
+
+Lakukan revisi redaksi pada section **Solusi Digital Fasilitas Kesehatan** berdasarkan instruksi berikut.
+
+### 1. HEADLINE
+
+Pertahankan:
+
+"Solusi Digital Fasilitas Kesehatan"
+
+### 2. DESKRIPSI
+
+Ganti seluruh deskripsi existing dengan:
+
+"TARAMEDIC menghadirkan solusi teknologi informasi kesehatan untuk mendukung pengelolaan administrasi, pelayanan medis, rekam medis elektronik, farmasi, dan operasional fasilitas pelayanan kesehatan."
+
+### 3. HAPUS REDAKSI YANG TIDAK RELEVAN
+
+Hapus kalimat:
+
+"Kategori rumah sakit merujuk pada Sistem Informasi Manajemen Rumah Sakit (SIMRS) / Hospital Information System (HIS)."
+
+Jangan menggantinya dengan kalimat lain pada paragraf utama.
+
+Alasan editorial:
+- Informasi tersebut tidak memiliki kesinambungan semantik dengan deskripsi utama.
+- Klasifikasi produk rumah sakit bukan bagian dari penjelasan positioning brand.
+- Informasi SIMRS/HIS harus ditempatkan pada kartu produk Rumah Sakit.
+- Hindari pengulangan informasi kategori produk di luar konteksnya.
+
+### 4. PENEMPATAN INFORMASI KATEGORI PRODUK
+
+Pastikan ketiga kategori produk tetap ditampilkan pada komponen produk existing:
+
+1. Klinik Utama — Sistem Informasi Manajemen Klinik Utama.
+2. Klinik Pratama — Sistem Informasi Manajemen Klinik Pratama.
+3. Rumah Sakit — Sistem Informasi Manajemen Rumah Sakit (SIMRS).
+
+Untuk kategori Rumah Sakit, pertahankan status:
+
+"Dalam Tahap Pengembangan"
+
+Jangan menyatakan SIMRS sudah tersedia atau operasional.
+
+### 5. BATASAN IMPLEMENTASI
+
+- Hanya ubah teks deskripsi pada section tersebut.
+- Hapus kalimat tambahan mengenai klasifikasi SIMRS/HIS dari paragraf utama.
+- Jangan mengubah judul section.
+- Jangan mengubah kartu produk.
+- Jangan mengubah struktur komponen.
+- Jangan mengubah layout, CSS, warna, font, ukuran, spacing, atau desain.
+- Jangan mengubah data produk lainnya.
+- Jangan mengubah CTA, URL, routing, atau fungsi interaktif.
+
+### 6. FINAL QUALITY CONTROL
+
+Pastikan:
+- Paragraf utama hanya menjelaskan positioning dan cakupan solusi TARAMEDIC.
+- Tidak ada informasi klasifikasi produk yang disisipkan secara tidak relevan.
+- Ketiga kategori produk tetap memiliki penjelasan masing-masing.
+- Tidak ada pengulangan makna antara headline dan deskripsi.
+- Bahasa Indonesia profesional, natural, dan mudah dipahami.
+
+**STRICT SCOPE: TEXT-ONLY REVISION. NO UI/UX CHANGES.**

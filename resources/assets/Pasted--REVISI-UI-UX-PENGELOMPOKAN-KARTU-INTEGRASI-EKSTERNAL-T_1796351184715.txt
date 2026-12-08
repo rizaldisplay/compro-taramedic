@@ -1,0 +1,90 @@
+# REVISI UI/UX — PENGELOMPOKAN KARTU INTEGRASI EKSTERNAL TARAMEDIC
+
+Lakukan revisi pada section Ekosistem Integrasi Kesehatan Nasional di website Company Profile TARAMEDIC.
+
+## OBJECTIVE
+
+Sederhanakan tampilan kartu integrasi agar tidak menampilkan nama BPJS Kesehatan berulang kali.
+
+Gunakan tiga kartu utama:
+
+1. SATUSEHAT Platform.
+2. BPJS Kesehatan.
+3. Kementerian Kesehatan RI.
+
+## 1. CARD SATUSEHAT
+
+Pertahankan kartu SATUSEHAT existing.
+
+Informasi:
+- Logo SATUSEHAT.
+- Nama SATUSEHAT Platform.
+- Deskripsi interoperabilitas data kesehatan nasional.
+
+## 2. CARD BPJS KESEHATAN
+
+Gabungkan seluruh layanan BPJS menjadi satu kartu.
+
+Jangan membuat kartu terpisah untuk VClaim, P-Care, Antrean Mobile JKN, dan Aplicares.
+
+Isi kartu:
+- Satu logo BPJS Kesehatan.
+- Judul BPJS Kesehatan.
+- Deskripsi: Ekosistem pelayanan dan administrasi Jaminan Kesehatan Nasional (JKN).
+
+Tambahkan bagian Cakupan Layanan dengan empat item:
+
+1. VClaim — Administrasi JKN.
+2. P-Care — Pelayanan FKTP.
+3. Antrean Mobile JKN — Antrean online.
+4. Aplicares — Informasi ketersediaan tempat tidur.
+
+Gunakan layout grid 2 kolom untuk menampilkan empat cakupan layanan tersebut di dalam satu kartu.
+
+Masing-masing layanan dapat menggunakan icon kecil dan deskripsi singkat.
+
+## 3. CARD KEMENTERIAN KESEHATAN RI
+
+Pertahankan satu kartu Kementerian Kesehatan RI.
+
+Informasi:
+- Logo Kementerian Kesehatan RI.
+- Nama Kementerian Kesehatan RI.
+- Deskripsi referensi kebijakan, regulasi, dan ekosistem kesehatan nasional.
+
+Tambahkan informasi cakupan:
+- SIRANAP — Informasi ketersediaan tempat tidur.
+- SISRUTE — Sistem rujukan terintegrasi.
+
+Jelaskan bahwa kedua layanan merupakan cakupan ekosistem terkait, bukan dua integrasi API tambahan yang sudah aktif.
+
+## 4. UI/UX
+
+- Gunakan tiga kartu utama dengan tinggi dan lebar konsisten.
+- Logo provider cukup satu kali per kartu.
+- Gunakan background putih.
+- Pertahankan border tipis dan rounded corner existing.
+- Gunakan identitas cyan #01A5D0 dan navy TARAMEDIC.
+- Pastikan spacing antar elemen proporsional.
+- Gunakan typography Roboto.
+- Responsif desktop, tablet, dan mobile.
+- Pada mobile, kartu ditampilkan satu kolom.
+- Jangan membuat tampilan terlalu padat.
+
+## 5. STATUS PENGEMBANGAN
+
+Pertahankan informasi bahwa integrasi eksternal masih dalam tahap persiapan, pemenuhan persyaratan administratif, perizinan, dan kesiapan teknis.
+
+Jangan mengubahnya menjadi klaim bahwa layanan sudah terintegrasi atau aktif.
+
+## 6. BATASAN
+
+- Jangan mengubah section lain.
+- Jangan menghapus konten existing yang tidak terkait.
+- Jangan mengubah copywriting section lain.
+- Jangan mengubah navbar, footer, dan routing.
+- Jangan mengubah backend aplikasi.
+- Jangan mengarang logo provider.
+- Gunakan placeholder logo jika aset resmi belum tersedia.
+
+Fokus hanya pada pengelompokan tiga kartu integrasi eksternal dan penyempurnaan UI/UX-nya.

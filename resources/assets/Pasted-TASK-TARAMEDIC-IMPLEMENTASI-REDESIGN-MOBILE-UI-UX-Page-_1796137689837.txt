@@ -1,0 +1,359 @@
+TASK: TARAMEDIC – IMPLEMENTASI REDESIGN MOBILE UI/UX
+
+Page: Alur Pelayanan Klinik
+
+1. TUJUAN IMPLEMENTASI
+
+Lakukan redesign dan optimasi tampilan halaman Alur Pelayanan Klinik TARAMEDIC, dengan menggunakan mockup revisi yang dilampirkan sebagai acuan visual utama.
+
+Fokus utama adalah meningkatkan kualitas pengalaman pengguna pada perangkat mobile melalui:
+
+- Layout yang lebih compact dan proporsional.
+- Timeline pelayanan yang interaktif.
+- Visual state aktif dan tidak aktif yang jelas.
+- Information card yang dinamis.
+- Animasi interaksi yang halus.
+- Responsivitas pada berbagai ukuran layar.
+
+PENTING: Ini merupakan penyempurnaan halaman yang sudah ada, bukan pembuatan halaman baru.
+
+2. BRANDING & DESIGN SYSTEM
+
+Pertahankan identitas visual TARAMEDIC.
+
+Elemen| Ketentuan
+Primary Cyan| #01A5D0
+Navy| #142F4B
+Background| #F5FBFD
+Card| #FFFFFF
+Border| #DCE9EF
+Font| Roboto
+Border Radius| 18–24 px
+
+Gunakan prinsip desain:
+
+- Clean Healthcare SaaS.
+- Modern Corporate Interface.
+- Minimalist UI.
+- Consistent Visual Hierarchy.
+- Subtle Micro-interactions.
+
+Jangan mengubah logo, identitas merek, maupun karakter visual utama TARAMEDIC.
+
+3. HEADER MOBILE
+
+Pertahankan header yang sudah ada.
+
+Lakukan optimasi:
+
+- Logo tetap berada di sebelah kiri.
+- Hamburger menu berada di sebelah kanan.
+- Tinggi header sekitar 76–88 px.
+- Gunakan background putih.
+- Tambahkan border-bottom tipis.
+- Pastikan logo tetap proporsional.
+- Hindari header yang terlalu tinggi.
+
+4. HERO SECTION
+
+Pertahankan konten:
+
+Eyebrow:
+ALUR PELAYANAN KLINIK
+
+Heading:
+Alur Pelayanan Pasien yang Lebih Terstruktur
+
+Deskripsi:
+TARAMEDIC mendukung berbagai tahapan pelayanan pasien, mulai dari pendaftaran, pemeriksaan medis, pemeriksaan penunjang, pelayanan farmasi, hingga pembayaran, yang terintegrasi dalam satu sistem.
+
+Optimasi:
+
+- Heading menggunakan navy.
+- Eyebrow menggunakan cyan.
+- Heading font-size sekitar 30–34 px pada mobile.
+- Line-height sekitar 1.15–1.25.
+- Deskripsi sekitar 15–16 px.
+- Line-height deskripsi 1.6.
+- Jarak antar elemen dibuat konsisten.
+- Hindari penggunaan ruang vertikal yang berlebihan.
+
+5. REDESIGN VERTICAL TIMELINE
+
+Ini merupakan komponen utama yang harus mengikuti mockup revisi.
+
+Ubah tampilan timeline lama menjadi kombinasi vertical connector dan interactive horizontal step card.
+
+Struktur setiap tahapan:
+
+- Circular icon di sebelah kiri.
+- Nomor tahapan.
+- Nama tahapan.
+- Indikator panah di sebelah kanan.
+- Status aktif pada tahapan terpilih.
+
+Daftar tahapan harus tetap menggunakan konten aktual:
+
+1. Pendaftaran
+2. Pemeriksaan Medis
+3. Pemeriksaan Penunjang
+4. Pelayanan Farmasi
+5. Pembayaran
+
+Spesifikasi visual
+
+Icon circle:
+
+- Diameter 52–58 px.
+- Border cyan.
+- Background putih untuk state inactive.
+- Background cyan untuk state active.
+
+Step card:
+
+- Background putih.
+- Border radius 30 px.
+- Border tipis.
+- Padding horizontal 16 px.
+- Tinggi sekitar 62–64 px.
+- Shadow sangat subtle.
+
+Connector:
+
+- Terhubung secara vertikal antar ikon.
+- Ketebalan 2 px.
+- Warna abu-abu cyan.
+- Posisi connector berada di belakang icon circle.
+
+Active state
+
+Ketika tahapan dipilih:
+
+- Background step card berubah menjadi light cyan.
+- Icon circle berubah menjadi cyan #01A5D0.
+- Icon menjadi putih.
+- Nomor tahapan menjadi cyan atau navy.
+- Nama tahapan menggunakan navy bold.
+- Indikator status menampilkan label Aktif.
+- Panah menggunakan warna navy.
+- Aktifkan efek radar pada lingkaran ikon.
+
+Inactive state
+
+- Background putih.
+- Icon circle putih.
+- Icon berwarna cyan.
+- Nama tahapan berwarna navy.
+- Nomor tahapan berwarna navy.
+- Panah berwarna slate.
+- Tidak menampilkan label Aktif.
+
+6. RADAR / RIPPLE EFFECT
+
+Implementasikan efek radar pada icon tahapan aktif.
+
+Karakter animasi:
+
+- Menggunakan dua atau tiga lapisan lingkaran.
+- Animasi membesar secara bertahap.
+- Opacity berkurang seiring membesarnya lingkaran.
+- Warna cyan dengan transparansi rendah.
+- Animasi smooth dan subtle.
+- Tidak mengganggu elemen lain.
+- Hanya satu radar aktif pada satu waktu.
+
+Pastikan animasi tidak menyebabkan horizontal scrollbar atau clipping.
+
+Hormati prefers-reduced-motion.
+
+7. INTERACTIVE FUNCTIONALITY
+
+Semua step harus benar-benar interaktif, bukan hanya perubahan visual.
+
+Ketika pengguna mengklik salah satu tahapan:
+
+1. Update activeStep.
+2. Nonaktifkan tahapan sebelumnya.
+3. Aktifkan tahapan yang baru dipilih.
+4. Pindahkan efek radar ke tahapan baru.
+5. Update isi information card.
+6. Tampilkan transisi yang halus.
+
+Gunakan satu state terpusat untuk mengelola tahapan aktif.
+
+Jangan membuat state terpisah yang berpotensi menyebabkan ketidakkonsistenan antara timeline dan information card.
+
+8. DYNAMIC INFORMATION CARD
+
+Redesign information card mengikuti mockup.
+
+Struktur:
+
+Bagian atas:
+
+- Icon container berwarna light cyan.
+- Label TAHAP 01.
+- Judul tahapan.
+- Deskripsi tahapan.
+
+Bagian bawah:
+
+- Divider.
+- Label MODUL TERKAIT.
+- Daftar modul dalam bentuk rounded chip.
+
+Contoh untuk tahapan Pendaftaran:
+
+TAHAP 01
+
+Pendaftaran
+
+Pencatatan identitas pasien, pendaftaran kunjungan, dan pengelolaan antrean.
+
+MODUL TERKAIT:
+
+- Administrasi
+- Antrean Publik
+
+Gunakan data konten yang sudah tersedia dalam implementasi sebelumnya.
+
+PENTING:
+
+- Jangan mengarang nama modul.
+- Jangan menambahkan fungsi yang belum tersedia.
+- Jangan mengubah informasi bisnis dan alur pelayanan.
+- Pastikan setiap tahapan menampilkan informasi yang sesuai.
+
+Animasi pergantian card
+
+Ketika activeStep berubah:
+
+- Gunakan fade transition.
+- Tambahkan sedikit translateY.
+- Durasi sekitar 200–300 ms.
+- Hindari animasi yang menyebabkan layout shift berlebihan.
+- Pertahankan tinggi card yang fleksibel mengikuti konten.
+
+9. MODUL TERKAIT
+
+Chip modul terkait harus menggunakan:
+
+- Background light cyan.
+- Icon cyan.
+- Text navy.
+- Border radius pill.
+- Padding horizontal 14–16 px.
+- Ukuran font sekitar 13–14 px.
+
+Jika modul memang memiliki halaman tujuan, pertahankan navigasi atau routing yang sudah tersedia.
+
+Jangan menjadikan chip dekoratif seolah-olah dapat diklik jika belum memiliki fungsi navigasi.
+
+10. INFORMATION NOTE
+
+Pertahankan catatan:
+
+"Catatan: Pemeriksaan penunjang dan pelayanan farmasi dilakukan sesuai dengan kebutuhan pasien dan instruksi tenaga medis."
+
+Optimasi:
+
+- Background light cyan.
+- Icon informasi cyan.
+- Typography navy.
+- Padding 16 px.
+- Border radius 16 px.
+- Font 13–14 px.
+- Line-height 1.5.
+
+Pastikan teks dapat membungkus dengan baik pada layar kecil.
+
+11. RESPONSIVE DESIGN
+
+Implementasikan responsive layout untuk:
+
+- 320 px
+- 360 px
+- 375 px
+- 390 px
+- 412 px
+- 430 px
+- Tablet
+- Desktop
+
+Pada mobile:
+
+- Horizontal padding 20 px.
+- Timeline menggunakan lebar penuh.
+- Icon dan label tidak saling bertumpuk.
+- Card tidak keluar dari viewport.
+- Chip modul dapat melakukan wrapping.
+- Hindari fixed width yang menyebabkan overflow.
+
+Pada desktop:
+
+- Pertahankan desain desktop yang sudah berjalan.
+- Jangan memaksakan desain mobile ke desktop.
+- Gunakan breakpoint CSS yang sesuai.
+- Pastikan tidak ada regresi pada layout existing.
+
+12. TECHNICAL IMPLEMENTATION
+
+Sebelum melakukan perubahan:
+
+1. Identifikasi file halaman Alur Pelayanan Klinik.
+2. Audit komponen timeline yang sudah digunakan.
+3. Identifikasi sumber data tahapan dan modul terkait.
+4. Periksa mekanisme state dan event handler.
+5. Gunakan kembali komponen yang sudah ada apabila memungkinkan.
+
+Ketentuan:
+
+- Jangan membuat halaman duplikat.
+- Jangan mengubah API.
+- Jangan mengubah database.
+- Jangan mengubah routing.
+- Jangan mengubah business logic.
+- Jangan menghapus konten existing.
+- Jangan mengganti keseluruhan design system.
+- Hindari penambahan dependency baru jika tidak diperlukan.
+
+13. TESTING & VALIDATION
+
+Gunakan Playwright untuk pengujian.
+
+Checklist:
+
+- [ ] Header tampil proporsional.
+- [ ] Hero section tidak terlalu tinggi.
+- [ ] Semua tahapan tampil lengkap.
+- [ ] Timeline terhubung dengan benar.
+- [ ] Step dapat diklik.
+- [ ] Active state berjalan.
+- [ ] Inactive state berjalan.
+- [ ] Radar hanya tampil pada tahapan aktif.
+- [ ] Information card berubah sesuai tahapan.
+- [ ] Modul terkait sesuai data.
+- [ ] Tidak ada horizontal overflow.
+- [ ] Tidak ada elemen terpotong.
+- [ ] Tidak ada error console.
+- [ ] Desktop tidak mengalami regresi.
+- [ ] Tidak ada perubahan pada business logic.
+
+14. FINAL DELIVERABLE
+
+Setelah implementasi selesai:
+
+1. Tampilkan screenshot hasil implementasi pada viewport mobile 390 px.
+2. Tampilkan screenshot desktop sebagai validasi.
+3. Berikan daftar file yang diubah.
+4. Jelaskan perubahan UI/UX yang dilakukan.
+5. Laporkan hasil testing Playwright.
+6. Laporkan jika terdapat fitur atau komponen yang belum berhasil diimplementasikan.
+
+FINAL DIRECTIVE:
+
+Jadikan mockup revisi sebagai referensi visual utama.
+
+Prioritaskan kualitas implementasi, bukan sekadar kemiripan screenshot.
+
+Hasil akhir harus memiliki tampilan mobile yang compact, elegan, interaktif, konsisten dengan identitas TARAMEDIC, dan tetap mempertahankan seluruh fungsi halaman yang sudah berjalan.

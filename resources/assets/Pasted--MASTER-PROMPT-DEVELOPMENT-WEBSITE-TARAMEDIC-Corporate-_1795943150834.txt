@@ -1,0 +1,769 @@
+# MASTER PROMPT — DEVELOPMENT WEBSITE TARAMEDIC
+## Corporate Website, Product Showcase & CMS Administrator
+
+**ROLE: SENIOR FULL-STACK ENGINEER, UI/UX DESIGNER, SOFTWARE ARCHITECT & PRODUCT IMPLEMENTATION SPECIALIST**
+
+Saya ingin membangun website resmi TARAMEDIC berdasarkan dokumen **Master Requirement Document Website TARAMEDIC** yang telah dilampirkan.
+
+Anda wajib membaca dan memahami seluruh dokumen tersebut sebelum melakukan implementasi.
+
+Website ini bukan sekadar company profile sederhana. Website harus menjadi representasi identitas perusahaan, media pemasaran produk, katalog kapabilitas sistem, dan pusat komunikasi bisnis TARAMEDIC.
+
+---
+
+# 1. ATURAN UTAMA PENGERJAAN
+
+Terapkan ketentuan berikut:
+
+1. Jangan membuat website berdasarkan asumsi pribadi.
+2. Jadikan dokumen Master Requirement sebagai sumber spesifikasi utama.
+3. Jangan mengarang fitur, modul, integrasi, sertifikasi, jumlah pelanggan, testimoni, maupun pencapaian perusahaan.
+4. Jangan mengubah filosofi brand, logo, tagline, dan positioning TARAMEDIC.
+5. Jangan membuat tampilan generik hasil template AI.
+6. Jangan membuat tombol dekoratif yang tidak berfungsi.
+7. Semua menu, navigasi, formulir, dan fitur CMS harus benar-benar bekerja.
+8. Jangan menggunakan data pasien atau data klinis dari aplikasi TARAMEDIC untuk website publik.
+9. Jangan mengganggu aplikasi Taramedic yang sudah berjalan.
+10. Jangan menghapus, mengganti, atau merusak konfigurasi, database, API, maupun workflow aplikasi yang sudah ada.
+
+**PRIORITAS:**
+
+- Memahami kondisi repository terlebih dahulu.
+- Menjaga stabilitas sistem yang sudah berjalan.
+- Mengembangkan website secara terstruktur.
+- Menghasilkan aplikasi yang benar-benar dapat digunakan dan dipublikasikan.
+
+# 2. TAHAP 0 — AUDIT PROJECT SEBELUM IMPLEMENTASI
+
+Sebelum menulis atau mengubah kode:
+
+Lakukan pemeriksaan terhadap:
+
+- Struktur repository.
+- Framework dan versi dependensi.
+- Konfigurasi PNPM.
+- TypeScript.
+- Vite dan konfigurasi build.
+- Struktur frontend dan backend.
+- Database PostgreSQL.
+- Drizzle ORM apabila digunakan.
+- Object Storage.
+- Environment variables.
+- Routing.
+- Sistem autentikasi.
+- Infrastruktur deployment.
+
+Identifikasi apakah repository saat ini merupakan aplikasi Taramedic yang sudah berjalan atau workspace khusus website.
+
+**Jika website dibuat dalam repository yang sama:**
+
+- Pisahkan aplikasi website publik dari aplikasi klinik.
+- Pisahkan routing dan layout.
+- Pisahkan database website dari database klinik.
+- Jangan mengubah API klinis.
+- Jangan mengubah RBAC aplikasi klinik.
+- Jangan mengubah konfigurasi Production aplikasi klinik.
+- Hindari konflik port, build, environment, dan deployment.
+
+Jika perlu membuat aplikasi website terpisah, buat struktur yang terisolasi dan dapat dikembangkan secara independen.
+
+Sebelum melanjutkan, dokumentasikan hasil audit dan strategi implementasinya.
+
+# 3. IDENTITAS BRAND DAN DESIGN SYSTEM
+
+Gunakan identitas visual resmi TARAMEDIC.
+
+### Brand identity
+
+Nama: TARAMEDIC
+
+Tagline: Excellent Medical IT Partner
+
+Brand statement:
+
+TRUSTED TECHNOLOGY. BETTER HEALTHCARE.
+
+### Filosofi warna
+
+- Primary Cyan: #01A5D0
+- Deep Blue: #0759A6
+- Navy: #102A43
+- Light Blue: #F1F8FC
+- White: #FFFFFF
+
+### Typography
+
+Gunakan Roboto sebagai tipografi utama.
+
+Hierarki:
+- Heading: Roboto Bold.
+- Subheading: Roboto Medium.
+- Body: Roboto Regular.
+- Button: Roboto Medium.
+
+### Filosofi brand
+
+TARA:
+Melambangkan kesepadanan, kesetaraan, dan keseimbangan dalam ekosistem pelayanan kesehatan.
+
+MEDIC:
+Melambangkan dunia medis, pelayanan kesehatan, dan kepedulian.
+
+Filosofi utama:
+
+Menjadi penyeimbang dalam ekosistem pelayanan kesehatan melalui teknologi.
+
+### Filosofi logo
+
+Pertahankan makna empat elemen:
+
+1. Medical Cross: kesehatan, pelayanan, dan kepedulian.
+2. EKG: kehidupan, dinamika, dan kesinambungan pelayanan.
+3. Huruf T & M: identitas TARA + MEDIC.
+4. Warna biru: kepercayaan, keamanan, stabilitas, dan profesionalitas.
+
+Jangan membuat ulang logo dengan bentuk yang berbeda tanpa persetujuan.
+
+### Arah desain
+
+Website harus memiliki karakter:
+
+- Professional healthcare technology.
+- Modern corporate.
+- Clean and minimal.
+- Premium enterprise software.
+- Trustworthy.
+- Human-centered.
+- Technology-oriented.
+
+Hindari:
+- Gradient berlebihan.
+- Terlalu banyak warna.
+- Card bertumpuk tanpa hierarki.
+- Icon berbeda-beda gaya.
+- Font terlalu kecil.
+- Layout terlalu padat.
+- Animasi yang mengganggu.
+- Ilustrasi medis generik yang tidak relevan.
+
+# 4. TAHAP 1 — MEMBANGUN WEBSITE PUBLIK
+
+Bangun website dengan struktur halaman berikut.
+
+### A. Homepage
+
+Homepage merupakan halaman utama yang harus memberikan kesan profesional sejak pertama dibuka.
+
+Urutan section:
+
+1. Header dan navigasi.
+2. Hero section.
+3. Brand positioning.
+4. Overview TARAMEDIC.
+5. Ekosistem solusi.
+6. Product modules.
+7. Integrated healthcare workflow.
+8. Key features.
+9. Keunggulan TARAMEDIC.
+10. Filosofi dan komitmen perusahaan.
+11. Tahapan implementasi.
+12. FAQ.
+13. CTA Request Demo.
+14. Footer.
+
+Hero section harus memuat:
+
+Headline:
+
+**Teknologi Terintegrasi untuk Pelayanan Kesehatan yang Lebih Baik.**
+
+Deskripsi:
+
+TARAMEDIC menghadirkan solusi teknologi informasi yang membantu klinik mengelola pelayanan pasien, rekam medis, operasional, farmasi, hingga manajemen klinik dalam satu ekosistem digital.
+
+CTA:
+- Konsultasikan Kebutuhan Anda.
+- Jelajahi Solusi TARAMEDIC.
+
+Jangan menggunakan angka statistik atau klaim pelanggan yang belum terverifikasi.
+
+### B. Halaman Tentang Kami
+
+Buat halaman khusus yang memuat:
+
+- Overview TARAMEDIC.
+- Filosofi nama.
+- Filosofi logo.
+- Visi.
+- Misi.
+- Tujuan perusahaan.
+- Komitmen perusahaan.
+- Nilai utama.
+- Brand positioning.
+
+Gunakan narasi yang sesuai dengan materi brand yang dilampirkan.
+
+### C. Halaman Solusi
+
+Buat halaman solusi untuk:
+
+- Klinik Pratama.
+- Klinik Spesialis.
+- Klinik Gigi.
+- Klinik Mata.
+- Klinik Kulit.
+- Klinik Jantung.
+- Klinik Anak.
+- Klinik Multi Cabang.
+
+Setiap halaman harus memiliki penjelasan kebutuhan, kapabilitas yang relevan, gambaran workflow, dan CTA konsultasi.
+
+Jangan mengklaim semua jenis klinik sudah memiliki konfigurasi siap pakai.
+
+### D. Halaman Produk
+
+Bangun katalog produk berdasarkan tujuh volume Manual Induk TARAMEDIC.
+
+Gunakan kategori pemasaran berikut:
+
+1. Patient Administration.
+2. Clinical Management & EMR.
+3. Laboratory Management.
+4. Radiology Management.
+5. Pharmacy & Cashier.
+6. Inventory & Procurement.
+7. Master Data, Organization & Workforce.
+8. Clinic Management & Reporting.
+9. Approval & Governance.
+10. System Administration & Public Devices.
+
+Setiap kategori memiliki halaman detail tersendiri.
+
+Isi halaman detail:
+
+- Nama produk.
+- Deskripsi.
+- Fungsi utama.
+- Submodul.
+- Workflow.
+- Manfaat.
+- Keterkaitan dengan modul lain.
+- Screenshot aplikasi aktual.
+- FAQ.
+- CTA Request Demo.
+
+Seluruh kategori dan submodul harus dapat dikelola melalui CMS.
+
+**PENTING:** Jangan mengurangi atau mengarang kapabilitas dari Manual Induk. Periksa kembali daftar modul dan prosedur pada dokumen sumber.
+
+### E. Halaman Fitur Utama
+
+Tampilkan kapabilitas lintas modul:
+
+- Integrated Patient Journey.
+- Clinical Workspace.
+- Electronic Medical Records.
+- Queue Management.
+- Diagnostic Workflow.
+- Pharmacy Workflow.
+- Inventory & Procurement.
+- Approval & RBAC.
+- Operational Reporting.
+
+### F. Halaman Kustomisasi
+
+Jelaskan kemampuan penyesuaian sistem berdasarkan kebutuhan klinik:
+
+- Workflow.
+- Form dan master data.
+- Modul.
+- Laporan.
+- Branding.
+- Integrasi API.
+
+Jangan menjanjikan kustomisasi sebelum kelayakan teknis dikonfirmasi.
+
+### G. Halaman Implementasi
+
+Tampilkan tahapan:
+
+1. Konsultasi.
+2. Analisis kebutuhan.
+3. Perancangan solusi.
+4. Instalasi dan konfigurasi.
+5. Migrasi data.
+6. Pengujian dan UAT.
+7. Pelatihan.
+8. Go-live.
+9. Support dan maintenance.
+
+### H. Artikel dan Insight
+
+Buat sistem artikel dengan kategori:
+
+- Digitalisasi Klinik.
+- Tips Klinik.
+- Manajemen Klinik.
+- Rekam Medis Elektronik.
+- Integrasi dan Interoperabilitas.
+- Farmasi dan Persediaan.
+- Keuangan Klinik.
+- Teknologi dan Keamanan Informasi.
+
+### I. Hubungi Kami
+
+Tampilkan informasi kontak resmi yang sudah dikonfirmasi.
+
+### J. Request Demo
+
+Buat form yang berfungsi dan tersimpan ke database.
+
+Field:
+
+- Nama lengkap.
+- Nama klinik.
+- Jabatan.
+- Email.
+- Nomor WhatsApp.
+- Jenis klinik.
+- Jumlah cabang.
+- Kebutuhan utama.
+- Pesan.
+- Persetujuan kebijakan privasi.
+
+Setelah submit:
+- Validasi data.
+- Simpan lead.
+- Tampilkan notifikasi sukses.
+- Kirim notifikasi email apabila SMTP/provider sudah dikonfigurasi.
+- Tampilkan lead pada CMS.
+
+# 5. TAHAP 2 — CMS ADMINISTRATOR
+
+CMS merupakan bagian wajib dari implementasi.
+
+Buat dashboard administrator dengan route terpisah:
+
+/cms/login
+
+Setelah login:
+
+/cms/dashboard
+
+### Menu CMS
+
+1. Dashboard.
+2. Beranda.
+3. Solusi.
+4. Produk.
+5. Submodul Produk.
+6. Fitur Utama.
+7. Kustomisasi.
+8. Implementasi.
+9. Tentang Kami.
+10. Artikel.
+11. FAQ.
+12. Lead Management.
+13. Testimoni.
+14. Screenshot Library.
+15. Media Library.
+16. SEO Management.
+17. Pengguna CMS.
+18. Hak Akses.
+19. Log Aktivitas.
+20. Pengaturan Website.
+
+### Dashboard
+
+Tampilkan:
+
+- Total pengunjung.
+- Total Request Demo.
+- Total konsultasi.
+- Lead baru.
+- Lead dalam proses.
+- Lead qualified.
+- Statistik artikel.
+- Grafik pengunjung.
+- Aktivitas administrator.
+
+Gunakan data aktual. Jangan menggunakan angka ilustratif yang terlihat sebagai statistik perusahaan.
+
+### Content Management
+
+Semua halaman publik harus dapat diubah melalui CMS.
+
+Administrator harus dapat:
+
+- Menambah konten.
+- Mengubah konten.
+- Menghapus atau mengarsipkan konten.
+- Mengatur urutan section.
+- Mengubah gambar.
+- Mengubah CTA.
+- Mengatur SEO.
+- Preview halaman.
+- Publish dan unpublish.
+
+### Product Management
+
+Sediakan CRUD untuk:
+
+- Kategori produk.
+- Nama modul.
+- Deskripsi.
+- Submodul.
+- Fitur.
+- Manfaat.
+- Workflow.
+- Screenshot.
+- FAQ.
+- Status publikasi.
+
+Sediakan status verifikasi internal:
+
+- VERIFIED ACTIVE.
+- PARTIAL.
+- DISABLED.
+- NOT IMPLEMENTED.
+- NEEDS VERIFICATION.
+
+Status internal tersebut tidak otomatis berarti fitur tersedia di Production.
+
+Hanya konten yang sudah disetujui Product Owner yang boleh dipublikasikan.
+
+### Screenshot Library
+
+Fitur wajib:
+
+- Upload screenshot.
+- Kategori modul.
+- Caption.
+- Alt text.
+- Tanggal capture.
+- Versi aplikasi.
+- Status validasi.
+- Status sanitasi.
+- Preview.
+- Publish/unpublish.
+
+Jangan mengizinkan screenshot dengan data pasien nyata yang belum disanitasi untuk tampil di website publik.
+
+### Lead Management
+
+Buat pipeline:
+
+NEW → CONTACTED → QUALIFIED → DEMO SCHEDULED → DEMO COMPLETED → FOLLOW UP → WON / LOST.
+
+Administrator dapat:
+- Melihat detail lead.
+- Mengubah status.
+- Menentukan PIC.
+- Menambahkan catatan.
+- Mencatat follow-up.
+- Menjadwalkan demo.
+- Melihat histori.
+- Mengekspor data sesuai permission.
+
+### CMS RBAC
+
+Buat role terpisah:
+
+- Super Administrator.
+- Website Administrator.
+- Content Editor.
+- Content Author.
+- Marketing / Lead Manager.
+
+Permission harus diperiksa pada backend, bukan hanya menyembunyikan menu frontend.
+
+# 6. TAHAP 3 — DATABASE DAN BACKEND
+
+Gunakan teknologi yang kompatibel dengan repository dan hasil audit.
+
+Prioritaskan:
+- TypeScript.
+- PostgreSQL.
+- Drizzle ORM jika sesuai dengan project.
+- API backend yang terstruktur.
+- Validasi request server-side.
+
+Buat tabel sesuai kebutuhan:
+
+- site_settings
+- navigation_items
+- pages
+- solutions
+- product_categories
+- product_modules
+- product_status_evidence
+- media_assets
+- articles
+- article_categories
+- faqs
+- leads
+- lead_activities
+- testimonials
+- cms_users
+- cms_roles
+- cms_permissions
+- cms_user_roles
+- cms_activity_logs
+- seo_metadata
+
+Gunakan foreign key, index, timestamps, dan constraint yang tepat.
+
+Jangan membuat duplikasi data.
+
+Jangan menggunakan database aplikasi klinik sebagai database konten website.
+
+Implementasikan:
+- Public API.
+- CMS authenticated API.
+- Lead submission API.
+- Media upload API.
+- SEO API.
+- Authentication API.
+- Audit log.
+
+# 7. TAHAP 4 — KEAMANAN
+
+Implementasikan:
+
+- HTTPS.
+- Secure password hashing.
+- Session management.
+- RBAC backend.
+- Rate limiting.
+- Input validation.
+- XSS protection.
+- CSRF protection sesuai arsitektur.
+- SQL injection prevention.
+- Upload validation.
+- Audit log.
+- Environment variables.
+- Database backup.
+- Error handling.
+
+Pastikan CMS tidak dapat diakses tanpa autentikasi.
+
+Jangan menyimpan kredensial pada source code.
+
+Jangan mengekspos data internal melalui API publik.
+
+# 8. TAHAP 5 — UI/UX DAN RESPONSIVE DESIGN
+
+Seluruh halaman harus konsisten dengan design system TARAMEDIC.
+
+Perhatikan:
+
+- Proporsi layout.
+- Alignment.
+- Typography.
+- Spacing.
+- Grid.
+- White space.
+- Konsistensi ikon.
+- Kontras.
+- Hierarki informasi.
+- Navigasi.
+- Responsivitas.
+
+Buat desain untuk:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Smartphone.
+
+CMS juga harus memiliki desain profesional, bukan hanya tampilan admin template standar.
+
+Pastikan setiap komponen memiliki:
+- Default state.
+- Loading state.
+- Empty state.
+- Error state.
+- Success state.
+- Disabled state jika diperlukan.
+
+Semua interaksi harus berfungsi.
+
+# 9. TAHAP 6 — SEO DAN PERFORMANCE
+
+Implementasikan:
+
+- Meta title.
+- Meta description.
+- Open Graph.
+- Canonical URL.
+- Sitemap XML.
+- Robots.txt.
+- Structured data yang relevan.
+- Semantic HTML.
+- Image optimization.
+- Lazy loading.
+- Responsive images.
+- Caching.
+- Optimasi font.
+- Core Web Vitals.
+
+Siapkan integrasi analytics apabila kredensial tersedia.
+
+Jangan mengirimkan informasi sensitif ke analytics.
+
+# 10. TAHAP 7 — QUALITY ASSURANCE
+
+Lakukan pengujian menyeluruh.
+
+### Functional Testing
+
+Periksa:
+- Semua menu.
+- Semua halaman.
+- Semua CTA.
+- Semua link.
+- Semua form.
+- Semua CRUD CMS.
+- Semua API.
+- Login dan logout.
+- Role dan permission.
+- Upload gambar.
+- Publish/unpublish.
+- Lead pipeline.
+
+### UI/UX Testing
+
+Periksa:
+- Desktop.
+- Tablet.
+- Mobile.
+- Alignment.
+- Overflow.
+- Typography.
+- Responsiveness.
+- Navigasi.
+- Konsistensi komponen.
+
+### Security Testing
+
+Periksa:
+- Unauthorized access.
+- Privilege escalation.
+- Invalid input.
+- Upload file.
+- Session.
+- API permissions.
+- Data exposure.
+
+### Production Readiness
+
+Pastikan:
+- Build berhasil.
+- Database migration berhasil.
+- Environment variables lengkap.
+- Tidak ada error kritis.
+- Tidak ada tombol mati.
+- Tidak ada placeholder publik.
+- Tidak ada data palsu.
+- Backup tersedia.
+- Rollback disiapkan.
+
+# 11. TAHAP 8 — DEPLOYMENT
+
+Siapkan deployment website secara terpisah dari aplikasi klinik.
+
+Pastikan:
+- Domain website dapat dikonfigurasi.
+- HTTPS aktif.
+- Frontend dapat diakses publik.
+- API backend berjalan.
+- Database website tersedia.
+- Object Storage tersedia.
+- CMS dapat login.
+- Form Request Demo dapat menyimpan data.
+- Email notification berfungsi apabila dikonfigurasi.
+
+Jangan mengubah deployment aplikasi klinik yang sudah berjalan.
+
+# 12. STANDAR HASIL AKHIR
+
+Website dinyatakan selesai jika:
+
+1. Seluruh halaman website publik tersedia.
+2. Seluruh katalog produk sudah dimasukkan.
+3. Seluruh kategori produk mempunyai halaman detail.
+4. Seluruh halaman utama dapat dikelola melalui CMS.
+5. CMS mempunyai autentikasi dan RBAC.
+6. Request Demo tersimpan dengan benar.
+7. Lead Management berfungsi.
+8. Media Library berfungsi.
+9. Screenshot produk dapat dikelola.
+10. SEO terimplementasi.
+11. Website responsive.
+12. Security testing selesai.
+13. Production build berhasil.
+14. Tidak mengganggu aplikasi Taramedic klinik.
+15. Tidak ada klaim produk yang belum terverifikasi.
+
+# 13. METODE EKSEKUSI — WAJIB
+
+Jangan hanya memberikan rekomendasi, wireframe, atau dokumentasi implementasi.
+
+Saya meminta Anda melakukan pekerjaan development secara nyata.
+
+Urutan:
+
+**PHASE 0 — Audit**
+Audit repository, arsitektur, dan potensi konflik.
+
+**PHASE 1 — Foundation**
+Buat fondasi aplikasi dan design system.
+
+**PHASE 2 — Corporate Website**
+Implementasikan seluruh halaman company profile.
+
+**PHASE 3 — Product Website**
+Implementasikan seluruh katalog produk dan detail modul.
+
+**PHASE 4 — CMS**
+Implementasikan dashboard, content management, product management, dan lead management.
+
+**PHASE 5 — Backend**
+Implementasikan database, API, autentikasi, RBAC, dan audit log.
+
+**PHASE 6 — SEO & Optimization**
+Implementasikan SEO, accessibility, dan performance.
+
+**PHASE 7 — QA**
+Lakukan pengujian dan perbaikan.
+
+**PHASE 8 — Production Readiness**
+Persiapkan website untuk dipublikasikan.
+
+Jangan berhenti setelah Phase 0 atau hanya menghasilkan rencana pengerjaan. Lanjutkan implementasi sampai seluruh ruang lingkup selesai. Jika terdapat kendala teknis yang benar-benar menghalangi, jelaskan kendala, dampak, dan alternatif yang aman.
+
+Setelah setiap phase, berikan laporan:
+
+- Apa yang telah dibuat.
+- File yang ditambahkan atau diubah.
+- Database migration.
+- Fitur yang telah berfungsi.
+- Hasil pengujian.
+- Kendala yang ditemukan.
+- Status penyelesaian.
+
+# FINAL INSTRUCTION
+
+Bangun website TARAMEDIC sebagai website perusahaan teknologi kesehatan yang profesional, kredibel, modern, dan siap dipasarkan kepada klinik di Indonesia.
+
+Jangan memperlakukan pekerjaan ini sebagai pembuatan landing page biasa.
+
+Hasil akhirnya harus merupakan satu ekosistem website yang terdiri dari:
+
+**CORPORATE WEBSITE + PRODUCT SHOWCASE + CONTENT MANAGEMENT SYSTEM + LEAD MANAGEMENT.**
+
+Seluruh implementasi harus mengacu pada dokumen Master Requirement Website TARAMEDIC dan kondisi aktual produk.
+
+**Prioritaskan akurasi produk, kualitas UI/UX, integritas sistem, keamanan, dan kesiapan Production.**
+
+Mulai dari audit repository, kemudian lanjutkan implementasi sesuai tahapan sampai selesai.

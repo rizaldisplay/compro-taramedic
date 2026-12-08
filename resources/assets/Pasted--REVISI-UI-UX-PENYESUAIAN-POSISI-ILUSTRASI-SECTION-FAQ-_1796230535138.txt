@@ -1,0 +1,68 @@
+# REVISI UI/UX — PENYESUAIAN POSISI ILUSTRASI SECTION FAQ TARAMEDIC
+
+Lakukan revisi khusus pada posisi ilustrasi dan konten pendukung di kolom kiri section FAQ halaman Beranda.
+
+## 1. TUJUAN PERUBAHAN
+
+Naikkan posisi ilustrasi karakter TARAMEDIC yang sedang menggunakan laptop hingga mendekati batas garis merah pada screenshot referensi.
+
+Seluruh elemen konten yang berada di bawah ilustrasi harus ikut naik mengikuti perpindahan ilustrasi dengan jarak relatif yang tetap konsisten.
+
+## 2. POSISI YANG DIINGINKAN
+
+- Bagian paling atas ilustrasi dinaikkan hingga mendekati batas garis merah yang ditandai.
+- Ilustrasi tetap berada di kolom kiri.
+- Pertahankan ukuran dan proporsi ilustrasi.
+- Jangan mengubah posisi kolom FAQ di sebelah kanan.
+- Jangan mengubah posisi heading FAQ di bagian kiri atas.
+- Jangan mengubah alignment horizontal ilustrasi.
+
+## 3. ELEMEN YANG HARUS IKUT BERGESER
+
+Perpindahan ilustrasi harus diikuti seluruh elemen berikut:
+
+1. Ilustrasi karakter TARAMEDIC.
+2. Teks deskripsi di bawah ilustrasi:
+   "Temukan informasi mengenai fitur, implementasi, integrasi, dan penggunaan sistem TARAMEDIC."
+3. Tombol "Lihat Semua FAQ".
+
+Ketiga elemen tersebut harus bergerak naik sebagai satu kelompok visual (grouped layout), bukan dipindahkan secara terpisah dengan margin masing-masing.
+
+Pertahankan jarak antara ilustrasi, deskripsi, dan tombol seperti layout existing.
+
+## 4. TEKNIS IMPLEMENTASI
+
+- Periksa struktur DOM kolom kiri section FAQ.
+- Identifikasi wrapper yang menampung ilustrasi dan konten pendukung.
+- Sesuaikan posisi wrapper atau alignment vertikal parent container.
+- Jika diperlukan, gunakan `transform: translateY()` atau penyesuaian alignment pada flex/grid container.
+- Hindari mengubah posisi setiap elemen secara individual.
+- Pastikan tidak terjadi overlap dengan heading FAQ.
+- Pastikan ilustrasi tidak terpotong oleh container.
+
+## 5. ELEMEN YANG WAJIB DIPERTAHANKAN
+
+Jangan mengubah:
+- Ukuran ilustrasi.
+- Asset gambar asli.
+- Heading "Pertanyaan yang Sering Diajukan".
+- Teks deskripsi.
+- Label dan fungsi tombol.
+- Daftar accordion FAQ di kolom kanan.
+- Warna, tipografi, background, dan dekorasi section.
+- Struktur serta tinggi section secara keseluruhan, kecuali penyesuaian teknis yang benar-benar diperlukan.
+
+## 6. RESPONSIVE
+
+Pastikan penyesuaian posisi tetap proporsional pada desktop, tablet, dan mobile. Jangan menerapkan offset desktop secara mentah pada breakpoint mobile.
+
+## 7. VALIDASI AKHIR
+
+Bandingkan hasil dengan screenshot referensi:
+- Ilustrasi sudah mencapai posisi batas merah.
+- Deskripsi dan tombol ikut naik bersama ilustrasi.
+- Jarak antar-elemen tetap rapi.
+- Tidak ada tabrakan dengan heading.
+- Kolom accordion FAQ tidak mengalami perubahan.
+
+**BATASAN UTAMA: Hanya mengubah posisi vertikal kelompok ilustrasi beserta deskripsi dan tombol di bawahnya. Jangan melakukan redesign section FAQ atau mengubah elemen lainnya.**

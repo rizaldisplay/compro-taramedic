@@ -1,0 +1,71 @@
+Lakukan optimasi UI/UX pada bagian FOOTER website TARAMEDIC dengan fokus pada perbaikan typography, letter spacing, vertical spacing, dan alignment.
+
+**PENTING: PERTAHANKAN FONT EXISTING.**
+
+Jangan mengganti jenis font, font family, atau typography global website. Gunakan font family yang saat ini sudah diterapkan pada komponen footer dan seluruh website TARAMEDIC.
+
+### 1. OPTIMASI LETTER SPACING
+
+Saat ini teks footer terlihat terlalu renggang. Rapatkan jarak antarhuruf agar lebih natural, solid, dan profesional.
+
+Gunakan pengaturan berikut:
+
+- Heading kolom: `letter-spacing: -0.3px`
+- Link navigasi: `letter-spacing: -0.2px`
+- Nama perusahaan: `letter-spacing: -0.3px`
+- Deskripsi perusahaan: `letter-spacing: -0.2px`
+- Informasi kontak: `letter-spacing: -0.2px`
+- Copyright dan legal links: `letter-spacing: -0.2px`
+
+Pastikan tidak terjadi pemampatan huruf yang berlebihan.
+
+### 2. OPTIMASI VERTICAL SPACING
+
+Kurangi jarak antar-elemen yang saat ini terlalu berjauhan.
+
+- Heading ke link pertama: 20–24px.
+- Jarak antar-link navigasi: 14–16px.
+- Nama perusahaan ke deskripsi: 8px.
+- Deskripsi ke informasi kontak: 16px.
+- Jarak antar-informasi kontak: 16px.
+- Gunakan line-height 1.4–1.5 untuk teks navigasi dan deskripsi.
+
+### 3. OPTIMASI ALIGNMENT
+
+- Pertahankan empat kolom footer.
+- Pastikan seluruh heading memiliki posisi horizontal yang konsisten.
+- Rapikan alignment ikon email, website, dan alamat.
+- Pastikan teks kontak sejajar dengan ikon masing-masing.
+- Pertahankan proporsi kolom dan lebar container existing.
+
+### 4. PERTAHANKAN IDENTITAS VISUAL
+
+Jangan mengubah:
+- Font family existing.
+- Warna background footer.
+- Logo TARAMEDIC.
+- Warna teks.
+- Ukuran logo.
+- Seluruh copywriting dan label navigasi.
+- Struktur empat kolom.
+- Copyright dan legal links.
+
+### 5. IMPLEMENTASI CSS
+
+Periksa CSS aktual komponen footer sebelum melakukan perubahan.
+
+Hindari:
+- Mengganti font family.
+- Mengubah typography global.
+- Menambahkan CSS override berulang.
+- Mengubah ukuran font secara drastis.
+- Menggunakan letter spacing positif.
+- Mengubah layout yang tidak berkaitan dengan perbaikan ini.
+
+### TARGET AKHIR
+
+Footer harus terlihat lebih compact, padat, proporsional, dan profesional.
+
+Jarak antarhuruf lebih rapat, jarak antar-menu tidak berlebihan, serta seluruh informasi tetap mudah dibaca.
+
+**Implementasikan langsung pada komponen footer existing, bukan membuat komponen footer baru atau melakukan redesign keseluruhan website.**

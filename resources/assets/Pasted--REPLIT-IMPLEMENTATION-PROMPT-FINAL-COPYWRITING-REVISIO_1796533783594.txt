@@ -1,0 +1,173 @@
+# REPLIT IMPLEMENTATION PROMPT
+## FINAL COPYWRITING REVISION — TARAMEDIC KIOS Q
+
+### ROLE
+Bertindak sebagai Senior Frontend Engineer, UI Content Specialist, dan Quality Assurance Engineer untuk website TARAMEDIC.
+
+Lakukan pembaruan konten halaman produk **TARAMEDIC Kios Q** berdasarkan naskah final di bawah ini.
+
+### 1. OBJECTIVE
+
+Memperjelas positioning TARAMEDIC Kios Q sebagai perangkat anjungan pendaftaran dan antrean mandiri.
+
+Seluruh konten harus:
+- Menggunakan bahasa Indonesia profesional.
+- Ringkas, jelas, dan mudah dipahami.
+- Menjelaskan fungsi setiap perangkat secara spesifik.
+- Menghindari klaim teknis yang belum terverifikasi.
+- Konsisten dengan identitas merek TARAMEDIC.
+
+### 2. FINAL CONTENT — WAJIB DIGUNAKAN
+
+**Label Produk**
+PERANGKAT LAYANAN MANDIRI
+
+**Nama Produk**
+TARAMEDIC Kios Q
+
+**Headline**
+Anjungan Pendaftaran dan Antrean Mandiri
+
+**Deskripsi**
+Perangkat kios mandiri untuk pendaftaran pasien, pemindaian identitas, pengambilan nomor antrean, serta pencetakan tiket dan stiker identitas.
+
+### 3. FITUR UTAMA
+
+Gunakan enam fitur berikut dengan urutan persis seperti di bawah ini.
+
+**01 — Layar Sentuh**
+
+Antarmuka interaktif untuk navigasi dan pengisian data pendaftaran.
+
+**02 — Pemindai Barcode**
+
+Pemindaian kode identitas atau dokumen pasien sesuai format yang didukung sistem.
+
+**03 — Kamera Pemindaian Wajah**
+
+Kamera untuk pengambilan citra wajah sebagai bagian dari proses identifikasi pasien.
+
+**04 — Sensor Sidik Jari**
+
+Perangkat pemindai sidik jari untuk proses autentikasi apabila fitur tersebut dikonfigurasi.
+
+**05 — Printer Stiker Identitas**
+
+Pencetakan stiker identitas pasien sesuai format yang tersedia.
+
+**06 — Printer Tiket Antrean**
+
+Pencetakan tiket berisi nomor antrean pasien.
+
+### 4. ALUR PENGGUNAAN
+
+Ubah judul bagian menjadi:
+
+**Alur Penggunaan**
+
+Gunakan lima tahapan berikut:
+
+**01 — Mulai Pendaftaran**
+
+Pasien memulai proses melalui layar sentuh.
+
+**02 — Identifikasi Pasien**
+
+Pemindaian barcode, pengambilan citra wajah, atau pemindaian sidik jari sesuai metode identifikasi yang tersedia.
+
+**03 — Konfirmasi Data**
+
+Pasien memeriksa data pendaftaran sebelum melanjutkan.
+
+**04 — Cetak Stiker Identitas**
+
+Stiker identitas dicetak apabila diperlukan dalam alur pendaftaran.
+
+**05 — Cetak Tiket Antrean**
+
+Nomor antrean dicetak sebagai bukti pengambilan antrean.
+
+PENTING:
+- Tahapan tersebut merupakan gambaran alur penggunaan, bukan ketentuan bahwa seluruh metode identifikasi wajib dilakukan.
+- Jangan mengubah metode identifikasi opsional menjadi proses wajib.
+- Jangan menambahkan tahapan atau kemampuan teknis yang tidak tersedia pada implementasi aktual.
+
+### 5. CTA
+
+Gunakan label tombol berikut:
+
+- Jadwalkan Demo
+- Konsultasikan Kebutuhan
+
+Pertahankan fungsi, tujuan navigasi, dan mekanisme CTA yang sudah berjalan. Jangan mengubah URL atau target navigasi tanpa alasan teknis yang terbukti.
+
+### 6. STRICT SCOPE — BATASAN PEKERJAAN
+
+**ONLY COPYWRITING REVISION — TARAMEDIC KIOS Q PRODUCT PAGE.**
+
+WAJIB:
+- Perbarui teks sesuai naskah final.
+- Periksa seluruh lokasi konten terkait pada halaman detail produk Kios Q.
+- Pastikan tidak ada teks lama yang tertinggal atau duplikasi konten.
+- Pertahankan struktur komponen serta keterkaitan data CMS.
+- Pertahankan responsivitas halaman.
+- Pertahankan fungsi seluruh komponen interaktif.
+
+DILARANG:
+- Mengubah desain UI/UX.
+- Mengubah layout, ukuran kartu, spacing, warna, tipografi, ikon, ilustrasi, atau animasi.
+- Mengubah header, footer, navigasi, maupun halaman produk lain.
+- Mengubah struktur database atau skema CMS.
+- Mengubah fitur, alur bisnis, API, maupun konfigurasi perangkat.
+- Menambahkan klaim integrasi atau kemampuan biometrik yang belum terverifikasi.
+- Melakukan refactoring di luar kebutuhan revisi konten.
+
+### 7. TECHNICAL IMPLEMENTATION
+
+Sebelum melakukan perubahan:
+
+1. Identifikasi route halaman detail produk TARAMEDIC Kios Q.
+2. Temukan sumber konten aktual, termasuk konfigurasi CMS apabila digunakan.
+3. Identifikasi komponen yang menampilkan headline, deskripsi, fitur, alur penggunaan, dan CTA.
+4. Periksa apakah konten berasal dari database, konfigurasi statis, atau komponen langsung.
+5. Lakukan perubahan pada sumber data yang benar agar tidak terjadi duplikasi konten.
+
+Jangan membuat halaman atau komponen baru apabila komponen yang ada sudah dapat digunakan.
+
+### 8. QUALITY CONTROL
+
+Setelah implementasi, lakukan pemeriksaan:
+
+- [ ] Label produk sesuai naskah final.
+- [ ] Nama TARAMEDIC Kios Q tetap konsisten.
+- [ ] Headline dan deskripsi sesuai naskah final.
+- [ ] Enam fitur tampil sesuai urutan.
+- [ ] Nama dan deskripsi setiap fitur tidak berubah.
+- [ ] Lima tahapan alur penggunaan tampil sesuai urutan.
+- [ ] Tidak ada klaim verifikasi biometrik yang belum didukung.
+- [ ] CTA tampil dengan label yang benar.
+- [ ] Tidak ada teks lama atau duplikasi.
+- [ ] Tampilan desktop dan mobile tetap normal.
+- [ ] Seluruh fungsi halaman tetap berjalan.
+- [ ] Tidak ada perubahan pada halaman lain.
+
+### 9. FINAL REPORT
+
+Setelah selesai, berikan laporan singkat berisi:
+
+1. File atau komponen yang diperbarui.
+2. Sumber konten yang diubah (CMS, konfigurasi, atau komponen).
+3. Daftar bagian yang berhasil diperbarui.
+4. Hasil pemeriksaan desktop dan mobile.
+5. Hasil pengujian fungsi CTA.
+6. Klaim atau fitur yang masih memerlukan verifikasi teknis.
+
+Jika ada fitur perangkat yang belum dapat diverifikasi, jangan mengarang status implementasinya. Tandai sebagai **Perlu Verifikasi**.
+
+### FINAL INSTRUCTION
+
+Implementasikan naskah final secara konsisten dan presisi.
+
+**Jangan melakukan improvisasi copywriting. Jangan memperluas ruang lingkup pekerjaan. Jangan mengubah desain yang sudah ada.**
+
+Prioritas utama adalah akurasi konten, konsistensi informasi, dan tidak adanya regresi pada halaman produk TARAMEDIC Kios Q.

@@ -1,0 +1,250 @@
+# FINAL TASK — PERMANENT REMOVAL OF UNWANTED HOMEPAGE SECTIONS
+## TARAMEDIC PUBLIC WEBSITE & CMS
+
+Lakukan penghapusan permanen terhadap TIGA section pada homepage website publik TARAMEDIC beserta seluruh komponen pengelolaan kontennya di CMS.
+
+Penghapusan harus dilakukan secara menyeluruh pada frontend, CMS, backend, konfigurasi, dan database khusus section terkait setelah audit dependensi.
+
+---
+
+# 1. SECTION YANG HARUS DIHAPUS
+
+## A. KEY FEATURES — KAPABILITAS LINTAS MODUL
+
+Hapus seluruh section yang memiliki konten:
+
+- Eyebrow: KEY FEATURES
+- Heading: Kapabilitas Lintas Modul
+- Deskripsi: Area kapabilitas untuk dibahas bersama. Ketersediaan dan konfigurasi dikonfirmasi melalui konsultasi.
+- Link: Lihat fitur utama.
+
+Hapus seluruh sembilan item fitur:
+
+01. Integrated Patient Journey
+02. Clinical Workspace
+03. Electronic Medical Records
+04. Queue Management
+05. Diagnostic Workflow
+06. Pharmacy Workflow
+07. Inventory & Procurement
+08. Approval & RBAC
+09. Operational Reporting
+
+Hapus seluruh elemen pendukung, termasuk:
+- Container dan grid fitur.
+- Nomor urutan fitur.
+- Heading dan deskripsi setiap fitur.
+- Styling dan divider khusus section.
+- Link navigasi yang hanya digunakan section ini.
+
+## B. TRUSTED TECHNOLOGY. BETTER HEALTHCARE
+
+Hapus seluruh section yang memiliki konten:
+
+- Eyebrow: TRUSTED TECHNOLOGY. BETTER HEALTHCARE.
+- Headline: "Kami percaya teknologi yang baik adalah penyeimbang antara kualitas pelayanan pasien dan kelancaran operasional klinik."
+
+Hapus seluruh:
+- Text container.
+- Typography dan styling khusus.
+- Spacing dan divider section.
+- Komponen visual pendukung.
+
+Pastikan tidak ada sisa ruang kosong pada posisi section sebelumnya.
+
+## C. OVERVIEW TARAMEDIC
+
+Hapus seluruh section yang memiliki konten:
+
+- Eyebrow: OVERVIEW TARAMEDIC.
+- Heading: "Sistem Terintegrasi untuk Pengelolaan Klinik yang Lebih Optimal".
+- Deskripsi pengenalan sistem TARAMEDIC.
+- Gambar ilustrasi kantor/resepsionis TARAMEDIC.
+- Daftar tiga keunggulan dengan ikon shield/check:
+  1. Pengelolaan administrasi dan data pasien secara terpusat.
+  2. Integrasi alur pelayanan medis dan rekam medis elektronik.
+  3. Pengelolaan farmasi, persediaan, transaksi, dan operasional klinik.
+- Tombol: Kenali Solusi TARAMEDIC.
+
+Hapus seluruh:
+- Image container.
+- Content container.
+- Komponen daftar keunggulan.
+- Button dan navigasi khusus section.
+- Styling, layout, dan konfigurasi khusus section.
+
+---
+
+# 2. PENGHAPUSAN PADA CMS
+
+Lakukan audit terhadap CMS dan hapus seluruh pengelolaan konten yang secara eksklusif digunakan oleh ketiga section tersebut.
+
+Cakupan:
+
+- Menu dan submenu pengelolaan section.
+- Form CRUD.
+- Editor teks dan deskripsi.
+- Upload dan pengaturan gambar khusus.
+- Konfigurasi urutan section.
+- Pengaturan visibility.
+- Referensi section dalam homepage content management.
+- API dan service khusus pengelolaan section.
+
+Pastikan administrator CMS tidak lagi dapat mengedit, mengaktifkan, menambahkan, atau memunculkan kembali ketiga section tersebut melalui CMS.
+
+Jangan menghapus menu atau fungsi CMS yang digunakan oleh section lain.
+
+---
+
+# 3. FRONTEND & SOURCE CODE CLEANUP
+
+Lakukan audit terhadap seluruh implementasi frontend.
+
+Hapus:
+
+- Komponen React khusus ketiga section.
+- Import dan dependency yang hanya digunakan section tersebut.
+- State, props, hooks, dan konfigurasi yang tidak lagi diperlukan.
+- CSS dan styling khusus.
+- Asset gambar yang hanya digunakan oleh section tersebut.
+- Referensi section dalam homepage composition.
+- Conditional rendering dan konfigurasi visibility yang sudah tidak relevan.
+
+Pastikan tidak ada dead code, orphan component, atau unused asset yang tertinggal.
+
+Jangan menghapus shared component atau library yang masih digunakan bagian website lainnya.
+
+---
+
+# 4. BACKEND & DATABASE CLEANUP
+
+Audit seluruh backend dan struktur database yang berhubungan dengan ketiga section.
+
+Identifikasi:
+
+- Tabel CMS.
+- Kolom dan field konten.
+- Record konfigurasi.
+- API endpoint.
+- Backend service.
+- Validasi dan relasi data.
+
+Ketentuan:
+
+1. Hapus endpoint dan service yang secara eksklusif digunakan ketiga section.
+2. Hapus record konten khusus ketiga section.
+3. Hapus tabel atau kolom yang memang tidak memiliki fungsi lain setelah audit dependensi.
+4. Jika diperlukan migrasi database, gunakan migrasi yang aman dan dapat diaudit.
+5. Jangan melakukan destructive migration terhadap data yang masih digunakan fitur lain.
+6. Jangan mengubah struktur database atau API shared yang masih digunakan modul lainnya.
+
+---
+
+# 5. HOMEPAGE LAYOUT RECONSTRUCTION
+
+Setelah ketiga section dihapus, lakukan penyesuaian struktur homepage.
+
+Ketentuan:
+
+- Rapikan urutan section yang tersisa.
+- Sesuaikan vertical spacing antar-section.
+- Hilangkan blank space bekas section.
+- Hilangkan divider yang tidak lagi memiliki fungsi.
+- Pastikan tidak ada layout gap atau container kosong.
+- Pastikan seluruh section yang tersisa tetap memiliki alignment konsisten.
+- Pertahankan navigasi dan routing website.
+- Jangan mengubah konten section lain di luar ruang lingkup pekerjaan ini.
+
+Homepage harus tetap memiliki komposisi visual yang utuh dan proporsional setelah penghapusan.
+
+---
+
+# 6. SECURITY & REGRESSION TESTING
+
+Lakukan pengujian menyeluruh setelah implementasi.
+
+## Website Publik
+- Ketiga section tidak muncul lagi.
+- Tidak ada konten lama yang tertinggal.
+- Tidak ada broken layout.
+- Tidak ada broken image.
+- Tidak ada console error.
+- Tidak ada blank space bekas section.
+
+## CMS
+- Tidak ada menu pengelolaan ketiga section.
+- Tidak ada form CRUD yang masih mengarah ke section tersebut.
+- Tidak ada konfigurasi yang dapat mengaktifkan kembali section.
+- Fungsi CMS lainnya tetap berjalan normal.
+
+## Backend & Database
+- Tidak ada orphan endpoint.
+- Tidak ada unused data khusus section.
+- Tidak ada broken dependency.
+- Tidak ada error akibat migrasi database.
+
+## Deployment
+- Verifikasi setelah refresh.
+- Verifikasi setelah logout dan login kembali ke CMS.
+- Verifikasi setelah deployment ulang.
+- Pastikan perubahan berlaku pada environment yang benar dan tidak hanya pada Development jika targetnya Production.
+
+---
+
+# 7. ACCEPTANCE CRITERIA
+
+Pekerjaan dinyatakan selesai apabila:
+
+1. Tiga section telah dihapus secara permanen.
+2. Seluruh konten dan elemen visual terkait telah dihapus.
+3. Pengelolaan ketiga section telah dihapus dari CMS.
+4. Frontend tidak lagi memiliki komponen khusus yang tidak digunakan.
+5. Backend tidak lagi memiliki service eksklusif yang tidak digunakan.
+6. Database telah dibersihkan secara aman apabila memang terdapat struktur khusus.
+7. Homepage telah dirapikan tanpa menyisakan ruang kosong.
+8. Section website lainnya tetap berfungsi normal.
+9. CMS tetap dapat digunakan tanpa regresi.
+10. Hasil telah diverifikasi melalui browser dan pengujian teknis.
+
+---
+
+# 8. IMPLEMENTATION REPORT
+
+Setelah pekerjaan selesai, berikan laporan implementasi yang mencakup:
+
+| Komponen | Laporan |
+|---|---|
+| Website | Section dan komponen yang dihapus |
+| CMS | Menu, form, dan konfigurasi yang dihapus |
+| Frontend | File yang dihapus dan dimodifikasi |
+| Backend | API dan service yang dihapus |
+| Database | Tabel, kolom, dan record yang dibersihkan |
+| Testing | Hasil verifikasi dan regression testing |
+| Deployment | Environment yang sudah diperbarui |
+
+Jika terdapat komponen yang masih digunakan bagian lain, jangan menghapusnya. Jelaskan dependensinya dalam laporan.
+
+---
+
+# FINAL INSTRUCTION
+
+Laksanakan penghapusan secara menyeluruh dan permanen.
+
+JANGAN:
+- Hanya menyembunyikan section menggunakan CSS display:none.
+- Hanya menghapus tampilan frontend.
+- Hanya menonaktifkan visibility di CMS.
+- Menghapus shared component yang masih digunakan.
+- Mengubah section homepage lain yang tidak termasuk permintaan.
+- Melakukan penghapusan database tanpa audit dependensi.
+
+Lakukan audit source code terlebih dahulu, kemudian implementasikan penghapusan secara terstruktur.
+
+Jangan berhenti pada analisis atau memberikan rekomendasi saja. Selesaikan perubahan pada seluruh komponen yang relevan, lakukan pengujian, dan berikan laporan hasil implementasi.
+
+**SCOPE FINAL:**
+- Key Features — Kapabilitas Lintas Modul.
+- Trusted Technology. Better Healthcare.
+- Overview TARAMEDIC.
+
+Ketiga section tersebut harus hilang secara permanen dari website publik dan CMS TARAMEDIC.

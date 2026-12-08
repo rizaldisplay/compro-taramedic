@@ -1,0 +1,75 @@
+# REVISI COPYWRITING — SECTION FITUR & MODUL TARAMEDIC
+
+Lakukan revisi redaksi pada area header section **Fitur & Modul TARAMEDIC** berdasarkan screenshot referensi yang diberikan.
+
+## 1. REDAKSI FINAL
+
+Ganti seluruh redaksi lama dengan:
+
+**EYEBROW:**
+FITUR MODUL TARAMEDIC
+
+**HEADLINE:**
+Ekosistem Modul Klinik Terintegrasi
+
+**DESKRIPSI:**
+TARAMEDIC menghadirkan ekosistem modul digital untuk mendukung pengelolaan administrasi, pelayanan medis, rekam medis elektronik, farmasi, serta operasional klinik. Pengembangan modul berlangsung secara berkelanjutan mengikuti kebutuhan layanan kesehatan.
+
+## 2. ATURAN EDITORIAL WAJIB
+
+Patuhi standar editorial TARAMEDIC:
+
+- Dilarang menggunakan kata sambung pada judul dan headline.
+- Hindari kata "dan", "untuk", "dengan", "serta", dan "hingga" pada judul.
+- Dilarang menggunakan simbol "&" pada judul.
+- Hindari headline yang terlalu generik, ambigu, atau repetitif.
+- Hindari klaim bahwa seluruh modul sudah lengkap atau final.
+- Gunakan bahasa Indonesia profesional, natural, informatif, dan berorientasi pada produk.
+- Jangan menggunakan sapaan langsung "Anda".
+- Jangan menggunakan frasa "klinik Anda".
+
+Catatan: aturan larangan kata sambung berlaku pada judul dan headline, bukan berarti seluruh kata tersebut dilarang dalam paragraf deskripsi.
+
+## 3. KETENTUAN DESAIN
+
+Pertahankan desain visual yang sudah ada.
+
+Jangan mengubah:
+- Posisi section.
+- Alignment headline.
+- Ukuran dan jenis font.
+- Warna cyan dan navy.
+- Jarak antar elemen.
+- Ukuran container.
+- Tab kategori modul.
+- Ikon kategori.
+- Struktur konten di bawah header.
+- Responsivitas desktop dan mobile.
+
+Pastikan headline baru tetap proporsional, memiliki hierarki visual yang jelas, dan tidak menyebabkan perubahan layout yang tidak diperlukan.
+
+## 4. BATASAN IMPLEMENTASI
+
+- Fokus hanya pada copywriting header section Fitur & Modul TARAMEDIC.
+- Jangan mengubah isi tab kategori.
+- Jangan mengubah daftar modul.
+- Jangan mengubah routing.
+- Jangan mengubah CMS atau komponen lain yang tidak terkait, kecuali sumber konten header memang dikelola melalui CMS.
+- Pastikan teks baru tampil konsisten pada seluruh breakpoint.
+
+## 5. FINAL VERIFICATION
+
+Setelah implementasi:
+
+1. Periksa tampilan desktop.
+2. Periksa tampilan tablet.
+3. Periksa tampilan mobile.
+4. Pastikan tidak ada teks terpotong.
+5. Pastikan tidak ada perubahan pada komponen lain.
+6. Pastikan seluruh redaksi sesuai aturan editorial TARAMEDIC.
+
+**INSTRUKSI AKHIR:**
+
+Implementasikan redaksi final di atas secara langsung. Jangan membuat alternatif copywriting baru, jangan mengubah desain yang sudah disetujui, dan jangan memperluas ruang lingkup pekerjaan.
+
+Hasil akhir harus identik dengan desain sebelumnya, hanya menggunakan redaksi yang telah ditetapkan.

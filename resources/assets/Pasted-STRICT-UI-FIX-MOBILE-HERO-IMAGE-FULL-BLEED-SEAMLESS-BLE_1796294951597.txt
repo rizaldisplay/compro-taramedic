@@ -1,0 +1,94 @@
+STRICT UI FIX — MOBILE HERO IMAGE FULL-BLEED & SEAMLESS BLENDING
+
+TARGET: Halaman Tentang Kami — Hero Section versi mobile.
+
+Gunakan screenshot terbaru sebagai acuan utama. Lakukan perbaikan pada ukuran ilustrasi dan transisi gambar dengan background Hero.
+
+1. WAJIB FULL-WIDTH
+
+Masalah saat ini: gambar masih dibatasi container sehingga tidak memenuhi lebar layar.
+
+Perbaikan:
+
+- Buat wrapper ilustrasi menggunakan pendekatan full-bleed dengan lebar viewport 100vw.
+- Lepaskan gambar dari pembatas max-width container konten.
+- Hilangkan margin dan padding horizontal pada wrapper gambar.
+- Gambar harus membentang dari ujung kiri sampai ujung kanan layar.
+- Perbesar gambar secara proporsional agar visual utama tampil dominan.
+- Jangan mendistorsi rasio gambar.
+- Gunakan object-fit dan object-position sesuai komposisi ilustrasi.
+
+2. HILANGKAN BATAS POTONGAN GAMBAR (AREA YANG DILINGKARI MERAH)
+
+Masalah saat ini: bagian atas gambar terlihat seperti persegi panjang yang ditempel di bawah tombol.
+
+WAJIB perbaiki:
+
+- Hilangkan garis batas horizontal yang terlihat pada pertemuan gambar dan background Hero.
+- Jangan biarkan gambar memiliki tampilan seperti kartu atau kotak terpisah.
+- Samakan warna background wrapper gambar dengan background Hero existing.
+- Jika asset memiliki background raster yang berbeda, gunakan teknik CSS mask-image dengan linear-gradient pada sisi atas untuk menghasilkan transisi visual yang halus.
+- Jika asset memiliki ruang kosong atau padding internal, sesuaikan cropping agar area kosong tersebut tidak terlihat.
+- Pastikan transisi tidak menghilangkan bagian kepala, wajah, atau objek utama ilustrasi.
+
+3. SEAMLESS BACKGROUND TRANSITION
+
+Gunakan prinsip seamless blending:
+
+- Background Hero dan area ilustrasi harus terlihat sebagai satu bidang visual.
+- Tidak boleh ada garis, kotak, atau perubahan warna mendadak.
+- Hindari pemisahan gambar menggunakan card, border, atau shadow.
+- Atur jarak antara tombol kedua dan ilustrasi secara proporsional.
+- Ilustrasi harus terlihat muncul secara natural dari background Hero.
+
+4. KOMPOSISI FINAL
+
+Urutan elemen tetap:
+
+1. Label Tentang Kami.
+2. Headline.
+3. Deskripsi.
+4. Tombol Kenali Lebih Dekat.
+5. Tombol Jadwalkan Demo.
+6. Ilustrasi Hero full-width.
+7. Navigasi tab Cerita dan section lainnya.
+
+Jangan mengubah urutan ini.
+
+5. TEKNIS IMPLEMENTASI
+
+- Periksa asset gambar Hero existing dan identifikasi apakah background gambar menyatu dengan file atau menggunakan background terpisah.
+- Gunakan CSS full-bleed wrapper, overflow hidden, object-fit, object-position, dan mask-image jika diperlukan.
+- Jangan menggunakan mix-blend-mode secara sembarangan karena dapat mengubah warna ilustrasi.
+- Hindari penggunaan transform scale berlebihan yang memotong objek utama.
+- Pastikan background Hero dan background area gambar memiliki warna yang konsisten.
+
+6. BATASAN
+
+- Mobile only.
+- Jangan mengubah desktop.
+- Jangan mengganti asset ilustrasi.
+- Jangan mengubah copywriting.
+- Jangan mengubah tombol, header, dan navigasi.
+- Jangan mengubah section lain.
+- Jangan melakukan redesign di luar instruksi.
+
+7. FINAL QUALITY CONTROL
+
+Ambil screenshot ulang pada viewport smartphone dan pastikan:
+
+- Gambar benar-benar full-width.
+- Ilustrasi terlihat lebih besar dan proporsional.
+- Tidak ada margin putih kiri dan kanan.
+- Tidak ada batas kotak pada bagian atas gambar.
+- Tidak ada perbedaan warna background yang mencolok.
+- Tidak ada objek utama yang terpotong.
+- Sambungan tombol, gambar, dan navigasi terlihat natural.
+
+FINAL DIRECTIVE:
+
+JANGAN HANYA MEMPERBESAR GAMBAR.
+
+PERBAIKI JUGA CARA GAMBAR MENYATU DENGAN BACKGROUND HERO.
+
+HASIL AKHIR HARUS TERLIHAT SEPERTI SATU KOMPOSISI DESAIN YANG UTUH, BUKAN TEKS, TOMBOL, DAN GAMBAR YANG DITEMPEL SECARA TERPISAH.

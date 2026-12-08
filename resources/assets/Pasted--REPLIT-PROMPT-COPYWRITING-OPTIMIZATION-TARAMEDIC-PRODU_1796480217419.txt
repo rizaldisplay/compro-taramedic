@@ -1,0 +1,78 @@
+# REPLIT PROMPT — COPYWRITING OPTIMIZATION
+## TARAMEDIC PRODUCT PREVIEW INFORMATION PANELS
+
+### OBJECTIVE
+Lakukan penyederhanaan redaksi pada tiga panel informasi di halaman Produk TARAMEDIC.
+
+Fokus hanya pada copywriting, panjang teks, dan keterbacaan. Pertahankan desain UI/UX existing.
+
+### 1. PREVIEW INTERAKTIF TARAMEDIC
+
+Heading:
+Preview Interaktif TARAMEDIC
+
+Badge:
+PRODUCT PREVIEW
+
+Description:
+Tampilan berasal dari sistem TARAMEDIC yang telah dikembangkan dan disajikan dalam preview interaktif untuk eksplorasi fitur dan pengalaman penggunaan.
+
+### 2. INFORMASI HAK AKSES
+
+Heading:
+Informasi Hak Akses
+
+Badge:
+SUPER ADMIN
+
+Description:
+Preview menggunakan konfigurasi Super Admin untuk menampilkan seluruh modul. Pada penggunaan operasional, akses disesuaikan dengan role dan permission masing-masing pengguna.
+
+### 3. PERLINDUNGAN KEKAYAAN INTELEKTUAL
+
+Heading:
+Perlindungan Kekayaan Intelektual
+
+Description:
+Seluruh desain UI/UX, elemen visual, aset grafis, dan komponen perangkat lunak TARAMEDIC merupakan karya yang dilindungi oleh ketentuan kekayaan intelektual.
+
+Emphasized Warning:
+DILARANG KERAS menyalin, menggandakan, memodifikasi, atau meniru tanpa izin tertulis dari pemegang hak.
+
+---
+
+### UI/UX REQUIREMENTS
+
+1. Pertahankan ketiga panel informasi.
+2. Jangan mengubah urutan panel.
+3. Jangan mengubah struktur layout existing.
+4. Pertahankan ikon, badge, warna, border, dan identitas visual TARAMEDIC.
+5. Pertahankan warna cyan #01A5D0 dan navy.
+6. Pada panel HAKI, pertahankan penekanan visual pada kalimat DILARANG KERAS.
+7. Hilangkan paragraf tambahan yang tidak terdapat dalam redaksi final.
+8. Pastikan teks tidak terlalu padat, nyaman dibaca, dan memiliki jarak antarparagraf yang proporsional.
+9. Pastikan seluruh panel responsif pada desktop, tablet, dan mobile.
+
+### STRICT SCOPE — WAJIB DIPATUHI
+
+HANYA revisi teks pada tiga panel informasi tersebut.
+
+DILARANG:
+- Mengubah desain halaman Produk lainnya.
+- Mengubah navbar, hero, kategori modul, atau screenshot preview.
+- Mengubah komponen navigasi.
+- Mengubah business logic, database, routing, maupun permission.
+- Menambahkan panel, badge, atau informasi baru.
+- Membuat desain ulang atau mockup baru.
+- Mengubah fitur interaktif yang sudah berjalan.
+
+### QUALITY CONTROL
+
+Setelah implementasi:
+- Verifikasi ketiga redaksi sesuai teks final tanpa perubahan.
+- Pastikan tidak ada teks lama yang tertinggal.
+- Periksa keterbacaan desktop dan mobile.
+- Pastikan tidak terjadi overflow atau layout shift.
+
+**FINAL INSTRUCTION:**
+Implementasikan perubahan secara minimal dan terisolasi. Prioritaskan akurasi redaksi, keterbacaan, dan konsistensi desain existing. Jangan melakukan perubahan di luar ruang lingkup yang ditentukan.

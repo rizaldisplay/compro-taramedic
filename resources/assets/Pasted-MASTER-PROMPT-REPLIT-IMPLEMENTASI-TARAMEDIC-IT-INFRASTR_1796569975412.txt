@@ -1,0 +1,507 @@
+MASTER PROMPT REPLIT
+
+IMPLEMENTASI TARAMEDIC IT INFRASTRUCTURE
+
+PORTFOLIO PRODUCT & SERVICE EXPANSION
+
+1. OBJECTIVE
+
+Tambahkan lini produk dan layanan baru bernama:
+
+TARAMEDIC IT Infrastructure
+
+Tagline:
+Network, Server & IT Infrastructure Solutions
+
+Produk ini merupakan lini layanan ketiga dalam portfolio website TARAMEDIC, berdampingan dengan:
+
+1. TARAMEDIC Clinic — Software
+2. TARAMEDIC Kios Q — Hardware
+3. TARAMEDIC IT Infrastructure — IT Services
+
+Implementasikan penambahan ini secara konsisten dengan design system, gaya visual, typography, warna, spacing, serta struktur komponen website yang sudah berjalan.
+
+Pekerjaan mencakup:
+
+- Penambahan kartu portfolio IT Infrastructure.
+- Pembuatan halaman detail IT Infrastructure.
+- Penambahan kategori layanan.
+- Penambahan bagian brand teknologi pendukung.
+- Penambahan alur pengerjaan layanan.
+- Penambahan CTA konsultasi.
+
+2. SCOPE LOCK
+
+Lakukan implementasi hanya pada area yang berkaitan dengan penambahan TARAMEDIC IT Infrastructure.
+
+DILARANG:
+
+- Mengubah desain TARAMEDIC Clinic.
+- Mengubah desain TARAMEDIC Kios Q.
+- Mengubah spesifikasi teknis Kios Q.
+- Melakukan redesign seluruh homepage.
+- Mengubah header, footer, atau navigasi global tanpa kebutuhan implementasi.
+- Mengubah struktur halaman lain yang tidak berkaitan.
+- Menghapus konten yang sudah tersedia.
+- Mengubah design system global.
+
+Pertahankan seluruh fitur existing.
+
+---
+
+PART A — PORTFOLIO PRODUCT
+
+3. PENAMBAHAN KARTU PORTFOLIO
+
+Pada section portfolio produk yang saat ini menampilkan:
+
+- TARAMEDIC Clinic.
+- TARAMEDIC Kios Q.
+
+Tambahkan satu kartu baru:
+
+TARAMEDIC IT Infrastructure
+
+Kategori:
+IT SERVICES
+
+Headline:
+Network, Server & IT Infrastructure Solutions
+
+Deskripsi:
+
+Layanan perencanaan, pengadaan, instalasi, konfigurasi, integrasi, serta pemeliharaan infrastruktur teknologi informasi untuk mendukung kebutuhan operasional fasilitas kesehatan, perkantoran, dan organisasi.
+
+Ringkasan cakupan:
+
+- Network Infrastructure
+- Server Infrastructure
+- Structured Cabling
+- Wireless Networking
+- Security & Surveillance
+- Telecommunication System
+
+CTA:
+Pelajari Layanan
+
+Arahkan CTA ke halaman detail TARAMEDIC IT Infrastructure.
+
+4. DESIGN REQUIREMENTS
+
+Pertahankan karakter visual kartu portfolio existing.
+
+Ketentuan:
+
+- Gunakan komposisi kartu yang sama dengan produk sebelumnya.
+- Pertahankan ukuran typography.
+- Pertahankan border, radius, shadow, dan spacing.
+- Gunakan badge kategori IT SERVICES.
+- Gunakan ilustrasi atau visual infrastruktur jaringan profesional.
+- Jangan menggunakan gambar stok yang tidak relevan.
+- Jangan mengubah kartu produk existing.
+
+Desktop:
+Gunakan layout tiga kolom apabila ruang tersedia.
+
+Tablet:
+Gunakan dua kolom dengan penyesuaian proporsional.
+
+Mobile:
+Gunakan satu kolom.
+
+Pastikan ketiga produk mempunyai tinggi dan alignment yang konsisten.
+
+---
+
+PART B — DETAIL PAGE
+
+5. HERO SECTION
+
+Buat halaman detail dengan nama:
+
+TARAMEDIC IT Infrastructure
+
+Eyebrow:
+IT INFRASTRUCTURE SERVICES
+
+Headline:
+Integrated Network, Server & Technology Infrastructure Solutions
+
+Deskripsi:
+
+Solusi infrastruktur teknologi informasi mulai dari perencanaan, instalasi, konfigurasi, hingga pemeliharaan sistem jaringan, server, dan perangkat komunikasi untuk mendukung kebutuhan operasional bisnis dan fasilitas kesehatan.
+
+CTA utama:
+Konsultasikan Kebutuhan
+
+CTA sekunder:
+Jelajahi Layanan
+
+Visual hero:
+Gunakan ilustrasi atau foto realistis infrastruktur IT enterprise yang menampilkan:
+
+- Server rack.
+- Network switch.
+- Router.
+- Patch panel.
+- Structured cabling.
+- Infrastruktur jaringan profesional.
+
+Gunakan gaya visual modern, clean, premium, dan konsisten dengan identitas TARAMEDIC.
+
+Jangan menampilkan ilustrasi yang terlalu ramai.
+
+---
+
+PART C — SERVICE CATEGORIES
+
+6. KATEGORI LAYANAN
+
+Buat section:
+
+Headline:
+Solusi Infrastruktur Teknologi Informasi
+
+Supporting text:
+Layanan terpadu untuk perencanaan, pembangunan, konfigurasi, serta pemeliharaan infrastruktur teknologi informasi.
+
+Tampilkan tujuh kategori layanan berikut.
+
+01. NETWORK INFRASTRUCTURE
+
+Deskripsi:
+Perencanaan, instalasi, dan konfigurasi jaringan komputer untuk mendukung konektivitas serta komunikasi data.
+
+Cakupan:
+
+- Router & Network Switch Installation
+- MikroTik Configuration
+- Cisco Networking
+- Routing & Switching
+- Firewall Configuration
+- Network Management
+- Bandwidth Management
+
+02. SERVER INFRASTRUCTURE
+
+Deskripsi:
+Penyediaan dan konfigurasi infrastruktur server untuk mendukung pengelolaan sistem, aplikasi, serta penyimpanan data.
+
+Cakupan:
+
+- Physical Server Installation
+- Windows Server Installation
+- Linux Server Installation
+- VMware Configuration
+- Proxmox Virtualization
+- NAS / Storage Configuration
+- Server Backup & Management
+
+03. STRUCTURED CABLING
+
+Deskripsi:
+Pembangunan infrastruktur perkabelan terstruktur untuk mendukung jaringan komunikasi dan transmisi data.
+
+Cakupan:
+
+- LAN / UTP Cabling Installation
+- Fiber Optic Installation
+- Patch Panel Installation
+- Network Rack Installation
+- Cable Termination
+- Cable Labeling
+- Cable Management
+
+04. WIRELESS NETWORKING
+
+Deskripsi:
+Penyediaan dan konfigurasi jaringan nirkabel untuk kebutuhan konektivitas di lingkungan perkantoran dan fasilitas kesehatan.
+
+Cakupan:
+
+- Wi-Fi Installation
+- Access Point Installation
+- Wireless Controller Configuration
+- Guest Wi-Fi Configuration
+- Wireless Network Management
+- Wi-Fi Coverage Optimization
+
+05. SECURITY & SURVEILLANCE
+
+Deskripsi:
+Instalasi sistem pengawasan serta konfigurasi keamanan untuk mendukung perlindungan infrastruktur dan lingkungan operasional.
+
+Cakupan:
+
+- CCTV Installation
+- IP Camera Configuration
+- DVR / NVR Installation
+- Remote Surveillance
+- Network Security
+- Firewall Security Configuration
+
+06. TELECOMMUNICATION SYSTEM
+
+Deskripsi:
+Penyediaan dan konfigurasi infrastruktur komunikasi internal untuk mendukung kebutuhan komunikasi organisasi dan perkantoran.
+
+Cakupan:
+
+- PABX Installation
+- IP-PBX Configuration
+- IP Phone Installation
+- Office Telephone System
+- Extension Configuration
+- Internal Communication Network
+
+07. IT MAINTENANCE & SUPPORT
+
+Deskripsi:
+Pemeliharaan, pemeriksaan, dan dukungan teknis untuk menjaga stabilitas serta kinerja infrastruktur teknologi informasi.
+
+Cakupan:
+
+- Network Troubleshooting
+- Infrastructure Maintenance
+- Network Assessment
+- Network Performance Optimization
+- IT Technical Support
+- Infrastructure Relocation
+
+7. DESAIN KATEGORI LAYANAN
+
+Tampilkan tujuh kategori menggunakan card grid.
+
+Desktop:
+
+- Tiga kolom.
+- Kategori ketujuh menempati posisi yang proporsional.
+
+Tablet:
+
+- Dua kolom.
+
+Mobile:
+
+- Satu kolom.
+
+Setiap card berisi:
+
+1. Ikon atau ilustrasi kategori.
+2. Nomor kategori.
+3. Nama layanan.
+4. Deskripsi singkat.
+5. Daftar cakupan pekerjaan.
+
+Gunakan ikon Lucide yang sesuai dan konsisten.
+
+Hindari penggunaan ikon dekoratif yang tidak memiliki relevansi.
+
+---
+
+PART D — TECHNOLOGY ECOSYSTEM
+
+8. BRAND & TECHNOLOGY ECOSYSTEM
+
+Tambahkan section:
+
+Headline:
+Technology Ecosystem
+
+Supporting text:
+Dukungan teknologi dari berbagai platform dan produsen perangkat untuk memenuhi kebutuhan infrastruktur jaringan, server, dan komunikasi.
+
+Kelompok brand:
+
+NETWORK & CONNECTIVITY:
+
+- MikroTik
+- Cisco
+- Ubiquiti
+
+SERVER & COMPUTING:
+
+- Dell Technologies
+- HPE
+- Lenovo
+
+VIRTUALIZATION:
+
+- VMware
+- Proxmox
+
+SECURITY & SURVEILLANCE:
+
+- Hikvision
+- Dahua
+
+Ketentuan:
+
+- Gunakan logo resmi jika aset tersedia.
+- Pertahankan proporsi logo asli.
+- Jangan mengubah warna logo resmi.
+- Jangan membuat logo tiruan.
+- Jangan menggunakan logo jika aset tidak tersedia atau tidak dapat diverifikasi.
+- Jangan menyatakan perusahaan sebagai authorized partner, certified partner, atau reseller resmi tanpa bukti kemitraan.
+
+Tampilkan brand sebagai teknologi yang dapat didukung, bukan sebagai klaim kemitraan resmi.
+
+---
+
+PART E — SERVICE WORKFLOW
+
+9. ALUR PENGERJAAN
+
+Buat section:
+
+Headline:
+Proses Implementasi Infrastruktur
+
+Supporting text:
+Setiap pekerjaan dilaksanakan melalui tahapan terstruktur untuk memastikan kesesuaian kebutuhan, kesiapan infrastruktur, dan hasil implementasi.
+
+Tampilkan enam tahap:
+
+1. Consultation & Requirement
+
+Identifikasi kebutuhan teknologi, ruang lingkup pekerjaan, dan target implementasi.
+
+2. Site Survey & Assessment
+
+Pemeriksaan kondisi lokasi, infrastruktur eksisting, dan kebutuhan perangkat.
+
+3. Solution Design & Planning
+
+Penyusunan desain teknis, topologi jaringan, spesifikasi perangkat, dan rencana implementasi.
+
+4. Installation & Configuration
+
+Pelaksanaan instalasi perangkat, penarikan kabel, konfigurasi jaringan, dan integrasi sistem.
+
+5. Testing & Commissioning
+
+Pengujian konektivitas, fungsi perangkat, stabilitas jaringan, serta dokumentasi hasil pekerjaan.
+
+6. Maintenance & Support
+
+Pemeliharaan berkala, troubleshooting, dan dukungan teknis berdasarkan ruang lingkup kontrak.
+
+Gunakan timeline atau step-based layout yang profesional dan responsif.
+
+---
+
+PART F — TARGET INDUSTRIES
+
+10. SEKTOR LAYANAN
+
+Tambahkan section target implementasi:
+
+Headline:
+Solusi untuk Berbagai Sektor
+
+Kategori:
+
+- Healthcare Facilities
+- Corporate Offices
+- Commercial Buildings
+- Educational Institutions
+- Business Organizations
+
+Deskripsi:
+Solusi infrastruktur teknologi informasi yang dapat disesuaikan dengan kebutuhan operasional berbagai sektor industri.
+
+Gunakan ilustrasi atau ikon sederhana. Hindari klaim bahwa seluruh sektor sudah menjadi pelanggan.
+
+---
+
+PART G — CTA
+
+11. FINAL CTA SECTION
+
+Headline:
+Bangun Infrastruktur IT yang Andal dan Terintegrasi
+
+Deskripsi:
+Diskusikan kebutuhan jaringan, server, serta infrastruktur teknologi informasi untuk mendukung operasional organisasi.
+
+CTA utama:
+Konsultasikan Kebutuhan
+
+CTA diarahkan ke mekanisme kontak atau konsultasi yang sudah tersedia pada website.
+
+Jangan membuat nomor WhatsApp, email, atau alamat kontak baru.
+
+Gunakan kontak existing dari website.
+
+---
+
+PART H — TECHNICAL IMPLEMENTATION
+
+12. IMPLEMENTATION REQUIREMENTS
+
+Sebelum melakukan perubahan:
+
+1. Audit struktur project.
+2. Temukan section portfolio produk existing.
+3. Identifikasi pola routing halaman detail produk.
+4. Periksa komponen card dan design system existing.
+5. Gunakan kembali komponen yang tersedia.
+6. Implementasikan halaman detail dengan struktur yang konsisten.
+
+Ketentuan teknis:
+
+- Gunakan TypeScript sesuai stack project.
+- Reuse existing components.
+- Hindari duplikasi komponen.
+- Hindari dependency baru jika tidak diperlukan.
+- Pastikan seluruh internal link berfungsi.
+- Pastikan tidak ada broken image.
+- Pastikan tidak ada error TypeScript.
+- Pastikan tidak ada console error.
+- Pastikan responsive di desktop, tablet, dan mobile.
+- Pastikan halaman tidak menyebabkan horizontal overflow.
+- Pertahankan SEO metadata dan pola URL yang sudah digunakan project.
+
+13. ACCEPTANCE CRITERIA
+
+Implementasi dianggap selesai apabila:
+
+[ ] Kartu TARAMEDIC IT Infrastructure tampil pada portfolio.
+
+[ ] Terdapat tiga lini portfolio: Software, Hardware, dan IT Services.
+
+[ ] CTA Pelajari Layanan mengarah ke halaman detail yang benar.
+
+[ ] Hero section tampil dengan judul dan deskripsi yang sesuai.
+
+[ ] Tujuh kategori layanan ditampilkan lengkap.
+
+[ ] Brand teknologi ditampilkan sesuai kelompok.
+
+[ ] Tidak ada klaim kemitraan resmi tanpa bukti.
+
+[ ] Alur implementasi enam tahap ditampilkan.
+
+[ ] Sektor layanan ditampilkan.
+
+[ ] CTA konsultasi menggunakan kontak existing.
+
+[ ] Responsive desktop, tablet, dan mobile.
+
+[ ] Tidak ada perubahan tidak relevan pada halaman existing.
+
+[ ] Seluruh fungsi navigasi dan interaksi berjalan baik.
+
+14. FINAL EXECUTION INSTRUCTION
+
+Lakukan implementasi langsung pada project existing.
+
+Jangan hanya memberikan rekomendasi atau mockup.
+
+Pastikan hasil benar-benar terintegrasi dengan website company profile TARAMEDIC.
+
+Utamakan konsistensi visual dengan halaman produk existing, kualitas informasi, keterbacaan, dan struktur layanan yang profesional.
+
+SCOPE: PENAMBAHAN PORTFOLIO TARAMEDIC IT INFRASTRUCTURE BESERTA HALAMAN DETAIL LAYANANNYA.
+
+Jangan melakukan redesign global website.

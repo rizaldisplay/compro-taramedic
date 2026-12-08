@@ -1,0 +1,689 @@
+# MASTER IMPLEMENTATION PROMPT
+# TARAMEDIC — ABOUT US PAGE
+## FINAL CONTENT CONSOLIDATION, COPYWRITING & UI/UX QUALITY CONTROL
+
+PROJECT: TARAMEDIC WEBSITE
+SCOPE: ABOUT US PAGE ONLY
+IMPLEMENTATION MODE: EXISTING SYSTEM MODIFICATION
+DESIGN POLICY: PRESERVE EXISTING VISUAL IDENTITY
+CONTENT VERSION: MASTER COPY V1.1
+PRIORITY: HIGH
+
+---
+
+# 1. PROJECT OBJECTIVE
+
+Lakukan revisi menyeluruh pada halaman Tentang Kami TARAMEDIC berdasarkan keputusan final hasil audit copywriting, evaluasi redundansi, dan professional quality control.
+
+Tujuan utama:
+
+1. Menghilangkan redundansi copywriting antarseksi.
+2. Menetapkan tujuh section sebagai struktur final.
+3. Memperjelas identitas TARAMEDIC sebagai produk dan PT Padat Karya Teknologi sebagai entitas perusahaan.
+4. Menampilkan perjalanan pengembangan TARAMEDIC secara autentik melalui enam milestone.
+5. Menyelaraskan visi, misi, nilai, komitmen, dan roadmap.
+6. Memastikan seluruh klaim produk, AI, dan integrasi sesuai kondisi aktual.
+7. Mempertahankan desain visual existing.
+8. Meningkatkan keterbacaan, konsistensi editorial, dan pengalaman pengguna desktop maupun mobile.
+
+PENTING:
+
+Ini adalah pekerjaan content consolidation dan UI/UX refinement, bukan redesign website.
+
+Jangan mengubah desain secara bebas berdasarkan preferensi sendiri.
+
+---
+
+# 2. MANDATORY PRE-IMPLEMENTATION AUDIT
+
+Sebelum melakukan perubahan, pelajari implementasi halaman Tentang Kami yang sudah ada.
+
+Identifikasi:
+
+- Seluruh section existing.
+- Komponen React yang digunakan.
+- Data dan konfigurasi konten.
+- Heading, subheading, paragraf, dan card.
+- Komponen timeline.
+- Komponen interaktif.
+- Panel detail kartu.
+- Banner dan CTA.
+- Asset gambar, ilustrasi, dan logo.
+- Responsive behavior desktop dan mobile.
+
+Buat mapping setiap komponen existing terhadap tujuh section final.
+
+Jangan langsung menghapus komponen sebelum memastikan kontennya sudah dipetakan atau dipertahankan di lokasi yang benar.
+
+Jangan mengubah database, API, authentication, RBAC, routing, maupun modul aplikasi lain.
+
+---
+
+# 3. FINAL INFORMATION ARCHITECTURE
+
+Gunakan tepat tujuh section utama dengan urutan berikut.
+
+01. HERO — BRAND POSITIONING
+
+02. OUR STORY — PERJALANAN KAMI
+
+03. BRAND IDENTITY & PHILOSOPHY
+
+04. VISION, MISSION & VALUES
+
+05. DEVELOPMENT ROADMAP & COMMITMENT
+
+06. COMPANY PROFILE — PT PADAT KARYA TEKNOLOGI
+
+07. FINAL CTA
+
+Tidak boleh menambah section utama baru tanpa persetujuan.
+
+---
+
+# 4. SECTION 01 — HERO / BRAND POSITIONING
+
+EYEBROW:
+ABOUT TARAMEDIC
+
+HEADLINE:
+Mitra Transformasi Digital dan Inovasi Teknologi Kesehatan
+
+BODY COPY:
+
+TARAMEDIC merupakan Sistem Informasi Manajemen Klinik yang mendukung pengelolaan administrasi, pelayanan klinis, rekam medis, dan operasional fasilitas kesehatan dalam satu sistem terpadu.
+
+Dirancang untuk membantu menghubungkan proses kerja, meningkatkan keteraturan informasi, dan mendukung pengelolaan pelayanan klinik secara lebih efektif.
+
+CTA:
+
+Primary: Kenali Solusi TARAMEDIC
+
+Secondary: Hubungi Tim
+
+EDITORIAL RULES:
+
+- Fokus pada identitas dan positioning produk.
+- Jangan mengulang visi, misi, roadmap, atau filosofi perusahaan.
+- Jangan menampilkan AI sebagai fitur aktif jika belum tersedia.
+- Jangan menambahkan klaim fitur yang tidak terdapat dalam implementasi aktual.
+
+---
+
+# 5. SECTION 02 — OUR STORY / PERJALANAN KAMI
+
+EYEBROW:
+OUR STORY
+
+HEADLINE:
+Perjalanan Kami
+
+SUBHEADLINE:
+Sebuah Gagasan, Perjalanan, dan Karya yang Terus Bertumbuh.
+
+OPENING COPY:
+
+Sebuah perjalanan tidak selalu berjalan lurus. Ada gagasan yang dimulai, proses yang harus dijalani, jeda yang memberikan pembelajaran, hingga kesempatan untuk melanjutkan kembali dengan pemahaman yang lebih matang.
+
+Inilah perjalanan TARAMEDIC, sebuah gagasan teknologi yang tumbuh melalui pengalaman, pembelajaran, dan kolaborasi.
+
+GUNAKAN ENAM MILESTONE BERIKUT:
+
+MILESTONE 01 — 2019
+
+TITLE:
+Sebuah Gagasan Dimulai
+
+DESCRIPTION:
+
+Perjalanan ini dimulai pada 2019, ketika kami melihat persoalan nyata di lapangan dan mencoba menerjemahkannya menjadi sebuah produk teknologi.
+
+Gagasan tersebut kemudian diwujudkan melalui proses pengembangan hingga produk mulai dibangun dan diimplementasikan.
+
+MILESTONE 02 — 2022–2023
+
+TITLE:
+Mengembangkan dan Belajar
+
+DESCRIPTION:
+
+Produk terus berkembang melalui beberapa fase pengembangan dan perubahan identitas.
+
+Setiap fase memberikan pengalaman baru dalam memahami produk, kebutuhan pengguna, serta tantangan dalam membawa sebuah gagasan teknologi menuju penerapan yang lebih luas.
+
+MILESTONE 03 — SEBUAH JEDA
+
+TITLE:
+Belajar dari Keterbatasan
+
+DESCRIPTION:
+
+Perjalanan tersebut kemudian memasuki fase jeda.
+
+Dari pengalaman ini, kami memahami bahwa membangun teknologi bukan hanya tentang kemampuan menciptakan produk. Dibutuhkan pula sumber daya manusia, pengalaman, kepercayaan, relasi, dan ekosistem yang mampu mempertemukan sebuah karya dengan kebutuhan penggunanya.
+
+Jeda ini menjadi bagian dari proses pembelajaran yang membentuk cara pandang kami dalam mengembangkan sebuah produk.
+
+MILESTONE 04 — MENEMUKAN KEMBALI MOMENTUM
+
+TITLE:
+Mempertemukan Kebutuhan, Teknologi, dan Kolaborasi
+
+DESCRIPTION:
+
+Seiring waktu, persoalan yang menjadi dasar pengembangan produk tetap ditemukan di lapangan, sementara kebutuhan terhadap solusi teknologi terus berkembang.
+
+Kami melihat bahwa keberlanjutan sebuah produk membutuhkan lebih dari sekadar kemampuan teknis. Diperlukan pemahaman pasar, kedekatan dengan pengguna, serta kolaborasi dengan pihak-pihak yang memiliki visi dan tujuan sejalan.
+
+Pemahaman tersebut membuka momentum baru untuk melanjutkan perjalanan, menyempurnakan produk, dan membangun fondasi pengembangan yang lebih matang.
+
+MILESTONE 05 — AGUSTUS 2026
+
+TITLE:
+Memasuki Babak Baru
+
+DESCRIPTION:
+
+Pada Agustus 2026, kami kembali melangkah untuk membangun dan mengembangkan produk. Kali ini, kami tidak datang dengan gagasan semata. Kami membawa sesuatu yang terbentuk melalui perjalanan sebelumnya: pengalaman.
+
+Pengalaman tentang memahami kebutuhan, membangun kepercayaan, memperkuat kolaborasi, dan mempersiapkan sebuah produk agar dapat berkembang lebih jauh.
+
+Agustus 2026 bukan tentang mengulang apa yang pernah dilakukan pada 2019. Ini adalah kelanjutan dari sebuah perjalanan yang telah memberikan pelajaran, membentuk cara pandang, dan memperjelas apa yang ingin kami bangun serta untuk siapa karya tersebut dikembangkan.
+
+MILESTONE 06 — HARI INI
+
+TITLE:
+Menjadi Karya
+
+DESCRIPTION:
+
+Perjalanan sejak 2019 hingga momentum baru pada 2026 melahirkan dua produk yang menjadi wujud nyata dari filosofi Padat Karya.
+
+Dua karya tersebut hadir dalam ekosistem yang berbeda: teknologi pelayanan kesehatan serta teknologi retail dan bisnis.
+
+TARAMEDIC menjadi bagian dari perjalanan tersebut melalui pengembangan solusi digital untuk mendukung pengelolaan pelayanan dan operasional klinik.
+
+Keduanya merupakan hasil dari sebuah perjalanan yang pernah terhenti, dipelajari, dibentuk kembali, dan dilanjutkan dengan pemahaman yang lebih matang.
+
+CLOSING STATEMENT:
+
+Sebuah gagasan telah berkembang menjadi karya. Dan perjalanan untuk terus bertumbuh masih berlanjut.
+
+TIMELINE DESIGN RULES:
+
+- Pertahankan desain timeline existing jika sudah tersedia.
+- Jangan mengganti seluruh konsep visual.
+- Pastikan enam milestone tampil dalam urutan kronologis.
+- Tahun 2019, 2022–2023, dan Agustus 2026 harus terlihat jelas.
+- Sebuah Jeda dan Menemukan Kembali Momentum merupakan fase naratif, bukan tanggal buatan.
+- Pastikan deskripsi mudah dibaca.
+- Jangan membuat seluruh deskripsi tampil terlalu padat.
+- Optimalkan panjang teks dan spacing untuk mobile.
+- Jangan menghilangkan fase jeda karena merupakan bagian penting dari cerita.
+
+PENTING:
+
+Perjalanan ini harus menjelaskan perjalanan pengembangan TARAMEDIC. Hubungan dengan produk retail dan bisnis cukup sebagai konteks portofolio perusahaan, bukan menjadi fokus utama halaman.
+
+---
+
+# 6. SECTION 03 — BRAND IDENTITY & PHILOSOPHY
+
+EYEBROW:
+BRAND IDENTITY
+
+HEADLINE:
+Identitas dan Filosofi Brand TARAMEDIC
+
+INTRODUCTION:
+
+Identitas TARAMEDIC mencerminkan pendekatan dalam menghubungkan teknologi dengan kebutuhan pengelolaan pelayanan kesehatan.
+
+A. TARA + MEDIC = TARAMEDIC
+
+Pertahankan penjelasan resmi makna TARA + MEDIC dari konten existing.
+
+Jangan menciptakan arti, akronim, atau filosofi baru.
+
+B. FILOSOFI EKOSISTEM
+
+TITLE:
+Menghubungkan Peran dalam Ekosistem Pelayanan Kesehatan
+
+DESCRIPTION:
+
+Pelayanan kesehatan melibatkan berbagai pihak yang memiliki peran dan tanggung jawab saling berkaitan.
+
+TARAMEDIC dikembangkan dengan pendekatan yang mempertimbangkan keterhubungan antara berbagai pihak tersebut melalui dukungan sistem informasi yang terstruktur.
+
+Pertahankan empat pihak ekosistem existing beserta deskripsi dan makna resminya.
+
+C. MAKNA LOGO
+
+TITLE:
+Simbol Identitas TARAMEDIC
+
+Pertahankan makna setiap elemen logo existing yang sudah ditetapkan.
+
+Jangan membuat filosofi logo baru.
+
+BRAND TAGLINE:
+
+Integrated Healthcare. Intelligent Innovation.
+
+TAGLINE RULES:
+
+- Gunakan satu tagline utama.
+- Hapus dua tagline lain yang memiliki pesan serupa.
+- Jangan mengulang tagline pada setiap section.
+- Pertahankan identitas logo dan aset visual existing.
+- Pastikan penggunaan tagline tidak dianggap sebagai klaim AI aktif.
+
+HAPUS:
+
+- Blok Medical IT Partner yang redundan.
+- Kutipan yang tidak menambah informasi.
+- Pengulangan logo.
+- Komitmen dan tujuan yang sudah memiliki lokasi lain.
+
+---
+
+# 7. SECTION 04 — VISION, MISSION & VALUES
+
+EYEBROW:
+OUR FOUNDATION
+
+HEADLINE:
+Arah dan Nilai yang Menjadi Fondasi TARAMEDIC
+
+INTRODUCTION:
+
+Landasan strategis yang menjadi pedoman dalam mengembangkan solusi teknologi, membangun kemitraan, dan mendukung kebutuhan pelayanan kesehatan.
+
+A. VISION
+
+Gunakan rumusan visi hasil persetujuan perusahaan.
+
+Rumusan usulan dalam Master Copy:
+
+Mendukung Terwujudnya Pengelolaan Pelayanan Kesehatan yang Terintegrasi dan Berkelanjutan.
+
+B. MISSION
+
+Pertahankan empat kelompok tindakan:
+
+01. Pengembangan Teknologi
+
+02. Integrasi dan Efisiensi
+
+03. Kualitas dan Keandalan
+
+04. Kolaborasi Ekosistem
+
+Gunakan deskripsi Master Copy V1.1 sebagai draft editorial dan sesuaikan dengan misi resmi yang disetujui.
+
+C. VALUES
+
+Pertahankan lima kandidat nilai:
+
+- INTEGRITY — Integritas
+- INNOVATION — Inovasi
+- COLLABORATION — Kolaborasi
+- RELIABILITY — Keandalan
+- SUSTAINABILITY — Keberlanjutan
+
+Gunakan rumusan yang sudah disetujui perusahaan.
+
+PENTING:
+
+Jangan menganggap rumusan usulan sebagai dokumen resmi perusahaan tanpa persetujuan.
+
+Hindari redundansi antara visi, misi, dan nilai.
+
+Visi menjelaskan arah yang ingin dicapai.
+
+Misi menjelaskan tindakan.
+
+Nilai menjelaskan prinsip keputusan.
+
+---
+
+# 8. SECTION 05 — DEVELOPMENT ROADMAP & COMMITMENT
+
+EYEBROW:
+CONTINUOUS DEVELOPMENT
+
+HEADLINE:
+Arah Pengembangan dan Komitmen TARAMEDIC
+
+INTRODUCTION:
+
+Pengembangan TARAMEDIC diarahkan secara bertahap untuk menyesuaikan kebutuhan operasional fasilitas kesehatan, perkembangan teknologi, dan perubahan ekosistem pelayanan kesehatan.
+
+A. DEVELOPMENT ROADMAP
+
+Pertahankan lima tahap roadmap existing.
+
+Jangan mengarang nama tahap, target, tanggal, atau milestone.
+
+Setiap tahap harus memiliki:
+
+- Nama tahap.
+- Fokus pengembangan.
+- Deskripsi.
+- Status aktual.
+- Target apabila sudah ditetapkan.
+
+Gunakan status:
+
+AVAILABLE / TERSEDIA
+
+IN DEVELOPMENT / DALAM PENGEMBANGAN
+
+PLANNED / DIRENCANAKAN
+
+B. FOUR DEVELOPMENT COMMITMENTS
+
+Pertahankan empat kartu komitmen existing.
+
+Ubah menjadi kartu statis.
+
+Setiap kartu hanya memiliki satu judul dan satu deskripsi.
+
+HAPUS:
+
+- Panel detail duplikatif.
+- Pengulangan judul dan deskripsi.
+- Banner penutup yang mengulang isi kartu.
+- Pengantar yang tidak memberikan informasi tambahan.
+
+C. INTELLIGENT HEALTHCARE TECHNOLOGY
+
+Gabungkan substansi Intelligent Healthcare Technology dengan roadmap.
+
+Jangan membuat section atau card tambahan yang mengulang roadmap.
+
+Gunakan redaksi:
+
+Pengembangan TARAMEDIC diarahkan untuk mengeksplorasi pemanfaatan teknologi Artificial Intelligence secara bertahap, dengan mempertimbangkan kebutuhan pelayanan kesehatan, keamanan informasi, dan penggunaan teknologi yang bertanggung jawab.
+
+AI ACCURACY:
+
+- Jangan menyebut AI sebagai fitur aktif jika belum tersedia.
+- Jangan mengklaim kemampuan analisis AI yang belum diimplementasikan.
+- Jangan menampilkan integrasi AI yang belum tersedia.
+- Pastikan seluruh klaim sesuai implementasi aktual.
+
+---
+
+# 9. SECTION 06 — COMPANY PROFILE
+
+EYEBROW:
+COMPANY PROFILE
+
+HEADLINE:
+PT Padat Karya Teknologi
+
+SUBHEADLINE:
+Perusahaan di Balik Pengembangan TARAMEDIC.
+
+BODY COPY:
+
+PT Padat Karya Teknologi merupakan badan usaha yang mengembangkan dan mengelola TARAMEDIC sebagai salah satu produk teknologi informasi untuk mendukung pengelolaan pelayanan kesehatan.
+
+Tampilkan informasi perusahaan yang telah diverifikasi:
+
+- Nama badan usaha.
+- Bidang usaha.
+- Alamat resmi.
+- Informasi legalitas jika disetujui.
+- Kontak resmi.
+
+Jangan menambahkan data legalitas, alamat, atau informasi perusahaan yang belum terverifikasi.
+
+BUILDING VISUAL:
+
+Jika menggunakan mockup atau render 3D gedung kantor, wajib memberikan keterangan:
+
+"Ilustrasi konseptual rencana pengembangan fasilitas perusahaan."
+
+Jangan menampilkan render tersebut seolah-olah merupakan dokumentasi gedung operasional aktual.
+
+Hindari paragraf promosi generik yang mengulang hero dan Our Story.
+
+---
+
+# 10. SECTION 07 — FINAL CTA
+
+EYEBROW:
+LET'S CONNECT
+
+HEADLINE:
+Kenali Lebih Dekat Solusi TARAMEDIC
+
+DESCRIPTION:
+
+Diskusikan kebutuhan pengelolaan pelayanan dan operasional klinik bersama tim TARAMEDIC.
+
+PRIMARY CTA:
+Jadwalkan Demo
+
+SECONDARY CTA:
+Hubungi Tim
+
+Pastikan kedua CTA terhubung ke tujuan yang benar dan berfungsi.
+
+---
+
+# 11. GLOBAL EDITORIAL QUALITY CONTROL
+
+Lakukan pemeriksaan menyeluruh terhadap seluruh teks halaman.
+
+RULES:
+
+1. Gunakan Bahasa Indonesia profesional sebagai bahasa utama.
+2. Gunakan istilah Inggris hanya pada label brand dan terminologi relevan.
+3. Hindari penggunaan sapaan langsung "Anda" dan "klinik Anda".
+4. Hindari kalimat terlalu panjang.
+5. Hindari pengulangan kata terintegrasi, cerdas, adaptif, inovatif, dan berkelanjutan tanpa substansi baru.
+6. Hindari klaim superlatif tanpa bukti.
+7. Satu paragraf harus memiliki satu gagasan utama.
+8. Setiap section harus memiliki fungsi komunikasi berbeda.
+9. Jangan mengulang positioning produk dalam Our Story dan Company Profile.
+10. Jangan mencampur visi, misi, nilai, dan komitmen menjadi satu makna.
+
+---
+
+# 12. UI/UX PRESERVATION — STRICT RULES
+
+DESIGN MUST REMAIN CONSISTENT WITH THE EXISTING WEBSITE.
+
+Pertahankan:
+
+- Existing color palette.
+- Existing typography.
+- Existing font family.
+- Existing logo and brand assets.
+- Existing visual composition.
+- Existing illustration style.
+- Existing card styling.
+- Existing section background treatment.
+- Existing design language.
+- Existing responsive layout principles.
+
+Jangan:
+
+- Melakukan redesign menyeluruh.
+- Mengganti warna brand.
+- Mengganti font.
+- Mengganti ilustrasi tanpa alasan.
+- Mengubah identitas visual.
+- Menambahkan animasi berlebihan.
+- Menambahkan komponen dekoratif yang tidak mempunyai fungsi.
+- Mengubah bagian website di luar halaman Tentang Kami.
+
+Perubahan yang diperbolehkan:
+
+- Menghapus section redundan.
+- Menggabungkan konten.
+- Memperbaiki hierarki informasi.
+- Menyesuaikan spacing.
+- Memperbaiki panjang paragraf.
+- Menyesuaikan tinggi section.
+- Mengoptimalkan timeline.
+- Mengubah kartu interaktif menjadi statis.
+- Menghapus panel detail duplikatif.
+- Menyesuaikan layout akibat perubahan jumlah konten.
+
+---
+
+# 13. RESPONSIVE DESIGN QUALITY CONTROL
+
+DESKTOP:
+
+- Pertahankan komposisi visual existing.
+- Pastikan lebar konten dan panjang paragraf nyaman dibaca.
+- Hindari section yang terlalu tinggi akibat redundansi.
+- Pastikan timeline mempunyai hierarki visual yang jelas.
+
+TABLET:
+
+- Periksa perubahan jumlah kolom.
+- Pastikan kartu tidak mengalami overflow.
+- Jaga keterbacaan dan jarak antarelemen.
+
+MOBILE:
+
+- Pastikan timeline mudah di-scroll.
+- Jangan membuat teks terlalu kecil.
+- Hindari kartu terlalu padat.
+- Pastikan heading tidak terpotong.
+- CTA mudah dijangkau.
+- Tidak ada horizontal overflow.
+- Hindari interaksi hover-only.
+- Pastikan semua informasi dapat diakses tanpa bergantung pada animasi.
+
+---
+
+# 14. TECHNICAL QUALITY ASSURANCE
+
+Setelah implementasi:
+
+1. Jalankan build dan periksa seluruh error.
+2. Periksa browser console.
+3. Periksa broken image dan asset.
+4. Periksa internal links dan CTA.
+5. Pastikan tidak ada duplicate section.
+6. Pastikan tidak ada duplicate content.
+7. Periksa desktop dan mobile.
+8. Pastikan tidak ada perubahan pada halaman lain.
+9. Pastikan tidak ada data atau fitur sistem yang rusak.
+10. Verifikasi seluruh klaim yang ditampilkan.
+
+Jangan menyatakan QA lulus jika pemeriksaan belum benar-benar dilakukan.
+
+---
+
+# 15. FINAL ACCEPTANCE CRITERIA
+
+IMPLEMENTATION IS ACCEPTED ONLY IF:
+
+[ ] Tepat tujuh section utama.
+
+[ ] Urutan section sesuai arsitektur final.
+
+[ ] Enam milestone Our Story tampil lengkap dan kronologis.
+
+[ ] Identitas perjalanan TARAMEDIC konsisten.
+
+[ ] Brand Identity tidak mengulang positioning.
+
+[ ] Medical IT Partner redundan dihapus.
+
+[ ] Visi, misi, dan nilai mempunyai fungsi berbeda.
+
+[ ] Roadmap dan Intelligent Healthcare Technology tergabung.
+
+[ ] Lima tahap roadmap dipertahankan dan statusnya benar.
+
+[ ] Empat kartu komitmen menjadi statis.
+
+[ ] Tidak ada panel detail duplikatif.
+
+[ ] Hanya satu tagline utama.
+
+[ ] Klaim AI sesuai status aktual.
+
+[ ] Profil PT Padat Karya Teknologi faktual.
+
+[ ] Visual mockup gedung diberi keterangan.
+
+[ ] CTA berfungsi.
+
+[ ] Desain visual existing dipertahankan.
+
+[ ] Desktop dan mobile lolos QA.
+
+[ ] Tidak ada error build maupun console yang berkaitan dengan perubahan.
+
+---
+
+# 16. FINAL IMPLEMENTATION REPORT
+
+Setelah selesai, berikan laporan yang mencakup:
+
+A. BEFORE & AFTER
+
+- Struktur existing.
+- Struktur final.
+- Jumlah section yang dihapus.
+- Jumlah section yang digabung.
+
+B. CONTENT AUDIT
+
+- Copywriting yang diperbarui.
+- Konten yang dipertahankan.
+- Konten yang dihapus.
+- Informasi yang membutuhkan verifikasi.
+
+C. UI/UX CHANGES
+
+- Komponen yang dipertahankan.
+- Komponen yang disederhanakan.
+- Komponen yang dihapus.
+- Penyesuaian responsive.
+
+D. TECHNICAL QA
+
+- Build status.
+- Console status.
+- Desktop test.
+- Mobile test.
+- CTA test.
+- Regression test.
+
+E. REMAINING ISSUES
+
+Daftarkan setiap masalah yang belum terselesaikan secara transparan.
+
+Jangan mengklaim seluruh pekerjaan selesai apabila masih terdapat informasi yang belum terverifikasi atau pengujian yang belum dilakukan.
+
+---
+
+# FINAL DIRECTIVE
+
+Implementasikan revisi halaman Tentang Kami TARAMEDIC berdasarkan seluruh ketentuan di atas.
+
+Utamakan akurasi konten, konsistensi identitas brand, penghapusan redundansi, dan pemeliharaan desain existing.
+
+Jangan melakukan perubahan di luar scope.
+
+Jangan mengarang fakta.
+
+Jangan mengubah status roadmap.
+
+Jangan membuat klaim AI yang tidak sesuai.
+
+Jangan menghilangkan cerita perjalanan TARAMEDIC.
+
+Hasil akhir harus menjadi halaman Tentang Kami yang profesional, informatif, autentik, konsisten, dan mempunyai kualitas editorial serta UI/UX yang layak untuk website perusahaan teknologi kesehatan.

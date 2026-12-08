@@ -1,0 +1,186 @@
+# REVISI FINAL — PENYESUAIAN CAKUPAN MENU TARAMEDIC KLINIK MATA
+
+Lakukan revisi pada bagian detail panel spesialisasi Klinik Mata (Oftalmologi), khususnya area yang saat ini berjudul "Cakupan Pengelolaan Sistem".
+
+Gunakan dua screenshot terlampir sebagai referensi wajib:
+
+- Gambar 1: Sidebar aplikasi TARAMEDIC yang menunjukkan seluruh menu existing.
+- Gambar 2: Section Ekosistem Solusi website TARAMEDIC yang harus diperbaiki.
+
+## 1. TUJUAN
+
+Area cakupan menu pada website harus mencerminkan menu yang benar-benar tersedia pada aplikasi TARAMEDIC.
+
+Jangan membuat kategori atau nama menu baru yang tidak terdapat pada sidebar existing.
+
+Seluruh menu pada gambar pertama harus terwakili pada gambar kedua.
+
+## 2. GANTI JUDUL SECTION
+
+Judul sebelumnya:
+CAKUPAN PENGELOLAAN SISTEM
+
+Ganti menjadi:
+
+**CAKUPAN MENU TARAMEDIC**
+
+## 3. STRUKTUR KATEGORI DAN MENU FINAL
+
+Gunakan struktur berikut secara persis.
+
+### A. Pelayanan Pasien
+- Antrian
+- Pendaftaran
+- Rujukan
+
+### B. Rekam Medis & Klinis
+- Rekam Medis
+- RME Dokter Mata
+- Rawat Jalan
+
+### C. Pelayanan Medis Lanjutan
+- Rawat Inap
+- Operasi
+- IGD
+
+### D. Farmasi dan Optik
+- Farmasi
+- Optik
+
+### E. Persediaan
+- Inventory
+
+### F. Keuangan
+- Kasir
+- Akunting
+
+### G. Administrasi & Pendukung
+- BPJS
+- Administrator
+- RO
+
+TOTAL: 17 menu.
+
+Pastikan tidak ada menu yang terlewat, diganti nama, atau ditambahkan tanpa dasar.
+
+## 4. HAPUS DESKRIPSI TAMBAHAN
+
+Ini merupakan instruksi penting.
+
+Hapus seluruh deskripsi atau keterangan tambahan di bawah kategori dan nama menu.
+
+Contoh yang tidak boleh ditampilkan:
+- Penjelasan fungsi masing-masing kategori.
+- Penjelasan tambahan di bawah setiap chip.
+- Kalimat promosi berulang pada masing-masing kategori.
+- Badge Dalam Pengembangan pada menu-menu tersebut.
+- Status NEEDS REVIEW.
+- Status verifikasi kapabilitas.
+- Keterangan teknis internal.
+
+Tampilan cukup terdiri dari:
+
+1. Ikon kategori.
+2. Nama kategori.
+3. Chip nama menu.
+
+Jangan menambahkan paragraf atau deskripsi di bawahnya.
+
+## 5. STATUS MENU
+
+Seluruh 17 menu yang tercantum merupakan menu existing pada aplikasi TARAMEDIC.
+
+Jangan menampilkan badge:
+- Dalam Pengembangan.
+- Coming Soon.
+- Needs Review.
+- Under Development.
+
+Jangan mengubah status menu existing menjadi status pengembangan hanya karena beberapa proses internal masih memerlukan penyempurnaan.
+
+Catatan: keberadaan menu pada sidebar tidak otomatis berarti seluruh alur bisnis atau seluruh fitur di dalamnya telah selesai. Karena itu, cukup tampilkan nama menu tanpa membuat klaim tambahan tentang kesiapan seluruh fiturnya.
+
+## 6. DESAIN UI/UX
+
+Pertahankan desain detail panel existing.
+
+Gunakan:
+- Ikon Lucide outline.
+- Primary cyan #01A5D0.
+- Navy #102D4D.
+- Background putih.
+- Border light blue #DCEAF2.
+- Border radius 10–14 px.
+- Shadow ringan.
+
+Setiap kategori ditampilkan sebagai kartu ringkas.
+
+Nama menu ditampilkan dalam chip kecil dengan background light blue atau putih dan border tipis.
+
+Atur grid secara responsif dan proporsional.
+
+Jangan membuat tampilan terlalu padat atau terlalu tinggi.
+
+Hindari deskripsi tambahan yang membuat kartu terlihat seperti dokumentasi teknis.
+
+## 7. PERTAHANKAN REDAKSI UTAMA KLINIK MATA
+
+Nama:
+Klinik Mata (Oftalmologi)
+
+Headline:
+Satu Sistem untuk Mengelola Seluruh Aktivitas Klinik Mata.
+
+Deskripsi:
+TARAMEDIC membantu klinik mata mengelola pelayanan pasien, pemeriksaan dokter, rekam medis elektronik, tindakan medis, layanan optik, farmasi, persediaan, hingga administrasi dan keuangan klinik dalam satu sistem.
+
+Redaksi di atas tetap berada di bagian atas cakupan menu dan tidak perlu diulang pada masing-masing kartu kategori.
+
+## 8. REQUEST DEMO WAJIB DIPERTAHANKAN
+
+Jangan mengubah atau menghapus tombol Request Demo.
+
+Pertahankan:
+- Label Request Demo.
+- Ikon kalender.
+- Warna cyan.
+- Posisi tombol.
+- Styling existing.
+- Fungsi modal/form/routing/integrasi existing.
+
+Jangan membuat tombol atau form baru.
+
+## 9. BATASAN IMPLEMENTASI
+
+Perubahan hanya dilakukan pada area cakupan menu detail Klinik Mata.
+
+Jangan mengubah:
+- Navbar.
+- Hero section.
+- Tiga kategori utama.
+- Specialty Explorer.
+- Dua belas bidang spesialisasi.
+- Fungsi pemilihan spesialisasi.
+- Redaksi utama Klinik Mata.
+- Fungsi Request Demo.
+- Section lainnya.
+- Backend, API, dan database.
+
+## 10. ACCEPTANCE CRITERIA
+
+Implementasi dianggap selesai jika:
+
+1. Seluruh 17 menu sesuai dengan sidebar existing.
+2. Pengelompokan menu mengikuti struktur yang ditentukan.
+3. Tidak ada menu yang terlewat.
+4. Tidak ada menu tambahan yang dikarang.
+5. Tidak ada badge Dalam Pengembangan pada 17 menu.
+6. Tidak ada deskripsi tambahan di bawah kategori atau chip menu.
+7. Setiap kartu hanya berisi ikon, nama kategori, dan chip menu.
+8. Tampilan responsif dan rapi.
+9. Tombol Request Demo tetap berfungsi.
+10. Tidak ada perubahan pada bagian website di luar scope.
+
+Implementasikan langsung pada source code existing, bukan membuat prototype statis.
+
+Setelah selesai, laporkan jumlah menu yang ditampilkan dan hasil verifikasi kesesuaiannya dengan sidebar aplikasi.

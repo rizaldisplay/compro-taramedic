@@ -1,0 +1,118 @@
+## REVISI UI/UX — INTERACTIVE IMPLEMENTATION JOURNEY TARAMEDIC
+
+Lakukan redesign interaktif pada section **"9 Tahapan Implementasi TARAMEDIC"** berdasarkan konsep Interactive Journey pada referensi mockup terlampir.
+
+### 1. TUJUAN
+Mengurangi kepadatan visual sembilan tahapan yang saat ini ditampilkan sekaligus. Ubah menjadi navigasi tahapan yang interaktif, modern, ringkas, dan profesional.
+
+### 2. STRUKTUR DESAIN
+
+**A. Header Section**
+- Pertahankan eyebrow, judul, dan deskripsi existing.
+- Jangan mengubah redaksi atau copywriting.
+
+**B. Phase Navigation**
+Pertahankan lima kelompok tahapan existing:
+1. Persiapan (Tahap 01–03)
+2. Implementasi (Tahap 04–05)
+3. Validasi & Kesiapan (Tahap 06–07)
+4. Operasional (Tahap 08)
+5. Pasca Implementasi (Tahap 09)
+
+Jadikan setiap kelompok sebagai navigasi interaktif.
+- Kelompok aktif menggunakan background cyan.
+- Kelompok tidak aktif menggunakan background putih atau soft cyan.
+- Tambahkan transisi warna yang halus.
+- Klik kelompok untuk menampilkan tahapan terkait.
+
+**C. Interactive Step Cards**
+- Tampilkan maksimal 3 kartu tahapan dalam satu tampilan desktop.
+- Gunakan horizontal journey dengan nomor tahapan, ikon, dan nama tahapan.
+- Tambahkan tombol navigasi panah kiri dan kanan.
+- Kartu aktif memiliki border cyan dan background soft cyan.
+- Kartu lainnya menggunakan border tipis dan background putih.
+- Klik kartu untuk memperbarui detail tahapan.
+- Pastikan perpindahan tahap berjalan halus.
+
+**D. Detail Activity Panel**
+Pertahankan panel informasi existing di bawah timeline:
+- Ikon tahapan.
+- Label nomor tahapan.
+- Judul tahapan.
+- Deskripsi tahapan.
+- Aktivitas Utama beserta checklist.
+
+Konten panel harus berubah secara dinamis mengikuti kartu yang dipilih.
+
+**E. Navigation Actions**
+Tambahkan dua tombol:
+- "Lihat Seluruh 9 Tahapan" untuk menampilkan seluruh tahapan.
+- "Lanjut ke Tahap Berikutnya" untuk berpindah ke tahap berikutnya.
+
+Ketika seluruh tahapan dibuka, sediakan opsi untuk kembali ke tampilan journey ringkas.
+
+### 3. INTERACTION BEHAVIOR
+Implementasikan state management yang konsisten:
+- Default: kelompok Persiapan aktif, Tahap 01 terpilih.
+- Klik kelompok: tampilkan tahapan sesuai kelompok.
+- Klik kartu: perbarui panel detail.
+- Klik panah: navigasi tahapan sebelumnya atau berikutnya.
+- Klik lanjut: berpindah ke tahap berikutnya.
+- Klik lihat seluruh: tampilkan seluruh 9 tahapan.
+- Tahap pertama tidak memiliki navigasi mundur yang aktif.
+- Tahap terakhir tidak memiliki navigasi maju yang aktif.
+- Indikator progres menyesuaikan tahap aktif.
+
+Jangan membuat tombol atau ikon dekoratif yang tidak memiliki fungsi.
+
+### 4. RESPONSIVE DESIGN
+Desktop:
+- Tampilkan maksimal 3 kartu dalam satu baris.
+- Navigasi fase tetap proporsional.
+- Panel detail menggunakan layout horizontal.
+
+Tablet:
+- Sesuaikan ukuran kartu dan jarak antarkomponen.
+- Hindari horizontal overflow.
+
+Mobile:
+- Navigasi fase dapat digeser horizontal.
+- Kartu tahapan menggunakan carousel horizontal.
+- Panel detail berubah menjadi layout vertikal.
+- Tombol navigasi mudah dijangkau.
+- Tidak boleh ada horizontal overflow pada halaman.
+
+### 5. TARAMEDIC DESIGN GUIDELINES
+Wajib mengikuti style existing:
+- Primary Cyan: #01A5D0.
+- Kombinasi Navy dan putih.
+- Soft cyan untuk background elemen aktif.
+- Gunakan font existing, jangan mengganti tipografi.
+- Pertahankan gaya ikon existing.
+- Border tipis, radius konsisten, dan shadow minimal.
+- Spacing proporsional dan tidak berlebihan.
+- Animasi ringan, profesional, dan tidak mengganggu.
+
+### 6. BATASAN IMPLEMENTASI
+- Hanya revisi section 9 Tahapan Implementasi.
+- Jangan mengubah header dan footer.
+- Jangan mengubah section website lainnya.
+- Jangan mengubah redaksi, judul, deskripsi, maupun aktivitas existing.
+- Jangan menghapus satu pun dari sembilan tahapan.
+- Jangan mengubah URL, routing, atau fungsi lain.
+- Jangan membuat section baru sebagai pengganti section existing.
+- Gunakan komponen dan data existing jika sudah tersedia.
+- Hindari duplikasi komponen dan state.
+
+### 7. VALIDASI AKHIR
+Setelah implementasi:
+1. Pastikan seluruh 9 tahapan dapat diakses.
+2. Pastikan kelima kelompok navigasi berfungsi.
+3. Pastikan panel detail berubah sesuai tahapan aktif.
+4. Pastikan tombol next, previous, dan lihat seluruh berfungsi.
+5. Pastikan tidak ada layout bergeser atau terpotong.
+6. Uji tampilan desktop dan mobile.
+7. Pastikan tidak ada perubahan pada section lain.
+
+**INSTRUKSI UTAMA:**
+Implementasikan langsung pada komponen existing dengan mengikuti mockup referensi. Prioritaskan kualitas UI/UX, interaktivitas, konsistensi desain TARAMEDIC, dan keterbacaan informasi. Jangan sekadar membuat tampilan visual tanpa fungsi interaksi yang sebenarnya.

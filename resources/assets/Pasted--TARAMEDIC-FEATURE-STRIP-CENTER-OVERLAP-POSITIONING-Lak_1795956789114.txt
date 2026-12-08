@@ -1,0 +1,128 @@
+# TARAMEDIC — FEATURE STRIP CENTER OVERLAP POSITIONING
+
+Lakukan perbaikan posisi khusus pada komponen Feature Strip yang berisi empat item:
+
+1. Akses & Audit
+2. Integrasi Alur
+3. Pelaporan
+4. Implementasi
+
+## 1. TARGET PERUBAHAN
+
+Posisikan Feature Strip tepat di tengah perpotongan antara Hero Section dan section berikutnya.
+
+Ketentuan posisi:
+
+- Titik tengah vertikal Feature Strip harus tepat berada pada garis batas bawah Hero Section.
+- 50% tinggi komponen berada di dalam Hero Section.
+- 50% tinggi komponen berada di dalam section berikutnya.
+- Posisi horizontal harus tepat di tengah viewport/container.
+- Feature Strip tidak boleh bergeser ke atas atau ke bawah dari titik perpotongan tersebut.
+
+## 2. IMPLEMENTASI CSS
+
+Gunakan pendekatan positioning yang stabil.
+
+Hero Section menjadi positioning reference dengan `position: relative`.
+
+Tempatkan Feature Strip menggunakan:
+
+```css
+.hero-section {
+  position: relative;
+  overflow: visible;
+}
+
+.hero-feature-strip {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translate(-50%, 50%);
+  width: min( calc(100% - 64px), 1150px );
+  z-index: 10;
+}
+```
+
+Dengan pendekatan tersebut:
+- `bottom: 0` menentukan titik acuan pada batas bawah Hero Section.
+- `translateY(50%)` menggeser Feature Strip ke bawah sebesar setengah tinggi komponennya.
+- Titik tengah Feature Strip tepat berada pada batas antara kedua section.
+
+Pastikan parent Hero Section memiliki tinggi yang jelas dan tidak berubah secara tidak terduga.
+
+## 3. SECTION BERIKUTNYA
+
+Berikan ruang di bagian atas section berikutnya agar Feature Strip tidak menutupi konten berikutnya.
+
+Contoh:
+
+```css
+.next-section {
+  position: relative;
+  padding-top: 100px;
+}
+```
+
+Sesuaikan padding berdasarkan tinggi aktual Feature Strip dan jarak visual yang diperlukan.
+
+Jangan menggunakan margin negatif secara acak untuk mengoreksi posisi.
+
+## 4. FEATURE STRIP APPEARANCE
+
+Pertahankan seluruh desain existing:
+- Background putih.
+- Border tipis.
+- Border radius existing.
+- Shadow ringan.
+- Empat kolom.
+- Ikon cyan.
+- Typography Roboto.
+- Seluruh teks dan informasi tidak berubah.
+
+Jangan melakukan redesign visual pada Feature Strip.
+
+## 5. RESPONSIVE
+
+Desktop:
+- Feature Strip tetap overlap 50:50.
+- Posisi horizontal center.
+- Lebar mengikuti container.
+
+Tablet:
+- Pertahankan titik tengah pada garis perpotongan.
+- Sesuaikan lebar dan padding.
+
+Mobile:
+- Pertahankan prinsip overlap apabila layout memungkinkan.
+- Jika Feature Strip berubah menjadi beberapa baris, hitung ulang posisi berdasarkan tinggi aktual komponen.
+- Pastikan tidak terjadi clipping atau horizontal overflow.
+
+## 6. BATASAN PERUBAHAN
+
+JANGAN mengubah:
+- Header.
+- Navigation.
+- Hero headline.
+- Hero image.
+- Hero CTA.
+- Background.
+- Section lain.
+- Konten Feature Strip.
+- Komponen global.
+
+Hanya perbaiki positioning Feature Strip dan spacing section berikutnya yang diperlukan untuk mendukung overlap.
+
+## 7. VALIDASI
+
+Setelah implementasi:
+
+1. Ambil screenshot desktop.
+2. Periksa garis batas bawah Hero Section.
+3. Pastikan garis tersebut tepat melewati titik tengah vertikal Feature Strip.
+4. Pastikan bagian atas dan bawah Feature Strip terbagi 50:50.
+5. Pastikan section berikutnya tidak tertutup.
+6. Periksa responsive desktop, tablet, dan mobile.
+
+Jangan menyelesaikan pekerjaan sebelum posisi Feature Strip benar-benar berada di titik perpotongan kedua section.
+
+**FINAL DIRECTIVE: FEATURE STRIP CENTER MUST ALIGN EXACTLY WITH THE HERO SECTION BOTTOM BOUNDARY — 50% ABOVE, 50% BELOW.**

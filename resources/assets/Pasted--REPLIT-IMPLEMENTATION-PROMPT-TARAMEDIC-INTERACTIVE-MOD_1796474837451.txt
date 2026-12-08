@@ -1,0 +1,301 @@
+# REPLIT IMPLEMENTATION PROMPT
+# TARAMEDIC INTERACTIVE MODULE PREVIEW
+## CATEGORY: PELAYANAN PASIEN
+## MODULE: LAYAR ANTREAN
+## TYPE: PUBLIC QUEUE DISPLAY / TV DISPLAY
+
+### 1. PROJECT OBJECTIVE
+
+Reconstruct the existing TARAMEDIC Layar Antrean interface as an interactive frontend demonstration inside the existing Interactive Module Preview section of the company profile website.
+
+The actual TARAMEDIC Layar Antrean system already exists.
+
+This task is strictly about recreating the existing interface and providing limited visual interactions.
+
+Do not redesign the application.
+Do not create a new queue management system.
+Do not implement actual queue processing.
+
+The attached screenshot is the authoritative visual reference.
+
+### 2. MANDATORY SOURCE SCREENSHOT
+
+Use the attached screenshot:
+
+TARAMEDIC — LAYAR ANTREAN PENDAFTARAN.
+
+Reproduce the original visual composition, including:
+- Header.
+- Current called queue panel.
+- Doctor schedule panel.
+- Next queue cards.
+- Information cards.
+- Information strip.
+- Bottom contact and system control bar.
+
+Preserve the actual TARAMEDIC visual identity.
+
+### 3. APPLICATION LAYOUT
+
+This is a standalone public-facing TV display.
+
+Do not introduce the administrative application sidebar.
+
+A. HEADER
+
+Reconstruct:
+- TARAMEDIC logo on the left.
+- Centered title: LAYAR ANTREAN PENDAFTARAN.
+- Subtitle: TARAMEDIC HEALTHCARE INDONESIA.
+- Digital clock.
+- WIB timezone.
+- Operational date.
+- Fullscreen button.
+
+B. CURRENT QUEUE PANEL
+
+Reconstruct the large blue/cyan gradient panel.
+
+Preserve:
+- Sedang Dipanggil indicator.
+- Speaker icon.
+- Current queue number.
+- SILAKAN MENUJU.
+- Loket 01 display.
+- Panggilan Antrean Aktif status.
+- Original decorative background graphics.
+
+C. DOCTOR SCHEDULE PANEL
+
+Reconstruct:
+- Jadwal Dokter Hari Ini heading.
+- Calendar icon.
+- Empty-state message.
+- Informational footer.
+- Health-related closing message.
+
+Preserve the original panel dimensions and composition.
+
+D. NEXT QUEUE SECTION
+
+Reconstruct:
+- Antrean Berikutnya heading.
+- Three queue cards.
+- Queue numbers and waiting indicators.
+- Original card design.
+
+Use the screenshot's displayed values as static illustrative content only.
+
+E. INFORMATION CARDS
+
+Reconstruct all five cards:
+
+1. Jam Operasional
+   - Poli Umum
+   - Senin–Jumat
+   - 08:00–17:00 WIB
+
+2. Reservasi Layanan
+   - Hubungi Kami
+   - Pelayanan Terbaik
+
+   PRIVACY REQUIREMENT:
+   Do not display the phone number shown in the source screenshot.
+   Replace the contact detail with:
+   "Silakan hubungi petugas klinik."
+
+3. Dokter Praktik
+   - 0 dokter terjadwal.
+
+4. Antrean Hari Ini
+   - 0 kunjungan hari ini.
+
+5. Butuh Bantuan?
+   - Silakan konfirmasi kepada petugas.
+
+F. INFORMATION STRIP
+
+Reconstruct:
+- Informasi heading.
+- Original icon.
+- Original container and spacing.
+
+G. BOTTOM FOOTER
+
+Preserve the original footer structure and colors.
+
+Reconstruct:
+- Email contact.
+- Website.
+- Clinic address.
+- Sound control.
+- Test queue call label.
+- Last updated indicator.
+
+CRITICAL PRIVACY REQUIREMENT:
+
+The original phone number appears in two locations in the screenshot.
+
+Remove BOTH occurrences.
+
+1. Remove the phone number from Reservasi Layanan.
+2. Remove the phone number and its phone icon from the bottom footer.
+
+Do not:
+- Display the original number.
+- Mask only some digits.
+- Encode the original number in frontend source code.
+- Put the original number in hidden elements.
+- Include it in tooltips or metadata.
+
+Adjust the remaining footer items so that spacing remains balanced.
+
+Do not invent replacement contact numbers.
+
+### 4. INTERACTION SPECIFICATION
+
+Provide limited frontend-only interactions.
+
+Permitted:
+
+- Fullscreen control.
+- Clock and date presentation.
+- Hover effects on relevant cards.
+- Visual feedback on the queue panel.
+- Sound control toggle.
+- Visual feedback for the test queue call control.
+- Tooltip on relevant icons.
+- Simple informational popover on help elements.
+
+Queue display interactions must remain demonstrative.
+
+IMPORTANT:
+- Do not actually call queue numbers.
+- Do not generate new queue numbers.
+- Do not play actual queue announcement audio.
+- Do not connect to a queue API.
+- Do not update queue records.
+- Do not create patient records.
+- Do not process appointments.
+
+Sound controls may change their visual state only.
+
+### 5. VISUAL FIDELITY
+
+Maintain the screenshot's original:
+- Landscape 16:9 composition.
+- Pale blue-gray background.
+- TARAMEDIC branding.
+- Navy typography.
+- Cyan and teal accents.
+- Blue gradient called-queue panel.
+- White information cards.
+- Rounded corners.
+- Border treatments.
+- Icon sizes.
+- Spacing and alignment.
+
+Do not modernize or redesign the screen.
+
+Do not add unnecessary visual elements.
+
+### 6. PREVIEW FRAME SCALING
+
+CRITICAL:
+
+Fit the complete Layar Antrean interface inside the existing Interactive Module Preview frame.
+
+Requirements:
+- Reuse the existing preview container.
+- Do not create a new outer frame.
+- Preserve the original 16:9 aspect ratio.
+- Scale proportionally to the available frame.
+- Never stretch the layout.
+- Never crop the header or footer.
+- Keep all five information cards visible.
+- Preserve the hierarchy of the main queue panel and doctor schedule panel.
+- Maintain click accuracy after scaling.
+- Allow fullscreen exploration if requested.
+
+Use actual HTML/CSS components, not a flattened screenshot.
+
+### 7. TECHNICAL RESTRICTIONS
+
+Frontend-only implementation.
+
+No backend.
+No database.
+No API.
+No queue management integration.
+No patient registration.
+No real-time queue synchronization.
+No audio announcement engine.
+No printing functionality.
+No persistent data.
+
+Keep the preview isolated from the operational TARAMEDIC application.
+
+### 8. IMPLEMENTATION ISOLATION
+
+Only modify the existing Interactive Module Preview implementation required for this page.
+
+Do not modify:
+- Website header.
+- Website navigation.
+- Other module previews.
+- Other company profile sections.
+- Pricing.
+- Footer.
+- Production TARAMEDIC application.
+
+Use isolated components and scoped CSS.
+
+### 9. QUALITY CONTROL
+
+VISUAL:
+- Compare against the attached screenshot.
+- Verify header and title alignment.
+- Verify called queue panel.
+- Verify doctor schedule panel.
+- Verify next queue cards.
+- Verify all five information cards.
+- Verify information strip and footer.
+- Verify original proportions.
+
+PRIVACY:
+- Confirm the original phone number is absent from both locations.
+- Confirm no partial masking of the original number.
+- Confirm no hidden source-code exposure.
+- Confirm replacement text is used appropriately.
+- Confirm footer alignment after removing the phone element.
+
+INTERACTION:
+- Test fullscreen.
+- Test visual sound toggle.
+- Test hover states.
+- Test help interaction.
+- Confirm no real queue operations occur.
+
+FRAME:
+- Verify proportional scaling.
+- Verify 16:9 composition.
+- Verify no cropping or distortion.
+- Verify all interface components fit.
+
+REGRESSION:
+- Confirm unrelated website sections remain unchanged.
+- Confirm production TARAMEDIC is not affected.
+
+### 10. FINAL ACCEPTANCE
+
+Deliver one faithful interactive reconstruction of the existing TARAMEDIC Layar Antrean.
+
+The result must preserve the real application's appearance while protecting contact information from public exposure.
+
+FINAL PRINCIPLE:
+
+REPLICATE THE EXISTING QUEUE DISPLAY.
+PRESERVE ITS VISUAL IDENTITY.
+REMOVE PRIVATE PHONE INFORMATION.
+PROVIDE LIMITED VISUAL INTERACTION.
+DO NOT IMPLEMENT REAL QUEUE OPERATIONS.

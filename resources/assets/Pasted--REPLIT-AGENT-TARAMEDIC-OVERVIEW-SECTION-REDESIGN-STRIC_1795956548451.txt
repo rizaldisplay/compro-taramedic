@@ -1,0 +1,356 @@
+# REPLIT AGENT — TARAMEDIC OVERVIEW SECTION REDESIGN
+## STRICT SCOPE IMPLEMENTATION — OVERVIEW SECTION ONLY
+
+### 1. OBJECTIVE
+
+Lakukan redesign UI/UX khusus pada section **OVERVIEW TARAMEDIC** berdasarkan mockup desain yang saya lampirkan.
+
+Implementasikan langsung pada source code website TARAMEDIC yang sudah ada.
+
+Tujuan redesign:
+- Meningkatkan kualitas visual dan profesionalitas section Overview.
+- Menerapkan layout minimalis corporate healthcare technology.
+- Menampilkan informasi TARAMEDIC secara lebih jelas.
+- Mengikuti mockup referensi secara ketat.
+- Mempertahankan seluruh section lain tanpa perubahan.
+
+**PENTING: PERUBAHAN HANYA BOLEH DILAKUKAN PADA SECTION OVERVIEW TARAMEDIC.**
+
+### 2. STRICT SCOPE BOUNDARY
+
+Area yang BOLEH diubah:
+- Layout section Overview.
+- Typography section Overview.
+- Ukuran dan posisi gambar ilustrasi.
+- Kartu ilustrasi yang berada di dalam section Overview.
+- Heading dan deskripsi Overview.
+- Daftar tiga poin informasi.
+- Tombol CTA Overview.
+- Spacing dan alignment internal section.
+- Background khusus section Overview.
+
+Area yang DILARANG diubah:
+
+1. Header dan navigation.
+2. Hero section.
+3. Section sebelum Overview.
+4. Section setelah Overview.
+5. Feature section lainnya.
+6. Footer.
+7. Halaman Solusi.
+8. Halaman Produk.
+9. Halaman Tentang Kami.
+10. Halaman Artikel.
+11. Halaman CMS.
+12. Routing dan URL.
+13. Backend, database, API, dan authentication.
+14. Global CSS dan global design tokens.
+
+Jangan melakukan redesign seluruh homepage.
+
+Jangan mengubah komponen global yang digunakan section lain.
+
+Jangan mengubah typography global.
+
+Jangan mengubah warna global.
+
+Gunakan CSS scoped, component-scoped styling, atau mekanisme isolasi styling yang sesuai dengan arsitektur existing.
+
+Jika section Overview menggunakan komponen reusable yang juga digunakan halaman lain, buat perubahan khusus pada instance Overview tanpa mengubah komponen global tersebut.
+
+### 3. EXACT CONTENT — WAJIB DIPERTAHANKAN
+
+Gunakan redaksi berikut secara persis. Jangan melakukan parafrase, penambahan, pengurangan, atau perubahan kata.
+
+**EYEBROW:**
+
+OVERVIEW TARAMEDIC
+
+**MAIN HEADING:**
+
+Sistem Terintegrasi untuk Pengelolaan Klinik yang Lebih Optimal
+
+**DESCRIPTION:**
+
+TARAMEDIC adalah sistem informasi manajemen klinik yang mengintegrasikan proses administrasi, pelayanan medis, dan operasional dalam satu platform. Dirancang untuk menyederhanakan alur kerja, menghubungkan informasi antarunit, serta mendukung pengelolaan klinik yang lebih efektif dan terstruktur.
+
+**THREE KEY BENEFITS:**
+
+1. Pengelolaan administrasi dan data pasien secara terpusat.
+2. Integrasi alur pelayanan medis dan rekam medis elektronik.
+3. Pengelolaan farmasi, persediaan, transaksi, dan operasional klinik.
+
+**CTA:**
+
+Kenali Solusi TARAMEDIC
+
+**ILLUSTRATION CARD:**
+
+EXCELLENT MEDICAL IT PARTNER
+
+Teknologi yang menghubungkan administrasi, pelayanan medis, dan operasional dalam satu ekosistem klinik.
+
+Jangan membuat konten tambahan.
+
+### 4. VISUAL DESIGN REFERENCE
+
+Ikuti mockup yang saya lampirkan sebagai acuan utama.
+
+Gunakan pendekatan:
+
+MINIMALIST CORPORATE HEALTHCARE TECHNOLOGY.
+
+Karakter visual:
+- Clean.
+- Professional.
+- Minimalist.
+- Modern.
+- Corporate.
+- Spacious.
+- Elegant.
+- Consistent.
+
+Jangan membuat desain yang ramai.
+
+### 5. BACKGROUND — PURE WHITE
+
+Background section Overview wajib menggunakan warna putih polos:
+
+#FFFFFF
+
+DILARANG menggunakan:
+- Gradient.
+- Wave.
+- Curve.
+- Pattern.
+- Geometric decoration.
+- Background illustration.
+- Floating decorative shapes.
+- Glow effect.
+- Ornamental lines.
+- Decorative circles.
+- Background texture.
+
+Background harus benar-benar bersih.
+
+Jangan menambahkan ornamen untuk mengisi ruang kosong.
+
+### 6. TYPOGRAPHY
+
+Gunakan font ROBOTO secara konsisten.
+
+Jangan mengganti font existing pada bagian lain website.
+
+Typography khusus section Overview:
+
+| Element | Font Size | Weight |
+|---|---:|---|
+| Eyebrow | 13px | 700 |
+| Main Heading | 36px | 700 |
+| Description | 16px | 400 |
+| Benefit Text | 15px | 400 |
+| Illustration Title | 15px | 700 |
+| Illustration Description | 14px | 400 |
+| CTA | 15px | 600 |
+
+Gunakan line-height yang nyaman dibaca.
+
+Main heading menggunakan warna navy.
+
+Gunakan cyan hanya untuk eyebrow, ikon, dan aksen CTA.
+
+### 7. COLOR SYSTEM
+
+Gunakan warna berikut hanya pada section Overview:
+
+- Cyan: #01A5D0
+- Navy: #102D49
+- Body Text: #526A83
+- White: #FFFFFF
+- Border: #DCEAF1
+
+Jangan mengubah color system global.
+
+### 8. LAYOUT & COMPOSITION
+
+Gunakan layout dua kolom horizontal.
+
+**LEFT COLUMN — ILLUSTRATION**
+
+- Menampilkan foto ilustrasi kantor/resepsionis TARAMEDIC.
+- Gunakan asset existing apabila sesuai dengan mockup.
+- Pertahankan logo TARAMEDIC pada gambar jika memang sudah menjadi bagian asset.
+- Image ratio sekitar 4:3.
+- Image menggunakan object-fit: cover.
+- Border radius sekitar 16px.
+- Gambar memiliki ukuran visual yang cukup dominan.
+- Jangan memotong objek utama secara tidak proporsional.
+
+**ILLUSTRATION CARD**
+
+Tempatkan kartu informasi pada bagian bawah kanan gambar sebagaimana mockup.
+
+Konten:
+
+EXCELLENT MEDICAL IT PARTNER
+
+Teknologi yang menghubungkan administrasi, pelayanan medis, dan operasional dalam satu ekosistem klinik.
+
+Style:
+- White background.
+- Border tipis.
+- Radius 16px.
+- Shadow sangat ringan.
+- Padding proporsional.
+- Tidak menggunakan dekorasi tambahan.
+
+Pastikan kartu tidak menutupi area penting gambar dan tidak mengganggu keterbacaan.
+
+**RIGHT COLUMN — OVERVIEW CONTENT**
+
+Urutan:
+1. Eyebrow.
+2. Main heading.
+3. Description.
+4. Three key benefits.
+5. CTA.
+
+Gunakan vertical spacing yang konsisten.
+
+Heading harus menjadi fokus utama.
+
+Description memiliki lebar yang nyaman dibaca.
+
+Three benefits disusun vertikal dengan ikon outline shield/check berwarna cyan.
+
+CTA berada di bawah daftar manfaat.
+
+### 9. CTA BUTTON
+
+Teks:
+
+Kenali Solusi TARAMEDIC
+
+Style:
+- Background #01A5D0.
+- Text white.
+- Roboto SemiBold.
+- Font size 15px.
+- Border radius 10px.
+- Ikon panah di kanan.
+- Padding horizontal dan vertikal proporsional.
+- Hover state sederhana.
+
+PENTING:
+Pertahankan destination dan fungsi tombol existing apabila sudah tersedia.
+
+Jangan membuat link tujuan baru secara sembarangan.
+
+### 10. RESPONSIVE DESIGN
+
+Perubahan responsive hanya berlaku pada section Overview.
+
+Desktop:
+- Dua kolom.
+- Gambar di kiri.
+- Konten di kanan.
+
+Tablet:
+- Sesuaikan rasio kedua kolom.
+- Hindari teks terlalu sempit.
+
+Mobile:
+- Satu kolom.
+- Gambar ditampilkan terlebih dahulu.
+- Illustration card tetap proporsional dan tidak keluar viewport.
+- Heading sekitar 26–30px.
+- Description 14–15px.
+- Benefit disusun vertikal.
+- CTA tidak melebihi lebar layar.
+- Hindari horizontal overflow.
+
+Jangan mengubah responsive header atau section lainnya.
+
+### 11. IMPLEMENTATION SAFETY
+
+Sebelum implementasi:
+
+1. Identifikasi file dan komponen khusus Overview.
+2. Identifikasi batas DOM section Overview.
+3. Periksa apakah styling digunakan bersama section lain.
+4. Buat perubahan hanya pada komponen dan stylesheet khusus Overview.
+5. Hindari global selector seperti body, h1, h2, p, button, dan img untuk melakukan perubahan styling.
+6. Jangan mengubah shared component tanpa alasan.
+7. Jangan melakukan refactor di luar cakupan.
+
+Jika diperlukan, gunakan class namespace khusus seperti:
+
+overview-section
+overview-container
+overview-image
+overview-card
+overview-content
+overview-heading
+overview-description
+overview-benefits
+overview-cta
+
+Nama class dapat menyesuaikan konvensi project existing.
+
+### 12. QUALITY CONTROL
+
+Setelah implementasi:
+
+- Jalankan website.
+- Periksa section Overview pada desktop 1648 × 926.
+- Periksa section Overview pada mobile 390 × 844.
+- Bandingkan hasil dengan mockup.
+- Pastikan teks tidak berubah.
+- Pastikan gambar tidak terdistorsi.
+- Pastikan kartu ilustrasi tidak mengganggu gambar.
+- Pastikan tidak ada horizontal overflow.
+- Pastikan seluruh elemen terlihat proporsional.
+
+Lakukan regression check pada:
+- Header.
+- Hero section.
+- Section sebelum Overview.
+- Section setelah Overview.
+- Footer.
+
+Seluruh bagian tersebut harus tetap identik dengan kondisi sebelum pekerjaan dimulai.
+
+### 13. FINAL ACCEPTANCE CRITERIA
+
+Pekerjaan hanya dinyatakan selesai apabila:
+
+- Redesign hanya terjadi pada section Overview.
+- Tidak ada section lain yang berubah.
+- Background putih polos tanpa ornamen.
+- Typography menggunakan Roboto.
+- Warna mengikuti identitas TARAMEDIC.
+- Layout dua kolom sesuai mockup.
+- Konten sesuai redaksi yang ditentukan.
+- Ilustrasi dan kartu informasi tampil proporsional.
+- CTA tetap berfungsi.
+- Desktop dan mobile berjalan baik.
+- Tidak ada regression pada komponen lain.
+
+**FINAL DIRECTIVE:**
+
+Implementasikan perubahan secara langsung pada website existing.
+
+JANGAN melakukan redesign homepage secara keseluruhan.
+
+JANGAN menyentuh section lain.
+
+JANGAN mengubah komponen global.
+
+Batas pekerjaan adalah satu section: OVERVIEW TARAMEDIC.
+
+Setelah selesai, laporkan:
+1. File yang diubah.
+2. Komponen yang diubah.
+3. Styling yang diterapkan.
+4. Hasil pengujian desktop dan mobile.
+5. Konfirmasi bahwa section lain tidak mengalami perubahan.

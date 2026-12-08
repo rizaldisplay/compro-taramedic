@@ -1,0 +1,373 @@
+# STRICT UI/UX IMPLEMENTATION PROMPT
+# REDESIGN SECTION ALUR PELAYANAN KLINIK TARAMEDIC
+## REFERENCE-LOCKED IMPLEMENTATION
+
+### 1. INSTRUKSI UTAMA
+
+Lakukan redesign pada section existing:
+
+**INTEGRATED HEALTHCARE WORKFLOW**
+
+Ubah menjadi section:
+
+**ALUR PELAYANAN KLINIK**
+
+Gunakan gambar mockup timeline yang dilampirkan sebagai acuan visual utama.
+
+DESAIN MOCKUP ADALAH DESIGN SOURCE OF TRUTH.
+
+Implementasi harus mengikuti:
+- Struktur horizontal segmented timeline.
+- Lima segmen yang saling terhubung.
+- Circular icon nodes.
+- Posisi ikon dan label.
+- Deskripsi tahapan bergantian di atas dan bawah timeline.
+- Garis penghubung vertikal.
+- Komposisi keseluruhan.
+- Proporsi, spacing, dan alignment.
+- Warna identitas TARAMEDIC.
+
+Jangan membuat desain alternatif berupa stepper biasa, kartu-kartu berjajar, atau timeline vertikal pada desktop.
+
+Jangan mengubah konsep desain berdasarkan interpretasi sendiri.
+
+### 2. REDAKSI FINAL
+
+Gunakan redaksi berikut secara persis.
+
+EYEBROW:
+
+ALUR PELAYANAN KLINIK
+
+HEADLINE:
+
+Alur Pelayanan Pasien yang Lebih Terstruktur
+
+SUBHEADLINE:
+
+TARAMEDIC mendukung berbagai tahapan pelayanan pasien, mulai dari pendaftaran, pemeriksaan medis, pemeriksaan penunjang, pelayanan farmasi, hingga pembayaran, yang terintegrasi dalam satu sistem.
+
+Jangan mengganti headline atau membuat redaksi alternatif.
+
+### 3. STRUKTUR TIMELINE
+
+Gunakan tepat lima tahapan utama.
+
+Urutan wajib:
+
+01. PENDAFTARAN
+02. PEMERIKSAAN MEDIS
+03. PEMERIKSAAN PENUNJANG
+04. PELAYANAN FARMASI
+05. PEMBAYARAN
+
+Jangan memasukkan LAPORAN sebagai tahap keenam.
+
+Laporan merupakan aktivitas monitoring dan pengelolaan klinik, bukan tahapan perjalanan pelayanan individual pasien.
+
+### 4. KONSEP VISUAL TIMELINE
+
+Gunakan model:
+
+HORIZONTAL SEGMENTED TIMELINE WITH CIRCULAR ICON NODES.
+
+Struktur visual:
+
+- Satu ribbon horizontal sebagai jalur utama.
+- Ribbon terbagi menjadi lima segmen yang saling terhubung.
+- Setiap segmen mewakili satu tahapan pelayanan.
+- Setiap tahapan memiliki circular icon node.
+- Ikon ditempatkan dalam lingkaran putih.
+- Nama tahapan terlihat jelas pada ribbon.
+- Garis vertikal tipis menghubungkan node dengan deskripsi.
+- Deskripsi tahapan ditempatkan secara bergantian di atas dan bawah ribbon.
+
+Pola penempatan deskripsi:
+
+ATAS:
+01. Pendaftaran
+03. Pemeriksaan Penunjang
+05. Pembayaran
+
+BAWAH:
+02. Pemeriksaan Medis
+04. Pelayanan Farmasi
+
+Jangan menempatkan semua deskripsi dalam satu baris atau mengubah pola bergantian tersebut.
+
+### 5. IKON — WAJIB MENGGUNAKAN IKON EXISTING
+
+Gunakan satu keluarga ikon Lucide outline.
+
+Jangan menggambar ikon sendiri.
+Jangan menggunakan emoji.
+Jangan mencampur beberapa keluarga ikon.
+
+Pemetaan ikon:
+
+01. Pendaftaran
+Icon: user-round-plus
+
+02. Pemeriksaan Medis
+Icon: stethoscope
+
+03. Pemeriksaan Penunjang
+Icon: flask-conical
+
+04. Pelayanan Farmasi
+Icon: pill
+
+05. Pembayaran
+Icon: wallet
+
+Ketentuan:
+- Ikon harus merepresentasikan aktivitas masing-masing tahapan.
+- Ukuran dan ketebalan stroke konsisten.
+- Gunakan warna cyan TARAMEDIC.
+- Ikon berada di dalam circular container putih.
+- Pastikan ikon terlihat jelas pada desktop dan mobile.
+
+### 6. DESKRIPSI SETIAP TAHAP
+
+Gunakan redaksi berikut.
+
+01. PENDAFTARAN
+
+Pencatatan identitas pasien, pendaftaran kunjungan, dan pengelolaan antrean.
+
+Modul terkait:
+Administrasi, Antrean Publik.
+
+02. PEMERIKSAAN MEDIS
+
+Pemeriksaan oleh dokter, dokumentasi klinis, dan pencatatan rekam medis elektronik (EMR).
+
+Modul terkait:
+Pelayanan Klinis, Rekam Medis.
+
+03. PEMERIKSAAN PENUNJANG
+
+Pemeriksaan laboratorium dan radiologi sesuai kebutuhan pasien.
+
+Modul terkait:
+Laboratorium, Radiologi.
+
+Tambahkan label:
+SESUAI KEBUTUHAN
+
+04. PELAYANAN FARMASI
+
+Pengelolaan resep, penyiapan, dan pelayanan obat kepada pasien.
+
+Modul terkait:
+Farmasi.
+
+Tambahkan label:
+SESUAI KEBUTUHAN
+
+05. PEMBAYARAN
+
+Pencatatan transaksi dan penyelesaian administrasi pembayaran pasien.
+
+Modul terkait:
+Kasir.
+
+PENTING:
+Pemeriksaan penunjang dan pelayanan farmasi bukan tahapan wajib untuk setiap pasien. Jangan menggambarkan kedua proses tersebut sebagai kewajiban universal.
+
+### 7. INTERAKTIVITAS
+
+Timeline bukan hanya elemen dekoratif.
+
+Implementasikan interaksi berikut:
+
+A. HOVER
+
+- Circular icon sedikit membesar.
+- Warna lingkaran berubah menjadi cyan.
+- Ikon berubah menjadi putih.
+- Segmen ribbon mendapatkan highlight.
+- Transisi halus sekitar 200–300 ms.
+
+B. CLICK
+
+Ketika pengunjung mengklik salah satu tahapan:
+
+- Tahapan tersebut menjadi active state.
+- Circular icon berubah menjadi cyan solid.
+- Segmen terkait mendapatkan highlight.
+- Deskripsi tahap terpilih mendapatkan penekanan visual.
+- Tampilkan informasi modul terkait.
+- Tahapan lainnya tetap terlihat.
+
+C. ACTIVE STATE
+
+Gunakan:
+- Cyan #01A5D0 untuk tahap aktif.
+- Light cyan untuk tahap tidak aktif.
+- Navy untuk teks.
+- White untuk circular icon background.
+
+Jangan menggunakan animasi berlebihan atau autoplay yang memaksa pengunjung.
+
+### 8. CATATAN INFORMASI
+
+Tambahkan informasi di bawah timeline:
+
+Catatan: Pemeriksaan penunjang dan pelayanan farmasi dilakukan sesuai dengan kebutuhan pasien dan instruksi tenaga medis.
+
+Gunakan panel informasi berwarna light cyan dengan ikon informasi.
+
+### 9. DESIGN SYSTEM TARAMEDIC
+
+Gunakan warna sesuai identitas visual TARAMEDIC.
+
+Primary Cyan:
+#01A5D0
+
+Navy:
+#102D4D
+
+Light Cyan:
+#EAF8FC
+
+White:
+#FFFFFF
+
+Secondary Text:
+#526B82
+
+Connector:
+#B9E5F0
+
+BACKGROUND:
+
+Ganti background navy gelap existing menjadi light cyan atau putih.
+
+Jangan menggunakan background navy sebagai blok besar.
+
+Gunakan navy untuk heading dan elemen teks tertentu.
+
+Ribbon boleh menggunakan variasi tonal cyan dan biru TARAMEDIC, tetapi tetap dalam satu keluarga warna.
+
+Jangan menggunakan lima warna kontras seperti template timeline PowerPoint.
+
+Hindari:
+- Gradient berlebihan.
+- Shadow terlalu tebal.
+- Border berlebihan.
+- Dekorasi yang tidak diperlukan.
+- Ikon dengan warna berbeda-beda.
+- Efek animasi berlebihan.
+
+### 10. RESPONSIVE DESIGN
+
+DESKTOP:
+- Timeline horizontal.
+- Lima segmen terlihat dalam satu baris.
+- Deskripsi bergantian di atas dan bawah.
+- Ikon berada pada titik penghubung setiap segmen.
+
+TABLET:
+- Pertahankan konsep horizontal jika ruang memungkinkan.
+- Sesuaikan ukuran ribbon dan tipografi.
+
+MOBILE:
+- Ubah menjadi timeline vertikal.
+- Ikon berada di sisi kiri.
+- Garis vertikal menghubungkan setiap tahap.
+- Deskripsi berada di sebelah kanan.
+- Jangan memaksakan ribbon horizontal yang menyebabkan horizontal overflow.
+
+### 11. PEMISAHAN SECTION LAPORAN
+
+Jangan memasukkan laporan ke dalam timeline pelayanan pasien.
+
+Jika terdapat informasi laporan pada section existing, pertahankan sebagai bagian terpisah atau pindahkan hanya jika memang termasuk dalam scope implementasi yang disetujui.
+
+Jangan menghapus fungsi atau informasi laporan tanpa verifikasi.
+
+### 12. BATASAN IMPLEMENTASI
+
+Hanya lakukan perubahan pada section Integrated Healthcare Workflow.
+
+Jangan mengubah:
+- Navbar.
+- Hero Section.
+- Overview TARAMEDIC.
+- Ekosistem Solusi.
+- Product Modules.
+- Klinik Utama dan Klinik Pratama.
+- FAQ.
+- CTA Request Demo.
+- Footer.
+- Routing.
+- CMS.
+- Database.
+- Fitur existing lainnya.
+
+Pertahankan seluruh fungsi yang sudah berjalan.
+
+Gunakan framework, komponen, dan library existing.
+
+Jangan membuat duplikasi section.
+
+### 13. ACCEPTANCE CRITERIA
+
+[ ] Headline dan subheadline sesuai redaksi final.
+
+[ ] Lima tahapan tampil sesuai urutan.
+
+[ ] Timeline berbentuk segmented horizontal ribbon.
+
+[ ] Circular icon nodes terlihat pada setiap tahapan.
+
+[ ] Ikon menggunakan Lucide outline.
+
+[ ] Deskripsi bergantian atas dan bawah.
+
+[ ] Pemeriksaan Penunjang diberi label sesuai kebutuhan.
+
+[ ] Pelayanan Farmasi diberi label sesuai kebutuhan.
+
+[ ] Laporan tidak menjadi tahapan keenam.
+
+[ ] Background sesuai brand guidelines TARAMEDIC.
+
+[ ] Interaksi hover dan click berfungsi.
+
+[ ] Active state berfungsi.
+
+[ ] Responsive desktop, tablet, dan mobile.
+
+[ ] Tidak ada horizontal overflow.
+
+[ ] Tidak ada error console.
+
+[ ] Section website lainnya tidak berubah.
+
+### 14. FINAL EXECUTION
+
+Jangan hanya memberikan rekomendasi desain.
+
+Langsung implementasikan pada section existing.
+
+Gunakan mockup yang dilampirkan sebagai acuan visual wajib.
+
+Setelah implementasi:
+
+1. Jalankan aplikasi.
+2. Periksa tampilan desktop.
+3. Periksa tampilan mobile.
+4. Uji interaksi setiap tahapan.
+5. Bandingkan hasil implementasi dengan mockup.
+6. Koreksi perbedaan visual yang signifikan.
+7. Pastikan seluruh fungsi existing tetap berjalan.
+
+Berikan laporan akhir mengenai file yang diubah dan hasil pengujian.
+
+TARGET AKHIR:
+
+Section Alur Pelayanan Klinik TARAMEDIC harus memiliki tampilan horizontal segmented timeline dengan lima tahapan, circular medical icon nodes, deskripsi bergantian di atas dan bawah, interaksi yang berfungsi, serta warna yang konsisten dengan identitas visual TARAMEDIC.
+
+MOCKUP ADALAH ACUAN DESAIN. JANGAN MEMBUAT DESAIN ALTERNATIF SENDIRI.

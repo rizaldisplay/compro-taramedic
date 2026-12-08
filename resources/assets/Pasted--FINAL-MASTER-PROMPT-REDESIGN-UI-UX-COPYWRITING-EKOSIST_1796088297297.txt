@@ -1,0 +1,531 @@
+# FINAL MASTER PROMPT — REDESIGN UI/UX & COPYWRITING EKOSISTEM SOLUSI TARAMEDIC
+
+## 1. TUJUAN PEKERJAAN
+
+Lakukan penyempurnaan UI/UX dan copywriting pada section **Ekosistem Solusi TARAMEDIC** di website company profile TARAMEDIC.
+
+Implementasi sebelumnya masih terasa seperti halaman konfigurasi aplikasi atau dokumentasi teknis internal. Redaksi terlalu formal, banyak menggunakan istilah teknis, dan belum mencerminkan website marketing perusahaan teknologi kesehatan profesional.
+
+Lakukan penyempurnaan dengan pendekatan:
+
+- Marketing-oriented.
+- Customer-oriented.
+- Professional healthcare technology.
+- Modern SaaS website.
+- Informative dan persuasive.
+- Visual interaktif dengan ikon yang konsisten.
+- Copywriting yang natural dan mudah dipahami calon pelanggan.
+
+**Prinsip utama: Tampilkan manfaat solusi kepada calon pelanggan, bukan menjelaskan konfigurasi teknis sistem.**
+
+Target pengunjung:
+- Pemilik klinik.
+- Direktur klinik.
+- Dokter.
+- Pengelola fasilitas kesehatan.
+- Calon pelanggan.
+- Calon mitra bisnis.
+
+## 2. BATASAN IMPLEMENTASI
+
+Perubahan hanya dilakukan pada section Ekosistem Solusi.
+
+JANGAN mengubah:
+- Navbar dan header.
+- Hero section.
+- Section Tentang Kami.
+- Section Produk.
+- Section Artikel.
+- Footer.
+- Routing dan URL.
+- Global typography.
+- Global design tokens.
+- Struktur halaman lainnya.
+
+Pertahankan seluruh fungsi website yang sudah berjalan.
+
+Lakukan audit komponen existing sebelum melakukan perubahan. Gunakan kembali komponen yang masih relevan dan hindari membuat duplikasi.
+
+Tidak perlu melakukan perubahan database, API, maupun backend.
+
+## 3. STRUKTUR EKOSISTEM SOLUSI
+
+Kategori utama WAJIB hanya terdiri dari TIGA kategori.
+
+### A. TARAMEDIC KLINIK UTAMA
+
+<badge>Fokus Utama</badge>
+
+Klinik Utama menjadi fokus utama positioning dan pemasaran produk TARAMEDIC.
+
+**Headline:**
+
+Kelola Klinik Lebih Mudah, Layani Pasien Lebih Optimal.
+
+**Deskripsi:**
+
+TARAMEDIC membantu klinik utama mengelola pelayanan kesehatan dalam satu sistem terintegrasi. Mulai dari pendaftaran pasien, pemeriksaan dokter, rekam medis elektronik, tindakan klinis, farmasi, hingga administrasi dan pelaporan.
+
+### B. TARAMEDIC KLINIK PRATAMA
+
+**Headline:**
+
+Fokus pada Pasien. Lebih Mudah Kelola Klinik.
+
+**Deskripsi:**
+
+TARAMEDIC membantu klinik pratama mengelola aktivitas pelayanan sehari-hari melalui sistem yang terintegrasi. Mulai dari pendaftaran, pemeriksaan pasien, rekam medis elektronik, farmasi, hingga transaksi kasir.
+
+### C. TARAMEDIC SIMRS / HIS
+
+<badge>Dalam Tahap Pengembangan</badge>
+
+**Headline:**
+
+Membangun Ekosistem Digital untuk Rumah Sakit.
+
+**Deskripsi:**
+
+TARAMEDIC tengah mengembangkan solusi sistem informasi manajemen rumah sakit untuk mendukung pengelolaan pelayanan medis, administrasi, dan operasional rumah sakit secara terintegrasi.
+
+PENTING:
+- Jangan membuat kategori utama keempat bernama Klinik Spesialis.
+- Klinik Spesialis merupakan segmentasi bidang layanan di dalam kategori Klinik Utama.
+- SIMRS/HIS wajib ditampilkan dengan status Dalam Tahap Pengembangan.
+
+## 4. HEADING SECTION
+
+Gunakan redaksi:
+
+Eyebrow:
+EKOSISTEM SOLUSI TARAMEDIC
+
+Headline:
+**Solusi Terintegrasi untuk Berbagai Fasilitas Kesehatan**
+
+Subheadline:
+
+TARAMEDIC menghadirkan sistem informasi manajemen yang membantu fasilitas kesehatan mengelola pelayanan dan operasional secara lebih terorganisir, sesuai kebutuhan masing-masing fasilitas.
+
+Gunakan ukuran heading yang proporsional, mudah dibaca, dan memiliki hierarki visual yang jelas.
+
+## 5. INTERACTIVE CATEGORY SELECTOR
+
+Buat tiga kategori utama dalam bentuk tab interaktif horizontal:
+
+1. Klinik Utama
+2. Klinik Pratama
+3. SIMRS / HIS
+
+Ketentuan desain:
+
+- Klinik Utama menjadi default active tab.
+- Tab aktif menggunakan background cyan #01A5D0.
+- Teks dan ikon aktif berwarna putih.
+- Tab tidak aktif menggunakan background putih.
+- Klinik Utama memiliki badge Fokus Utama.
+- SIMRS/HIS memiliki badge Dalam Pengembangan.
+- Perpindahan tab tidak menyebabkan reload halaman.
+- Gunakan transisi yang halus.
+- Responsif pada desktop, tablet, dan mobile.
+
+Ikon Lucide:
+- Klinik Utama: hospital
+- Klinik Pratama: building-2
+- SIMRS/HIS: network
+
+## 6. KONTEN KLINIK UTAMA
+
+Ketika Klinik Utama dipilih, tampilkan layout dua kolom.
+
+### Kolom kiri — Product Introduction
+
+Nama:
+TARAMEDIC Klinik Utama
+
+Badge:
+Fokus Utama
+
+Headline:
+Kelola Klinik Lebih Mudah, Layani Pasien Lebih Optimal.
+
+Deskripsi:
+
+Sistem informasi manajemen klinik untuk fasilitas pelayanan kesehatan yang menyelenggarakan pelayanan kesehatan lanjutan, termasuk spesialistik dan subspesialistik.
+
+TARAMEDIC membantu pengelolaan pendaftaran, pemeriksaan medis, Rekam Medis Elektronik (RME), tindakan klinis, farmasi, persediaan, serta administrasi dan pelaporan klinik.
+
+CTA:
+- Request Demo
+- Jelajahi Fitur
+
+Gunakan visual profesional dan tidak terlalu ramai.
+
+### Kolom kanan — Specialty Explorer
+
+Heading:
+
+**Dirancang untuk Berbagai Bidang Spesialisasi**
+
+Subheading:
+
+Pilih bidang layanan klinik Anda dan temukan bagaimana TARAMEDIC dapat mendukung kebutuhan operasional serta pelayanan pasien.
+
+Tampilkan 12 kartu bidang spesialisasi dengan ikon outline.
+
+| No. | Bidang Layanan | Ikon |
+|---|---|---|
+| 1 | Penyakit Dalam | activity |
+| 2 | Kesehatan Anak | baby |
+| 3 | Kebidanan dan Kandungan | person-standing |
+| 4 | Jantung dan Pembuluh Darah | heart-pulse |
+| 5 | Mata | eye |
+| 6 | Kulit dan Kelamin | scan-face |
+| 7 | Saraf | brain |
+| 8 | THT | ear |
+| 9 | Gigi dan Mulut | smile |
+| 10 | Bedah | syringe |
+| 11 | Rehabilitasi Medik | accessibility |
+| 12 | Multi-Spesialis | layout-grid |
+
+Seluruh ikon menggunakan gaya outline yang konsisten dan warna cyan #01A5D0.
+
+Jangan menggunakan emoji sebagai ikon antarmuka.
+
+### Interaksi kartu spesialisasi
+
+Default:
+- Background putih.
+- Border tipis.
+- Ikon cyan.
+- Teks navy.
+
+Hover:
+- Border berubah menjadi cyan.
+- Background berubah menjadi light cyan.
+- Transisi ringan.
+
+Selected:
+- Border cyan lebih tegas.
+- Background light cyan.
+- Tampilkan indikator selected.
+- Detail informasi di bawah grid berubah secara dinamis.
+
+Default selected adalah Mata.
+
+## 7. DETAIL BIDANG SPESIALISASI
+
+Ketika pengunjung memilih spesialisasi, tampilkan panel detail berisi:
+- Nama bidang layanan.
+- Deskripsi marketing.
+- Manfaat pengelolaan layanan.
+- Fitur pendukung yang relevan.
+- CTA Request Demo.
+
+Gunakan redaksi yang natural dan mudah dipahami calon pelanggan.
+
+Referensi copywriting:
+
+**Penyakit Dalam**
+
+Dukung pengelolaan pemeriksaan dan rekam medis pasien dewasa dengan pencatatan pelayanan yang lebih terstruktur.
+
+**Kesehatan Anak**
+
+Dukung pelayanan kesehatan anak melalui pengelolaan kunjungan, pemeriksaan, dan dokumentasi medis yang terorganisir.
+
+**Kebidanan dan Kandungan**
+
+Bantu pengelolaan kunjungan dan dokumentasi pelayanan kesehatan ibu dan kandungan.
+
+**Jantung dan Pembuluh Darah**
+
+Dukung pengelolaan pemeriksaan dan dokumentasi pelayanan kardiologi dalam sistem klinik yang terintegrasi.
+
+**Mata**
+
+Kelola aktivitas klinik mata dengan lebih terorganisir. TARAMEDIC mendukung proses pelayanan mulai dari pendaftaran pasien, pemeriksaan dokter, dokumentasi rekam medis, tindakan klinis, hingga pengelolaan farmasi.
+
+**Kulit dan Kelamin**
+
+Dukung pengelolaan kunjungan, pemeriksaan, serta dokumentasi pelayanan dermatologi.
+
+**Saraf**
+
+Bantu pengelolaan dokumentasi pemeriksaan dan pelayanan neurologi.
+
+**THT**
+
+Dukung pengelolaan administrasi, kunjungan, dan dokumentasi pelayanan THT.
+
+**Gigi dan Mulut**
+
+Dukung pengelolaan pemeriksaan, tindakan, dan rekam medis pasien gigi.
+
+**Bedah**
+
+Bantu pengelolaan dokumentasi tindakan dan kebutuhan operasional pelayanan bedah.
+
+**Rehabilitasi Medik**
+
+Dukung pengelolaan kunjungan dan dokumentasi pelayanan rehabilitasi medik.
+
+**Multi-Spesialis**
+
+Kelola berbagai bidang spesialisasi dalam satu sistem manajemen klinik.
+
+PENTING:
+Deskripsi merupakan positioning dan kebutuhan layanan. Jangan mengklaim setiap bidang sudah memiliki modul khusus yang selesai dikembangkan apabila belum tersedia.
+
+## 8. PANEL FITUR PENDUKUNG
+
+Contoh pada Klinik Mata:
+
+**Jadwal dan Kunjungan Pasien**
+
+Pengelolaan jadwal dokter dan kunjungan pasien.
+
+**Rekam Medis Elektronik**
+
+Dokumentasi pemeriksaan dan pelayanan klinis.
+
+**Tindakan Klinis**
+
+Pencatatan tindakan dan kebutuhan BMHP.
+
+**Manajemen Farmasi**
+
+Pengelolaan resep dan persediaan obat.
+
+Gunakan hanya fitur yang memang sudah tersedia atau dapat dipastikan dalam sistem.
+
+Fitur yang belum tersedia tidak boleh ditampilkan sebagai fitur siap digunakan.
+
+## 9. KONTEN KLINIK PRATAMA
+
+Ketika tab Klinik Pratama dipilih, tampilkan:
+
+Nama:
+TARAMEDIC Klinik Pratama
+
+Headline:
+**Fokus pada Pasien. Lebih Mudah Kelola Klinik.**
+
+Deskripsi:
+
+TARAMEDIC membantu klinik pratama mengelola aktivitas pelayanan sehari-hari melalui sistem yang terintegrasi. Mulai dari pendaftaran, pemeriksaan pasien, rekam medis elektronik, farmasi, hingga transaksi kasir.
+
+Segmentasi layanan:
+- Klinik Umum
+- Klinik Gigi
+- Klinik Pratama Rawat Jalan
+- Klinik Pratama Rawat Inap
+- Klinik Pratama Multi Cabang
+
+Gunakan kartu visual dan ikon yang relevan.
+
+CATATAN:
+Fitur Rawat Inap TARAMEDIC masih dalam proses pengembangan. Jangan memasarkan Rawat Inap sebagai fitur yang sudah siap digunakan.
+
+Jangan menampilkan pilihan konfigurasi Rawat Jalan atau Rawat Inap seperti formulir internal pada website marketing.
+
+## 10. KONTEN SIMRS / HIS
+
+Ketika tab SIMRS/HIS dipilih, tampilkan:
+
+Nama:
+TARAMEDIC SIMRS / HIS
+
+Badge:
+DALAM TAHAP PENGEMBANGAN
+
+Headline:
+**Membangun Ekosistem Digital untuk Rumah Sakit.**
+
+Deskripsi:
+
+TARAMEDIC tengah mengembangkan solusi sistem informasi manajemen rumah sakit untuk mendukung pengelolaan pelayanan medis, administrasi, dan operasional rumah sakit secara terintegrasi.
+
+Gunakan visual yang menunjukkan arah pengembangan teknologi rumah sakit.
+
+Jangan membuat daftar fitur rumah sakit yang belum dikembangkan.
+
+## 11. KETENTUAN KHUSUS — REQUEST DEMO
+
+<badge color="success">WAJIB DIPERTAHANKAN</badge>
+
+Seluruh tombol Request Demo yang sudah tersedia di website TARAMEDIC harus tetap dipertahankan.
+
+Ketentuan:
+
+1. Tombol Request Demo pada navbar tidak boleh diubah.
+2. Tombol Request Demo pada section Ekosistem Solusi tetap dipertahankan.
+3. Pertahankan label "Request Demo".
+4. Pertahankan ikon kalender.
+5. Pertahankan warna cyan, ukuran, posisi, dan styling existing.
+6. Pertahankan seluruh fungsi dan mekanisme Request Demo yang sudah berjalan, termasuk modal, form, routing, dan integrasi terkait.
+7. Jangan mengganti Request Demo menjadi Hubungi Kami, Konsultasi, atau label lainnya.
+8. Jangan membuat form Request Demo baru.
+9. Jangan menduplikasi mekanisme Request Demo.
+10. Pastikan tombol tetap berfungsi setelah redesign.
+
+Untuk kategori Klinik Utama, Klinik Pratama, dan SIMRS/HIS, pertahankan CTA Request Demo existing sesuai mekanisme yang sudah tersedia.
+
+**Prinsip: Redesign hanya memperbaiki tampilan dan konten section, bukan mengubah fungsi Request Demo existing.**
+
+## 12. ATURAN COPYWRITING WEBSITE
+
+Seluruh redaksi wajib menggunakan pendekatan marketing profesional.
+
+Gunakan bahasa:
+- Profesional.
+- Komunikatif.
+- Natural.
+- Persuasif.
+- Berorientasi pada manfaat.
+- Tidak terlalu akademis.
+- Tidak terlalu teknis.
+
+### Istilah yang dilarang
+
+Jangan menggunakan:
+- End-to-End.
+- End to End.
+- NEEDS REVIEW.
+- Status Kapabilitas Sistem.
+- Pilih Konfigurasi.
+- Penyelenggaraan Pelayanan.
+- Daftar Pilihan Informasi Produk.
+- Ruang Lingkup yang Dapat Dibahas.
+- Status Verifikasi Kapabilitas.
+
+Istilah internal pengembangan tidak boleh muncul pada halaman publik.
+
+### Istilah yang diutamakan
+
+- Sistem Informasi Manajemen Klinik.
+- Sistem Terintegrasi.
+- Pengelolaan Pelayanan Kesehatan.
+- Manajemen Operasional Klinik.
+- Rekam Medis Elektronik.
+- Pelayanan Medis.
+- Administrasi Klinik.
+- Manajemen Farmasi.
+- Pengelolaan Kunjungan Pasien.
+- Tindakan Klinis.
+
+Hindari jargon pemasaran yang berlebihan dan pengulangan kata yang tidak perlu.
+
+## 13. VISUAL DESIGN GUIDELINES
+
+Pertahankan identitas visual TARAMEDIC.
+
+Warna:
+- Primary Cyan: #01A5D0
+- Navy: #102D4D
+- Background: #F3F9FC
+- Surface: #FFFFFF
+- Border: #DCEAF2
+- Secondary Text: abu-abu kebiruan.
+
+Typography:
+- Roboto.
+- Heading tegas dan profesional.
+- Body text nyaman dibaca.
+- Hierarki tipografi konsisten.
+
+Komponen:
+- Border radius 12–16 px.
+- Shadow ringan.
+- Ikon outline.
+- Spacing konsisten.
+- Background bersih.
+- Animasi sederhana sekitar 150–200 ms.
+
+Hindari:
+- Gradient berlebihan.
+- Glow effect.
+- Glassmorphism berlebihan.
+- Animasi dekoratif.
+- Terlalu banyak badge.
+- Kartu dengan teks terlalu padat.
+- Layout seperti dashboard aplikasi internal.
+
+## 14. RESPONSIVE DESIGN
+
+Desktop:
+- Tab tiga kategori horizontal.
+- Layout informasi produk dan Specialty Explorer dua kolom.
+- Grid spesialisasi 4–6 kolom sesuai ruang tersedia.
+
+Tablet:
+- Layout menyesuaikan lebar layar.
+- Grid 3–4 kolom.
+
+Mobile:
+- Tab horizontal yang dapat digeser.
+- Informasi produk menjadi satu kolom.
+- Grid spesialisasi dua kolom.
+- Panel detail berada di bawah grid.
+- Tidak boleh ada horizontal overflow pada keseluruhan halaman.
+
+## 15. FUNCTIONAL REQUIREMENTS
+
+Pastikan:
+1. Ketiga tab dapat berpindah tanpa reload.
+2. Klinik Utama menjadi kategori default.
+3. Seluruh 12 spesialisasi dapat dipilih.
+4. Detail panel berubah berdasarkan spesialisasi.
+5. CTA Request Demo tetap menggunakan mekanisme existing.
+6. Tombol Jelajahi Fitur mengarah ke bagian atau tujuan relevan.
+7. Hover, focus, dan active state berfungsi.
+8. Seluruh elemen dapat digunakan melalui keyboard.
+9. Tampilan responsif.
+10. Tidak ada error console.
+11. Tidak ada duplikasi form atau fungsi Request Demo.
+
+## 16. ACCEPTANCE CRITERIA
+
+Implementasi dianggap selesai apabila:
+
+- Hanya terdapat tiga kategori utama.
+- Klinik Utama menjadi fokus utama.
+- Tidak ada kategori utama Klinik Spesialis.
+- Terdapat 12 subkategori spesialisasi.
+- Copywriting sudah berorientasi marketing.
+- Tidak ada istilah End-to-End.
+- Tidak ada istilah internal seperti NEEDS REVIEW.
+- Tidak ada klaim fitur yang belum tersedia.
+- Rawat Inap tidak dipasarkan sebagai fitur siap digunakan.
+- SIMRS/HIS ditandai Dalam Tahap Pengembangan.
+- Interaksi tab dan kartu benar-benar berfungsi.
+- Request Demo pada navbar tetap berfungsi.
+- Request Demo pada section tetap berfungsi.
+- Label, ikon, styling, modal, dan form Request Demo existing tidak berubah.
+- Desain sesuai identitas TARAMEDIC.
+- Seluruh section di luar target tidak berubah.
+
+## 17. FINAL EXECUTION INSTRUCTION
+
+Implementasikan langsung pada source code website existing.
+
+Jangan hanya memberikan rekomendasi atau prototype statis.
+
+Gunakan:
+1. Screenshot website sebelum revisi.
+2. Mockup desain dengan tiga kategori utama.
+3. Screenshot implementasi terbaru sebagai referensi perbaikan.
+
+Lakukan pengujian visual dan fungsional setelah implementasi.
+
+Setelah selesai, berikan laporan:
+
+1. File yang diubah.
+2. Komponen yang diperbarui.
+3. Redaksi yang direvisi.
+4. Interaksi yang berhasil dibuat.
+5. Status fungsi Request Demo.
+6. Hasil pengujian desktop dan mobile.
+7. Konfirmasi tidak ada perubahan pada section lain.
+
+**PRIORITAS AKHIR: WEBSITE TARAMEDIC HARUS TERLIHAT SEBAGAI WEBSITE MARKETING PERUSAHAAN TEKNOLOGI KESEHATAN PROFESIONAL, BUKAN DOKUMENTASI TEKNIS ATAU HALAMAN KONFIGURASI APLIKASI.**
