@@ -59,6 +59,8 @@ class MediaResource extends Resource
                             ->disk('public')
                             ->directory('website-media')
                             ->image()
+                            ->acceptedFileTypes(['image/png', 'image/jpeg', 'image/webp'])
+                            ->maxSize(10240)
                             ->required()
                             ->columnSpanFull(),
                         Toggle::make('approved')

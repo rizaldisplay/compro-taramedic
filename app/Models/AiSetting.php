@@ -20,6 +20,7 @@ class AiSetting extends Model
     protected $casts = [
         'is_enabled' => 'boolean',
         'temperature' => 'float',
+        'api_key' => 'encrypted',
     ];
 
     public static function current(): self

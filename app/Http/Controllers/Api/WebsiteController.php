@@ -22,6 +22,10 @@ class WebsiteController extends Controller
 
         $rows = Content::query()
             ->where('status', 'published')
+            ->where(function ($query) {
+                $query->whereNotIn('kind', ['product', 'submodule'])
+                    ->orWhere('approved', true);
+            })
             ->orderBy('sort_order')
             ->orderBy('id')
             ->get();

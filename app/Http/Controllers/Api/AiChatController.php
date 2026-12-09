@@ -93,10 +93,16 @@ class AiChatController extends Controller
 
             if (! $response->successful()) {
                 $errorDetail = $response->json('error.message') ?? $response->body();
+                Log::warning('AI upstream error', [
+                    'status' => $response->status(),
+                    'detail' => is_string($errorDetail) ? mb_substr($errorDetail, 0, 300) : null,
+                ]);
 
                 return response()->json([
                     'message' => 'Gagal menghubungi layanan AI.',
-                    'detail' => is_string($errorDetail) ? mb_substr($errorDetail, 0, 300) : null,
+                    'detail' => config('app.debug') && is_string($errorDetail)
+                        ? mb_substr($errorDetail, 0, 300)
+                        : null,
                 ], 502);
             }
 
