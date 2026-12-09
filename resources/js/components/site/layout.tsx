@@ -17,6 +17,7 @@ import {
 import { useRecordVisit } from "@/lib/api-client";
 import { Logo } from "./brand";
 import { AiChatWidget } from "./ai-chat-widget";
+import { CookieConsentBanner, readCookieConsent } from "./cookie-consent-banner";
 import { NAV, PRODUCT_CATEGORIES, SOLUTIONS, type NavDropdown } from "@/lib/site-data";
 import { usePublicContent, metaStr } from "@/lib/content";
 import type { Content } from "@/lib/api-client";
@@ -180,71 +181,71 @@ function Header() {
   );
   return (
     <LocalizedTree>
-    <header className={`tm-public-header sticky top-0 z-50 border-b border-[#DCEAF1] bg-white transition-shadow ${scrolled ? "shadow-[0_2px_10px_-7px_rgba(16,45,73,.24)]" : ""}`}>
-      <div className="tm-container !max-w-[1500px] flex h-[76px] items-center justify-between gap-3 lg:h-[68px] xl:h-[76px]">
-        <Logo />
-        <nav ref={desktopNavRef} className="hidden items-center gap-4 lg:flex xl:gap-6" aria-label="Navigasi utama">
-          {NAV.map((n) => (
-            <div key={n.href} className="relative flex items-center gap-0.5">
-              <LocalizedLink href={n.href} onClick={() => scrollToNavAnchor(n.href)} aria-current={active(n.href) ? "page" : undefined} data-testid={`link-nav-${n.href.slice(1).replaceAll("/", "-").replaceAll("#", "-") || "home"}`}
-                className={`relative py-6 text-[14px] font-medium transition-colors ${active(n.href) ? "text-[#01A5D0]" : "text-[#102D49] hover:text-[#01A5D0]"}`}>
-                {translateCopy(n.label, locale)}
-                <span className={`absolute bottom-[17px] left-0 right-0 h-[2px] origin-left bg-[#01A5D0] transition-transform ${active(n.href) ? "scale-x-100" : "scale-x-0"}`} />
-              </LocalizedLink>
-              {n.dropdown && <>
-                <button type="button" aria-label={`Buka menu ${n.label}`} aria-haspopup="menu" aria-expanded={dropdown === n.dropdown}
-                  onClick={() => toggleDropdown(n.dropdown!)} className="rounded p-1 text-[#102D49] hover:bg-[#F5FAFC] hover:text-[#01A5D0] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#01A5D0]">
-                  <ChevronDown className={`h-3.5 w-3.5 transition-transform ${dropdown === n.dropdown ? "rotate-180" : ""}`} />
-                </button>
-                {dropdown === n.dropdown && <div className="absolute left-1/2 top-full z-50 -translate-x-1/2 rounded-xl border border-[#DCEAF1] bg-white shadow-[0_12px_32px_-18px_rgba(16,45,73,.36)]">
-                  {dropdownItems(n.dropdown)}
-                </div>}
-              </>}
-            </div>
-          ))}
-        </nav>
-        <div className="hidden items-center gap-2 lg:flex">
-          <a href="/cms/login" data-testid="link-header-cms" className="inline-flex items-center gap-1.5 rounded-md px-2.5 py-2 text-[14px] font-medium text-[#102D49] hover:text-[#01A5D0] transition">
-            <LogIn className="h-4 w-4" /> Masuk CMS
-          </a>
-          <LocalizedLink href="/request-demo" data-testid="link-header-demo" className="inline-flex items-center gap-2 rounded-[9px] bg-[#01A5D0] px-4 py-2.5 text-[14px] font-semibold text-white hover:bg-[#078FB4] transition">
-            <CalendarDays className="h-4 w-4" /> {translateCopy("Jadwalkan Demo", locale)}
-          </LocalizedLink>
-          <LanguageSwitcher />
-        </div>
-        <div className="shrink-0 lg:hidden">
-          <LanguageSwitcher />
-        </div>
-        <button className="p-2 text-[#102D49] lg:hidden" onClick={() => setOpen(!open)} aria-label={open ? "Tutup menu" : "Buka menu"} aria-expanded={open} data-testid="button-menu">
-          {open ? <X /> : <Menu />}
-        </button>
-      </div>
-      {open && (
-        <div className="border-t border-[#DCEAF1] bg-white tm-rise lg:hidden">
-          <nav className="tm-container grid gap-1 py-4" aria-label="Navigasi mobile">
-            {NAV.map((n) => <div key={n.href}>
-              <div className="flex items-center">
-                <LocalizedLink href={n.href} onClick={() => { scrollToNavAnchor(n.href); setOpen(false); }} aria-current={active(n.href) ? "page" : undefined}
-                  className={`flex-1 rounded-md px-3 py-2.5 text-[15px] font-medium ${active(n.href) ? "bg-[#F5FAFC] text-[#01A5D0]" : "text-[#102D49]"}`}>
+      <header className={`tm-public-header sticky top-0 z-50 border-b border-[#DCEAF1] bg-white transition-shadow ${scrolled ? "shadow-[0_2px_10px_-7px_rgba(16,45,73,.24)]" : ""}`}>
+        <div className="tm-container !max-w-[1500px] flex h-[76px] items-center justify-between gap-3 lg:h-[68px] xl:h-[76px]">
+          <Logo />
+          <nav ref={desktopNavRef} className="hidden items-center gap-4 lg:flex xl:gap-6" aria-label="Navigasi utama">
+            {NAV.map((n) => (
+              <div key={n.href} className="relative flex items-center gap-0.5">
+                <LocalizedLink href={n.href} onClick={() => scrollToNavAnchor(n.href)} aria-current={active(n.href) ? "page" : undefined} data-testid={`link-nav-${n.href.slice(1).replaceAll("/", "-").replaceAll("#", "-") || "home"}`}
+                  className={`relative py-6 text-[14px] font-medium transition-colors ${active(n.href) ? "text-[#01A5D0]" : "text-[#102D49] hover:text-[#01A5D0]"}`}>
                   {translateCopy(n.label, locale)}
+                  <span className={`absolute bottom-[17px] left-0 right-0 h-[2px] origin-left bg-[#01A5D0] transition-transform ${active(n.href) ? "scale-x-100" : "scale-x-0"}`} />
                 </LocalizedLink>
-                {n.dropdown && <button type="button" aria-label={`Tampilkan submenu ${n.label}`} aria-expanded={dropdown === n.dropdown}
-                  onClick={() => toggleDropdown(n.dropdown!)} className="rounded-md p-2.5 text-[#102D49] hover:bg-[#F5FAFC]">
-                  <ChevronDown className={`h-4 w-4 transition-transform ${dropdown === n.dropdown ? "rotate-180" : ""}`} />
-                </button>}
+                {n.dropdown && <>
+                  <button type="button" aria-label={`Buka menu ${n.label}`} aria-haspopup="menu" aria-expanded={dropdown === n.dropdown}
+                    onClick={() => toggleDropdown(n.dropdown!)} className="rounded p-1 text-[#102D49] hover:bg-[#F5FAFC] hover:text-[#01A5D0] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#01A5D0]">
+                    <ChevronDown className={`h-3.5 w-3.5 transition-transform ${dropdown === n.dropdown ? "rotate-180" : ""}`} />
+                  </button>
+                  {dropdown === n.dropdown && <div className="absolute left-1/2 top-full z-50 -translate-x-1/2 rounded-xl border border-[#DCEAF1] bg-white shadow-[0_12px_32px_-18px_rgba(16,45,73,.36)]">
+                    {dropdownItems(n.dropdown)}
+                  </div>}
+                </>}
               </div>
-              {n.dropdown && dropdown === n.dropdown && <div className="ml-4 border-l border-[#DCEAF1] pl-2">{dropdownItems(n.dropdown, () => { setDropdown(null); setOpen(false); })}</div>}
-            </div>)}
-            <a href="/cms/login" onClick={() => setOpen(false)} className="mt-2 inline-flex items-center gap-2 rounded-md px-3 py-2.5 text-[14px] font-medium text-[#102D49]"><LogIn className="h-4 w-4" /> Masuk CMS</a>
-            <div className="grid grid-cols-2 gap-2 pt-2">
-              <LocalizedLink href="/hubungi-kami" onClick={() => setOpen(false)} className="rounded-[9px] border border-[#01A5D0] py-2.5 text-center text-[14px] font-medium text-[#102D49]">{translateCopy("Konsultasi", locale)}</LocalizedLink>
-              <LocalizedLink href="/request-demo" onClick={() => setOpen(false)} className="rounded-[9px] bg-[#01A5D0] py-2.5 text-center text-[14px] font-semibold text-white">{translateCopy("Jadwalkan Demo", locale)}</LocalizedLink>
-            </div>
-            <div className="pt-3"><LanguageSwitcher /></div>
+            ))}
           </nav>
+          <div className="hidden items-center gap-2 lg:flex">
+            <a href="/cms/login" data-testid="link-header-cms" className="inline-flex items-center gap-1.5 rounded-md px-2.5 py-2 text-[14px] font-medium text-[#102D49] hover:text-[#01A5D0] transition">
+              <LogIn className="h-4 w-4" /> Masuk CMS
+            </a>
+            <LocalizedLink href="/request-demo" data-testid="link-header-demo" className="inline-flex items-center gap-2 rounded-[9px] bg-[#01A5D0] px-4 py-2.5 text-[14px] font-semibold text-white hover:bg-[#078FB4] transition">
+              <CalendarDays className="h-4 w-4" /> {translateCopy("Jadwalkan Demo", locale)}
+            </LocalizedLink>
+            <LanguageSwitcher />
           </div>
-      )}
-    </header>
+          <div className="shrink-0 lg:hidden">
+            <LanguageSwitcher />
+          </div>
+          <button className="p-2 text-[#102D49] lg:hidden" onClick={() => setOpen(!open)} aria-label={open ? "Tutup menu" : "Buka menu"} aria-expanded={open} data-testid="button-menu">
+            {open ? <X /> : <Menu />}
+          </button>
+        </div>
+        {open && (
+          <div className="border-t border-[#DCEAF1] bg-white tm-rise lg:hidden">
+            <nav className="tm-container grid gap-1 py-4" aria-label="Navigasi mobile">
+              {NAV.map((n) => <div key={n.href}>
+                <div className="flex items-center">
+                  <LocalizedLink href={n.href} onClick={() => { scrollToNavAnchor(n.href); setOpen(false); }} aria-current={active(n.href) ? "page" : undefined}
+                    className={`flex-1 rounded-md px-3 py-2.5 text-[15px] font-medium ${active(n.href) ? "bg-[#F5FAFC] text-[#01A5D0]" : "text-[#102D49]"}`}>
+                    {translateCopy(n.label, locale)}
+                  </LocalizedLink>
+                  {n.dropdown && <button type="button" aria-label={`Tampilkan submenu ${n.label}`} aria-expanded={dropdown === n.dropdown}
+                    onClick={() => toggleDropdown(n.dropdown!)} className="rounded-md p-2.5 text-[#102D49] hover:bg-[#F5FAFC]">
+                    <ChevronDown className={`h-4 w-4 transition-transform ${dropdown === n.dropdown ? "rotate-180" : ""}`} />
+                  </button>}
+                </div>
+                {n.dropdown && dropdown === n.dropdown && <div className="ml-4 border-l border-[#DCEAF1] pl-2">{dropdownItems(n.dropdown, () => { setDropdown(null); setOpen(false); })}</div>}
+              </div>)}
+              <a href="/cms/login" onClick={() => setOpen(false)} className="mt-2 inline-flex items-center gap-2 rounded-md px-3 py-2.5 text-[14px] font-medium text-[#102D49]"><LogIn className="h-4 w-4" /> Masuk CMS</a>
+              <div className="grid grid-cols-2 gap-2 pt-2">
+                <LocalizedLink href="/hubungi-kami" onClick={() => setOpen(false)} className="rounded-[9px] border border-[#01A5D0] py-2.5 text-center text-[14px] font-medium text-[#102D49]">{translateCopy("Konsultasi", locale)}</LocalizedLink>
+                <LocalizedLink href="/request-demo" onClick={() => setOpen(false)} className="rounded-[9px] bg-[#01A5D0] py-2.5 text-center text-[14px] font-semibold text-white">{translateCopy("Jadwalkan Demo", locale)}</LocalizedLink>
+              </div>
+              <div className="pt-3"><LanguageSwitcher /></div>
+            </nav>
+          </div>
+        )}
+      </header>
     </LocalizedTree>
   );
 }
@@ -288,106 +289,107 @@ function Footer() {
   ];
   return (
     <LocalizedTree>
-    <footer className="bg-[#078FB4] text-white">
-      <div className="tm-container grid grid-cols-1 items-start gap-x-7 gap-y-3 py-6 sm:grid-cols-2 sm:gap-y-4 sm:py-7 lg:grid-cols-4 lg:gap-y-4 xl:grid-cols-[1.45fr_0.8fr_0.95fr_0.9fr] xl:gap-x-7 xl:gap-y-0 xl:py-8">
-        <div className="min-w-0 sm:col-span-2 lg:col-span-1">
-          <Logo
-            white
-            className="rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
-          />
-          <p className="mt-3 text-[12px] font-semibold leading-[1.15] tracking-[-0.3px] text-white">
-            PT Padat Karya Teknologi
-          </p>
-          <p className="mt-2 max-w-[34ch] text-[12px] leading-[1.15] tracking-[-0.2px] text-white/85">
-            Pengembang solusi digital, sistem informasi terintegrasi, dan teknologi AI untuk berbagai industri.
-          </p>
-          <ul className="mt-2 flex flex-col gap-0 text-[13px] leading-[1.15] tracking-[-0.2px] text-white/95">
-            <li>
-              <a
-                href="mailto:info@taramedic.id"
-                className="group flex min-h-[26px] items-center gap-2.5 rounded-sm transition-[color,transform] duration-200 ease-out hover:translate-x-[3px] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-              >
-                <Mail aria-hidden="true" className="h-4 w-4 shrink-0 text-white/95 group-hover:text-white" strokeWidth={1.8} />
-                <span>info@taramedic.id</span>
-              </a>
-            </li>
-            <li>
-              <a
-                href="https://www.taramedic.id"
-                className="group flex min-h-[26px] items-center gap-2.5 rounded-sm transition-[color,transform] duration-200 ease-out hover:translate-x-[3px] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-              >
-                <Globe aria-hidden="true" className="h-4 w-4 shrink-0 text-white/95 group-hover:text-white" strokeWidth={1.8} />
-                <span>www.taramedic.id</span>
-              </a>
-            </li>
-            <li className="flex min-h-0 items-start gap-2.5 pt-[5px]">
-              <MapPin aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-white/95" strokeWidth={1.8} />
-              <span>Jl. Serbaguna, Adidharma, Gunung Jati, Kab. Cirebon</span>
-            </li>
-            {phone && (
+      <footer className="bg-[#078FB4] text-white">
+        <div className="tm-container grid grid-cols-1 items-start gap-x-7 gap-y-3 py-6 sm:grid-cols-2 sm:gap-y-4 sm:py-7 lg:grid-cols-4 lg:gap-y-4 xl:grid-cols-[1.45fr_0.8fr_0.95fr_0.9fr] xl:gap-x-7 xl:gap-y-0 xl:py-8">
+          <div className="min-w-0 sm:col-span-2 lg:col-span-1">
+            <Logo
+              white
+              className="rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+            />
+            <p className="mt-3 text-[12px] font-semibold leading-[1.15] tracking-[-0.3px] text-white">
+              PT Padat Karya Teknologi
+            </p>
+            <p className="mt-2 max-w-[34ch] text-[12px] leading-[1.15] tracking-[-0.2px] text-white/85">
+              Pengembang solusi digital, sistem informasi terintegrasi, dan teknologi AI untuk berbagai industri.
+            </p>
+            <ul className="mt-2 flex flex-col gap-0 text-[13px] leading-[1.15] tracking-[-0.2px] text-white/95">
               <li>
                 <a
-                  href={`tel:${phone.replace(/[^\d+]/g, "")}`}
+                  href="mailto:info@taramedic.id"
                   className="group flex min-h-[26px] items-center gap-2.5 rounded-sm transition-[color,transform] duration-200 ease-out hover:translate-x-[3px] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
                 >
-                  <Phone aria-hidden="true" className="h-4 w-4 shrink-0 text-white/95 group-hover:text-white" strokeWidth={1.8} />
-                  <span>{phone}</span>
+                  <Mail aria-hidden="true" className="h-4 w-4 shrink-0 text-white/95 group-hover:text-white" strokeWidth={1.8} />
+                  <span>info@taramedic.id</span>
                 </a>
               </li>
-            )}
-          </ul>
-        </div>
-        <div className="grid gap-0 sm:contents">
-          <FooterLinkColumn title="Menu" links={menuLinks} />
-          <FooterLinkColumn title="Solusi" links={solutionLinks} />
-          <FooterLinkColumn title="Layanan" links={serviceLinks} />
-        </div>
-      </div>
-      <div className="border-t border-white/15">
-        <div className="tm-container flex flex-col md:flex-row gap-2 items-center justify-between py-3 text-[13px] leading-[1.15] tracking-[-0.2px] text-white/95">
-          <span>&copy; {new Date().getFullYear()} TARAMEDIC. Hak cipta dilindungi.</span>
-          <div className="flex flex-wrap justify-center gap-x-5 gap-y-1">
-            <LocalizedLink
-              href="/kebijakan-privasi"
-              className="rounded-sm transition-[color,transform] duration-200 hover:translate-x-[3px] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-            >
-              Kebijakan Privasi
-            </LocalizedLink>
-            <LocalizedLink
-              href="/syarat-ketentuan"
-              className="rounded-sm transition-[color,transform] duration-200 hover:translate-x-[3px] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-            >
-              Syarat & Ketentuan
-            </LocalizedLink>
-            <LocalizedLink
-              href="/disclaimer"
-              className="rounded-sm transition-[color,transform] duration-200 hover:translate-x-[3px] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-            >
-              Disclaimer
-            </LocalizedLink>
+              <li>
+                <a
+                  href="https://www.taramedic.id"
+                  className="group flex min-h-[26px] items-center gap-2.5 rounded-sm transition-[color,transform] duration-200 ease-out hover:translate-x-[3px] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                >
+                  <Globe aria-hidden="true" className="h-4 w-4 shrink-0 text-white/95 group-hover:text-white" strokeWidth={1.8} />
+                  <span>www.taramedic.id</span>
+                </a>
+              </li>
+              <li className="flex min-h-0 items-start gap-2.5 pt-[5px]">
+                <MapPin aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-white/95" strokeWidth={1.8} />
+                <span>Jl. Serbaguna, Adidharma, Gunung Jati, Kab. Cirebon</span>
+              </li>
+              {phone && (
+                <li>
+                  <a
+                    href={`tel:${phone.replace(/[^\d+]/g, "")}`}
+                    className="group flex min-h-[26px] items-center gap-2.5 rounded-sm transition-[color,transform] duration-200 ease-out hover:translate-x-[3px] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                  >
+                    <Phone aria-hidden="true" className="h-4 w-4 shrink-0 text-white/95 group-hover:text-white" strokeWidth={1.8} />
+                    <span>{phone}</span>
+                  </a>
+                </li>
+              )}
+            </ul>
+          </div>
+          <div className="grid gap-0 sm:contents">
+            <FooterLinkColumn title="Menu" links={menuLinks} />
+            <FooterLinkColumn title="Solusi" links={solutionLinks} />
+            <FooterLinkColumn title="Layanan" links={serviceLinks} />
           </div>
         </div>
-      </div>
-    </footer>
+        <div className="border-t border-white/15">
+          <div className="tm-container flex flex-col md:flex-row gap-2 items-center justify-between py-3 text-[13px] leading-[1.15] tracking-[-0.2px] text-white/95">
+            <span>&copy; {new Date().getFullYear()} TARAMEDIC. Hak cipta dilindungi.</span>
+            <div className="flex flex-wrap justify-center gap-x-5 gap-y-1">
+              <LocalizedLink
+                href="/kebijakan-privasi"
+                className="rounded-sm transition-[color,transform] duration-200 hover:translate-x-[3px] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              >
+                Kebijakan Privasi
+              </LocalizedLink>
+              <LocalizedLink
+                href="/syarat-ketentuan"
+                className="rounded-sm transition-[color,transform] duration-200 hover:translate-x-[3px] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              >
+                Syarat & Ketentuan
+              </LocalizedLink>
+              <LocalizedLink
+                href="/disclaimer"
+                className="rounded-sm transition-[color,transform] duration-200 hover:translate-x-[3px] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              >
+                Disclaimer
+              </LocalizedLink>
+            </div>
+          </div>
+        </div>
+      </footer>
     </LocalizedTree>
   );
 }
 
-function VisitTracker() {
-  const [loc] = useLocation();
-  const { mutate } = useRecordVisit();
-  const ref = useRef(mutate);
-  ref.current = mutate;
-  useEffect(() => {
-    if (!loc.startsWith("/cms")) ref.current({ data: { path: loc.slice(0, 300) } });
-    window.scrollTo({ top: 0 });
-  }, [loc]);
+  function VisitTracker({ enabled }: { enabled: boolean }) {
+    const [loc] = useLocation();
+    const { mutate } = useRecordVisit();
+    const ref = useRef(mutate);
+    ref.current = mutate;
+    useEffect(() => {
+      if (enabled && !loc.startsWith("/cms")) ref.current({ data: { path: loc.slice(0, 300) } });
+      window.scrollTo({ top: 0 });
+  }, [loc, enabled]);
   return null;
 }
 
 export function PublicLayout({ children, title: t0, description: d0, seo, noindex = false, trackVisit = true, suppressGlobalLocaleFallbackWarning = false, skipAutoTranslation = false }: { children: ReactNode; title?: string; description?: string; seo?: Content | null; noindex?: boolean; trackVisit?: boolean; suppressGlobalLocaleFallbackWarning?: boolean; skipAutoTranslation?: boolean }) {
   const { settings, items } = usePublicContent();
   const locale = useLocale();
+  const [analyticsAllowed, setAnalyticsAllowed] = useState(() => readCookieConsent()?.analytics === true);
   const title = translateCopy(metaStr(seo, "seoTitle") || metaStr(seo, "metaTitle") || t0 || "Teknologi Terintegrasi untuk Pelayanan Kesehatan yang Lebih Baik.", locale);
   const description = translateCopy(metaStr(seo, "seoDescription") || metaStr(seo, "metaDescription") || d0 || "TARAMEDIC menghadirkan solusi teknologi informasi yang membantu klinik mengelola pelayanan pasien, rekam medis, operasional, farmasi, hingga manajemen klinik dalam satu ekosistem digital.", locale);
   const siteUrl = metaStr(settings, "siteUrl");
@@ -433,11 +435,12 @@ export function PublicLayout({ children, title: t0, description: d0, seo, noinde
   }, [title, description, locale]);
   const layout = (
     <div className="min-h-[100dvh] flex flex-col bg-white text-[#102A43]">
-      {trackVisit && <VisitTracker />}
+      {trackVisit && <VisitTracker enabled={analyticsAllowed} />}
       <Header />
       {showLocaleFallbackNotice && <div role="status" className="border-b border-[#F1D78A] bg-[#FFF9E9] px-4 py-2 text-center text-[12px] text-[#705712]">Some English CMS content is currently shown in Indonesian.</div>}
       <main className="flex flex-1 flex-col">{children}</main>
       <Footer />
+      <CookieConsentBanner onConsentChange={(consent) => setAnalyticsAllowed(consent.analytics)} />
       <AiChatWidget />
     </div>
   );
@@ -462,25 +465,25 @@ export function CtaBand({ title = "Siap Tingkatkan Layanan Klinik Anda?", desc =
   const locale = useLocale();
   return (
     <LocalizedTree>
-    <section className="relative overflow-hidden" style={{ background: "linear-gradient(90deg,#01A5D0 0%,#16B2D4 100%)", ...style }}>
-      <svg className="absolute right-0 top-0 h-full w-1/2 opacity-15" viewBox="0 0 400 100" preserveAspectRatio="none" aria-hidden>
-        <path d="M0 60 H140 L155 30 L170 85 L185 15 L200 60 H400" fill="none" stroke="white" strokeWidth="2" />
-      </svg>
-      <div className="tm-container relative flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 py-12 text-white">
-        <div>
-          <h2 className="text-[26px] md:text-[30px] font-bold">{translateCopy(title, locale)}</h2>
-          <p className="mt-2 max-w-xl text-white/85">{translateCopy(desc, locale)}</p>
+      <section className="relative overflow-hidden" style={{ background: "linear-gradient(90deg,#01A5D0 0%,#16B2D4 100%)", ...style }}>
+        <svg className="absolute right-0 top-0 h-full w-1/2 opacity-15" viewBox="0 0 400 100" preserveAspectRatio="none" aria-hidden>
+          <path d="M0 60 H140 L155 30 L170 85 L185 15 L200 60 H400" fill="none" stroke="white" strokeWidth="2" />
+        </svg>
+        <div className="tm-container relative flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 py-12 text-white">
+          <div>
+            <h2 className="text-[26px] md:text-[30px] font-bold">{translateCopy(title, locale)}</h2>
+            <p className="mt-2 max-w-xl text-white/85">{translateCopy(desc, locale)}</p>
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <LocalizedLink href="/hubungi-kami" data-testid="link-cta-konsultasi" className="inline-flex items-center gap-2 rounded-md bg-white px-5 py-3 text-sm font-medium text-[#0759A6] hover:bg-[#F1F8FC] transition">
+              <MessageSquare className="h-4 w-4" /> {translateCopy("Konsultasikan Kebutuhan Anda", locale)}
+            </LocalizedLink>
+            <LocalizedLink href="/request-demo" data-testid="link-cta-demo" className="inline-flex items-center gap-2 rounded-md border border-white/70 px-5 py-3 text-sm font-medium text-white hover:bg-white/10 transition">
+              {translateCopy("Request Demo", locale)} <ArrowRight className="h-4 w-4" />
+            </LocalizedLink>
+          </div>
         </div>
-        <div className="flex flex-wrap gap-3">
-          <LocalizedLink href="/hubungi-kami" data-testid="link-cta-konsultasi" className="inline-flex items-center gap-2 rounded-md bg-white px-5 py-3 text-sm font-medium text-[#0759A6] hover:bg-[#F1F8FC] transition">
-            <MessageSquare className="h-4 w-4" /> {translateCopy("Konsultasikan Kebutuhan Anda", locale)}
-          </LocalizedLink>
-          <LocalizedLink href="/request-demo" data-testid="link-cta-demo" className="inline-flex items-center gap-2 rounded-md border border-white/70 px-5 py-3 text-sm font-medium text-white hover:bg-white/10 transition">
-            {translateCopy("Request Demo", locale)} <ArrowRight className="h-4 w-4" />
-          </LocalizedLink>
-        </div>
-      </div>
-    </section>
+      </section>
     </LocalizedTree>
   );
 }
