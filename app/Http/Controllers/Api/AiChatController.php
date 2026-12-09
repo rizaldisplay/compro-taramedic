@@ -43,15 +43,18 @@ class AiChatController extends Controller
         }
 
         $recentMessages = array_slice($validated['messages'], -10);
-        $lastUserMessage = '';
-        for ($i = count($recentMessages) - 1; $i >= 0; $i--) {
-            if ($recentMessages[$i]['role'] === 'user') {
-                $lastUserMessage = $recentMessages[$i]['content'];
-                break;
-            }
-        }
+        // Pertanyaan terakhir menjadi kueri utama; dua pertanyaan pengguna
+        // sebelumnya ikut dipakai (bobot lebih kecil) agar pertanyaan lanjutan
+        // seperti "berapa harganya?" tetap menemukan dokumen yang relevan.
+        $userMessages = array_values(array_filter(
+            $recentMessages,
+            fn (array $m) => $m['role'] === 'user',
+        ));
+        $lastUserMessage = $userMessages === [] ? '' : $userMessages[count($userMessages) - 1]['content'];
+        $previousUserMessages = array_slice(array_slice($userMessages, 0, -1), -2);
+        $history = implode("\n", array_column($previousUserMessages, 'content'));
 
-        $ragResult = $rag->retrieveRelevantContext($lastUserMessage);
+        $ragResult = $rag->retrieveRelevantContext($lastUserMessage, 7500, $history);
         $baseSystemPrompt = trim((string) ($setting->system_prompt ?? ''));
         if ($baseSystemPrompt === '') {
             $baseSystemPrompt = 'Anda adalah asisten virtual resmi TARAMEDIC. Jawab pertanyaan pengguna dengan ramah, akurat, dan ringkas.';
